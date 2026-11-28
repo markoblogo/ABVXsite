@@ -1391,6 +1391,16 @@
     },
     {
       "source": "medium",
+      "title": "100% GPU Utilization Means Almost Nothing. Here’s What Actually Makes AI Training Fast.",
+      "url": "https://abvcreative.medium.com/100-gpu-utilization-means-almost-nothing-heres-what-actually-makes-ai-training-fast-d7e710f2131e",
+      "publishedAt": "2026-11-28T16:03:44.000Z",
+      "excerpt": "An NVIDIA B300 can report 100% utilization while consuming either 238 or 1,092 watts. LoRA can be slower than full fine-tuning. And FP8 can make training nearly twice as slow. Welcome to GPU performance engineering. Ther",
+      "coverImage": "https://cdn-images-1.medium.com/max/1024/1*L03ktZqEBfYjelJXQ0yx9Q.png",
+      "addedAt": "2026-11-28T16:12:16.517Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "medium",
       "title": "40 Mini PCs, Zero GPUs, and a 320-Billion-Parameter AI Model. What Could Possibly Go Wrong?",
       "url": "https://abvcreative.medium.com/40-mini-pcs-zero-gpus-and-a-320-billion-parameter-ai-model-what-could-possibly-go-wrong-0124a6b84b76",
       "publishedAt": "2026-11-19T13:40:59.000Z",

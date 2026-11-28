@@ -10367,7 +10367,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-11-28T15:21:17.786Z",
+      "updatedAt": "2026-11-28T19:50:22.507Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22736,6 +22736,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ARzcWP-T6RQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "ZERO CENSUS — Official Concept Trailer | Sci-Fi Thriller | Framewright × Zopia",
+      "summary": "Every life has a number. Then one erased number calls back. Jun works inside a city that claims no life exists beyond its perimeter. A call from a record erased twelve years ago draws her into a search through surveillan",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/tdlC5eSYSdE",
+      "publishedAt": "2026-11-28T19:46:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=tdlC5eSYSdE"
         }
       ],
       "related": []

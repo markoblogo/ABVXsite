@@ -105,6 +105,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/0wvAwUAZEFo
   Summary: An AI agent choosing a treatment and controlling a surgical robot sounds like science fiction. Exin Therapeutics says it tested that idea in a mouse model of epilepsy — with a human surgeon, a supervising veterinarian an
 
+- Research Sources: Open-Source AI Skill for Searching X, Reddit and Beyond
+  URL: https://abvx.xyz/writing/videos/1fJxInrYbsU
+  Summary: Your AI research agent might be missing some of the most valuable information on the internet. Traditional web search engines do not always provide comprehensive access to discussions, social media posts, niche communiti
+
 - Tripo Agentic Canvas: AI Automates 3D Workflows for Unreal Engine & 3D Printing
   URL: https://abvx.xyz/writing/videos/1gTkltk6MPQ
   Summary: What if an AI agent could handle an entire 3D production pipeline? Meet Tripo Agentic Canvas, a new AI-powered workspace inside Tripo Studio. And this is a pretty interesting step toward autonomous 3D production. Here's
@@ -1172,6 +1176,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Viggle Remake: Open-Weight AI Video Editing vs Higgsfield Miracle
   URL: https://abvx.xyz/writing/videos/Mw9YxTombVY
   Summary: Viggle AI just released Viggle-Remake, an open-weight video-to-video editing system built on MiniMax-H3 that brings cinematic AI video transformations to local GPUs. Think Higgsfield Miracle-style video editing, but with
+
+- Chat on Steroids: Turn ChatGPT into a Codex-Style AI Coding Agent
+  URL: https://abvx.xyz/writing/videos/n_xvDWrKHzc
+  Summary: What if you could turn your regular ChatGPT conversation into a fully featured AI coding environment with access to local files, terminal commands, development tools, and multiple AI agents? Chat on Steroids is an indepe
 
 - GitHub Copilot Evals: Can Your AI Catch the Wrong File?
   URL: https://abvx.xyz/writing/videos/n-wtccrWF-0

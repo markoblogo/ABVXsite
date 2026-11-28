@@ -10344,7 +10344,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-11-28T08:07:02.927Z",
+      "updatedAt": "2026-11-28T14:50:15.172Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14742,6 +14742,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Mathematics in the Age of Singularity: AI, Mathematical Breakthroughs and Scientific Discovery",
+      "summary": "What happens when mathematical problems that have challenged human researchers for decades can potentially be solved by artificial intelligence in a matter of hours? The technological singularity has long been discussed ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/DLbfF770fGw",
+      "publishedAt": "2026-11-28T14:32:35.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=DLbfF770fGw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Matrix-Game 4.0 Explained: AI Neural Rendering for Playable Games",
       "summary": "What happens when a game engine runs the rules and a video model draws the world? Matrix-Game 4.0 from Skywork AI pairs low-poly game frames with streaming neural rendering. This overview uses the team's demo to show the",
       "canonicalUrl": "https://abvx.xyz/writing/videos/EMaumbo21Nw",
@@ -18173,6 +18196,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=GsqVweBH94Y"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Quest: A Beautiful Online Sci-Fi & Fantasy Magazine | Creative Web Design Showcase",
+      "summary": "Quest is an online literary magazine dedicated to science fiction and fantasy stories by contemporary authors, combining creative typography, original illustrations, digital publishing, and community interaction. In this",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/HhNpeHLAtP4",
+      "publishedAt": "2026-11-28T14:41:41.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=HhNpeHLAtP4"
         }
       ],
       "related": []

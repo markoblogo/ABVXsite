@@ -541,6 +541,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/DK5cv_jMOsE
   Summary: Remember when "cloud computing" was just a metaphor? Well, Google is taking it rather literally. On October 30, 2026, Google announced that its AI model Gemma 4 had successfully generated a response from orbit and transm
 
+- Mathematics in the Age of Singularity: AI, Mathematical Breakthroughs and Scientific Discovery
+  URL: https://abvx.xyz/writing/videos/DLbfF770fGw
+  Summary: What happens when mathematical problems that have challenged human researchers for decades can potentially be solved by artificial intelligence in a matter of hours? The technological singularity has long been discussed
+
 - Who Sets the Limits When an AI Starts Trading? Coinbase Agent Controls
   URL: https://abvx.xyz/writing/videos/DmsXZ73w-Eg
   Summary: An AI agent can submit a trade. But who sets the limits - and can the agent change them? This one-minute visual explainer looks at Coinbase Agent Controls and why the location of a rule matters as much as the rule itself
@@ -788,6 +792,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Elon Musk's 50 AI Agents Idea: Why Chatting With AI Is Apparently Outdated
   URL: https://abvx.xyz/writing/videos/hHAxCL6PWjI
   Summary: What if the best way to use AI wasn't asking it questions, but hiring it 50 AI employees? A viral Elon Musk-themed skit imagines a very different kind of AI workflow: one agent plans the day, another manages projects, an
+
+- Quest: A Beautiful Online Sci-Fi & Fantasy Magazine | Creative Web Design Showcase
+  URL: https://abvx.xyz/writing/videos/HhNpeHLAtP4
+  Summary: Quest is an online literary magazine dedicated to science fiction and fantasy stories by contemporary authors, combining creative typography, original illustrations, digital publishing, and community interaction. In this
 
 - GitHub CLI Event Streams: Stop Polling, Start Listening
   URL: https://abvx.xyz/writing/videos/hhtE8DiGCA0

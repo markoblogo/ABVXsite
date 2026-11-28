@@ -10367,7 +10367,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-11-28T15:11:10.892Z",
+      "updatedAt": "2026-11-28T15:21:17.786Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22736,6 +22736,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ARzcWP-T6RQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Zopia AI Review: Vidu & MiniMax Tests, Models and Real Costs",
+      "summary": "What do Zopia AI video generations actually cost? We test one original robot scene across Vidu Q3 Turbo, Vidu Q4 Preview and MiniMax H3 Turbo, compare the results and check the real credit charges. This practical Zopia r",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/JWr9MsPSLVQ",
+      "publishedAt": "2026-11-28T15:16:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=JWr9MsPSLVQ"
         }
       ],
       "related": []

@@ -10367,7 +10367,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-11-28T19:50:22.507Z",
+      "updatedAt": "2026-11-28T21:50:18.331Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13388,6 +13388,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=IkZg6DYe-iQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How We Made ZERO CENSUS with Zopia | AI Trailer Models, Costs & Mistakes",
+      "summary": "How we made ZERO CENSUS, a 2:30 science-fiction concept trailer, using Framewright and Zopia. This practical making-of follows the references, character design, keyframes, video models, editing, sound and real generation",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/bL1nmnVPh4A",
+      "publishedAt": "2026-11-28T21:39:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=bL1nmnVPh4A"
         }
       ],
       "related": []

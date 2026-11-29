@@ -10394,7 +10394,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-11-29T12:37:27.301Z",
+      "updatedAt": "2026-11-29T16:50:07.010Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18623,6 +18623,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=TBY5TcF4Vac"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Robot Dogs Can Fly Now #Nexwise #RobotDog #Drone #Robotics",
+      "summary": "Robot dogs just unlocked flight mode. NEXWISE added a drone to a four-legged robot — so much for hiding behind a fence. The serious idea is air–ground rescue: fly the robot to a hard-to-reach location, then let it contin",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Cej35yHG10w",
+      "publishedAt": "2026-11-29T16:35:03.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Cej35yHG10w"
         }
       ],
       "related": []

@@ -10367,7 +10367,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-11-28T21:50:18.331Z",
+      "updatedAt": "2026-11-29T00:35:49.083Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19089,6 +19089,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=hhtgIwh_QY4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Sock Puppet Superstar: VR Gaming Has Peaked  #vr  #sock",
+      "summary": "Meanwhile, VR gaming has reached its peak: a sock puppet giving a full stadium performance. 🧦🎤 This is Sock Puppet Superstar, where opening and closing your hand makes a virtual sock sing. The game is on top; the playe",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/GyH13m6En2M",
+      "publishedAt": "2026-11-28T23:42:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=GyH13m6En2M"
         }
       ],
       "related": []

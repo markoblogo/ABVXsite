@@ -1,6 +1,11 @@
 'use client';
 
 import { useTheme } from 'next-themes';
+import {useSyncExternalStore} from 'react';
+
+const subscribe = () => () => {};
+const clientSnapshot = () => true;
+const serverSnapshot = () => false;
 
 function SunIcon(props: React.SVGProps<SVGSVGElement>) {
   return (
@@ -19,24 +24,29 @@ function MoonIcon(props: React.SVGProps<SVGSVGElement>) {
   );
 }
 
-export function ThemeToggle() {
+const labels = {
+  en: {light: 'Switch to light theme', dark: 'Switch to dark theme'},
+  fr: {light: 'Passer au thème clair', dark: 'Passer au thème sombre'},
+  uk: {light: 'Увімкнути світлу тему', dark: 'Увімкнути темну тему'},
+};
+
+export function ThemeToggle({locale = 'en'}: {locale?: keyof typeof labels}) {
   const { setTheme, resolvedTheme } = useTheme();
-  const current = resolvedTheme;
-  const isDark = (current ?? 'dark') === 'dark';
+  const mounted = useSyncExternalStore(subscribe, clientSnapshot, serverSnapshot);
+  const isDark = mounted && resolvedTheme === 'dark';
+  const label = labels[locale][isDark ? 'light' : 'dark'];
 
   return (
     <button
       type="button"
       onClick={() => setTheme(isDark ? 'light' : 'dark')}
-      className="inline-flex items-center justify-center rounded-md border border-black/10 bg-black/5 p-2 text-zinc-700 hover:bg-black/10 dark:border-white/15 dark:bg-white/5 dark:text-zinc-200 dark:hover:bg-white/10"
-      aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
-      title={isDark ? 'Light mode' : 'Dark mode'}
+      className="theme-toggle"
+      aria-label={label}
+      title={label}
+      aria-pressed={isDark}
     >
-      {isDark ? (
-        <SunIcon className="h-4 w-4" />
-      ) : (
-        <MoonIcon className="h-4 w-4" />
-      )}
+      <SunIcon className="theme-toggle__sun" aria-hidden="true" />
+      <MoonIcon className="theme-toggle__moon" aria-hidden="true" />
     </button>
   );
 }

@@ -3,19 +3,12 @@
 .cover :global(.media-panel--project) { min-height: 0; aspect-ratio: auto; }
 .cover :global(.media-panel--project) img, .card :global(.media-panel--project) img { object-fit: contain; }
 .card { min-width: 0; scroll-margin-top: 7rem; }
-.card h4 { font-size: clamp(1.12rem, 1.75vw, 1.5rem); font-weight: 950; letter-spacing: -.045em; line-height: 1.02; text-transform: uppercase; text-wrap: balance; margin: 0; overflow-wrap: anywhere; }
-.card p { margin: .3rem 0; }
-.status { display: inline-block; width: fit-content; background: #e7f53a; color: #171710; padding: .3rem .6rem; font-weight: 700; }
 .facts { display: flex; flex-wrap: wrap; gap: .35rem .75rem; padding: 0; list-style: none; font-size: .9rem; font-weight: 600; }
 .comingSoon { font-weight: 700; }
-.details { border-top: 1px solid var(--line); padding-top: .65rem; }
-.details summary { cursor: pointer; font-weight: 700; }
 .details > div { padding-top: .5rem; }
 .details ul { list-style: disc; padding-left: 1.2rem; }
 .details li, .details p { margin: .6rem 0; }
 .details h5 { font-size: 1.2rem; font-weight: 700; margin-top: 1rem; }
-.action { display: inline-block; padding: .6rem .8rem; border: 2px solid var(--line); font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
-.action:focus-visible, .details summary:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 
 /* Catalogue excerpts stay clamped; opened course prose must remain complete. */
 .card .details p {
@@ -27,7 +20,8 @@
 }
 
 
-/* Keep the collapsed course card compact and show its complete cover. */
-.section .card.card :global(.media-panel--project) { aspect-ratio: 16 / 10; }
+/* Preserve the cover within the same 4:3 media frame used by books. */
 .section .card.card :global(.media-panel--project) img { object-fit: contain; }
-.card :global(.catalogue-card__body) { gap: .55rem; padding: .75rem; }
+.details summary { cursor: pointer; list-style: none; }
+.details summary::-webkit-details-marker { display: none; }
+.details summary:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }

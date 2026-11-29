@@ -1,3 +1,5 @@
+import ActionLinks from '@/components/ActionLinks';
+import seriesLayout from '@/app/books/series-layout.module.css';
 import MediaPanel from '@/components/MediaPanel';
 import TagList from '@/components/TagList';
 import JsonLd from '@/components/JsonLd';
@@ -17,9 +19,9 @@ export default function OnlineCourses() {
           <h3 id="courses-title">Courses</h3>
           <p>Learn by Building. Practical courses in applied AI, software development, automation and creative technology, produced with Framewright.</p>
           <div className="books-series-line__meta"><span>{courses.length} {courses.length === 1 ? 'course' : 'courses'}</span></div>
-          <div className="books-series-line__actions">
+          <div className={`books-series-line__actions ${seriesLayout.catalogueActions} ${seriesLayout.actionScope}`}>
             <TagList tags={['Applied AI', 'Software Development', 'Creative Technology']} />
-            <a className={styles.action} href={instructorProfile} target="_blank" rel="noopener noreferrer">Udemy instructor profile ↗</a>
+            <ActionLinks kind="work" links={[{type:"other",label:"Udemy profile",url:instructorProfile}]} compact />
           </div>
         </div>
         <div className={`books-series-line__media ${styles.cover}`}>
@@ -32,13 +34,15 @@ export default function OnlineCourses() {
       const available = ['published', 'updated'].includes(course.status) && Boolean(course.courseUrl);
       return <article key={course.id} id={course.slug} className={`book-catalogue-card book-catalogue-card--landscape ${styles.card}`} aria-labelledby={`${course.slug}-title`}>
         <JsonLd id={`jsonld-${course.slug}`} data={{'@context':'https://schema.org','@type':'Course', '@id':`https://abvx.xyz/books#${course.slug}`,name:course.title,description:course.summary,inLanguage:'en',educationalLevel:course.level,provider:{'@type':'Organization',name:'ABVx',url:'https://abvx.xyz'},image:`https://abvx.xyz${course.image.src}`,url:`https://abvx.xyz/books#${course.slug}`}} />
-        <MediaPanel image={course.image} title={course.title} />
+        <div className="book-catalogue-card__cover-link"><MediaPanel image={course.image} title={course.title} /></div>
         <div className="catalogue-card__body">
-          <h4 id={`${course.slug}-title`}>{course.shortTitle || course.title}</h4>
-          <span className={styles.status}>{status.label}</span>
-          {available ? <a className={styles.action} href={course.courseUrl} target="_blank" rel="noopener noreferrer">{status.action} ↗</a> : null}
+          <div className="catalogue-type-label">Online course</div>
+          <div className="catalogue-card__meta">{status.label} · {course.language} · {course.lectures} lectures · {course.platform}</div>
+          <h4 className="catalogue-card__title" id={`${course.slug}-title`}>{course.shortTitle || course.title}</h4>
+          <p className="book-catalogue-card__subtitle">{course.shortSubtitle || course.subtitle}</p>
+          <p>{course.summary}</p>
           <details className={styles.details}>
-            <summary>Course details</summary>
+            <summary className="editorial-section-link">Course overview <span aria-hidden="true">→</span></summary>
             <div>
               <h5>{course.title}</h5>
               <p>{course.subtitle}</p>
@@ -51,7 +55,9 @@ export default function OnlineCourses() {
               <h5>What You Will Learn</h5>
               <ul aria-label="Learning outcomes">{course.outcomes.map(text=><li key={text}>{text}</li>)}</ul>
             </div>
-        </details>
+          </details>
+          <TagList tags={course.tags.slice(0,4)} />
+          {available && course.courseUrl ? <ActionLinks kind="work" links={[{type:'other',label:status.action,url:course.courseUrl}]} compact /> : null}
         </div>
       </article>;
     })}

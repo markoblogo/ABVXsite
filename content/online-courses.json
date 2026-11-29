@@ -52,7 +52,8 @@
       "productionStudio": "Framewright",
       "platformCourseId": "7457167",
       "submittedAt": "2026-11-29",
-      "shortTitle": "Practical AI Bug Fixing"
+      "shortTitle": "Practical AI Bug Fixing",
+      "shortSubtitle": "Reproduce, Test, Review & Roll Back"
     }
   ]
 }

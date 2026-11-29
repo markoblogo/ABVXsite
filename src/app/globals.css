@@ -477,6 +477,7 @@ header nav a:focus-visible,
 
 .project-catalogue-card h3,
 .book-catalogue-card h3,
+.book-catalogue-card .catalogue-card__title,
 .companion-catalogue-card h3,
 .writing-card h3 {
   margin: 0;

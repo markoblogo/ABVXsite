@@ -4,6 +4,14 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
+  color-scheme: light;
+  --surface-highlight: white;
+  --accent-ink: #11100d;
+  --shadow-ink: var(--ink);
+  --grid-ink: 17 16 13;
+  --brand-paper: #f3efe4;
+  --footer-bg: var(--ink);
+  --footer-text: var(--paper);
   --paper: #f3efe4;
   --paper-2: #ebe3d2;
   --ink: #11100d;
@@ -16,6 +24,21 @@
   --glow-ring: 0 0 0 4px var(--glow-accent);
   --glow-shadow: 0 10px 30px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(34, 197, 94, 0.18), 0 0 28px var(--glow-accent);
   --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Palette inversion, never a filter on page content or media. */
+:root.dark {
+  color-scheme: dark;
+  --paper: #11100d;
+  --paper-2: #211e18;
+  --ink: #f3efe4;
+  --ink-muted: #bcb3a2;
+  --line: #9b917f;
+  --surface-highlight: #302b23;
+  --shadow-ink: rgb(243 239 228 / 0.16);
+  --grid-ink: 243 239 228;
+  --footer-bg: var(--paper-2);
+  --footer-text: var(--ink);
 }
 
 img,
@@ -396,7 +419,7 @@ header nav a:focus-visible,
 
 .latest-card__media[data-media-role="book-cover"],
 .latest-card__media[data-media-role="mockup"] {
-  background: color-mix(in srgb, var(--paper) 82%, white 18%);
+  background: color-mix(in srgb, var(--paper) 82%, var(--surface-highlight) 18%);
 }
 
 .latest-card__media[data-media-role="book-cover"] img,
@@ -440,7 +463,7 @@ header nav a:focus-visible,
     radial-gradient(circle at 72% 32%, var(--accent) 0 18%, transparent 19%),
     linear-gradient(90deg, transparent calc(50% - 0.5px), var(--line) 0 calc(50% + 0.5px), transparent 0),
     linear-gradient(0deg, transparent calc(50% - 0.5px), var(--line) 0 calc(50% + 0.5px), transparent 0),
-    color-mix(in srgb, var(--paper) 82%, white 18%);
+    color-mix(in srgb, var(--paper) 82%, var(--surface-highlight) 18%);
 }
 
 .project-catalogue-card,
@@ -449,7 +472,7 @@ header nav a:focus-visible,
 .writing-card {
   min-width: 0;
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 86%, white 14%);
+  background: color-mix(in srgb, var(--paper) 86%, var(--surface-highlight) 14%);
   transition: box-shadow 180ms var(--ease-out), transform 180ms var(--ease-out), background-color 180ms var(--ease-out);
 }
 
@@ -569,11 +592,11 @@ header nav a:focus-visible,
 .media-panel[data-media-role="landing-screenshot"] img,
 .media-panel[data-media-role="project-screenshot"] img {
   object-fit: contain;
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 .media-panel--book {
-  background: color-mix(in srgb, var(--paper) 84%, white 16%);
+  background: color-mix(in srgb, var(--paper) 84%, var(--surface-highlight) 16%);
 }
 
 .media-panel--book[data-media-role="book-cover"] {
@@ -644,7 +667,7 @@ header nav a:focus-visible,
   grid-row: 1;
   width: 100%;
   max-height: 520px;
-  box-shadow: 10px 10px 0 var(--ink);
+  box-shadow: 10px 10px 0 var(--shadow-ink);
 }
 
 .detail-hero--book .detail-hero__copy,
@@ -675,7 +698,7 @@ header nav a:focus-visible,
   .book-catalogue-card:hover,
   .companion-catalogue-card:hover,
   .writing-card:hover {
-    box-shadow: 6px 6px 0 var(--ink);
+    box-shadow: 6px 6px 0 var(--shadow-ink);
     transform: translate(-3px, -3px);
   }
 }
@@ -864,7 +887,7 @@ header nav a:focus-visible,
   .work-with-me-page .wm-cta:hover {
     transform: translateY(-2px);
     border-color: var(--line);
-    box-shadow: 4px 4px 0 var(--ink);
+    box-shadow: 4px 4px 0 var(--shadow-ink);
   }
 
   .work-with-me-page .wm-chip:hover {
@@ -876,7 +899,7 @@ header nav a:focus-visible,
   .work-with-me-page .wm-btn:hover {
     transform: translateY(-2px);
     border-color: var(--line);
-    box-shadow: 3px 3px 0 var(--ink);
+    box-shadow: 3px 3px 0 var(--shadow-ink);
   }
 }
 
@@ -895,8 +918,8 @@ header nav a:focus-visible,
 body {
   min-height: 100vh;
   background:
-    linear-gradient(90deg, rgb(17 16 13 / 0.035) 1px, transparent 1px),
-    linear-gradient(0deg, rgb(17 16 13 / 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--grid-ink) / 0.035) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(var(--grid-ink) / 0.03) 1px, transparent 1px),
     var(--paper);
   background-size: 44px 44px;
   color: var(--ink);
@@ -906,7 +929,7 @@ body {
 
 ::selection {
   background: var(--accent);
-  color: var(--ink);
+  color: var(--accent-ink);
 }
 
 a {
@@ -958,7 +981,7 @@ a {
   width: 54px;
   height: 54px;
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 72%, white 28%);
+  background: color-mix(in srgb, var(--brand-paper) 72%, white 28%);
   padding: 0.08rem;
   transition: box-shadow 160ms var(--ease-out), transform 160ms var(--ease-out);
 }
@@ -972,7 +995,7 @@ a {
 
 .site-brand:hover .site-brand__mark,
 .site-brand:focus-visible .site-brand__mark {
-  box-shadow: 4px 4px 0 var(--ink);
+  box-shadow: 4px 4px 0 var(--shadow-ink);
   transform: translate(-1px, -1px);
 }
 
@@ -1033,8 +1056,8 @@ a {
 .site-footer {
   margin-top: clamp(3rem, 8vw, 7rem);
   border-top: 1px solid var(--line);
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--footer-bg);
+  color: var(--footer-text);
 }
 
 .site-footer__inner {
@@ -1062,8 +1085,8 @@ a {
   display: inline-flex;
   width: clamp(2.65rem, 5vw, 4.4rem);
   height: clamp(2.65rem, 5vw, 4.4rem);
-  border: 1px solid color-mix(in srgb, var(--paper) 48%, transparent);
-  background: var(--paper);
+  border: 1px solid color-mix(in srgb, var(--footer-text) 48%, transparent);
+  background: var(--brand-paper);
   padding: 0.12rem;
   flex: 0 0 auto;
 }
@@ -1079,7 +1102,7 @@ a {
 .site-footer p {
   max-width: 30rem;
   margin-top: 0.85rem;
-  color: color-mix(in srgb, var(--paper) 78%, transparent);
+  color: color-mix(in srgb, var(--footer-text) 78%, transparent);
   font-size: 0.95rem;
   line-height: 1.45;
 }
@@ -1105,7 +1128,7 @@ a {
 
 .site-footer__link-group h2,
 .site-footer__elsewhere h2 {
-  color: color-mix(in srgb, var(--paper) 88%, transparent);
+  color: color-mix(in srgb, var(--footer-text) 88%, transparent);
   font-size: 0.7rem;
   font-weight: 950;
   letter-spacing: 0.14em;
@@ -1115,13 +1138,13 @@ a {
 
 .site-footer__links {
   display: grid;
-  border-top: 1px solid color-mix(in srgb, var(--paper) 45%, transparent);
+  border-top: 1px solid color-mix(in srgb, var(--footer-text) 45%, transparent);
 }
 
 .site-footer__links a {
-  border-bottom: 1px solid color-mix(in srgb, var(--paper) 45%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--footer-text) 45%, transparent);
   padding-block: 0.48rem;
-  color: var(--paper);
+  color: var(--footer-text);
   font-size: 0.78rem;
   font-weight: 850;
   letter-spacing: 0.055em;
@@ -1148,9 +1171,9 @@ a {
   justify-content: center;
   width: 34px;
   height: 34px;
-  border: 1px solid color-mix(in srgb, var(--paper) 58%, transparent);
+  border: 1px solid color-mix(in srgb, var(--footer-text) 58%, transparent);
   border-radius: 999px;
-  color: var(--paper);
+  color: var(--footer-text);
   text-decoration: none;
   transition: background-color 160ms var(--ease-out), border-color 160ms var(--ease-out), color 160ms var(--ease-out), transform 160ms var(--ease-out);
 }
@@ -1165,7 +1188,7 @@ a {
 .site-footer__social-link:focus-visible {
   border-color: var(--accent);
   background: var(--accent);
-  color: var(--ink);
+  color: var(--accent-ink);
   outline: none;
   transform: translate(-1px, -1px);
 }
@@ -1176,7 +1199,7 @@ a {
   border: 1px solid var(--line);
   background: var(--accent);
   padding: 0.32rem 0.55rem;
-  color: var(--ink);
+  color: var(--accent-ink);
   font-size: 0.7rem;
   font-weight: 950;
   letter-spacing: 0.12em;
@@ -1187,7 +1210,7 @@ a {
 .page-header,
 .hero-poster {
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 78%, white 22%);
+  background: color-mix(in srgb, var(--paper) 78%, var(--surface-highlight) 22%);
 }
 
 .page-header {
@@ -1262,7 +1285,7 @@ a {
   z-index: 2;
   max-width: min(100%, 43rem);
   width: max-content;
-  background: color-mix(in srgb, var(--paper) 86%, white 14%);
+  background: color-mix(in srgb, var(--paper) 86%, var(--surface-highlight) 14%);
   border-left: 3px solid var(--line);
   padding: 0.45rem 0.9rem 0.55rem;
   color: color-mix(in srgb, var(--ink) 70%, var(--paper) 30%);
@@ -1348,7 +1371,7 @@ a {
   width: clamp(4rem, 9vw, 7.5rem);
   aspect-ratio: 1;
   background: var(--accent);
-  box-shadow: 14px 14px 0 var(--ink);
+  box-shadow: 14px 14px 0 var(--shadow-ink);
   transform: rotate(3deg);
   animation: blockPulse 16s ease-in-out infinite alternate;
 }
@@ -1442,11 +1465,11 @@ a {
 @keyframes blockPulse {
   from {
     transform: translate3d(0, 0, 0) rotate(3deg);
-    box-shadow: 14px 14px 0 var(--ink);
+    box-shadow: 14px 14px 0 var(--shadow-ink);
   }
   to {
     transform: translate3d(0.8rem, -0.6rem, 0) rotate(-2deg);
-    box-shadow: 8px 20px 0 var(--ink);
+    box-shadow: 8px 20px 0 var(--shadow-ink);
   }
 }
 
@@ -1462,7 +1485,7 @@ a {
 .section-panel,
 .latest-card {
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 84%, white 16%);
+  background: color-mix(in srgb, var(--paper) 84%, var(--surface-highlight) 16%);
 }
 
 .section-panel {
@@ -1481,7 +1504,7 @@ a {
   display: grid;
   gap: 1rem;
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
   padding: clamp(1rem, 4vw, 2rem);
 }
 
@@ -1546,7 +1569,7 @@ a {
 .latest-card:focus-visible {
   background: var(--accent);
   outline: none;
-  box-shadow: 8px 8px 0 var(--ink);
+  box-shadow: 8px 8px 0 var(--shadow-ink);
   transform: translate(-5px, -5px);
 }
 
@@ -1597,7 +1620,7 @@ a {
 
 .faq-item {
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
   padding: 1rem;
 }
 
@@ -1616,7 +1639,7 @@ a {
 
 @media (hover: hover) and (pointer: fine) {
   .section-panel:hover {
-    box-shadow: 6px 6px 0 var(--ink);
+    box-shadow: 6px 6px 0 var(--shadow-ink);
     transform: translate(-3px, -3px);
   }
 }
@@ -1678,9 +1701,9 @@ a {
 .panel-link:hover,
 .panel-link:focus-visible {
   background: var(--accent);
-  color: var(--ink);
+  color: var(--accent-ink);
   outline: none;
-  box-shadow: 5px 5px 0 var(--ink);
+  box-shadow: 5px 5px 0 var(--shadow-ink);
   transform: translate(-2px, -2px);
 }
 
@@ -1689,7 +1712,7 @@ a {
   grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
   gap: clamp(1rem, 4vw, 3rem);
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 86%, white 14%);
+  background: color-mix(in srgb, var(--paper) 86%, var(--surface-highlight) 14%);
   padding: clamp(1rem, 4vw, 2rem);
 }
 
@@ -1789,7 +1812,7 @@ a {
 .link-strip a:hover,
 .link-strip a:focus-visible {
   background: var(--accent);
-  color: var(--ink);
+  color: var(--accent-ink);
   outline: none;
 }
 
@@ -1838,7 +1861,7 @@ a {
   position: relative;
   overflow: hidden;
   background:
-    linear-gradient(135deg, var(--route-soft), color-mix(in srgb, white 20%, var(--paper) 80%));
+    linear-gradient(135deg, var(--route-soft), color-mix(in srgb, var(--surface-highlight) 20%, var(--paper) 80%));
 }
 
 .route-focus .page-header::after,
@@ -1853,7 +1876,7 @@ a {
   aspect-ratio: 1;
   border: 1px solid var(--line);
   background: var(--route-accent);
-  box-shadow: 10px 10px 0 var(--ink);
+  box-shadow: 10px 10px 0 var(--shadow-ink);
   content: "";
 }
 
@@ -1888,7 +1911,7 @@ a {
 }
 
 .about-page {
-  --about-panel: color-mix(in srgb, var(--paper) 86%, white 14%);
+  --about-panel: color-mix(in srgb, var(--paper) 86%, var(--surface-highlight) 14%);
 }
 
 .route-about .page-header,
@@ -1980,7 +2003,7 @@ a {
 
 .about-proof span {
   background: var(--route-accent);
-  color: var(--ink);
+  color: var(--accent-ink);
 }
 
 .about-signal-grid strong {
@@ -2043,7 +2066,7 @@ a {
   border: 1px solid var(--line);
   background: var(--route-accent);
   padding: 0.25rem 0.42rem;
-  color: var(--ink);
+  color: var(--accent-ink);
   font-size: 0.68rem;
   font-weight: 950;
   letter-spacing: 0.1em;
@@ -2084,7 +2107,7 @@ a {
 .about-line-card:focus-visible {
   background: var(--route-accent);
   outline: none;
-  box-shadow: 7px 7px 0 var(--ink);
+  box-shadow: 7px 7px 0 var(--shadow-ink);
   transform: translate(-3px, -3px);
 }
 
@@ -2119,7 +2142,7 @@ a {
   grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr);
   border: 1px solid var(--line);
   background:
-    linear-gradient(135deg, var(--route-soft), color-mix(in srgb, white 16%, var(--paper) 84%));
+    linear-gradient(135deg, var(--route-soft), color-mix(in srgb, var(--surface-highlight) 16%, var(--paper) 84%));
 }
 
 .about-method__statement,
@@ -2192,7 +2215,7 @@ a {
 
 .about-work .eyebrow {
   background: var(--route-accent);
-  color: var(--ink);
+  color: var(--accent-ink);
 }
 
 .about-work h2,
@@ -2310,7 +2333,7 @@ a {
   overflow: hidden;
   border: 1px solid var(--line);
   background:
-    linear-gradient(135deg, rgb(17 16 13 / 0.08) 25%, transparent 25% 50%, rgb(17 16 13 / 0.08) 50% 75%, transparent 75%),
+    linear-gradient(135deg, rgb(var(--grid-ink) / 0.08) 25%, transparent 25% 50%, rgb(var(--grid-ink) / 0.08) 50% 75%, transparent 75%),
     var(--paper-2);
   background-size: 10px 10px;
 }
@@ -2402,7 +2425,7 @@ a {
   flex-direction: column;
   overflow: hidden;
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 86%, white 14%);
+  background: color-mix(in srgb, var(--paper) 86%, var(--surface-highlight) 14%);
   color: inherit;
   text-decoration: none;
   transition:
@@ -2425,9 +2448,9 @@ a {
   overflow: hidden;
   border-bottom: 1px solid var(--line);
   background:
-    linear-gradient(90deg, transparent calc(50% - 0.5px), rgb(17 16 13 / 0.2) 0 calc(50% + 0.5px), transparent 0),
-    linear-gradient(0deg, transparent calc(50% - 0.5px), rgb(17 16 13 / 0.2) 0 calc(50% + 0.5px), transparent 0),
-    color-mix(in srgb, var(--paper) 80%, white 20%);
+    linear-gradient(90deg, transparent calc(50% - 0.5px), rgb(var(--grid-ink) / 0.2) 0 calc(50% + 0.5px), transparent 0),
+    linear-gradient(0deg, transparent calc(50% - 0.5px), rgb(var(--grid-ink) / 0.2) 0 calc(50% + 0.5px), transparent 0),
+    color-mix(in srgb, var(--paper) 80%, var(--surface-highlight) 20%);
   aspect-ratio: 16 / 9;
 }
 
@@ -2563,7 +2586,7 @@ a {
 .focus-pillar-links a,
 .focus-layer-links a {
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
   color: var(--ink);
   padding: 0.45rem 0.58rem;
   font-size: 0.68rem;
@@ -2610,7 +2633,7 @@ a {
   align-content: start;
   gap: 0.8rem;
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
   padding: clamp(1rem, 2.4vw, 1.45rem);
 }
 
@@ -2658,7 +2681,7 @@ a {
   position: relative;
   min-height: 100%;
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
   padding: 3rem 1rem 1rem;
   color: var(--ink-muted);
   line-height: 1.42;
@@ -2730,20 +2753,20 @@ a {
 
 .route-focus .artifact-card {
   background:
-    linear-gradient(90deg, var(--route-soft), color-mix(in srgb, var(--paper) 80%, white 20%)),
+    linear-gradient(90deg, var(--route-soft), color-mix(in srgb, var(--paper) 80%, var(--surface-highlight) 20%)),
     var(--paper);
 }
 
 .route-systems .artifact-card {
   background:
     linear-gradient(0deg, transparent calc(100% - 1px), var(--line) 0),
-    color-mix(in srgb, var(--paper) 88%, white 12%);
+    color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 .route-books .book-card {
   background:
     linear-gradient(90deg, color-mix(in srgb, var(--route-accent) 18%, var(--paper) 82%) 0 5px, transparent 5px),
-    color-mix(in srgb, var(--paper) 82%, white 18%);
+    color-mix(in srgb, var(--paper) 82%, var(--surface-highlight) 18%);
 }
 
 .route-writing .latest-card {
@@ -2757,7 +2780,7 @@ a {
 
 .breadcrumb-nav {
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 90%, white 10%);
+  background: color-mix(in srgb, var(--paper) 90%, var(--surface-highlight) 10%);
   padding: 0.65rem 0.8rem;
 }
 
@@ -2887,7 +2910,7 @@ a {
   position: relative;
   min-width: 0;
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 86%, white 14%);
+  background: color-mix(in srgb, var(--paper) 86%, var(--surface-highlight) 14%);
   transition: box-shadow 180ms var(--ease-out), transform 180ms var(--ease-out), background-color 180ms var(--ease-out);
 }
 
@@ -2959,7 +2982,7 @@ a {
   margin: 0;
   border: 1px solid var(--line);
   background:
-    linear-gradient(135deg, rgb(17 16 13 / 0.08) 25%, transparent 25% 50%, rgb(17 16 13 / 0.08) 50% 75%, transparent 75%),
+    linear-gradient(135deg, rgb(var(--grid-ink) / 0.08) 25%, transparent 25% 50%, rgb(var(--grid-ink) / 0.08) 50% 75%, transparent 75%),
     var(--paper-2);
   background-size: 10px 10px;
 }
@@ -3003,7 +3026,7 @@ a {
   width: min(100%, 148px);
   max-height: 212px;
   margin: 0.72rem auto 0;
-  box-shadow: 5px 5px 0 var(--ink);
+  box-shadow: 5px 5px 0 var(--shadow-ink);
 }
 
 .media-panel--writing {
@@ -3054,9 +3077,9 @@ a {
 .action-links a:hover,
 .action-links a:focus-visible {
   background: var(--accent);
-  color: var(--ink);
+  color: var(--accent-ink);
   outline: none;
-  box-shadow: 4px 4px 0 var(--ink);
+  box-shadow: 4px 4px 0 var(--shadow-ink);
   transform: translate(-2px, -2px);
 }
 
@@ -3068,7 +3091,7 @@ a {
 
 .social-links a {
   border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
-  background: color-mix(in srgb, var(--paper) 82%, white 18%);
+  background: color-mix(in srgb, var(--paper) 82%, var(--surface-highlight) 18%);
   color: var(--ink-muted);
   padding: 0.5rem 0.65rem;
   font-size: 0.68rem;
@@ -3083,7 +3106,7 @@ a {
 .social-links a:hover,
 .social-links a:focus-visible {
   background: var(--accent);
-  color: var(--ink);
+  color: var(--accent-ink);
   box-shadow: 3px 3px 0 var(--line);
   outline: none;
 }
@@ -3130,7 +3153,7 @@ a {
   width: 100%;
   overflow: hidden;
   border-bottom: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 .route-books .book-catalogue-card .media-panel--book,
@@ -3140,7 +3163,7 @@ a {
   max-height: none;
   margin: 0;
   border: 0;
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
   box-shadow: none;
 }
 
@@ -3190,7 +3213,7 @@ a {
   border: 1px solid var(--line);
   background:
     linear-gradient(90deg, color-mix(in srgb, var(--accent) 16%, transparent) 0 9px, transparent 9px),
-    color-mix(in srgb, var(--paper) 88%, white 12%);
+    color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
   padding: clamp(0.9rem, 2vw, 1.25rem);
 }
 
@@ -3265,7 +3288,7 @@ a {
 .books-series-line__media {
   overflow: hidden;
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 84%, white 16%);
+  background: color-mix(in srgb, var(--paper) 84%, var(--surface-highlight) 16%);
 }
 
 .books-series-line__media .media-panel {
@@ -3320,7 +3343,7 @@ a {
 .route-books .book-catalogue-card--book {
   background:
     linear-gradient(90deg, color-mix(in srgb, var(--route-accent) 12%, transparent) 0 5px, transparent 5px),
-    color-mix(in srgb, var(--paper) 88%, white 12%);
+    color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 .route-books .book-catalogue-card--free-resource,
@@ -3345,12 +3368,12 @@ a {
 .route-books .book-catalogue-card--free-resource .catalogue-type-label,
 .route-books .companion-catalogue-card--free-resource .catalogue-type-label {
   background: #d5d36a;
-  color: var(--ink);
+  color: var(--accent-ink);
 }
 
 .route-books .companion-catalogue-card--companion-project .catalogue-type-label {
   background: #7aa6a8;
-  color: var(--ink);
+  color: var(--accent-ink);
 }
 
 .route-books .companion-catalogue-card--protocol-tool .catalogue-type-label {
@@ -3364,7 +3387,7 @@ a {
   width: 100%;
   overflow: hidden;
   border-bottom: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 .route-systems .project-catalogue-card .media-panel--project {
@@ -3372,7 +3395,7 @@ a {
   max-height: none;
   margin: 0;
   border: 0;
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
   box-shadow: none;
 }
 
@@ -3405,7 +3428,7 @@ a {
   display: grid;
   gap: 0.75rem;
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
   padding: clamp(1rem, 2.5vw, 1.5rem);
 }
 
@@ -3455,7 +3478,7 @@ a {
   width: 100%;
   overflow: hidden;
   border-bottom: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 .route-focus .project-catalogue-card .media-panel--project {
@@ -3463,7 +3486,7 @@ a {
   max-height: none;
   margin: 0;
   border: 0;
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
   box-shadow: none;
 }
 
@@ -3505,7 +3528,7 @@ a {
   width: 100%;
   overflow: hidden;
   border-bottom: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 .route-focus .book-catalogue-card--landscape .media-panel--project {
@@ -3514,7 +3537,7 @@ a {
   margin: 0;
   border: 0;
   aspect-ratio: 16 / 9;
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
   box-shadow: none;
 }
 
@@ -3527,7 +3550,7 @@ a {
 }
 
 .writing-page {
-  --writing-card-bg: color-mix(in srgb, var(--paper) 88%, white 12%);
+  --writing-card-bg: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 .writing-page .page-header {
@@ -3771,7 +3794,7 @@ a {
 .featured-writing-card:focus-within,
 .recent-writing-card:hover,
 .recent-writing-card:focus-within {
-  box-shadow: 7px 7px 0 var(--ink);
+  box-shadow: 7px 7px 0 var(--shadow-ink);
   transform: translate(-2px, -2px);
 }
 
@@ -3832,7 +3855,7 @@ a {
   align-content: center;
   gap: 0.9rem;
   min-width: 0;
-  background: color-mix(in srgb, var(--paper) 91%, white 9%);
+  background: color-mix(in srgb, var(--paper) 91%, var(--surface-highlight) 9%);
   padding: clamp(1rem, 3vw, 2rem);
   position: relative;
   z-index: 1;
@@ -3913,7 +3936,7 @@ a {
 .writing-read-link:hover,
 .writing-read-link:focus-visible {
   background: var(--route-accent);
-  color: var(--ink);
+  color: var(--accent-ink);
   outline: none;
 }
 
@@ -4040,7 +4063,7 @@ a {
   align-content: start;
   gap: 0.55rem;
   min-width: 0;
-  background: color-mix(in srgb, var(--paper) 90%, white 10%);
+  background: color-mix(in srgb, var(--paper) 90%, var(--surface-highlight) 10%);
   padding: 0.9rem;
   position: relative;
   z-index: 1;
@@ -4098,7 +4121,7 @@ a {
     radial-gradient(circle at 72% 32%, var(--route-accent) 0 13%, transparent 14%),
     linear-gradient(90deg, transparent calc(50% - 0.5px), var(--line) 0 calc(50% + 0.5px), transparent 0),
     linear-gradient(0deg, transparent calc(50% - 0.5px), var(--line) 0 calc(50% + 0.5px), transparent 0),
-    color-mix(in srgb, var(--paper) 82%, white 18%);
+    color-mix(in srgb, var(--paper) 82%, var(--surface-highlight) 18%);
 }
 
 .writing-archive-list {
@@ -4363,7 +4386,7 @@ a {
   gap: clamp(1rem, 3vw, 2rem);
   border: 1px solid var(--line);
   background:
-    linear-gradient(135deg, var(--route-soft, color-mix(in srgb, var(--accent) 10%, var(--paper) 90%)), color-mix(in srgb, white 18%, var(--paper) 82%));
+    linear-gradient(135deg, var(--route-soft, color-mix(in srgb, var(--accent) 10%, var(--paper) 90%)), color-mix(in srgb, var(--surface-highlight) 18%, var(--paper) 82%));
   padding: clamp(1rem, 4vw, 2rem);
 }
 
@@ -4377,7 +4400,7 @@ a {
   grid-row: 1;
   width: 100%;
   max-height: 520px;
-  box-shadow: 10px 10px 0 var(--ink);
+  box-shadow: 10px 10px 0 var(--shadow-ink);
 }
 
 .detail-hero--book .detail-hero__copy {
@@ -4432,14 +4455,14 @@ a {
   border: 1px solid var(--line);
   background:
     linear-gradient(135deg, color-mix(in srgb, var(--route-soft, var(--accent)) 44%, transparent), transparent 58%),
-    color-mix(in srgb, var(--paper) 88%, white 12%);
+    color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 .book-detail-hero__media {
   display: grid;
   align-items: stretch;
   border-right: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 82%, white 18%);
+  background: color-mix(in srgb, var(--paper) 82%, var(--surface-highlight) 18%);
 }
 
 .book-detail-hero__media .media-panel {
@@ -4532,7 +4555,7 @@ a {
   border: 1px solid var(--line);
   background:
     linear-gradient(135deg, color-mix(in srgb, var(--route-soft, var(--accent)) 34%, transparent), transparent 62%),
-    color-mix(in srgb, var(--paper) 88%, white 12%);
+    color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 @media (min-width: 980px) {
@@ -4573,7 +4596,7 @@ a {
   min-height: clamp(240px, 34vw, 520px);
   overflow: hidden;
   border-left: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 82%, white 18%);
+  background: color-mix(in srgb, var(--paper) 82%, var(--surface-highlight) 18%);
 }
 
 .series-detail-hero__media .media-panel {
@@ -4636,8 +4659,8 @@ a {
 .book-action-links__link:hover,
 .book-action-links__link:focus-visible {
   background: var(--accent);
-  color: var(--ink);
-  box-shadow: 4px 4px 0 var(--ink);
+  color: var(--accent-ink);
+  box-shadow: 4px 4px 0 var(--shadow-ink);
   outline: none;
   transform: translate(-1px, -1px);
 }
@@ -4663,7 +4686,7 @@ a {
 .book-detail-context,
 .book-video-section {
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 .book-detail-copy-panel {
@@ -4820,7 +4843,7 @@ a {
   min-width: 0;
   overflow: hidden;
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 86%, white 14%);
+  background: color-mix(in srgb, var(--paper) 86%, var(--surface-highlight) 14%);
   transition:
     background-color 180ms var(--ease-out),
     box-shadow 180ms var(--ease-out),
@@ -4830,7 +4853,7 @@ a {
 .book-related-card:hover,
 .book-related-card:focus-within {
   background: var(--paper);
-  box-shadow: 6px 6px 0 var(--ink);
+  box-shadow: 6px 6px 0 var(--shadow-ink);
   transform: translate(-2px, -2px);
 }
 
@@ -4846,7 +4869,7 @@ a {
   max-height: none;
   margin: 0;
   border: 0;
-  background: color-mix(in srgb, var(--paper) 82%, white 18%);
+  background: color-mix(in srgb, var(--paper) 82%, var(--surface-highlight) 18%);
   box-shadow: none;
 }
 
@@ -4912,7 +4935,7 @@ a {
   border: 1px solid var(--line);
   background:
     linear-gradient(135deg, color-mix(in srgb, var(--route-soft, var(--accent)) 42%, transparent), transparent 58%),
-    color-mix(in srgb, var(--paper) 88%, white 12%);
+    color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 .work-detail-hero:not(.work-detail-hero--with-media) {
@@ -4951,7 +4974,7 @@ a {
   align-items: stretch;
   min-width: 0;
   border-left: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 82%, white 18%);
+  background: color-mix(in srgb, var(--paper) 82%, var(--surface-highlight) 18%);
 }
 
 .work-detail-hero__media .media-panel {
@@ -4961,7 +4984,7 @@ a {
   max-height: none;
   margin: 0;
   border: 0;
-  background: color-mix(in srgb, var(--paper) 86%, white 14%);
+  background: color-mix(in srgb, var(--paper) 86%, var(--surface-highlight) 14%);
   box-shadow: none;
 }
 
@@ -5026,8 +5049,8 @@ a {
 .work-action-links__link:hover,
 .work-action-links__link:focus-visible {
   background: var(--accent);
-  color: var(--ink);
-  box-shadow: 4px 4px 0 var(--ink);
+  color: var(--accent-ink);
+  box-shadow: 4px 4px 0 var(--shadow-ink);
   outline: none;
   transform: translate(-1px, -1px);
 }
@@ -5054,7 +5077,7 @@ a {
 .work-social-section,
 .work-video-section {
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 88%, white 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface-highlight) 12%);
 }
 
 .work-social-section {
@@ -5156,7 +5179,7 @@ a {
   min-width: 0;
   overflow: hidden;
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 86%, white 14%);
+  background: color-mix(in srgb, var(--paper) 86%, var(--surface-highlight) 14%);
   transition:
     background-color 180ms var(--ease-out),
     box-shadow 180ms var(--ease-out),
@@ -5166,7 +5189,7 @@ a {
 .work-related-card:hover,
 .work-related-card:focus-within {
   background: var(--paper);
-  box-shadow: 6px 6px 0 var(--ink);
+  box-shadow: 6px 6px 0 var(--shadow-ink);
   transform: translate(-2px, -2px);
 }
 
@@ -5182,7 +5205,7 @@ a {
   max-height: none;
   margin: 0;
   border: 0;
-  background: color-mix(in srgb, var(--paper) 82%, white 18%);
+  background: color-mix(in srgb, var(--paper) 82%, var(--surface-highlight) 18%);
   box-shadow: none;
 }
 
@@ -5249,7 +5272,7 @@ a {
 @media (hover: hover) and (pointer: fine) {
   .catalogue-card:hover,
   .writing-card:hover {
-    box-shadow: 6px 6px 0 var(--ink);
+    box-shadow: 6px 6px 0 var(--shadow-ink);
     transform: translate(-3px, -3px);
   }
 }
@@ -5412,7 +5435,7 @@ a {
     right: 1rem;
     bottom: 1.25rem;
     width: 4rem;
-    box-shadow: 6px 6px 0 var(--ink);
+    box-shadow: 6px 6px 0 var(--shadow-ink);
   }
 
   .hero-poster__motif span:nth-child(3) {
@@ -5586,7 +5609,7 @@ a {
     right: -1rem;
     top: 0.75rem;
     width: 5.5rem;
-    box-shadow: 6px 6px 0 var(--ink);
+    box-shadow: 6px 6px 0 var(--shadow-ink);
   }
 
   .route-about .page-header::after {
@@ -5721,7 +5744,7 @@ a {
 }
 .catalogue-actions[class] .catalogue-actions__link:is(:hover, :focus-visible) {
   background: var(--accent);
-  color: var(--ink);
+  color: var(--accent-ink);
   outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
@@ -5812,7 +5835,7 @@ a {
 .work-with-me-page :is(.wm-card,.wm-panel,.wm-cta) { border: 1px solid var(--line); border-radius: 0; background: var(--paper); color: var(--ink); box-shadow: none; }
 .work-with-me-page .page-header { position: relative; overflow: hidden; background: linear-gradient(135deg, color-mix(in srgb,var(--accent) 10%,var(--paper)),var(--paper)); }
 .work-with-me-page .page-header h1 { max-width: 18ch; font-size: clamp(2.8rem,6vw,6rem); }
-.work-with-me-page .page-header::after { content: ""; position: absolute; right: 2rem; top: 2rem; width: clamp(4rem,12vw,9rem); height: clamp(4rem,12vw,9rem); border: 1px solid var(--line); background: var(--accent); box-shadow: 10px 10px 0 var(--ink); transform: rotate(12deg); pointer-events: none; }
+.work-with-me-page .page-header::after { content: ""; position: absolute; right: 2rem; top: 2rem; width: clamp(4rem,12vw,9rem); height: clamp(4rem,12vw,9rem); border: 1px solid var(--line); background: var(--accent); box-shadow: 10px 10px 0 var(--shadow-ink); transform: rotate(12deg); pointer-events: none; }
 .work-with-me-page .page-header > :not(.eyebrow) { position: relative; z-index: 1; }
 .work-with-me-page .wm-btn { border-radius: 0; border-color: var(--line); }
 .work-with-me-page .wm-btn--primary { background: var(--ink); color: var(--paper); }
@@ -5833,3 +5856,27 @@ a {
 .geometry-root { display: contents; }
 
 .gif-picture { display: contents; }
+
+/* The toggle stays visible while the existing menu scrolls on narrow screens. */
+.site-header__controls { display: flex; align-items: center; min-width: 0; gap: .65rem; }
+.site-header__controls .site-nav { min-width: 0; flex: 1; align-self: stretch; }
+.theme-toggle { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 44px; width: 44px; height: 44px; padding: 10px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; }
+.theme-toggle svg { width: 22px; height: 22px; }
+.theme-toggle:hover { background: var(--paper-2); }
+.theme-toggle:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.theme-toggle__sun, .dark .theme-toggle__moon { display: none; }
+.dark .theme-toggle__sun { display: block; }
+@media(max-width:760px) { .site-header__controls { gap: .5rem; padding-block: .25rem; } }
+
+/* Fixed colored panels retain their pigments and contrasting dark lettering. */
+.dark :is(.section-panel--accent,.latest-card:hover,.latest-card:focus-visible,.about-line-card:hover,.about-line-card:focus-visible,.about-project-strip a:hover,.about-project-strip a:focus-visible) { --ink: #11100d; --ink-muted: #5d584e; --line: #17130d; color: var(--accent-ink); }
+.dark .writing-source-links__filters a:is([aria-current="page"],:hover,:focus-visible),
+.dark .writing-search button:hover { color: var(--accent-ink); }
+.dark .catalogue-type-label { border-color: var(--line); }
+.dark .companion-catalogue-card--protocol-tool .catalogue-type-label { color: var(--accent-ink); }
+/* Original geometry colors and motion stay intact; lower only the overlay contrast. */
+.dark .floating-geometry { opacity: .52; }
+/* Dark heroes stay near black; their route accent is only a faint paper tint. */
+.dark :is(.page-header,.hero-poster,.detail-hero,.book-detail-hero,.work-detail-hero) {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--route-accent, var(--accent)) 4%, var(--paper) 96%), var(--paper));
+}

@@ -11,6 +11,7 @@ import { getWorkingStories, workingStoryPath } from '@/content/working-stories';
 import DocumentLanguage from '@/components/DocumentLanguage';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
+import {ThemeProvider} from '@/components/theme-provider';
 import { defaultOgImage } from '@/lib/seo';
 import { headers } from 'next/headers';
 import { connection } from 'next/server';
@@ -243,7 +244,7 @@ export default async function RootLayout({
       : writingSlug ? writingLanguages[pathname] || 'en' : bookLanguages[pathname] || editorialLanguages[pathname] || 'en';
 
   return (
-    <html lang={language}>
+    <html lang={language} suppressHydrationWarning>
       <head>
         <script
           nonce={nonce}
@@ -271,10 +272,12 @@ export default async function RootLayout({
         <link rel="alternate" type="application/rss+xml" title="ABVX Substack feed" href="https://abvx.substack.com/feed" />
       </head>
       <body>
+        <ThemeProvider nonce={nonce}>
         <DocumentLanguage writingLanguages={{ ...writingLanguages, ...editorialLanguages, ...storyLanguages, ...bookLanguages }} />
         <SiteHeader />
         <main className="site-main">{children}</main>
         <SiteFooter />
+        </ThemeProvider>
       </body>
     </html>
   );

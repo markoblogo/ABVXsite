@@ -2,12 +2,14 @@
 
 import {useEffect, useRef, useState, type ReactNode} from 'react';
 import {usePathname} from 'next/navigation';
+import {useTheme} from 'next-themes';
 
 // Decorative copies stay outside hero clipping. Source artwork remains the
 // no-JS/reduced-motion fallback; route changes and resize rebuild the copies.
 export default function FloatingGeometry({children}: {children: ReactNode}) {
   const root = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
+  const {resolvedTheme} = useTheme();
   const layer = useRef<HTMLDivElement>(null);
   const [paused, setPaused] = useState(false);
   const [available, setAvailable] = useState(false);
@@ -67,6 +69,6 @@ export default function FloatingGeometry({children}: {children: ReactNode}) {
     };
     setup(); window.addEventListener('resize',setup); reduced.addEventListener('change',setup);
     return () => {dispose();host.replaceChildren();window.removeEventListener('resize',setup);reduced.removeEventListener('change',setup);};
-  }, [pathname, paused]);
+  }, [pathname, paused, resolvedTheme]);
   return <div ref={root} className={paused ? 'geometry-root geometry-paused' : 'geometry-root'}>{children}<div ref={layer} className="floating-geometry" aria-hidden="true" />{available && <button className="geometry-toggle" type="button" aria-pressed={paused} onClick={()=>setPaused(!paused)}>{paused ? 'Resume motion' : 'Pause motion'}</button>}</div>;
 }

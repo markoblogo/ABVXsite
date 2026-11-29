@@ -3,6 +3,7 @@ import {usePathname} from 'next/navigation';
 import {staticLocation,localizedPath,staticLocales} from '@/lib/static-locales.mjs';
 import Link from 'next/link';
 import BrandMark from './BrandMark';
+import {ThemeToggle} from './theme-toggle';
 
 const headerCopy = {
  en: {name:'Anton Biletskyi-Volokh',home:'ABVX home',navigation:'Primary navigation',labels:['Projects','Experience','Work with me','Focus','Books & Courses','Writing']},
@@ -33,6 +34,7 @@ export default function SiteHeader() {
         </Link>
         {location ? <div className="site-languages" role="navigation" aria-label="Language / Langue / Мова">{staticLocales.map(language=><Link key={language} href={localizedPath(location.path,language)} hrefLang={language} lang={language} aria-label={{en:'English',fr:'Français',uk:'Українська'}[language]} aria-current={locale===language?'page':undefined}>{language.toUpperCase()}</Link>)}</div> : null}
         </div>
+        <div className="site-header__controls">
         <nav className="site-nav" aria-label={copy.navigation}>
           {navItems.map((item,index) => (
             <Link key={item.href} href={localizedPath(item.href,locale)} className={item.primary ? "site-nav__primary" : "site-nav__secondary"}>
@@ -40,6 +42,8 @@ export default function SiteHeader() {
             </Link>
           ))}
         </nav>
+        <ThemeToggle locale={locale as keyof typeof headerCopy} />
+        </div>
       </div>
     </header>
   );

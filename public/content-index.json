@@ -10367,7 +10367,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-11-29T00:35:49.083Z",
+      "updatedAt": "2026-11-29T08:05:18.929Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18198,6 +18198,42 @@
       "links": [],
       "publishedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #79 — When a Refuge Becomes Too Small",
+      "summary": "Ten translated notebook fragments on when a refuge becomes too small.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-79-when-a-refuge-becomes-too-small",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #80 — Listening to What We Feel",
+      "summary": "Ten translated notebook fragments on listening to what we feel.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-80-listening-to-what-we-feel",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
       "related": []
     },
     {

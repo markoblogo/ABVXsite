@@ -66,4 +66,4 @@ Public discovery: [sitemap](https://abvx.xyz/sitemap.xml), [LLM index](https://a
 _This block is generated from the reviewed ABVX ecosystem registry._
 <!-- ABVX:ECOSYSTEM:END -->
 
-Online Courses is part of `/books` (Books & Courses), above ABVX Press. Course descriptions, availability and instructor links are maintained in `content/online-courses.json`; unconfirmed price/duration and nonpublic Udemy links stay omitted. Keep `courseUrl` absent until a public course URL is confirmed.
+Courses is a series-style group in the Education section of `/books` (Books & Courses), followed by the standard publishing lines and standalone books. The page uses a compact introductory hero. Course descriptions, availability and instructor links are maintained in `content/online-courses.json`; unconfirmed price/duration and nonpublic Udemy links stay omitted. Keep `courseUrl` absent until a public course URL is confirmed.

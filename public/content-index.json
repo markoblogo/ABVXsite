@@ -10367,7 +10367,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-11-29T08:05:18.929Z",
+      "updatedAt": "2026-11-29T12:37:27.301Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22841,6 +22841,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=tdlC5eSYSdE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "ZERO CENSUS — Trailer II | AI Sci-Fi Thriller",
+      "summary": "When a backup wakes up, who comes back? ZERO CENSUS returns with a cyberpunk sci-fi trailer about shared memories, synthetic bodies and an identity that no longer feels like your own. A missing record sends Jun's squad i",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/O2skpeL-RjY",
+      "publishedAt": "2026-11-29T12:29:14.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=O2skpeL-RjY"
         }
       ],
       "related": []

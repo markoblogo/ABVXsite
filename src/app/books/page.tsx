@@ -11,7 +11,6 @@ import CompanionCatalogueCard from '@/components/CompanionCatalogueCard';
 import JsonLd from '@/components/JsonLd';
 import MediaPanel from '@/components/MediaPanel';
 import PageHeader from '@/components/PageHeader';
-import SectionPanel from '@/components/SectionPanel';
 import ActionLinks from '@/components/ActionLinks';
 import TagList from '@/components/TagList';
 
@@ -204,42 +203,19 @@ export default async function BooksPage() {
           ],
         })}
       />
-      <PageHeader eyebrow="ABVx / Knowledge" title="Books & Courses" summary="Independent Publishing & Practical Learning">
-        <p>Ideas are worth exploring, testing, and sharing.</p>
-        <p>ABVx brings together independent publishing and practical education across artificial intelligence, technology, creativity, business, psychology, and human behavior.</p>
-        <p>Through books and online courses, I explore how we think, how we build, how we learn, and how emerging technologies change what individuals can accomplish.</p>
-        <p>From philosophical reflections to hands-on technical training, every project follows the same principle:</p>
-        <p><strong>Build. Test. Create.</strong></p>
-        <nav className="flex flex-wrap gap-6" aria-label="Books and courses sections">
-          <a className="editorial-section-link" href="#publishing">Explore Books →</a>
-          <a className="editorial-section-link" href="#courses">Explore Courses →</a>
-        </nav>
-      </PageHeader>
+      <PageHeader
+        eyebrow="ABVx / Knowledge"
+        title="Books & Courses"
+        summary="Independent books, courses and practical resources on AI, technology, creativity, business and human behavior."
+      />
 
       <OnlineCourses />
 
-      <section id="publishing" className="home-section" aria-labelledby="publishing-title">
-        <div className="home-section__header">
-          <div className="eyebrow">02 / Publishing</div>
-          <h2 id="publishing-title">ABVX Press</h2>
-          <EditorialSectionLink article={booksEditorial} /><RssLink href="/rss/books.xml" label="Books" />
-        </div>
-      </section>
-
-      <SectionPanel title="Publishing as infrastructure" eyebrow="Press">
-        <p>
-          The press layer collects official publishing lines, standalone books,
-          free resources and the companion systems that make those projects
-          readable, visible and reusable. Some support systems also appear in
-          Systems when they are technical projects in their own right.
-        </p>
-        <EditorialSectionLink article={publishingArticle} />
-      </SectionPanel>
-
-      <section className="home-section" aria-labelledby="book-series-title">
+      <section id="publishing" className="home-section" aria-labelledby="book-series-title">
         <div className="home-section__header">
           <div className="eyebrow">Official lines</div>
           <h2 id="book-series-title">Official publishing lines.</h2>
+          <div className="flex flex-wrap gap-4"><EditorialSectionLink article={booksEditorial} /><EditorialSectionLink article={publishingArticle} /><RssLink href="/rss/books.xml" label="Books" /></div>
         </div>
         <div className="grid gap-6">
           {officialSeries.map((line) => (

@@ -9,7 +9,7 @@ export const courseStatuses: Record<CourseStatus, {label: string; action: string
 };
 
 export type Course = {
-  id: string; slug: string; title: string; shortTitle?: string; subtitle: string; summary: string;
+  id: string; slug: string; title: string; shortTitle?: string; subtitle: string; shortSubtitle?: string; summary: string;
   status: CourseStatus; language: string; lectures: number; level: string;
   platform: string; courseUrl?: string; image: {src: string; alt: string; width: number; height: number};
   description: string[]; outcomes: string[]; tags: string[];

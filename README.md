@@ -13,7 +13,7 @@ Professional portfolio and working catalogue of **Anton Biletskyi-Volokh**: mark
 | [Experience](https://abvx.xyz/about) | Professional background and earlier work |
 | [Work with me](https://abvx.xyz/work-with-me) | Consulting, marketing/creative leadership, product management and digital transformation |
 | [Focus](https://abvx.xyz/focus) | Agro-commodity projects, brokerage, market intelligence and AMI |
-| [Books](https://abvx.xyz/books) | Books, translations, series, free editions and companions |
+| [Books & Courses](https://abvx.xyz/books) | Practical online courses, books, translations, series, free editions and companions |
 | [Writing](https://abvx.xyz/writing) | Native articles, Working Stories, Kitchen Notes, Medium, Substack and YouTube |
 
 The homepage leads with selected projects and collaboration. Writing offers full-text native search, external title/description search, source filters and a [complete archive](https://abvx.xyz/writing/archive). Native articles also have five navigation topics: Psychology, Kitchen Notes, AI & Technology, Business & Work, and Other. An article can appear in several topics without becoming several posts; these topics do not change Book Readiness or manuscript membership.
@@ -65,3 +65,5 @@ Public discovery: [sitemap](https://abvx.xyz/sitemap.xml), [LLM index](https://a
 
 _This block is generated from the reviewed ABVX ecosystem registry._
 <!-- ABVX:ECOSYSTEM:END -->
+
+Online Courses is part of `/books` (Books & Courses), above ABVX Press. Course descriptions, availability and instructor links are maintained in `content/online-courses.json`; unconfirmed price/duration and nonpublic Udemy links stay omitted. Keep `courseUrl` absent until a public course URL is confirmed.

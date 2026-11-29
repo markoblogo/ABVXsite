@@ -5,7 +5,7 @@ import Link from 'next/link';
 import BrandMark from './BrandMark';
 
 const headerCopy = {
- en: {name:'Anton Biletskyi-Volokh',home:'ABVX home',navigation:'Primary navigation',labels:['Projects','Experience','Work with me','Focus','Books','Writing']},
+ en: {name:'Anton Biletskyi-Volokh',home:'ABVX home',navigation:'Primary navigation',labels:['Projects','Experience','Work with me','Focus','Books & Courses','Writing']},
  fr: {name:'Anton Biletskyi-Volokh',home:'Accueil ABVX',navigation:'Navigation principale',labels:['Projets','Expérience','Travaillons ensemble','Priorités','Livres','Articles']},
  uk: {name:'Антон Білецький-Волох',home:'Головна ABVX',navigation:'Основна навігація',labels:['Проєкти','Досвід','Співпраця зі мною','Фокус','Книги','Публікації']},
 };
@@ -15,7 +15,7 @@ const navItems = [
   { label: 'Experience', href: '/about', primary: true },
   { label: 'Work with me', href: '/work-with-me', primary: true },
   { label: 'Focus', href: '/focus', primary: false },
-  { label: 'Books', href: '/books', primary: false },
+  { label: 'Books & Courses', href: '/books', primary: false },
   { label: 'Writing', href: '/writing', primary: false },
 ];
 

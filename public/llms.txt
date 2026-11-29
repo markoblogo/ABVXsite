@@ -2620,6 +2620,13 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   Group: Official publishing lines
   Tags: LitRPG, System Apocalypse, post-apocalyptic fantasy, dark comedy, canine protagonist, found family, Good Dogs of the Apocalypse
 
+## Online Courses
+
+- Practical AI Bug Fixing: Reproduce, Test, Review & Roll Back
+  URL: https://abvx.xyz/books#practical-ai-bug-fixing
+  Status: under_review
+  Summary: Learn how to fix software bugs with AI coding assistants using a structured, reproducible workflow. Reproduce failures, write meaningful tests, review AI-generated changes, and safely roll back unsuccessful fixes.
+
 ## Books
 
 - Good Dog, Bad System: A Darkly Comic System Apocalypse LitRPG

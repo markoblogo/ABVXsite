@@ -13,6 +13,8 @@ const outputDir = path.join(process.cwd(), 'public');
 const collaboration = JSON.parse(readFileSync(path.join(process.cwd(), 'content/collaborations.json'), 'utf8'));
 const youtube = JSON.parse(readFileSync(path.join(process.cwd(), 'content/youtube.json'), 'utf8'));
 const editorialPages = JSON.parse(readFileSync(path.join(process.cwd(), 'content/editorial/index.json'), 'utf8'));
+const courseCatalogue = JSON.parse(readFileSync('content/online-courses.json', 'utf8'));
+const courseIndexItems = courseCatalogue.courses.map(course => ({type:'online-course',section:'books',ecosystem:'Online Courses',group:'Online Courses',status:course.status,title:course.title,summary:course.summary,canonicalUrl:`${SITE_URL}/books#${course.slug}`,language:'en',updatedAt:courseCatalogue.updatedAt,tags:course.tags,links:[{type:'profile',label:'Udemy instructor profile',url:courseCatalogue.instructorProfile}],related:[]}));
 const kitchenNotes = JSON.parse(readFileSync('content/kitchen-notes.json', 'utf8'));
 const kitchenIndexItem = {type:'editorial-series',section:'writing',ecosystem:'Writing',group:kitchenNotes.title,status:'live',title:kitchenNotes.title,summary:kitchenNotes.summary,canonicalUrl:`${SITE_URL}${kitchenNotes.canonicalPath}`,updatedAt:kitchenNotes.updatedAt,tags:[],links:[],related:[]};
 const workingSeries = JSON.parse(readFileSync(path.join(process.cwd(), 'content/working-stories.json'), 'utf8'));
@@ -300,7 +302,7 @@ const videoIndexItems = videoPages.map(item => ({
 archiveIndexItem.updatedAt=writingArchiveLastModified({items:[...videoIndexItems,...rawItems.map(publicIndexItem),...workingIndexItems]},discovery,archiveIndexItem.updatedAt);
 const staticSeo=JSON.parse(readFileSync('content/static-pages.json','utf8'));
 const staticIndexItems=staticPaths.flatMap(path=>staticLocales.map(locale=>({type:'page',section:'about',ecosystem:'ABVX',group:'Professional profile',status:'live',title:staticSeo[path][locale][0],summary:staticSeo[path][locale][1],canonicalUrl:SITE_URL+localizedPath(path,locale),language:locale,updatedAt:staticUpdatedAt,tags:[],links:[],related:[]})));
-const indexItems = [...staticIndexItems, archiveIndexItem, ...videoIndexItems, ...rawItems.map(publicIndexItem), ...serviceIndexItems, ...editorialIndexItems, collaborationIndexItem, youtubeIndexItem, kitchenIndexItem, workingSeriesIndexItem, ...workingIndexItems]
+const indexItems = [...staticIndexItems, ...courseIndexItems, archiveIndexItem, ...videoIndexItems, ...rawItems.map(publicIndexItem), ...serviceIndexItems, ...editorialIndexItems, collaborationIndexItem, youtubeIndexItem, kitchenIndexItem, workingSeriesIndexItem, ...workingIndexItems]
   .sort((a, b) => a.section.localeCompare(b.section) || a.title.localeCompare(b.title));
 
 function isFocus(item) {
@@ -393,6 +395,8 @@ const llms = [
     .join('\n\n')}`,
   '',
   llmsSection('Publishing lines', rawItems.filter(isPublishingLine)),
+  '',
+  `## Online Courses\n\n${courseIndexItems.map(item=>`- ${item.title}\n  URL: ${item.canonicalUrl}\n  Status: ${item.status}\n  Summary: ${item.summary}`).join('\n\n')}`,
   '',
   llmsSection('Books', rawItems.filter(isBooksEcosystemItem)),
   '',

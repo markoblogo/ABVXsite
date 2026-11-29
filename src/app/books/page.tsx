@@ -1,3 +1,4 @@
+import OnlineCourses from '@/components/OnlineCourses';
 import seriesLayout from './series-layout.module.css';
 import RssLink from '@/components/RssLink';
 import CatalogueGroupVideos, {hasCatalogueGroupVideos} from '@/components/CatalogueGroupVideos';
@@ -22,14 +23,16 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 const booksDescription =
-  'Books, translations, series and publishing projects across AI, strategy, language, culture, markets and systems thinking.';
+  'Explore independent books and practical online courses on AI, technology, creativity, business, psychology, and human behavior by Anton Biletskiy-Volokh.';
 
 export const metadata: Metadata = metadataWithImage({
-  title: 'ABVX Press',
+  title: 'Books & Online Courses | ABVx',
   description: booksDescription,
   canonicalPath: '/books',
   image: booksOgImage,
 });
+metadata.title = {absolute: 'Books & Online Courses | ABVx'};
+metadata.openGraph = {...metadata.openGraph, title: 'ABVx — Books & Courses', description: 'Independent publishing and practical learning. Explore books, educational projects, and hands-on courses from ABVx.'};
 
 
 
@@ -178,7 +181,7 @@ export default async function BooksPage() {
         id="jsonld-books-page"
         data={collectionPageJsonLd({
           id: `${SITE_URL}/books#page`,
-          name: 'ABVX Press',
+          name: 'Books & Courses',
           description: booksDescription,
           url: `${SITE_URL}/books`,
           image: booksOgImage,
@@ -201,11 +204,27 @@ export default async function BooksPage() {
           ],
         })}
       />
-      <PageHeader
-        eyebrow="ABVX Press"
-        title="ABVX Press"
-        summary="Books, translations, series and publishing projects across AI, strategy, language, culture, markets and systems thinking."
-      ><EditorialSectionLink article={booksEditorial} /><RssLink href="/rss/books.xml" label="Books" /></PageHeader>
+      <PageHeader eyebrow="ABVx / Knowledge" title="Books & Courses" summary="Independent Publishing & Practical Learning">
+        <p>Ideas are worth exploring, testing, and sharing.</p>
+        <p>ABVx brings together independent publishing and practical education across artificial intelligence, technology, creativity, business, psychology, and human behavior.</p>
+        <p>Through books and online courses, I explore how we think, how we build, how we learn, and how emerging technologies change what individuals can accomplish.</p>
+        <p>From philosophical reflections to hands-on technical training, every project follows the same principle:</p>
+        <p><strong>Build. Test. Create.</strong></p>
+        <nav className="flex flex-wrap gap-6" aria-label="Books and courses sections">
+          <a className="editorial-section-link" href="#publishing">Explore Books →</a>
+          <a className="editorial-section-link" href="#courses">Explore Courses →</a>
+        </nav>
+      </PageHeader>
+
+      <OnlineCourses />
+
+      <section id="publishing" className="home-section" aria-labelledby="publishing-title">
+        <div className="home-section__header">
+          <div className="eyebrow">02 / Publishing</div>
+          <h2 id="publishing-title">ABVX Press</h2>
+          <EditorialSectionLink article={booksEditorial} /><RssLink href="/rss/books.xml" label="Books" />
+        </div>
+      </section>
 
       <SectionPanel title="Publishing as infrastructure" eyebrow="Press">
         <p>

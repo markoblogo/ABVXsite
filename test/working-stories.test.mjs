@@ -186,7 +186,7 @@ test('empty collection exports a manuscript header and an empty manifest', () =>
 }));
 
 test('real public-index generator includes only published stories and the empty-capable series', () => fixture(({ root, write }) => {
-  for (const relative of ['content/static-pages.json', 'content/pages.json', 'content/kitchen-notes.json', 'content/collaborations.json', 'content/youtube.json', 'content/working-stories.json', 'content/editorial/index.json']) {
+  for (const relative of ['content/online-courses.json', 'content/static-pages.json', 'content/pages.json', 'content/kitchen-notes.json', 'content/collaborations.json', 'content/youtube.json', 'content/working-stories.json', 'content/editorial/index.json']) {
     mkdirSync(path.dirname(path.join(root, relative)), { recursive: true });
     cpSync(path.join(repo, relative), path.join(root, relative));
   }
@@ -198,6 +198,10 @@ test('real public-index generator includes only published stories and the empty-
   execFileSync(process.execPath, [path.join(repo, 'scripts/generate-llm-index.mjs')], { cwd: root });
   const index = JSON.parse(readFileSync(path.join(root, 'public/content-index.json'), 'utf8'));
   const llms = readFileSync(path.join(root, 'public/llms.txt'), 'utf8');
+  const course = index.items.find(item => item.type === 'online-course');
+  const expectedCourse = JSON.parse(readFileSync(path.join(root, 'content/online-courses.json'), 'utf8')).courses[0];
+  assert.equal(course.status, expectedCourse.status);
+  assert.equal(course.canonicalUrl, 'https://abvx.xyz/books#practical-ai-bug-fixing');
   const entries = index.items.filter((item) => item.group === 'Working Stories');
   assert.equal(entries.length, 2);
   assert.ok(llms.includes('https://abvx.xyz/writing/working-stories/test-only-story'));

@@ -16,3 +16,12 @@
 .details h5 { font-size: 1.2rem; font-weight: 700; margin-top: 1rem; }
 .action { display: inline-block; padding: .6rem .8rem; border: 2px solid var(--line); font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
 .action:focus-visible, .details summary:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+/* Catalogue excerpts stay clamped; opened course prose must remain complete. */
+.card .details p {
+  display: block;
+  overflow: visible;
+  -webkit-line-clamp: unset;
+  line-clamp: unset;
+  max-height: none;
+}

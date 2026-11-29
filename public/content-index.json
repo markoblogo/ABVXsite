@@ -7902,6 +7902,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AI Filmmaking: Two Trailers, Two Workflows | Beyond the Render #1",
+      "summary": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/20s-xWA4tag",
+      "publishedAt": "2026-11-29T23:05:35.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=20s-xWA4tag"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AI Rewrote curl. Who Maintains It Now?",
       "summary": "AI can rewrite a codebase. But who reviews the next fix, keeps up with upstream, and supports the people who depend on it? This short animated explainer looks at Rust rewrites of curl through the argument made by curl fo",
       "canonicalUrl": "https://abvx.xyz/writing/videos/oObZ_K32IDI",
@@ -10394,7 +10417,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-11-29T16:50:07.010Z",
+      "updatedAt": "2026-11-29T23:11:28.710Z",
       "tags": [],
       "links": [],
       "related": []

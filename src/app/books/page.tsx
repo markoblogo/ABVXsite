@@ -203,11 +203,11 @@ export default async function BooksPage() {
           ],
         })}
       />
-      <div className={seriesLayout.compactHero}>
-        <PageHeader eyebrow="ABVx / Knowledge" title="Books & Courses" summary="Independent Publishing & Practical Learning">
-          <p>Books, courses and practical resources on AI, technology, creativity, business and human behavior. <strong>Build. Test. Create.</strong></p>
-        </PageHeader>
-      </div>
+      <PageHeader
+        eyebrow="ABVx / Knowledge"
+        title="Books & Courses"
+        summary="Independent books, courses and practical resources on AI, technology, creativity, business and human behavior."
+      />
 
       <OnlineCourses />
 

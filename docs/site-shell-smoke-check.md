@@ -41,3 +41,9 @@ an existing preview). It checks default/saved preference, keyboard activation,
 cross-tab sync, unchanged media styles, reduced motion, runtime errors and ten
 representative routes at 390/768/1440px. Inspect the screenshots under ignored
 `exports/theme` for composition and contrast as well.
+
+Vercel explicitly uses `npm run build -- --webpack`, matching the local theme
+acceptance build. The initial Turbopack deployment on Next 16.4.6 served the old
+CSS while the updated header and engine fingerprint were already live. Verify
+actual served styles and interactions after deployment; a READY status alone
+does not prove that the stylesheet matches the reviewed source.

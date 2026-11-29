@@ -40,11 +40,11 @@
       "ecosystem": "ABVX",
       "group": "Professional profile",
       "status": "live",
-      "title": "Conseil, direction marketing, création et IA — Anton Biletskyi-Volokh",
-      "summary": "Conseil, direction marketing et créative, gestion de produit et transformation numérique. Collaborer avec Anton Biletskyi-Volokh, du brief aux tests.",
+      "title": "Collaborations technologiques et créatives | ABVx",
+      "summary": "Collaborez avec ABVx et Framewright : tests de produits, films assistés par IA, création éditoriale, stratégie produit et automatisation.",
       "canonicalUrl": "https://abvx.xyz/fr/work-with-me",
       "language": "fr",
-      "updatedAt": "2026-10-31",
+      "updatedAt": "2026-11-29",
       "tags": [],
       "links": [],
       "related": []
@@ -115,11 +115,11 @@
       "ecosystem": "ABVX",
       "group": "Professional profile",
       "status": "live",
-      "title": "Work with me - Marketing, creative direction, product & AI",
-      "summary": "Consulting, marketing and creative leadership, product management and digital transformation with Anton Biletskyi-Volokh. From a brief to implementation and testing.",
+      "title": "Technology & Creative Partnerships | Work With ABVx",
+      "summary": "Collaborate with ABVx and Framewright on product reviews, AI-assisted filmmaking, editorial content, technology partnerships, product strategy, and automation.",
       "canonicalUrl": "https://abvx.xyz/work-with-me",
       "language": "en",
-      "updatedAt": "2026-10-31",
+      "updatedAt": "2026-11-29",
       "tags": [],
       "links": [],
       "related": []
@@ -160,11 +160,11 @@
       "ecosystem": "ABVX",
       "group": "Professional profile",
       "status": "live",
-      "title": "Співпраця: маркетинг, креатив, продукти та ШІ — Антон Білецький-Волох",
-      "summary": "Консалтинг, маркетингове й креативне керівництво, продуктовий менеджмент і цифрова трансформація з Антоном Білецьким-Волохом. Від завдання до тесту.",
+      "title": "Технологічна та творча співпраця | ABVx",
+      "summary": "Співпраця з ABVx і Framewright: огляди продуктів, фільми за допомогою ШІ, редакційні матеріали, продуктова стратегія та автоматизація.",
       "canonicalUrl": "https://abvx.xyz/uk/work-with-me",
       "language": "uk",
-      "updatedAt": "2026-10-31",
+      "updatedAt": "2026-11-29",
       "tags": [],
       "links": [],
       "related": []
@@ -6321,7 +6321,7 @@
       "group": "Workflow & Orchestration",
       "status": "building",
       "title": "Framewright",
-      "summary": "Video-production workflows and agent skills for choosing tools, combining methods and retaining evidence from real exports.",
+      "summary": "An independent AI-assisted creative production studio and evolving production system for filmmaking, product reviews, educational content, and visual storytelling.",
       "canonicalUrl": "https://abvx.xyz/work/framewright",
       "tags": [
         "video-production",
@@ -6352,7 +6352,7 @@
         }
       ],
       "publishedAt": "2026-10-14",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-11-29",
       "related": [
         {
           "title": "ABVX Agent Skills",

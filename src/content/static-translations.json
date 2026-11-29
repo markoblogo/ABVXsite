@@ -666,5 +666,89 @@
   "Writing →": {
     "fr": "Articles →",
     "uk": "Публікації →"
+  },
+  "Projects · Collaborations · Partnerships": {
+    "fr": "Projets · Collaborations · Partenariats",
+    "uk": "Проєкти · Співпраця · Партнерства"
+  },
+  "Work With Me": {
+    "fr": "Travaillons ensemble",
+    "uk": "Співпраця зі мною"
+  },
+  "I collaborate with companies, founders, and creative teams on product reviews, AI-assisted production, product strategy, and practical AI systems.": {
+    "fr": "Je collabore avec des entreprises, des fondateurs et des équipes créatives pour évaluer des produits, réaliser des productions assistées par l’IA et développer des stratégies produit et des systèmes d’IA concrets.",
+    "uk": "Співпрацюю з компаніями, засновниками та творчими командами над оглядами продуктів, виробництвом за допомогою ШІ, продуктовою стратегією та практичними системами ШІ."
+  },
+  "Based in France, working in Paris time.": {
+    "fr": "Basé en France, je travaille à l’heure de Paris.",
+    "uk": "Перебуваю у Франції та працюю за паризьким часом."
+  },
+  "Discuss a collaboration →": {
+    "fr": "Parlons d’une collaboration →",
+    "uk": "Обговорити співпрацю →"
+  },
+  "Explore my work →": {
+    "fr": "Découvrir mes réalisations →",
+    "uk": "Переглянути мої роботи →"
+  },
+  "Collaboration formats": {
+    "fr": "Formes de collaboration",
+    "uk": "Формати співпраці"
+  },
+  "Ways to work together": {
+    "fr": "Comment travailler ensemble",
+    "uk": "Як можемо працювати разом"
+  },
+  "Reviews & Research": {
+    "fr": "Évaluations et recherche",
+    "uk": "Огляди та дослідження"
+  },
+  "Hands-on reviews of AI platforms, software, hardware, and emerging technologies. Practical experiments, comparative evaluations, demonstrations, and structured feedback grounded in real-world use.": {
+    "fr": "Évaluations pratiques de plateformes d’IA, de logiciels, de matériel et de technologies émergentes. Expérimentations, comparatifs, démonstrations et retours structurés fondés sur une utilisation réelle.",
+    "uk": "Практичні огляди платформ ШІ, програмного й апаратного забезпечення та нових технологій. Експерименти, порівняння, демонстрації та структурований зворотний зв’язок на основі реального використання."
+  },
+  "See reviews & experiments →": {
+    "fr": "Voir les évaluations et expériences →",
+    "uk": "Переглянути огляди й експерименти →"
+  },
+  "Creative & Editorial Production": {
+    "fr": "Production créative et éditoriale",
+    "uk": "Творче та редакційне виробництво"
+  },
+  "Films, product videos, technical demonstrations, articles, and educational content through Framewright and ABVx. Creative and editorial production for YouTube, Medium, Substack, and other publishing channels.": {
+    "fr": "Films, vidéos de produits, démonstrations techniques, articles et contenus pédagogiques avec Framewright et ABVx. Production créative et éditoriale pour YouTube, Medium, Substack et d’autres canaux de publication.",
+    "uk": "Фільми, продуктові відео, технічні демонстрації, статті та навчальні матеріали через Framewright і ABVx. Творче й редакційне виробництво для YouTube, Medium, Substack та інших каналів публікації."
+  },
+  "Explore Framewright →": {
+    "fr": "Découvrir Framewright →",
+    "uk": "Дізнатися про Framewright →"
+  },
+  "Product Strategy & AI Systems": {
+    "fr": "Stratégie produit et systèmes d’IA",
+    "uk": "Продуктова стратегія та системи ШІ"
+  },
+  "Product development, positioning, growth strategy, AI-assisted workflows, automation, and digital transformation. From a clear proposition and a testable prototype to practical implementation.": {
+    "fr": "Développement de produits, positionnement, stratégie de croissance, processus assistés par l’IA, automatisation et transformation numérique. D’une proposition claire et d’un prototype testable à la mise en œuvre.",
+    "uk": "Розроблення продуктів, позиціонування, стратегія зростання, робочі процеси за допомогою ШІ, автоматизація та цифрова трансформація. Від чіткої пропозиції й прототипу для перевірки до практичного впровадження."
+  },
+  "Explore specialist services →": {
+    "fr": "Découvrir les services spécialisés →",
+    "uk": "Переглянути спеціалізовані послуги →"
+  },
+  "Collaboration can include review units, early access, sponsored content, independent evaluations, and longer-term projects. Scope and terms are agreed separately. Editorial independence is essential: product access or sponsorship does not guarantee a positive review.": {
+    "fr": "La collaboration peut inclure le prêt de matériel pour des tests, un accès anticipé, des contenus sponsorisés, des évaluations indépendantes et des projets au long cours. Le périmètre et les conditions sont convenus séparément. L’indépendance éditoriale reste essentielle : l’accès à un produit ou son financement ne garantit pas une évaluation positive.",
+    "uk": "Співпраця може передбачати надання зразків для огляду, ранній доступ, спонсоровані матеріали, незалежні оцінювання та довгострокові проєкти. Обсяг і умови узгоджуємо окремо. Редакційна незалежність є принциповою: доступ до продукту або спонсорство не гарантують позитивного огляду."
+  },
+  "Professional & Advisory Opportunities": {
+    "fr": "Missions professionnelles et conseil",
+    "uk": "Професійні та дорадчі можливості"
+  },
+  "I also welcome consulting, advisory work, project-based collaboration, and selected professional opportunities where strategy, technology, and execution are closely connected.": {
+    "fr": "Je suis également ouvert au conseil, à l’accompagnement stratégique, aux collaborations par projet et à certaines missions professionnelles associant étroitement stratégie, technologie et réalisation.",
+    "uk": "Також відкритий до консалтингу, дорадчої роботи, проєктної співпраці та окремих професійних можливостей, де тісно поєднані стратегія, технології та реалізація."
+  },
+  "Tell me what you're building, what you want to achieve, and the kind of collaboration you have in mind. A short brief, intended audience, available materials, and expected deliverables are a useful starting point.": {
+    "fr": "Présentez-moi votre projet, ce que vous souhaitez accomplir et la collaboration envisagée. Un bref descriptif, le public visé, les éléments disponibles et les livrables attendus constituent un bon point de départ.",
+    "uk": "Розкажіть, над чим працюєте, чого прагнете досягти та який формат співпраці розглядаєте. Для початку достатньо короткого опису завдання, цільової аудиторії, наявних матеріалів і очікуваного результату."
   }
 }

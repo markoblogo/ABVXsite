@@ -11,7 +11,7 @@ type StaticPath=keyof typeof seo;
 export function staticPageMetadata(path:StaticPath,locale:StaticLocale){
  const [title,description]=seo[path][locale];
  const metadata=metadataWithImage({title,description,canonicalPath:localizedPath(path,locale),image:defaultOgImage});
- return {...metadata,alternates:{...metadata.alternates,languages:staticAlternates(path)},openGraph:{...metadata.openGraph,locale:{en:'en_US',fr:'fr_FR',uk:'uk_UA'}[locale],alternateLocale:['en','fr','uk'].filter(x=>x!==locale).map(x=>({en:'en_US',fr:'fr_FR',uk:'uk_UA'})[x]! )}};
+ return {...metadata,...(path==='/work-with-me'?{title:{absolute:title}}:{}),alternates:{...metadata.alternates,languages:staticAlternates(path)},openGraph:{...metadata.openGraph,locale:{en:'en_US',fr:'fr_FR',uk:'uk_UA'}[locale],alternateLocale:['en','fr','uk'].filter(x=>x!==locale).map(x=>({en:'en_US',fr:'fr_FR',uk:'uk_UA'})[x]! )}};
 }
 export async function renderStaticPage(path:StaticPath,locale:StaticLocale){
  const element=path==='/'?await Home():path==='/about'?About():WorkWithMe();

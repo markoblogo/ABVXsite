@@ -34,17 +34,23 @@ export default function OnlineCourses() {
         <JsonLd id={`jsonld-${course.slug}`} data={{'@context':'https://schema.org','@type':'Course', '@id':`https://abvx.xyz/books#${course.slug}`,name:course.title,description:course.summary,inLanguage:'en',educationalLevel:course.level,provider:{'@type':'Organization',name:'ABVx',url:'https://abvx.xyz'},image:`https://abvx.xyz${course.image.src}`,url:`https://abvx.xyz/books#${course.slug}`}} />
         <MediaPanel image={course.image} title={course.title} />
         <div className="catalogue-card__body">
-            <div className="catalogue-type-label">Online course</div>
-            <h4 id={`${course.slug}-title`}>{course.title}</h4>
-            <span className={styles.status}>{status.label}</span>
-            <p>{course.summary}</p>
-            <ul className={styles.facts} aria-label="Course details"><li>{course.language}</li><li>{course.lectures} lectures</li><li>{course.level}</li><li>{course.platform}</li></ul>
-            <p>Produced with Framewright</p>
-            <TagList tags={course.tags} />
-            {available ? <a className={styles.action} href={course.courseUrl} target="_blank" rel="noopener noreferrer">{status.action} ↗</a> : <p className={styles.comingSoon}>{status.action}</p>}
-        <details className={styles.details}>
-          <summary>About this course &amp; what you will learn</summary>
-          <div>{course.description.map(text=><p key={text}>{text}</p>)}<h5>What You Will Learn</h5><ul>{course.outcomes.map(text=><li key={text}>{text}</li>)}</ul></div>
+          <h4 id={`${course.slug}-title`}>{course.shortTitle || course.title}</h4>
+          <span className={styles.status}>{status.label}</span>
+          {available ? <a className={styles.action} href={course.courseUrl} target="_blank" rel="noopener noreferrer">{status.action} ↗</a> : null}
+          <details className={styles.details}>
+            <summary>Course details</summary>
+            <div>
+              <h5>{course.title}</h5>
+              <p>{course.subtitle}</p>
+              <p>{course.summary}</p>
+              <ul className={styles.facts} aria-label="Course details"><li>{course.language}</li><li>{course.lectures} lectures</li><li>{course.level}</li><li>{course.platform}</li></ul>
+              <p>Produced with Framewright</p>
+              <TagList tags={course.tags} />
+              {!available ? <p className={styles.comingSoon}>{status.action}</p> : null}
+              {course.description.map(text=><p key={text}>{text}</p>)}
+              <h5>What You Will Learn</h5>
+              <ul aria-label="Learning outcomes">{course.outcomes.map(text=><li key={text}>{text}</li>)}</ul>
+            </div>
         </details>
         </div>
       </article>;

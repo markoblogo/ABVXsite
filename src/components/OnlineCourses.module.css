@@ -25,3 +25,9 @@
   line-clamp: unset;
   max-height: none;
 }
+
+
+/* Keep the collapsed course card compact and show its complete cover. */
+.section .card.card :global(.media-panel--project) { aspect-ratio: 16 / 10; }
+.section .card.card :global(.media-panel--project) img { object-fit: contain; }
+.card :global(.catalogue-card__body) { gap: .55rem; padding: .75rem; }

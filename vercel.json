@@ -1,4 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "ignoreCommand": "node scripts/deployment-scope.mjs --vercel"
+  "ignoreCommand": "node scripts/deployment-scope.mjs --vercel",
+  "buildCommand": "npm run build -- --webpack"
 }

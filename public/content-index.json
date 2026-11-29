@@ -2123,6 +2123,33 @@
       "related": []
     },
     {
+      "type": "online-course",
+      "section": "books",
+      "ecosystem": "Online Courses",
+      "group": "Online Courses",
+      "status": "under_review",
+      "title": "Practical AI Bug Fixing: Reproduce, Test, Review & Roll Back",
+      "summary": "Learn how to fix software bugs with AI coding assistants using a structured, reproducible workflow. Reproduce failures, write meaningful tests, review AI-generated changes, and safely roll back unsuccessful fixes.",
+      "canonicalUrl": "https://abvx.xyz/books#practical-ai-bug-fixing",
+      "language": "en",
+      "updatedAt": "2026-11-29",
+      "tags": [
+        "Software Development",
+        "Applied AI",
+        "Regression Testing",
+        "Code Review",
+        "Git"
+      ],
+      "links": [
+        {
+          "type": "profile",
+          "label": "Udemy instructor profile",
+          "url": "https://www.udemy.com/user/anton-beletskii/"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "editorial",
       "section": "books",
       "ecosystem": "Editorial pages",

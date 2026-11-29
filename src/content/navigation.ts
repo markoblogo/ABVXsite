@@ -35,7 +35,7 @@ export const footerPrimaryLinks: FooterLink[] = [
   { label: 'Experience', href: '/about' },
   { label: 'Work with me', href: '/work-with-me' },
   { label: 'Focus', href: '/focus' },
-  { label: 'Books', href: '/books' },
+  { label: 'Books & Courses', href: '/books' },
   { label: 'Writing', href: '/writing' },
 ];
 

@@ -1,0 +1,57 @@
+{
+  "updatedAt": "2026-11-29",
+  "title": "Online Courses",
+  "subtitle": "Learn by Building.",
+  "instructorProfile": "https://www.udemy.com/user/anton-beletskii/",
+  "courses": [
+    {
+      "id": "course-20261116-ai-bug-fixing-pilot",
+      "slug": "practical-ai-bug-fixing",
+      "title": "Practical AI Bug Fixing: Reproduce, Test, Review & Roll Back",
+      "subtitle": "A practical workflow for debugging software safely with AI coding assistants.",
+      "summary": "Learn how to fix software bugs with AI coding assistants using a structured, reproducible workflow. Reproduce failures, write meaningful tests, review AI-generated changes, and safely roll back unsuccessful fixes.",
+      "status": "under_review",
+      "language": "English",
+      "lectures": 6,
+      "level": "Beginner to intermediate",
+      "platform": "Udemy",
+      "image": {
+        "src": "/media/courses/practical-ai-bug-fixing-cover.webp",
+        "alt": "Practical AI Bug Fixing online course by ABVx and Framewright",
+        "width": 1616,
+        "height": 973
+      },
+      "description": [
+        "AI coding assistants can generate a software fix in seconds. But generating a fix and proving that it works are two very different things.",
+        "Practical AI Bug Fixing teaches a systematic approach to AI-assisted debugging, helping developers move beyond trial-and-error prompting and adopt a controlled, reproducible workflow.",
+        "Through practical demonstrations, students learn to reproduce software defects, establish meaningful failing tests, provide AI assistants with clear context, review generated patches, run regression tests, and safely roll back unsuccessful changes.",
+        "The course emphasizes evidence, validation, human judgment, and responsible software development rather than blind trust in AI-generated code.",
+        "Designed for developers, independent app makers, indie hackers, and anyone building software with AI coding tools.",
+        "The course is produced with Framewright and hosted on Udemy."
+      ],
+      "outcomes": [
+        "Reproduce software bugs systematically.",
+        "Turn observed failures into meaningful regression tests.",
+        "Provide AI coding assistants with structured debugging context.",
+        "Validate AI-generated fixes and identify unintended changes.",
+        "Review code changes using Git.",
+        "Safely roll back unsuccessful fixes and recover a working state.",
+        "Build a repeatable, evidence-driven debugging workflow."
+      ],
+      "tags": [
+        "Software Development",
+        "Applied AI",
+        "Regression Testing",
+        "Code Review",
+        "Git"
+      ],
+      "category": "Software Development",
+      "subcategory": "Software Engineering",
+      "instructor": "Anton Biletskiy-Volokh",
+      "brand": "ABVx",
+      "productionStudio": "Framewright",
+      "platformCourseId": "7457167",
+      "submittedAt": "2026-11-29"
+    }
+  ]
+}

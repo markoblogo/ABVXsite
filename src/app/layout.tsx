@@ -157,9 +157,9 @@ const websiteJsonLd = {
     },
     {
       '@type': 'CollectionPage',
-      name: 'ABVX Press',
+      name: 'Books & Courses',
       url: 'https://abvx.xyz/books',
-      description: 'Books, translations, series, and publishing projects.',
+      description: 'Independent publishing and practical online courses.',
     },
     {
       '@type': 'CollectionPage',

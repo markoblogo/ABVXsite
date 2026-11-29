@@ -22,7 +22,7 @@ export async function checkStaticLocales(page,base){
   assert.equal(await page.locator('.site-languages a').count(),3);
   assert.equal(await page.locator('.site-languages a[aria-current="page"]').innerText(),locale.toUpperCase());
   assert.equal(await page.locator('.site-brand__text').textContent(),locale==='uk'?'Антон Білецький-Волох':'Anton Biletskyi-Volokh');
-  assert.deepEqual(await page.locator('.site-nav a').allTextContents(),{en:['Projects','Experience','Work with me','Focus','Books','Writing'],fr:['Projets','Expérience','Travaillons ensemble','Priorités','Livres','Articles'],uk:['Проєкти','Досвід','Співпраця зі мною','Фокус','Книги','Публікації']}[locale]);
+  assert.deepEqual(await page.locator('.site-nav a').allTextContents(),{en:['Projects','Experience','Work with me','Focus','Books & Courses','Writing'],fr:['Projets','Expérience','Travaillons ensemble','Priorités','Livres','Articles'],uk:['Проєкти','Досвід','Співпраця зі мною','Фокус','Книги','Публікації']}[locale]);
   // Catalogue/library blocks must retain exact source text and original URLs.
   const blocks=await page.locator('main [lang="en"]').evaluateAll(nodes=>nodes.map(node=>({text:node.textContent.replace(/\s+/g,' ').trim(),links:[...node.querySelectorAll('a')].map(a=>a.getAttribute('href'))})));
   if(locale==='en')preserved[path]=blocks;else assert.deepEqual(blocks,preserved[path],route+' untranslated blocks');

@@ -35,17 +35,17 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/uk/about
   Summary: Професійний шлях Антона Білецького-Волоха: понад 20 років у маркетингу, креативі, брендах і продуктах у поєднанні з практикою ШІ.
 
-- Work with me - Marketing, creative direction, product & AI (en)
+- Technology & Creative Partnerships | Work With ABVx (en)
   URL: https://abvx.xyz/work-with-me
-  Summary: Consulting, marketing and creative leadership, product management and digital transformation with Anton Biletskyi-Volokh. From a brief to implementation and testing.
+  Summary: Collaborate with ABVx and Framewright on product reviews, AI-assisted filmmaking, editorial content, technology partnerships, product strategy, and automation.
 
-- Conseil, direction marketing, création et IA — Anton Biletskyi-Volokh (fr)
+- Collaborations technologiques et créatives | ABVx (fr)
   URL: https://abvx.xyz/fr/work-with-me
-  Summary: Conseil, direction marketing et créative, gestion de produit et transformation numérique. Collaborer avec Anton Biletskyi-Volokh, du brief aux tests.
+  Summary: Collaborez avec ABVx et Framewright : tests de produits, films assistés par IA, création éditoriale, stratégie produit et automatisation.
 
-- Співпраця: маркетинг, креатив, продукти та ШІ — Антон Білецький-Волох (uk)
+- Технологічна та творча співпраця | ABVx (uk)
   URL: https://abvx.xyz/uk/work-with-me
-  Summary: Консалтинг, маркетингове й креативне керівництво, продуктовий менеджмент і цифрова трансформація з Антоном Білецьким-Волохом. Від завдання до тесту.
+  Summary: Співпраця з ABVx і Framewright: огляди продуктів, фільми за допомогою ШІ, редакційні матеріали, продуктова стратегія та автоматизація.
 
 ## YouTube watch pages
 
@@ -3021,7 +3021,7 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 
 - Framewright
   URL: https://abvx.xyz/work/framewright
-  Summary: Video-production workflows and agent skills for choosing tools, combining methods and retaining evidence from real exports.
+  Summary: An independent AI-assisted creative production studio and evolving production system for filmmaking, product reviews, educational content, and visual storytelling.
   Group: Workflow & Orchestration
   Tags: video-production, agent-skills, workflow-routing, evidence
 

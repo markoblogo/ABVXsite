@@ -11,9 +11,9 @@
     "systems"
   ],
   "group": "Workflow & Orchestration",
-  "summary": "Video-production workflows and agent skills for choosing tools, combining methods and retaining evidence from real exports.",
+  "summary": "An independent AI-assisted creative production studio and evolving production system for filmmaking, product reviews, educational content, and visual storytelling.",
   "publishedAt": "2026-10-14",
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-11-29",
   "homepageEligible": true,
   "tags": [
     "video-production",
@@ -66,27 +66,55 @@
     "width": 960,
     "height": 540,
     "role": "project-screenshot"
-  }
+  },
+  "seoTitle": "Framewright | AI-Assisted Creative Production Studio",
+  "seoDescription": "An independent creative studio and evolving production system for AI-assisted filmmaking, product reviews, educational content, and visual storytelling."
 }
 ---
 
-Framewright is an evolving collection of video-production methods, recipes and agent skills. It helps choose a workflow for a specific task, combine tools when needed and keep evidence of what actually worked.
+## Independent AI-Assisted Creative Production Studio
 
-## Start with the task
+Framewright explores the intersection of artificial intelligence, filmmaking, software engineering, and visual storytelling.
+
+It is both an independent creative studio and an evolving production system for designing, testing, and combining modern creative technologies.
+
+Through Framewright, I produce original films, concept trailers, product reviews, technical demonstrations, educational content, interactive experiences, and creative experiments.
+
+## Framewright Studio
+
+Creative direction, filmmaking, product storytelling, educational production, and technology collaborations.
+
+The studio explores new creative formats and practical ways of producing high-quality content with modern technologies.
+
+## Framewright Technology
+
+AI-assisted production workflows, reusable agent skills, tool integration, production budgeting, quality control, and documented experiments.
+
+The system combines different production methods and tools according to the requirements of each project.
+
+The focus is on practical creative workflows, understanding their limitations, and producing meaningful results.
+
+Build. Test. Create.
+
+## Technology & Production Workflows
+
+The open project is an experimental methods and agent-skills library used with selected tools in the operator's environment. It is not a hosted renderer or an automatic publishing service. Technical QA, creative and listening acceptance, rights, and publication remain separate records.
+
+### Start with the task
 
 The catalogue covers short software launches, book and product trailers, brief announcements, cinematic movement around existing React interfaces and authored motion graphics.
 
 Each route records its tested scope and limits. The collection includes work with Brag, Hyperframes, Flute, Remotion, local Kokoro narration and FFmpeg finishing. A renderer can be paired with a small companion tool for music, thumbnails or another missing deliverable.
 
-## Keep the evidence
+### Keep the evidence
 
 Completed examples include the AMI and AsciiTheme launch videos, French and English book trailers, the CoqPi interface film and Framewright's own identity film. A successful export supports that particular workflow; it does not establish audience engagement or conversion gains.
 
 Failed experiments stay visible too. A combined visual-and-sound prototype that did not pass quality checks remains a recorded limit, rather than a promoted capability.
 
-## Current stage
+### Routing history and scope
 
-Framewright is experimental. Its router is structurally validated, but the scenario suite has not yet been evaluated by an independent model. It recommends production workflows; it does not install upstream tools, render films or publish autonomously.
+The earlier router was structurally validated; that record did not establish independent creative evaluation. It recommended production workflows, rather than installing tools, rendering films or publishing autonomously.
 
 The repository contains original routing instructions, recipes and technical evidence. Upstream software, skills and media retain their own licences.
 

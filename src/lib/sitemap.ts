@@ -70,7 +70,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const tokiPonaDate = latestDate([...books.filter(book => ['the-strange-case-of-dr-jekyll-and-mr-hyde-in-toki-pona','stoic-wisdom-toki-pona'].includes(book.slug)),...artifacts.filter(item=>item.slug==='toki-pona-ai-translator'), pageMetadata['/toki-pona']]);
 
   const staticRoutes: MetadataRoute.Sitemap = [
-    ...staticPaths.flatMap(path=>staticLocales.map(locale=>({url:base+(path==='/'&&locale==='en'?'':localizedPath(path,locale)),lastModified:path==='/'?allContentDate:path==='/about'?aboutDate:new Date(staticUpdatedAt),alternates:{languages:staticAlternates(path)},changeFrequency:'monthly' as const,priority:path==='/'?1:0.75}))),
+    ...staticPaths.flatMap(path=>staticLocales.map(locale=>({url:base+(path==='/'&&locale==='en'?'':localizedPath(path,locale)),lastModified:path==='/'?allContentDate:path==='/about'?aboutDate:new Date(pageMetadata[path as keyof typeof pageMetadata]?.updatedAt || staticUpdatedAt),alternates:{languages:staticAlternates(path)},changeFrequency:'monthly' as const,priority:path==='/'?1:0.75}))),
     { url: `${base}/ami`, lastModified: contentDate(pageMetadata['/ami']), alternates:{languages:{en:`${base}/ami`,fr:`${base}/fr/ami`}}, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${base}/fr/ami`, lastModified: contentDate(pageMetadata['/fr/ami']), alternates:{languages:{en:`${base}/ami`,fr:`${base}/fr/ami`}}, changeFrequency: 'weekly', priority: 0.85 },
     { url: `${base}/focus`, lastModified: focusDate, changeFrequency: 'weekly', priority: 0.9 },

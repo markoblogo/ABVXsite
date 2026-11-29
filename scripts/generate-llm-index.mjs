@@ -7,6 +7,7 @@ import { automaticVideoItems, videoCompanionSnapshot, videoRedirectSnapshot, isP
 import { contentFiles, parseContentFile } from './content-lib.mjs';
 import { publishedWorkingStories, publicWorkingStory, readWorkingStories } from '../src/content/working-stories-lib.mjs';
 
+const staticPageDates = JSON.parse(readFileSync('content/pages.json', 'utf8'));
 const SITE_URL = 'https://abvx.xyz';
 const publicationNow = Date.now();
 const outputDir = path.join(process.cwd(), 'public');
@@ -301,7 +302,7 @@ const videoIndexItems = videoPages.map(item => ({
 
 archiveIndexItem.updatedAt=writingArchiveLastModified({items:[...videoIndexItems,...rawItems.map(publicIndexItem),...workingIndexItems]},discovery,archiveIndexItem.updatedAt);
 const staticSeo=JSON.parse(readFileSync('content/static-pages.json','utf8'));
-const staticIndexItems=staticPaths.flatMap(path=>staticLocales.map(locale=>({type:'page',section:'about',ecosystem:'ABVX',group:'Professional profile',status:'live',title:staticSeo[path][locale][0],summary:staticSeo[path][locale][1],canonicalUrl:SITE_URL+localizedPath(path,locale),language:locale,updatedAt:staticUpdatedAt,tags:[],links:[],related:[]})));
+const staticIndexItems=staticPaths.flatMap(path=>staticLocales.map(locale=>({type:'page',section:'about',ecosystem:'ABVX',group:'Professional profile',status:'live',title:staticSeo[path][locale][0],summary:staticSeo[path][locale][1],canonicalUrl:SITE_URL+localizedPath(path,locale),language:locale,updatedAt:staticPageDates[path]?.updatedAt || staticUpdatedAt,tags:[],links:[],related:[]})));
 const indexItems = [...staticIndexItems, ...courseIndexItems, archiveIndexItem, ...videoIndexItems, ...rawItems.map(publicIndexItem), ...serviceIndexItems, ...editorialIndexItems, collaborationIndexItem, youtubeIndexItem, kitchenIndexItem, workingSeriesIndexItem, ...workingIndexItems]
   .sort((a, b) => a.section.localeCompare(b.section) || a.title.localeCompare(b.title));
 

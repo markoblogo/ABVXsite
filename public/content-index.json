@@ -10417,7 +10417,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-11-29T23:11:28.710Z",
+      "updatedAt": "2026-11-30T10:46:09.792Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18284,6 +18284,42 @@
       "links": [],
       "publishedAt": "2026-11-29",
       "updatedAt": "2026-11-29",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #81 — Dependence and the Space Inside",
+      "summary": "Ten translated notebook fragments on dependence and the space inside.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-81-dependence-and-the-space-inside",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #82 — When the Past Remains Present",
+      "summary": "Ten translated notebook fragments on when the past remains present.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-82-when-the-past-remains-present",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
       "related": []
     },
     {

@@ -8557,6 +8557,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Baidu Unlimited-SVG: Open-Source AI Converts Images into Editable SVG Vector Graphics",
+      "summary": "Baidu's ERNIE Multimodal team has introduced Unlimited-SVG, an open-source AI model designed to transform raster images into structured, scalable, and editable SVG vector graphics. Unlike traditional image tracing tools,",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/3qR1TD6yvQE",
+      "publishedAt": "2026-12-01T20:52:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=3qR1TD6yvQE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Baked AI Brand Kit: Turn a Website into DESIGN.md, BRAND.md and SKILL.md",
       "summary": "Can AI turn a website into a usable brand kit? I tried Baked Design Studio’s free AI Brand Kit on Apple and our own Framewright landing page, then checked what the service actually returned against the source. How it wor",
       "canonicalUrl": "https://abvx.xyz/writing/videos/vBg5K1uFo9o",
@@ -9254,6 +9277,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=9bYUOdPirnk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Claude AI Animation Showdown: Python vs Remotion vs Three.js vs Blender | Same Prompt",
+      "summary": "Why do some animations created with Claude look like animated films, while others look like PowerPoint presentations? The difference is not necessarily the AI model or the prompt. It is often the choice of tools availabl",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/tmnlZ0lrjrI",
+      "publishedAt": "2026-12-01T20:57:46.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=tmnlZ0lrjrI"
         }
       ],
       "related": []
@@ -10440,7 +10486,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-01T20:51:52.786Z",
+      "updatedAt": "2026-12-01T21:15:50.726Z",
       "tags": [],
       "links": [],
       "related": []

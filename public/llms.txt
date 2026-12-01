@@ -173,6 +173,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/3qA7K-G0VXk
   Summary: A circle of sky inside Rome’s Pantheon. A few geometric lines. Then a change of perspective. A 37-second visual rhyme between stone, sky and the blue orb of ChatGPT Voice — made from photographs, animated construction dr
 
+- Baidu Unlimited-SVG: Open-Source AI Converts Images into Editable SVG Vector Graphics
+  URL: https://abvx.xyz/writing/videos/3qR1TD6yvQE
+  Summary: Baidu's ERNIE Multimodal team has introduced Unlimited-SVG, an open-source AI model designed to transform raster images into structured, scalable, and editable SVG vector graphics. Unlike traditional image tracing tools,
+
 - 12 Claude Code Agents Turned 64 Scientific Papers Into an Interactive Physics Lab
   URL: https://abvx.xyz/writing/videos/3t0O8-77oxQ
   Summary: What if you could turn dozens of scientific research papers into an interactive laboratory you can actually experiment with? Not just summaries. Not another chatbot explaining complicated equations. Actual working simula
@@ -1720,6 +1724,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - MN7R Product Guide | Commodity Brokerage Workflow Explained
   URL: https://abvx.xyz/writing/videos/TISOtCghMVY
   Summary: Brokerage is more than closing a deal. Explore the clients, offers, execution, roles and AI-assisted operating support behind the MN7R workspace. Read the free English MN7R Product Guide — PDF and EPUB: https://abvx.xyz/
+
+- Claude AI Animation Showdown: Python vs Remotion vs Three.js vs Blender | Same Prompt
+  URL: https://abvx.xyz/writing/videos/tmnlZ0lrjrI
+  Summary: Why do some animations created with Claude look like animated films, while others look like PowerPoint presentations? The difference is not necessarily the AI model or the prompt. It is often the choice of tools availabl
 
 - Rail Terminal Operations Walkthrough | Transit Speed Mándok Demo
   URL: https://abvx.xyz/writing/videos/tyhMWxCJrEg

@@ -1157,6 +1157,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/mCIEj22D2y4
   Summary: OpenAI just launched ChatGPT Wallet, allowing its dots AI agents to complete purchases on your behalf without accessing your actual credit card details. Your AI agent can now find a product, navigate checkout, and pay fo
 
+- Go-Snow Update: Interactive Desktop Snow, Worms-Style Gameplay and a Voxel Cat
+  URL: https://abvx.xyz/writing/videos/mDr_qAoewZg
+  Summary: What started as a simple desktop snow effect has evolved into an interactive winter playground featuring snow physics, destructible snowmen, Worms-inspired gameplay, explosions, and an unpredictable orange voxel cat. Go-
+
 - ReelMimic: AI Agents Recreate Video Styles in 2D | Claude Code & Codex
   URL: https://abvx.xyz/writing/videos/mdrl-bQF3Zk
   Summary: Someone just brought the golden age of DOS file managers back to life. Except this time, they're running AI agents. Meet AI-Commander, a new open-source terminal interface built by developer Mikhail Malyshev. And I have
@@ -1856,6 +1860,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - LongCat Video Avatar 1.6: Photo-to-Video Test and Face Close-Up
   URL: https://abvx.xyz/writing/videos/wCksJ0hExfs
   Summary: One photo, a voice, and a face that starts moving. This LongCat Video Avatar 1.6 test begins with a large source/output comparison, then follows an animated photo → service → video workflow and pushes toward the lips. A
+
+- 50+ Free UI Sound Effects for Websites, Apps and Interactive Buttons
+  URL: https://abvx.xyz/writing/videos/we4l_CbYKA8
+  Summary: Want to make your websites and applications feel more responsive, interactive, and polished? Josh W. Comeau offers a free collection of more than 50 professionally designed sound effects for buttons, selection controls,
 
 - Menton, France: From the Market to the Sea | A 40-Second Escape
   URL: https://abvx.xyz/writing/videos/WEEGy8Ks3ig

@@ -7407,6 +7407,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "50+ Free UI Sound Effects for Websites, Apps and Interactive Buttons",
+      "summary": "Want to make your websites and applications feel more responsive, interactive, and polished? Josh W. Comeau offers a free collection of more than 50 professionally designed sound effects for buttons, selection controls, ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/we4l_CbYKA8",
+      "publishedAt": "2026-12-01T19:36:41.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=we4l_CbYKA8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "6 Free Graphic Design Tools in Your Browser | KRIMNUZ FX Lab",
       "summary": "Looking for free browser-based graphic design tools for posters, textures, pixel art and experimental typography? KRIMNUZ FX Lab is a collection of six creative generators on an independent designer’s website. In this ha",
       "canonicalUrl": "https://abvx.xyz/writing/videos/jLUDjXmABnM",
@@ -10417,7 +10440,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-01T00:00:59.089Z",
+      "updatedAt": "2026-12-01T19:51:19.979Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12133,6 +12156,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=pBFKtfp10U8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Go-Snow Update: Interactive Desktop Snow, Worms-Style Gameplay and a Voxel Cat",
+      "summary": "What started as a simple desktop snow effect has evolved into an interactive winter playground featuring snow physics, destructible snowmen, Worms-inspired gameplay, explosions, and an unpredictable orange voxel cat. Go-",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/mDr_qAoewZg",
+      "publishedAt": "2026-12-01T19:47:47.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=mDr_qAoewZg"
         }
       ],
       "related": []

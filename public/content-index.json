@@ -10532,7 +10532,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-01T23:14:42.819Z",
+      "updatedAt": "2026-12-01T23:38:12.717Z",
       "tags": [],
       "links": [],
       "related": []
@@ -11178,6 +11178,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=KnnKjd2Me04"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Fast Anything: Speed Up Python by 116x with Rust, Claude Code and Codex",
+      "summary": "What if you could dramatically improve your application's performance by rewriting only its slowest functions in Rust, without migrating the entire codebase or even knowing Rust yourself? Fast Anything is a free, open-so",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/yeVG1Dy4CiA",
+      "publishedAt": "2026-12-01T23:33:58.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=yeVG1Dy4CiA"
         }
       ],
       "related": []
@@ -16610,6 +16633,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=V-nCEmr9kZw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Paint a Plate 1.12: Local AI VFX Compositing in ComfyUI with Just 16GB VRAM",
+      "summary": "What if you could edit a single frame of a video and automatically transfer those visual effects across the entire shot, entirely on your local GPU? AInVFX has released Paint a Plate 1.12.0, an open-source ComfyUI extens",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/L0Guy-OF6aw",
+      "publishedAt": "2026-12-01T23:22:40.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=L0Guy-OF6aw"
         }
       ],
       "related": []

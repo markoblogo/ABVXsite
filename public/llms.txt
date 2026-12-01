@@ -1077,6 +1077,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/l_4VzQRwurA
   Summary: Face swap? Cute. Viggle wants to replace the ENTIRE person. Meet Viggle Image Swap, a new LoRA for Qwen-Image-2.1 that takes a character sheet and replaces someone in an existing photo. Not just the face. Hair, body, and
 
+- Paint a Plate 1.12: Local AI VFX Compositing in ComfyUI with Just 16GB VRAM
+  URL: https://abvx.xyz/writing/videos/L0Guy-OF6aw
+  Summary: What if you could edit a single frame of a video and automatically transfer those visual effects across the entire shot, entirely on your local GPU? AInVFX has released Paint a Plate 1.12.0, an open-source ComfyUI extens
+
 - GPT-6.2 Astra Built a Realistic 3D Light Bulb With WebGL Physics
   URL: https://abvx.xyz/writing/videos/laqCGxM9_es
   Summary: OpenAI just launched GPT-6.2 Astra and Sol, and I decided to test the new Astra with a deceptively simple 3D challenge. Build a realistic glass light bulb hanging from a twisted cable, entirely in WebGL, with realistic m
@@ -2016,6 +2020,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - n8n Launches Nod: Open-Source AI Desktop Agent With MCP
   URL: https://abvx.xyz/writing/videos/YCjVZhjXxWY
   Summary: n8n just launched Nod, a free, open-source desktop AI agent that can browse websites, use your apps, and complete real-world tasks on your computer. Think Claude Cowork, OpenAI Codex, or other autonomous AI assistants, b
+
+- Fast Anything: Speed Up Python by 116x with Rust, Claude Code and Codex
+  URL: https://abvx.xyz/writing/videos/yeVG1Dy4CiA
+  Summary: What if you could dramatically improve your application's performance by rewriting only its slowest functions in Rust, without migrating the entire codebase or even knowing Rust yourself? Fast Anything is a free, open-so
 
 - i-have-adhd: The AI Agent Skill That Makes Every Response Short, Clear and Actionable
   URL: https://abvx.xyz/writing/videos/yGDGlZd0Ts4

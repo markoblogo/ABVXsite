@@ -10440,7 +10440,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-01T20:17:33.755Z",
+      "updatedAt": "2026-12-01T20:51:52.786Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21234,6 +21234,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=yHcec4hrNQQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Tripo H3.5: AI 3D Model Generation with 5M Polygons, Auto Mesh Repair & 3D Printing",
+      "summary": "Tripo AI has introduced H3.5 Preview, a new high-detail 3D generation model alongside an integrated workflow for preparing AI-generated assets for 3D printing. High-resolution geometry generation, mesh diagnostics, autom",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/SqM52zdXqkg",
+      "publishedAt": "2026-12-01T20:46:14.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=SqM52zdXqkg"
         }
       ],
       "related": []

@@ -769,6 +769,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/h0ZTfFPKbcs
   Summary: You can explore the surface of Mars without leaving your browser. NASA's Eyes on the Solar System turns mission data and imagery into an interactive 3D simulation - and its August 2026 update added full Martian terrain f
 
+- How to Get a Free Google Cloud VPS with 200GB Monthly Traffic | Free Hosting Guide
+  URL: https://abvx.xyz/writing/videos/H1xtjJmoXJo
+  Summary: Did you know that Google Cloud offers a virtual private server that you can use indefinitely without paying for the virtual machine itself, as long as you stay within its Free Tier limits? Even better, by switching to Go
+
 - AI Agent Memory: Stop Re-Explaining Your Project
   URL: https://abvx.xyz/writing/videos/H26QHE7NE9I
   Summary: AI agent memory is easier to manage when your project has a checkpoint. Save the goal, key decisions, actual files and the next action — then verify that state when you resume. A practical context-engineering habit for c

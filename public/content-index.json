@@ -10440,7 +10440,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-01T19:51:19.979Z",
+      "updatedAt": "2026-12-01T20:17:33.755Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13349,6 +13349,29 @@
         }
       ],
       "collection": "kitchen-notes"
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How to Get a Free Google Cloud VPS with 200GB Monthly Traffic | Free Hosting Guide",
+      "summary": "Did you know that Google Cloud offers a virtual private server that you can use indefinitely without paying for the virtual machine itself, as long as you stay within its Free Tier limits? Even better, by switching to Go",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/H1xtjJmoXJo",
+      "publishedAt": "2026-12-01T19:53:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=H1xtjJmoXJo"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",

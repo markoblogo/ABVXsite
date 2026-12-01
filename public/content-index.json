@@ -10417,7 +10417,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-11-30T10:46:09.792Z",
+      "updatedAt": "2026-12-01T00:00:59.089Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18320,6 +18320,42 @@
       "links": [],
       "publishedAt": "2026-11-30",
       "updatedAt": "2026-11-30",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #83 — Patterns That Ask to Be Repeated",
+      "summary": "Ten translated notebook fragments on patterns that ask to be repeated.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-83-patterns-that-ask-to-be-repeated",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #84 — Finding Words for Emotional Pain",
+      "summary": "Ten translated notebook fragments on finding words for emotional pain.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-84-finding-words-for-emotional-pain",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
       "related": []
     },
     {

@@ -2001,6 +2001,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/YCjVZhjXxWY
   Summary: n8n just launched Nod, a free, open-source desktop AI agent that can browse websites, use your apps, and complete real-world tasks on your computer. Think Claude Cowork, OpenAI Codex, or other autonomous AI assistants, b
 
+- i-have-adhd: The AI Agent Skill That Makes Every Response Short, Clear and Actionable
+  URL: https://abvx.xyz/writing/videos/yGDGlZd0Ts4
+  Summary: Tired of AI agents writing five paragraphs before telling you what to do next? i-have-adhd is an open-source AI agent skill designed to make AI responses shorter, clearer, more structured, and easier to act on. With a re
+
 - Claude Code Budget Fence: Stop AI Agents From Burning Your Weekly Limits
   URL: https://abvx.xyz/writing/videos/YgFcIXeORKw
   Summary: Ever left Claude Code running overnight, only to discover that one task consumed a huge chunk of your weekly usage limit? Meet Budget Fence, a free, open-source Claude Code mod that lets you control how long your AI codi

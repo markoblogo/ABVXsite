@@ -10486,7 +10486,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-01T21:15:50.726Z",
+      "updatedAt": "2026-12-01T21:41:43.804Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14282,6 +14282,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=_kzkJ6FKM28"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "i-have-adhd: The AI Agent Skill That Makes Every Response Short, Clear and Actionable",
+      "summary": "Tired of AI agents writing five paragraphs before telling you what to do next? i-have-adhd is an open-source AI agent skill designed to make AI responses shorter, clearer, more structured, and easier to act on. With a re",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/yGDGlZd0Ts4",
+      "publishedAt": "2026-12-01T21:38:41.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=yGDGlZd0Ts4"
         }
       ],
       "related": []

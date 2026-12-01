@@ -2750,6 +2750,17 @@
     },
     {
       "source": "youtube",
+      "title": "The Protector: Can a $120 LED Pin Stop Deepfakes?",
+      "url": "https://www.youtube.com/watch?v=2bsYznNO1f0",
+      "publishedAt": "2026-12-01T23:38:50.000Z",
+      "excerpt": "Can a flashing LED badge prove that a video is real? The Protector is a $120 preorder wearable that uses a time-based light pattern as a visible authenticity signal. Here is the idea, the surprisingly odd design history,",
+      "coverImage": "https://i.ytimg.com/vi/2bsYznNO1f0/hqdefault.jpg",
+      "videoDescription": "Can a flashing LED badge prove that a video is real? The Protector is a $120 preorder wearable that uses a time-based light pattern as a visible authenticity signal. Here is the idea, the surprisingly odd design history, and the key question its promise raises.\n\nThis is an editorial explainer, not a hands-on security test. Our face/badge sequence is an original conceptual animation: it illustrates a proposed attack to investigate, not a successful attack against the service. Matching a pin’s lights and authenticating every face or spoken word are different claims.\n\nCorrection to some coverage: the current verification page says your video is read locally in your browser and never uploaded. Price and site wording checked 2 December 2026; fulfilment and security effectiveness were not independently tested.\n\nSOURCES\nProduct and preorder: https://iamnotfake.com/\nVerification: https://iamnotfake.com/verify/\nCreator’s explanation: https://www.youtube.com/watch?v=UbEV-jBgPRQ\nTom’s Hardware: https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second\n\nCREDITS\nThe Protector and brief product/demo excerpts: The Information Syndicate / David Kramer. Supplied product image; additional official product photos used in commentary. Original explanatory animation and edit: Framewright / ABVX. Synthetic English narration: local Kokoro. Music: Anton’s own music bank (AI Logic).\n\nBuild. Test. Create.",
+      "addedAt": "2026-12-01T23:51:32.126Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Rooms.xyz Review: Explore Tiny Worlds and Edit Your Own",
       "url": "https://www.youtube.com/watch?v=2Dir5coXoco",
       "publishedAt": "2026-11-27T18:37:50.000Z",

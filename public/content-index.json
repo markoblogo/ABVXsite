@@ -10532,7 +10532,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-01T23:38:12.717Z",
+      "updatedAt": "2026-12-01T23:51:32.126Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20422,6 +20422,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=OW1weOBWRVA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "The Protector: Can a $120 LED Pin Stop Deepfakes?",
+      "summary": "Can a flashing LED badge prove that a video is real? The Protector is a $120 preorder wearable that uses a time-based light pattern as a visible authenticity signal. Here is the idea, the surprisingly odd design history,",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/2bsYznNO1f0",
+      "publishedAt": "2026-12-01T23:38:50.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=2bsYznNO1f0"
         }
       ],
       "related": []

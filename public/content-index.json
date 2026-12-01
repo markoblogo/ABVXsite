@@ -9724,6 +9724,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Code Meets 3D Printing: A Tower for 4 DGX Sparks",
+      "summary": "What happens when Claude Code meets a practical hardware problem? This project explores a custom 3D-printed tower for four NVIDIA DGX Spark systems, with stackable modules and a two-fan front panel. According to the crea",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/mbMIlkylFbI",
+      "publishedAt": "2026-12-01T23:10:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=mbMIlkylFbI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Code Skill Turns Excel Data Into 54 Interactive Hand-Drawn Charts",
       "summary": "This free Claude Code skill transforms Excel and CSV data into beautiful, interactive, hand-drawn charts, with 54 different visualization types. Meet MiniCharts by April Zhu. Instead of boring bar charts and generic dash",
       "canonicalUrl": "https://abvx.xyz/writing/videos/32UkYwQbtKk",
@@ -10509,7 +10532,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-01T22:40:38.620Z",
+      "updatedAt": "2026-12-01T23:14:42.819Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12189,6 +12212,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Glisse 1.0: Apple's Liquid Glass Design for React | Free Open-Source UI Library",
+      "summary": "Want to bring Apple's Liquid Glass design language to your React applications and websites? Glisse 1.0 is a free, open-source React component library inspired by Apple's Liquid Glass interface design, combining transluce",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/vusHoYGvWC0",
+      "publishedAt": "2026-12-01T23:05:01.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=vusHoYGvWC0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "GLM-5.3-Flash vs Claude Fable 5.2: Same 3D Animation Test",
       "summary": "GLM-5.3-Flash vs Claude Fable 5.2. How much AI model power do you actually need to create a decent 3D animation? Yesterday, I shared a cinema room animation concept. Today, I recreated it using two very different AI mode",
       "canonicalUrl": "https://abvx.xyz/writing/videos/JOTHM9PkYC8",
@@ -12777,6 +12823,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ogc-oZoebH0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GTA 6 PC Reverse Engineering: Take-Two Removes 3,007 GitHub Repositories | AI vs Copyright",
+      "summary": "Can a major gaming corporation stop thousands of developers equipped with AI coding agents, powerful GPUs, and independent computing infrastructure? The controversy surrounding GTA VI reverse engineering is becoming an i",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/9xb2PkVEcYc",
+      "publishedAt": "2026-12-01T22:53:23.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=9xb2PkVEcYc"
         }
       ],
       "related": []

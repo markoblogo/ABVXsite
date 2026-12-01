@@ -385,6 +385,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/9wirkrpkSoQ
   Summary: My little AI-powered weekend game project is turning into something much bigger. What started as a WebGL experiment has now evolved into a Unity project with AI-generated 3D assets, multiple coding agents, and a growing
 
+- GTA 6 PC Reverse Engineering: Take-Two Removes 3,007 GitHub Repositories | AI vs Copyright
+  URL: https://abvx.xyz/writing/videos/9xb2PkVEcYc
+  Summary: Can a major gaming corporation stop thousands of developers equipped with AI coding agents, powerful GPUs, and independent computing infrastructure? The controversy surrounding GTA VI reverse engineering is becoming an i
+
 - T3 Code 0.1.12: Multi-Agent AI Coding, Remote Agents & Multi-Repository Projects
   URL: https://abvx.xyz/writing/videos/A6qioe2fJTA
   Summary: T3 Code has received a major update, bringing multi-repository projects, interactive remote infrastructure visualization, and hundreds of improvements to one of the most popular open-source AI coding harnesses. With appr
@@ -1161,6 +1165,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/m9lKpzSPnws
   Summary: Can Tulvo take a freelance or creative studio project from client inquiry to delivery planning? I used Framewright as the example and ran a fictional product-video brief through a private Tulvo workspace, from intake and
 
+- Claude Code Meets 3D Printing: A Tower for 4 DGX Sparks
+  URL: https://abvx.xyz/writing/videos/mbMIlkylFbI
+  Summary: What happens when Claude Code meets a practical hardware problem? This project explores a custom 3D-printed tower for four NVIDIA DGX Spark systems, with stackable modules and a two-fan front panel. According to the crea
+
 - SEOmator SEO Audit: 398 Checks, Free CLI, Desktop App & AI Agent Support
   URL: https://abvx.xyz/writing/videos/mcBkT7eA27g
   Summary: An open-source SEO audit tool that runs on your desktop, in the terminal, or inside an AI coding workflow? Meet SEOmator SEO Audit, introduced by SEO specialist Emre Elbeyoglu. The video shows an early demonstration of i
@@ -1856,6 +1864,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - NVIDIA Open-H3 IC: AI Video Upscaling to 4K Without Face Drift
   URL: https://abvx.xyz/writing/videos/VujPvRoggXw
   Summary: NVIDIA just released Open-H3-Regenerate-2K-IC, an open-weight AI video refinement model that upgrades low-resolution MiniMax H3 videos to 2K and 4K while preserving faces, lip sync, text, and scene composition. And it ca
+
+- Glisse 1.0: Apple's Liquid Glass Design for React | Free Open-Source UI Library
+  URL: https://abvx.xyz/writing/videos/vusHoYGvWC0
+  Summary: Want to bring Apple's Liquid Glass design language to your React applications and websites? Glisse 1.0 is a free, open-source React component library inspired by Apple's Liquid Glass interface design, combining transluce
 
 - AI Can Now Take Apart Almost Anything From a Photo | Liquid Photos by AXL
   URL: https://abvx.xyz/writing/videos/VUY6y3JeXak

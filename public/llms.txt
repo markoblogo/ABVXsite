@@ -625,6 +625,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/EMaumbo21Nw
   Summary: What happens when a game engine runs the rules and a video model draws the world? Matrix-Game 4.0 from Skywork AI pairs low-poly game frames with streaming neural rendering. This overview uses the team's demo to show the
 
+- ByteDance Seed Audio 1.5: 6-Minute AI Audio Generation, Video Dubbing & Voice Cloning
+  URL: https://abvx.xyz/writing/videos/eoFbt0zh1Vc
+  Summary: ByteDance has introduced Seed Audio 1.5, a multimodal AI audio generation model capable of producing complete soundscapes, multi-character dialogue, sound effects, ambient audio, background music, and multilingual video
+
 - Kimi K3.1 Pro Generates Interactive 3D Worlds From Text | Three.js + AI
   URL: https://abvx.xyz/writing/videos/eqqcp_RuzB0
   Summary: What if you could create an entire interactive 3D world just by describing it? No manual modeling. No complicated scene setup. No hours spent writing Three.js code. Just type a prompt and let AI build a world you can act

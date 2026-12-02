@@ -10716,7 +10716,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T20:17:49.530Z",
+      "updatedAt": "2026-12-02T20:40:59.035Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12754,6 +12754,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=S9ELL-BBQQA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google CellGemma: Open-Weight AI for Drug Discovery, Virtual Cell Simulation & Cancer Research",
+      "summary": "What if scientists could test thousands of potential drugs on virtual human cells before conducting expensive laboratory experiments? On December 1, 2026, Google DeepMind introduced CellGemma, an open-weight AI model des",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/OXFTDnCt1RE",
+      "publishedAt": "2026-12-02T20:27:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=OXFTDnCt1RE"
         }
       ],
       "related": []

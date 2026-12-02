@@ -205,6 +205,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/3zh2QfO5iXM
   Summary: Still folding the same paper dart? Foldable Flight has 109 paper airplane designs to explore—and a useful way to choose your next one by paper size, difficulty and flight style. In this short website tour, we browse the
 
+- PixelRAG: Visual RAG with 30 Million Screenshots | Why AI Search Needs More Than Text
+  URL: https://abvx.xyz/writing/videos/4-gp1T8iLjI
+  Summary: What if the biggest limitation of traditional RAG systems is that they extract text from web pages instead of looking at them? PixelRAG is an open-source research project from a team of Berkeley researchers, including Ap
+
 - Blend Online: Real-Time Multiplayer Collaboration in Blender
   URL: https://abvx.xyz/writing/videos/46Uv1zGXIUg
   Summary: What if Blender worked like Google Docs, allowing multiple 3D artists to edit the same scene at the same time? Blend Online is a new Blender add-on developed by Pamir Bal that introduces real-time multiplayer collaborati
@@ -1004,6 +1008,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Zopia AI Review: Vidu & MiniMax Tests, Models and Real Costs
   URL: https://abvx.xyz/writing/videos/JWr9MsPSLVQ
   Summary: What do Zopia AI video generations actually cost? We test one original robot scene across Vidu Q3 Turbo, Vidu Q4 Preview and MiniMax H3 Turbo, compare the results and check the real credit charges. This practical Zopia r
+
+- ROAM: How a Robot Dog Navigates the Alps
+  URL: https://abvx.xyz/writing/videos/jXwycfvA6zE
+  Summary: How does a robot dog tell a safe trail from a dangerous shortcut? ROAM connects vision-language reasoning with learned navigation and locomotion. This short explainer combines attributed excerpts from the researchers' de
 
 - Bambu Lab H3C Is INSANE! 9 Print Heads, 6-Second Swaps & AI-Designed Hardware
   URL: https://abvx.xyz/writing/videos/jylE3yG54ho

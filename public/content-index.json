@@ -10578,7 +10578,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T13:52:33.545Z",
+      "updatedAt": "2026-12-02T16:44:13.953Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16915,6 +16915,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "PixelRAG: Visual RAG with 30 Million Screenshots | Why AI Search Needs More Than Text",
+      "summary": "What if the biggest limitation of traditional RAG systems is that they extract text from web pages instead of looking at them? PixelRAG is an open-source research project from a team of Berkeley researchers, including Ap",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/4-gp1T8iLjI",
+      "publishedAt": "2026-12-02T16:41:16.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=4-gp1T8iLjI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Plasticity 2026.2 Is Here! Asset Libraries, Curvature Analysis & New NURBS Modeling Tools",
       "summary": "Plastic Software just released Plasticity 2026.2, bringing some very welcome improvements to one of the most interesting hard-surface modeling tools around. New asset libraries, better surface analysis, improved snapping",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ywZeKg8rwe0",
@@ -19145,6 +19168,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=TBY5TcF4Vac"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "ROAM: How a Robot Dog Navigates the Alps",
+      "summary": "How does a robot dog tell a safe trail from a dangerous shortcut? ROAM connects vision-language reasoning with learned navigation and locomotion. This short explainer combines attributed excerpts from the researchers' de",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/jXwycfvA6zE",
+      "publishedAt": "2026-12-02T16:19:10.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=jXwycfvA6zE"
         }
       ],
       "related": []

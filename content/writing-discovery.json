@@ -3319,6 +3319,17 @@
     },
     {
       "source": "youtube",
+      "title": "InfraShield: UCLA’s AI Intersection Safety Prototype",
+      "url": "https://www.youtube.com/watch?v=71ffaVEMzzY",
+      "publishedAt": "2026-12-02T23:05:18.000Z",
+      "excerpt": "Can a roadside system notice a cyclist hidden from a driver? UCLA’s InfraShield proposes combining several sensors to anticipate intersection conflicts. This review separates the proposal from the evidence. The three-yea",
+      "coverImage": "https://i.ytimg.com/vi/71ffaVEMzzY/hqdefault.jpg",
+      "videoDescription": "Can a roadside system notice a cyclist hidden from a driver? UCLA’s InfraShield proposes combining several sensors to anticipate intersection conflicts.\n\nThis review separates the proposal from the evidence. The three-year, $5.7 million federally backed project plans closed-course testing before public intersections. Its 10–25% collision-reduction figure is a target, not a measured result.\n\nOur original moving van-and-cyclist scene explains line of sight. Raising one roadside camera reveals the rider earlier without seeing through the van. We also compare the illustration in Three.js and PlayCanvas, checking native occlusion and repeatable playback. Those are production tests of our graphics, not validation of InfraShield or real sensors.\n\nThe real street clips are illustrative footage. The UCLA Mobility Lab image shows earlier camera/lidar calibration work; it is not a new prototype result.\n\nPrimary sources:\nUCLA Samueli announcement, 1 December 2026:\nhttps://samueli.ucla.edu/ucla-engineers-awarded-5-7-million-dot-contract-to-cut-intersection-collisions/\nUCLA Newsroom:\nhttps://newsroom.ucla.edu/releases/ucla-engineers-ai-stopping-road-collisions-before-they-happen\n\nVisual credits: Federico Molina and Peter Smit / Pexels, https://www.pexels.com/license/; UCLA Mobility Lab calibration image, brief attributed review excerpt. Original moving illustrations: Framewright. Local synthetic English narration; quiet music from ABVX’s own music bank. Source video audio excluded. English subtitles available.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#InfraShield #RoadSafety #SmartIntersections #UCLA #SensorFusion",
+      "addedAt": "2026-12-02T23:15:52.062Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "418 Claude Opus 5.5 Videos With Prompts You Can Copy (Free AI Motion Design Library)",
       "url": "https://www.youtube.com/watch?v=720tTqmoORU",
       "publishedAt": "2026-10-21T14:52:15.000Z",

@@ -10739,7 +10739,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T22:15:58.439Z",
+      "updatedAt": "2026-12-02T23:15:52.062Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14811,6 +14811,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=OnnURAcgtXo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "InfraShield: UCLA’s AI Intersection Safety Prototype",
+      "summary": "Can a roadside system notice a cyclist hidden from a driver? UCLA’s InfraShield proposes combining several sensors to anticipate intersection conflicts. This review separates the proposal from the evidence. The three-yea",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/71ffaVEMzzY",
+      "publishedAt": "2026-12-02T23:05:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=71ffaVEMzzY"
         }
       ],
       "related": []

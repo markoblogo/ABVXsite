@@ -317,6 +317,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/6w6J5mSIuoo
   Summary: Tripo AI just launched Agentic Canvas, a visual AI agent that builds and executes entire 3D production workflows from a text prompt. Instead of manually switching between 3D generation, retopology, UV mapping, texturing,
 
+- InfraShield: UCLA’s AI Intersection Safety Prototype
+  URL: https://abvx.xyz/writing/videos/71ffaVEMzzY
+  Summary: Can a roadside system notice a cyclist hidden from a driver? UCLA’s InfraShield proposes combining several sensors to anticipate intersection conflicts. This review separates the proposal from the evidence. The three-yea
+
 - 418 Claude Opus 5.5 Videos With Prompts You Can Copy (Free AI Motion Design Library)
   URL: https://abvx.xyz/writing/videos/720tTqmoORU
   Summary: What if you could find hundreds of impressive AI-generated videos and see exactly how their creators made them? Not just watch the results. Get the prompts, study the techniques, and recreate the ideas yourself. Meet Ski

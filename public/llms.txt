@@ -637,6 +637,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/DX86Vqs-ghg
   Summary: A mug on a table. A tray beside it. Predicting the picture of a successful move is one problem. Producing the robot actions that get there is another. This short visual explainer introduces Runway Praxis-1, a world actio
 
+- OpenAI Dots Is Now Coming to ChatGPT Plus: Your Personal AI Agent for $20 a Month
+  URL: https://abvx.xyz/writing/videos/Dy_sKBTNW5M
+  Summary: Good news for ChatGPT Plus subscribers! On December 2, 2026, OpenAI announced the expansion of Dots, its always-on personal AI agents, to the $20-per-month ChatGPT Plus subscription. The rollout also expands availability
+
 - Claude Code Is Playing GTA 6 While Humans Work? The Viral AI Gaming Craze
   URL: https://abvx.xyz/writing/videos/dyle7hH3LOw
   Summary: GTA 6 is finally here, and apparently, some gamers have already decided that playing it themselves is too much work. So they gave the job to Claude. Several viral posts on X claim that Claude Code can autonomously play G
@@ -1016,6 +1020,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Copilot Memory vs Dreaming: What Changes Automatically?
   URL: https://abvx.xyz/writing/videos/JMIzP3zy90k
   Summary: What can GitHub Copilot remember—and what can Dreaming change without a pull request? In 96 seconds: saved context, source checks, background maintenance and the controls worth checking before you opt in. The key distinc
+
+- Arduview: The Retro Console With a See-Through OLED Screen
+  URL: https://abvx.xyz/writing/videos/JmnUBkwZ-C0
+  Summary: A transparent case is one thing. A transparent screen is another. Arduview combines a clear enclosure, circuit board and OLED in a pocket-sized, Arduboy-compatible handheld. We look at the maker’s demonstrations, explain
 
 - GLM-5.3-Flash vs Claude Fable 5.2: Same 3D Animation Test
   URL: https://abvx.xyz/writing/videos/JOTHM9PkYC8

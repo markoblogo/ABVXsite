@@ -8534,6 +8534,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Arduview: The Retro Console With a See-Through OLED Screen",
+      "summary": "A transparent case is one thing. A transparent screen is another. Arduview combines a clear enclosure, circuit board and OLED in a pocket-sized, Arduboy-compatible handheld. We look at the maker’s demonstrations, explain",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/JmnUBkwZ-C0",
+      "publishedAt": "2026-12-02T19:04:49.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=JmnUBkwZ-C0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AsciiTheme — ASCII Themes & Widgets for JavaScript Websites",
       "summary": "Give your website an optional ASCII look with AsciiTheme, an open-source JavaScript library with four themes and interactive widgets. This short demo shows the light, dark, sepia, and matrix themes, plus progress bars, s",
       "canonicalUrl": "https://abvx.xyz/writing/videos/y2OW5f8QEXo",
@@ -10670,7 +10693,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T18:48:34.632Z",
+      "updatedAt": "2026-12-02T19:15:14.601Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16747,6 +16770,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=5LVHNeGF554"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI Dots Is Now Coming to ChatGPT Plus: Your Personal AI Agent for $20 a Month",
+      "summary": "Good news for ChatGPT Plus subscribers! On December 2, 2026, OpenAI announced the expansion of Dots, its always-on personal AI agents, to the $20-per-month ChatGPT Plus subscription. The rollout also expands availability",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Dy_sKBTNW5M",
+      "publishedAt": "2026-12-02T19:00:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Dy_sKBTNW5M"
         }
       ],
       "related": []

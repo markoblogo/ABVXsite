@@ -7971,6 +7971,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AI Slop So Bad It Becomes Art #AISlop #CursedAI #AIHorror #Shorts",
+      "summary": "A cosmic wizard, orange nightmare people, and a prompt that should probably have stayed in drafts. This cursed AI video is so bad that I can't stop watching. A 59-second reaction edit with original English viewer comment",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ZjvYtyhGg1k",
+      "publishedAt": "2026-12-02T00:35:24.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ZjvYtyhGg1k"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AI Turned the Original Prince of Persia Into a Photorealistic Movie",
       "summary": "Remember the original Prince of Persia? The legendary 1989 computer game with its pixelated characters, deadly traps, impossible jumps, and unforgettable atmosphere? Well, someone decided to give it a serious cinematic u",
       "canonicalUrl": "https://abvx.xyz/writing/videos/R2d5LM8bHEk",
@@ -10532,7 +10555,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-01T23:51:32.126Z",
+      "updatedAt": "2026-12-02T00:42:11.014Z",
       "tags": [],
       "links": [],
       "related": []
@@ -11178,6 +11201,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=KnnKjd2Me04"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Facade Code: Run and Orchestrate 17 AI Coding Agents in VS Code from Your Phone",
+      "summary": "What if Claude Code, OpenAI Codex, and other AI coding agents could work together, exchange messages, delegate tasks, and collaborate across multiple computers? Facade Code is a free, open-source multi-agent orchestrator",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/0zfrNc223pc",
+      "publishedAt": "2026-12-02T00:03:56.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=0zfrNc223pc"
         }
       ],
       "related": []

@@ -105,6 +105,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/0wvAwUAZEFo
   Summary: An AI agent choosing a treatment and controlling a surgical robot sounds like science fiction. Exin Therapeutics says it tested that idea in a mouse model of epilepsy — with a human surgeon, a supervising veterinarian an
 
+- Facade Code: Run and Orchestrate 17 AI Coding Agents in VS Code from Your Phone
+  URL: https://abvx.xyz/writing/videos/0zfrNc223pc
+  Summary: What if Claude Code, OpenAI Codex, and other AI coding agents could work together, exchange messages, delegate tasks, and collaborate across multiple computers? Facade Code is a free, open-source multi-agent orchestrator
+
 - Research Sources: Open-Source AI Skill for Searching X, Reddit and Beyond
   URL: https://abvx.xyz/writing/videos/1fJxInrYbsU
   Summary: Your AI research agent might be missing some of the most valuable information on the internet. Traditional web search engines do not always provide comprehensive access to discussions, social media posts, niche communiti
@@ -2096,6 +2100,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Openjutsu: Free Open-Source Higgsfield Genjutsu Alternative | MiniMax H3 + ComfyUI
   URL: https://abvx.xyz/writing/videos/zHiaMUJCwh8
   Summary: Remember when ComfyUI challenged the AI community to rebuild Higgsfield's popular creative tools? Well, the joke is turning into actual software. Meet Openjutsu, a free, open-source alternative to Higgsfield Genjutsu tha
+
+- AI Slop So Bad It Becomes Art #AISlop #CursedAI #AIHorror #Shorts
+  URL: https://abvx.xyz/writing/videos/ZjvYtyhGg1k
+  Summary: A cosmic wizard, orange nightmare people, and a prompt that should probably have stayed in drafts. This cursed AI video is so bad that I can't stop watching. A 59-second reaction edit with original English viewer comment
 
 - Unitree H2-X: This Robot Bodyguard Does Kung Fu, Backflips & Lifts Cars
   URL: https://abvx.xyz/writing/videos/zOfyKb7_c1M

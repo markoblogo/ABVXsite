@@ -1273,6 +1273,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/nBzbwlcAElY
   Summary: We may have just witnessed one of the strangest AI experiments of 2026. Researchers connected a simulated fruit fly brain to Odyssey-3, an AI world model capable of generating interactive virtual environments in real tim
 
+- RoverKit: Learn Robotics for Free with Arduino, ESP32 and an Interactive Robot Simulator
+  URL: https://abvx.xyz/writing/videos/nCi3q6RBRWQ
+  Summary: Want to build your first robot but don't know where to start? RoverKit is a free, browser-based interactive robotics learning platform that combines step-by-step assembly instructions, programming explanations, and a vir
+
 - YouTube to TikTok: One Master or Two Layouts? We Tested Both
   URL: https://abvx.xyz/writing/videos/Ndl2VnGJb6o
   Summary: Can a YouTube video become a TikTok simply by cropping its centre—or does it need a separate layout? We tested both workflows on two different 90-second animated films. A used independent landscape and portrait compositi

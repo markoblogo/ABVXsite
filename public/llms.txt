@@ -77,6 +77,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/-iXpDEP4-pg
   Summary: What if you could reverse-engineer the growth strategy of a successful company and discover exactly what contributed to its biggest growth milestones? Firecrawl has introduced Growth Teardown, a new AI agent skill for Ch
 
+- AI Safety Experiment: Five Models Control an Armed Delivery Robot
+  URL: https://abvx.xyz/writing/videos/-knvinIeVoM
+  Summary: What happens when AI models control a delivery robot with a gun button—even though the task is only to move a package? We review the warehouse-simulator experiment, its published replays and the difference between comple
+
 - Klap vs OpusClip: Two Videos, Side by Side
   URL: https://abvx.xyz/writing/videos/-lIITHpkr1w
   Summary: What happens when the same footage goes through Klap and OpusClip? I used two Framewright films: AllWeb3, a documentary-style explainer, and BuyMore, a shopping comedy. You'll see synchronized exports from each, with man

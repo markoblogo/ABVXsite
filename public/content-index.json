@@ -7971,6 +7971,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AI Safety Experiment: Five Models Control an Armed Delivery Robot",
+      "summary": "What happens when AI models control a delivery robot with a gun button—even though the task is only to move a package? We review the warehouse-simulator experiment, its published replays and the difference between comple",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-knvinIeVoM",
+      "publishedAt": "2026-12-02T13:30:09.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-knvinIeVoM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AI Slop So Bad It Becomes Art #AISlop #CursedAI #AIHorror #Shorts",
       "summary": "A cosmic wizard, orange nightmare people, and a prompt that should probably have stayed in drafts. This cursed AI video is so bad that I can't stop watching. A 59-second reaction edit with original English viewer comment",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ZjvYtyhGg1k",
@@ -10555,7 +10578,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T12:50:30.663Z",
+      "updatedAt": "2026-12-02T13:52:33.545Z",
       "tags": [],
       "links": [],
       "related": []

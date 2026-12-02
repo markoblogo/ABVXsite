@@ -5880,3 +5880,25 @@ a {
 .dark :is(.page-header,.hero-poster,.detail-hero,.book-detail-hero,.work-detail-hero) {
   background: linear-gradient(135deg, color-mix(in srgb, var(--route-accent, var(--accent)) 4%, var(--paper) 96%), var(--paper));
 }
+
+.page-share { margin: 2rem auto; padding: 1.1rem; border: 1px solid var(--line); max-width: 80rem; }
+.page-share h2 { margin: 0 0 .75rem; font-size: 1.2rem; }
+.page-share__actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.page-share__actions a, .page-share__actions button { display: inline-flex; align-items: center; padding: .65rem .8rem; background: var(--paper); border: 1px solid var(--line); color: var(--ink); font: inherit; cursor: pointer; }
+.page-share__actions :is(a,button):focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.page-share p:empty { display: none; }
+
+.page-comments { margin: 2rem auto; padding: 1.1rem; border: 1px solid var(--line); max-width: 80rem; }
+.page-comments h2 { font-size: 1.2rem; }
+.page-comments article { padding: .8rem 0; border-bottom: 1px solid var(--line); white-space: pre-wrap; overflow-wrap: anywhere; }
+.page-comments form { display: grid; gap: .8rem; max-width: 42rem; margin-top: 1rem; }
+.page-comments label { display: grid; gap: .3rem; font-weight: 700; }
+.page-comments input,.page-comments textarea { padding: .6rem; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font: inherit; }
+.page-comments textarea { min-height: 8rem; resize: vertical; }
+.page-comments button { justify-self: start; padding: .65rem .8rem; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font: inherit; cursor: pointer; }
+
+.page-likes { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.page-share__actions button:disabled { cursor: default; opacity: .7; }
+.page-share__actions button[aria-pressed="true"] { background: var(--ink); color: var(--paper); opacity: 1; }
+.page-share, .page-comments { position: relative; z-index: 3; background: var(--paper); width: calc(100% - 2rem); box-sizing: border-box; }
+.page-comments button:disabled { cursor: wait; opacity: .6; }

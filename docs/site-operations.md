@@ -181,3 +181,25 @@ Subscribe using these URLs in an RSS reader. The public output is RSS 2.0 XML wi
 `/rss/books.xml` and `/rss/projects.xml` expose the public Books and Systems/Projects catalogues, including full card descriptions and covers. Existing canonical URLs are stable GUIDs. Undated entries omit pubDate; edits never reset publication dates. All feeds read the current public index and runtime sources on request with no-store responses, so withdrawals and runtime publications need no rebuild. Private, draft and future entries are excluded. Runtime storage failures propagate instead of falling back to a stale archive.
 
 RSS links are visible on Writing, its selected ABVX topic, Kitchen Notes, Working Stories, Books and Projects. HTML alternate links advertise all eight feeds. Feed HTML uses the same Markdown block/inline grammar and illustration anchors as article pages, absolute links and ordinary image URLs. `src/lib/rss.mjs` owns the feed directory and XML; `public-rss.ts` selects current public records, and `feed-markdown.mjs` shares `markdown-blocks.mjs` with article rendering. `RssLink.tsx` supplies the visible subscription links. No tracking, external scraping or new dependency is needed. Run `node --test test/public-rss.test.mjs test/markdown-content.test.mjs`; verify XML, full text including recipe fields, image loading and topic membership alongside normal release gates.
+
+## Likes, sharing and moderated comments
+
+Eligible native Writing, book, project and collection pages have sharing controls,
+including a copyable canonical URL. Images and themes retain their existing styles.
+Likes are anonymous aggregate counts per canonical path. No account, name or visitor
+identifier is stored with a like. A local browser marker prevents accidental repeats;
+this is a reaction counter, not a count of verified unique people.
+
+Comments require a display name and text, without an account. New comments remain
+private until approved. Their sender can see their own pending comments in the same
+browser session. Other visitors see approved comments only. Rejected comments stay
+hidden. The session hash is used only for pending-comment visibility, never likes.
+
+The owner reviews the queue at `/moderation/comments` using the existing private
+moderator key. This page is excluded from indexing; the key stays in the current tab
+and must never enter source control. Approval/rejection is a manual owner action.
+Production uses the existing private Blob store (`comments-v1/`, `likes-v1/`) with
+conditional writes. `COMMENTS_ENABLED=1`, `LIKES_ENABLED=1` and the encrypted
+`COMMENTS_MODERATOR_TOKEN` enable the services. Missing configuration fails closed.
+Same-origin checks, bounded requests and shared per-window rate limits protect writes.
+Preview tests must use an isolated store or mocked APIs, never approve real comments.

@@ -90,6 +90,13 @@ await withQaServer(async (base) => {
         const audio = page.locator('audio');
         assert.equal(await audio.getAttribute('src'), null, 'audio source must wait for reader request');
         assert.equal(requests.length, 0, 'audio fetched before user action');
+        // An SSR button can be visible before React attaches its event handler.
+        // Wait for that handler, retaining the actual user click and playback checks.
+        await page.waitForFunction(() => {
+          const button = [...document.querySelectorAll('button')].find(x => x.textContent.trim() === 'Listen to audiobook');
+          const key = button && Object.keys(button).find(key => key.startsWith('__reactProps$'));
+          return key && typeof button[key].onClick === 'function';
+        });
         await page.getByRole('button', { name: 'Listen to audiobook', exact: true }).click();
         await page.waitForFunction(() => { const audio = document.querySelector('audio'); return audio && audio.currentTime > 0 && !audio.paused; }, null, { timeout: 20_000 });
         assert.equal(await audio.getAttribute('src'), audioLink.url);

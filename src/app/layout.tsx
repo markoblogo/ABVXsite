@@ -10,6 +10,7 @@ import { getWorkingStories, workingStoryPath } from '@/content/working-stories';
 
 import DocumentLanguage from '@/components/DocumentLanguage';
 import SiteFooter from '@/components/SiteFooter';
+import PageShare from '@/components/PageShare';
 import SiteHeader from '@/components/SiteHeader';
 import {ThemeProvider} from '@/components/theme-provider';
 import { defaultOgImage } from '@/lib/seo';
@@ -275,7 +276,7 @@ export default async function RootLayout({
         <ThemeProvider nonce={nonce}>
         <DocumentLanguage writingLanguages={{ ...writingLanguages, ...editorialLanguages, ...storyLanguages, ...bookLanguages }} />
         <SiteHeader />
-        <main className="site-main">{children}</main>
+        <main className="site-main">{children}<PageShare /></main>
         <SiteFooter />
         </ThemeProvider>
       </body>

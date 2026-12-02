@@ -10555,7 +10555,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T00:42:11.014Z",
+      "updatedAt": "2026-12-02T09:31:58.191Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18678,6 +18678,42 @@
       "links": [],
       "publishedAt": "2026-12-01",
       "updatedAt": "2026-12-01",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #85 — Safety Beyond Survival",
+      "summary": "Ten translated notebook fragments on safety beyond survival.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-85-safety-beyond-survival",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #86 — The Range of Our Responses",
+      "summary": "Ten translated notebook fragments on the range of our responses.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-86-the-range-of-our-responses",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
       "related": []
     },
     {

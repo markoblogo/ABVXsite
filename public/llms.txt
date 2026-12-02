@@ -109,6 +109,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/0QESmDPIdLc
   Summary: Gemini 4 Carbon just built its own 3D rendering pipeline using C++ and NVIDIA CUDA, then created a 60-second physics-based animation without Blender or traditional keyframe animation. This isn't AI-generated video. It's
 
+- Cursor Becomes Grok Build: New AI Coding IDE, CLI and Multi-Agent Development
+  URL: https://abvx.xyz/writing/videos/0rjA5WGFIZA
+  Summary: Cursor is officially becoming Grok Build, marking a major transformation in the AI coding ecosystem following SpaceX's acquisition of Cursor in August 2026 at an implied equity valuation of $60 billion. The rebranding br
+
 - Claude AI Brain Surgery on a Mouse? What Exin Reported
   URL: https://abvx.xyz/writing/videos/0wvAwUAZEFo
   Summary: An AI agent choosing a treatment and controlling a surgical robot sounds like science fiction. Exin Therapeutics says it tested that idea in a mouse model of epilepsy — with a human surgeon, a supervising veterinarian an
@@ -709,6 +713,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/FQy5IYL7LDY
   Summary: Just found a free tool that turns almost any website into an AI-ready brand kit for Claude Code, ChatGPT, Codex, Cursor, and other AI coding agents. And all you need is a URL. Meet AI Brand Kit by Baked Design Studio. Pa
 
+- GTA 6 Tree Rendering Explained: Octahedral Impostors, Blender, Claude AI & MCP
+  URL: https://abvx.xyz/writing/videos/fu5HhA6oGco
+  Summary: How do AAA games render thousands of realistic trees without destroying GPU performance? Recent discussions about GTA 6 vegetation rendering have brought attention to an interesting computer graphics technique called oct
+
 - Codex Brought My Childhood PS1 Game Back to Life on Mac in 90 Minutes | Sheep, Dog 'n' Wolf
   URL: https://abvx.xyz/writing/videos/FywKwcaiEUE
   Summary: Sometimes AI feels less like technology and more like a magician that can take you straight back to childhood. Let me tell you a story. I was eight years old when I got my first PlayStation. It was New Year's Eve. I open
@@ -1040,6 +1048,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Andrej Karpathy's USA Civ: Building a Real-World Civilization with Claude Opus 5.5
   URL: https://abvx.xyz/writing/videos/K87mzoksOrc
   Summary: Is the metaverse dead? Andrej Karpathy may have just demonstrated a far more interesting version of it. Instead of building another virtual world filled with artificial economies, fictional cities, and virtual real estat
+
+- JetKVM First Look: Open-Source Remote Control for My Homelab
+  URL: https://abvx.xyz/writing/videos/k90cphDAGbU
+  Summary: Unboxing JetKVM, the compact KVM-over-IP device I picked for my homelab. I look at the hardware and included cables, explain the first-node console limit on my cluster board, and outline why Linux and open-source firmwar
 
 - Gemini 4 Hydrogen: Can It Spot the Wrong Subtitles?
   URL: https://abvx.xyz/writing/videos/k9s_jHPZ5pI
@@ -2112,6 +2124,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - What Is Tulvo? A Tour of Its AI Workspace
   URL: https://abvx.xyz/writing/videos/YPYXpOpbCl4
   Summary: What is Tulvo, and how do its AI assistant, boards, documents and reports fit together? I walk through the workspace using two hands-on examples: a creative studio project and a freight operations workflow. Tulvo signup
+
+- Lemo Opuscar: 99 AI Video Styles Generated Entirely with Code, Without Video Models
+  URL: https://abvx.xyz/writing/videos/YRspiuJsJ20
+  Summary: What if you could create entire animated films using an AI coding agent without relying on generative video models or stock footage? Lemo Opuscar is an open-source project featuring 99 video styles that transform simple
 
 - OpenMotion Is Open Source: Recreate Videos With Claude Code, Codex & MOTION.md
   URL: https://abvx.xyz/writing/videos/YTBUoLPNTlY

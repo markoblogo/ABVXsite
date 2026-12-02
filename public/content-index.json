@@ -10624,7 +10624,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T17:51:52.242Z",
+      "updatedAt": "2026-12-02T18:22:09.828Z",
       "tags": [],
       "links": [],
       "related": []
@@ -10763,6 +10763,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=qHAC03DsTtU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Cursor Becomes Grok Build: New AI Coding IDE, CLI and Multi-Agent Development",
+      "summary": "Cursor is officially becoming Grok Build, marking a major transformation in the AI coding ecosystem following SpaceX's acquisition of Cursor in August 2026 at an implied equity valuation of $60 billion. The rebranding br",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/0rjA5WGFIZA",
+      "publishedAt": "2026-12-02T17:54:04.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=0rjA5WGFIZA"
         }
       ],
       "related": []
@@ -13063,6 +13086,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "GTA 6 Tree Rendering Explained: Octahedral Impostors, Blender, Claude AI & MCP",
+      "summary": "How do AAA games render thousands of realistic trees without destroying GPU performance? Recent discussions about GTA 6 vegetation rendering have brought attention to an interesting computer graphics technique called oct",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/fu5HhA6oGco",
+      "publishedAt": "2026-12-02T18:21:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=fu5HhA6oGco"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "GTA 6 With DLSS 5 at 60 FPS Looks Almost Real. Here's the Catch.",
       "summary": "GTA 6 already looks incredible. But someone just ran its video output through NVIDIA DLSS 5 and Frame Generation, turning Vice City into something that looks remarkably close to real life. And now I'm wondering why we ev",
       "canonicalUrl": "https://abvx.xyz/writing/videos/DrViwWkwvVw",
@@ -14775,6 +14821,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "JetKVM First Look: Open-Source Remote Control for My Homelab",
+      "summary": "Unboxing JetKVM, the compact KVM-over-IP device I picked for my homelab. I look at the hardware and included cables, explain the first-node console limit on my cluster board, and outline why Linux and open-source firmwar",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/k90cphDAGbU",
+      "publishedAt": "2026-12-02T18:04:23.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=k90cphDAGbU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Junie Local: Can Your Computer Run It?",
       "summary": "Junie Local runs coding-model inference on your own machine—but local doesn't mean lightweight. Here are the Mac and Windows hardware requirements to check before you download. This 93-second explainer separates the inte",
       "canonicalUrl": "https://abvx.xyz/writing/videos/pAClkR9eIZ8",
@@ -15078,6 +15147,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=QUfoeGezQAs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Lemo Opuscar: 99 AI Video Styles Generated Entirely with Code, Without Video Models",
+      "summary": "What if you could create entire animated films using an AI coding agent without relying on generative video models or stock footage? Lemo Opuscar is an open-source project featuring 99 video styles that transform simple ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/YRspiuJsJ20",
+      "publishedAt": "2026-12-02T18:10:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=YRspiuJsJ20"
         }
       ],
       "related": []

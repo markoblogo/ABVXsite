@@ -10624,7 +10624,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T17:28:35.984Z",
+      "updatedAt": "2026-12-02T17:40:46.419Z",
       "tags": [],
       "links": [],
       "related": []
@@ -11155,6 +11155,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=yjS8_hed-IA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Electron Tesla Valve Explained: Over 10× Directional Resistance",
+      "summary": "Can a Tesla valve work for electrons? Researchers report more than a tenfold difference between reverse and forward resistance in a patterned two-dimensional electron channel at high currents. Here is what that means — a",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/2J26ZobQXXw",
+      "publishedAt": "2026-12-02T17:30:29.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=2J26ZobQXXw"
         }
       ],
       "related": []

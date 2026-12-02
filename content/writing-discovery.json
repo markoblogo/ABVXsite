@@ -2836,6 +2836,17 @@
     },
     {
       "source": "youtube",
+      "title": "Electron Tesla Valve Explained: Over 10× Directional Resistance",
+      "url": "https://www.youtube.com/watch?v=2J26ZobQXXw",
+      "publishedAt": "2026-12-02T17:30:29.000Z",
+      "excerpt": "Can a Tesla valve work for electrons? Researchers report more than a tenfold difference between reverse and forward resistance in a patterned two-dimensional electron channel at high currents. Here is what that means — a",
+      "coverImage": "https://i.ytimg.com/vi/2J26ZobQXXw/hqdefault.jpg",
+      "videoDescription": "Can a Tesla valve work for electrons? Researchers report more than a tenfold difference between reverse and forward resistance in a patterned two-dimensional electron channel at high currents. Here is what that means — and what it does not mean.\n\nThis short explainer combines original schematic animation with real fluid-valve footage, semiconductor-fabrication context and a cryostat photograph. The geometry, particles and relative motion are conceptual, not to scale and not a physics simulation. Both directions still conduct. The authors interpret the effect in terms of turbulent electron flow; our animation is not a measured flow map. The experiment is cryogenic and regime-dependent, not a universal room-temperature diode.\n\nSources:\nD. I. Sarypov et al., “Rectification at High Currents in Asymmetric Two-Dimensional Electron Structures: Electron Tesla Valve,” Physical Review Letters 137, 216306 (19 November 2026).\nhttps://journals.aps.org/prl/abstract/10.1103/bwxl-wwt6\nAuthor preprint, “Electron Tesla valve”:\nhttps://arxiv.org/abs/2603.16443\nhttps://arxiv.org/html/2603.16443v2\n\nMade with Framewright: original explanatory graphics, local English narration and music from ABV’s own music bank. Separate English captions supplied.\nhttps://markoblogo.github.io/framewright/\n\nProduction R&D: a native EvilCharts grid-chart fixture and Reanimate timing reconstruction/control test were evaluated internally. Synthetic chart values were not used as experimental results.\n\n#TeslaValve #ElectronHydrodynamics #Physics\n\nVisual credits (context and analogy, not footage of the electron-valve apparatus):\nFluid-valve video: Q. M. Nguyen, J. Abouezzi and L. Ristroph, NYU, Supplementary Movie1 to Nature Communications12,2884 (2021). CC BY4.0; excerpts cropped, captions added and source audio removed.\nhttps://www.nature.com/articles/s41467-021-23009-y\nhttps://creativecommons.org/licenses/by/4.0/\n\nMicrofabrication: “A Visit to the E-Beam Machine,” video Jennifer Lauren Lee/NIST, animation Sean Kelley/NIST; short muted excerpts and reference images.\nhttps://www.nist.gov/video/visit-e-beam-machine\nWafer deposition footage: NIST; cropped, captioned and muted.\nhttps://www.nist.gov/video/inside-instrument-nist-center-nanoscale-science\nCryostat photograph: T. Dennis/NIST; cropped. This is a different laboratory apparatus used as context.\nhttps://www.nist.gov/image/dilution-refrigerator-cryostat\nNIST information-use policy:\nhttps://www.nist.gov/copyrights-disclaimers\nNo affiliation or endorsement implied.",
+      "addedAt": "2026-12-02T17:40:46.419Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "WGSN Trend Forecasting Methodology | Animated Data Visualization & Process Design",
       "url": "https://www.youtube.com/watch?v=2KowhiQXREo",
       "publishedAt": "2026-11-26T11:46:38.000Z",

@@ -1237,6 +1237,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/mqmKmLvP7EU
   Summary: What if a complex industrial engineering diagram could be transformed into an interactive 3D environment that explains how an entire facility operates? A new open-source, two-stage AI workflow combines Claude, knowledge
 
+- Claude for Apple Watch: Anthropic Brings Voice AI and Agent Controls to Your Wrist
+  URL: https://abvx.xyz/writing/videos/mRLCpjszjyQ
+  Summary: Anthropic has released Claude for Apple Watch, bringing its AI assistant directly to your wrist with voice conversations, access to recent chats, tool approvals, and personal productivity integrations. And you don't even
+
 - Yumina: Open-Source AI Game Engine with 2D Character Animation, Comfy Cloud & MCP
   URL: https://abvx.xyz/writing/videos/MrsHezVTFhI
   Summary: What if you could turn a single image into an interactive animated character that breathes, blinks, follows your cursor, changes facial expressions, and responds to events in real time? Yumina is an open-source AI game e
@@ -1624,6 +1628,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Can This AI-Built World Leave the Browser?
   URL: https://abvx.xyz/writing/videos/RGHZ8AY3Z2k
   Summary: A tram arrives at a tiny night stop. Its doors open. The scene looks alive in the browser—but can we turn it into a reusable 3D file? For this hands-on Three-Live test, we built an original miniature called Night Line 07
+
+- Karles²²: Blender Cycles Rendering Inside Houdini 22 Solaris with Hydra 2
+  URL: https://abvx.xyz/writing/videos/rGIeym3YbgA
+  Summary: What if you could use Blender's Cycles rendering engine directly inside Houdini Solaris without rebuilding your scenes or converting your materials? Developer Nikolaus Vuckovic has introduced Karles²², a rendering integr
 
 - This Smart Ring Tells You When to Pray
   URL: https://abvx.xyz/writing/videos/rGz5ialbeXI
@@ -2108,6 +2116,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Plasticity 2026.2 Is Here! Asset Libraries, Curvature Analysis & New NURBS Modeling Tools
   URL: https://abvx.xyz/writing/videos/ywZeKg8rwe0
   Summary: Plastic Software just released Plasticity 2026.2, bringing some very welcome improvements to one of the most interesting hard-surface modeling tools around. New asset libraries, better surface analysis, improved snapping
+
+- Tencent Hy3D 3.6: Next-Generation AI 3D Modeling with High-Poly Geometry & PBR Materials
+  URL: https://abvx.xyz/writing/videos/YxccEh_v6IQ
+  Summary: Tencent has introduced Hy3D 3.6, the latest generation of its Hunyuan3D AI model for professional 3D asset creation, featuring improved high-poly geometry, enhanced surface detail, and high-quality PBR materials. The new
 
 - Dreamina Motion Studio: AI Motion Graphics Without After Effects + Alternatives
   URL: https://abvx.xyz/writing/videos/YZ9RZd7RihE

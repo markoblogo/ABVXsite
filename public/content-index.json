@@ -10115,6 +10115,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude for Apple Watch: Anthropic Brings Voice AI and Agent Controls to Your Wrist",
+      "summary": "Anthropic has released Claude for Apple Watch, bringing its AI assistant directly to your wrist with voice conversations, access to recent chats, tool approvals, and personal productivity integrations. And you don't even",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/mRLCpjszjyQ",
+      "publishedAt": "2026-12-02T17:26:57.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=mRLCpjszjyQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Meetings: AI Joins Google Meet and Builds Documents Live",
       "summary": "Anthropic just launched Claude Meetings, a new AI meeting assistant that joins Google Meet calls as an actual participant and starts doing the work while everyone is still talking. And it's much more than another AI meet",
       "canonicalUrl": "https://abvx.xyz/writing/videos/q7ihe1jmKiQ",
@@ -10601,7 +10624,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T17:15:38.600Z",
+      "updatedAt": "2026-12-02T17:28:35.984Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14765,6 +14788,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=kdAIwzniuIM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Karles²²: Blender Cycles Rendering Inside Houdini 22 Solaris with Hydra 2",
+      "summary": "What if you could use Blender's Cycles rendering engine directly inside Houdini Solaris without rebuilding your scenes or converting your materials? Developer Nikolaus Vuckovic has introduced Karles²², a rendering integr",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/rGIeym3YbgA",
+      "publishedAt": "2026-12-02T17:16:05.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=rGIeym3YbgA"
         }
       ],
       "related": []
@@ -20318,6 +20364,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=3n9RCoXGbuQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Tencent Hy3D 3.6: Next-Generation AI 3D Modeling with High-Poly Geometry & PBR Materials",
+      "summary": "Tencent has introduced Hy3D 3.6, the latest generation of its Hunyuan3D AI model for professional 3D asset creation, featuring improved high-poly geometry, enhanced surface detail, and high-quality PBR materials. The new",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/YxccEh_v6IQ",
+      "publishedAt": "2026-12-02T17:22:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=YxccEh_v6IQ"
         }
       ],
       "related": []

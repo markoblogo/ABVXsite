@@ -1785,6 +1785,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/tmnlZ0lrjrI
   Summary: Why do some animations created with Claude look like animated films, while others look like PowerPoint presentations? The difference is not necessarily the AI model or the prompt. It is often the choice of tools availabl
 
+- AI Job Interview Goes Wrong: She Asked the AI Recruiter to Repeat One Letter 100 Times
+  URL: https://abvx.xyz/writing/videos/tVabEzGsRlU
+  Summary: Forget the Voight-Kampff test from Blade Runner. Apparently, all you need is the letter A. During what appears to be an AI-powered job interview, a candidate decided to test whether her interviewer was actually human. He
+
 - Rail Terminal Operations Walkthrough | Transit Speed Mándok Demo
   URL: https://abvx.xyz/writing/videos/tyhMWxCJrEg
   Summary: Follow a wagon through the Transit Speed Mándok terminal demo. Import its waybill, confirm arrivals, record mobile weighing, allocate cargo to a truck or stock, and close an empty return. The walkthrough also covers onwa

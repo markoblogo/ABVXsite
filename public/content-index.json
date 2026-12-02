@@ -10578,7 +10578,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T16:44:13.953Z",
+      "updatedAt": "2026-12-02T16:55:30.820Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19293,6 +19293,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Run MiniMax H3 Locally with 4GB VRAM: Vulkan AI Video Generation Without CUDA or PyTorch",
+      "summary": "Running a powerful AI video generation model locally without CUDA, PyTorch, Python, or even FFmpeg? And generating five-second videos with less than 4 GB of VRAM? Developer nihui, the creator of Tencent's ncnn framework,",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/55jHJ655LX0",
+      "publishedAt": "2026-12-02T16:48:59.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=55jHJ655LX0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "RUN//SIGNAL M02: Waterline | 15-Minute Beginner Walk + Run",
       "summary": "North Relay reports a pressure fault. Your job is to carry a replacement seal through the canal service corridor to Waterline. Dispatch will guide your effort and tell you when to switch pace, so you can follow the missi",
       "canonicalUrl": "https://abvx.xyz/writing/videos/3b8ESlIpQkE",
@@ -22058,6 +22081,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=hbti2kXL4xA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "VEED Fabric H3 vs MiniMax H3: Is the #1 AI Avatar Model Really Worth the Hype?",
+      "summary": "VEED has launched Fabric H3, a new AI avatar generation model, and positioned it as the number one talking-video model in its internal benchmark. The promotional demonstrations look impressive. But once you start reading",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/h6yeFlBTtIU",
+      "publishedAt": "2026-12-02T16:54:57.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=h6yeFlBTtIU"
         }
       ],
       "related": []

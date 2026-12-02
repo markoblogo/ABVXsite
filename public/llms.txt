@@ -233,6 +233,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/4Xd3RLy5tQs
   Summary: A robot vacuum in a pink wig parties harder than I have all year. The real headliner is on the floor. The full scene first, then a close-up replay of this tiny party machine. Soundtrack: Alpha x, from our music collectio
 
+- Run MiniMax H3 Locally with 4GB VRAM: Vulkan AI Video Generation Without CUDA or PyTorch
+  URL: https://abvx.xyz/writing/videos/55jHJ655LX0
+  Summary: Running a powerful AI video generation model locally without CUDA, PyTorch, Python, or even FFmpeg? And generating five-second videos with less than 4 GB of VRAM? Developer nihui, the creator of Tencent's ncnn framework,
+
 - How to Use Claude Opus 5.5 for AI Motion Graphics Without a Claude Subscription
   URL: https://abvx.xyz/writing/videos/5BS9m6b0zWk
   Summary: Want to create impressive motion graphics with Claude Opus 5.5 but don't have a Claude subscription? Here's a little trick worth trying. Genspark lets you access AI coding tools and offers 100 free credits per day. And w
@@ -816,6 +820,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Agri-Commodity Brokerage | A Practical Guide to Grains & Oilseeds Markets
   URL: https://abvx.xyz/writing/videos/H6l1leVo34A
   Summary: A market needs more than a price. Agri-Commodity Brokerage explores the people, products, logistics and terms that connect supply with demand in physical grains and oilseeds markets. Explore the book and download the fre
+
+- VEED Fabric H3 vs MiniMax H3: Is the #1 AI Avatar Model Really Worth the Hype?
+  URL: https://abvx.xyz/writing/videos/h6yeFlBTtIU
+  Summary: VEED has launched Fabric H3, a new AI avatar generation model, and positioned it as the number one talking-video model in its internal benchmark. The promotional demonstrations look impressive. But once you start reading
 
 - Someone Vibe-Coded a Pico VR App. Now I Want to Build in Mixed Reality Again
   URL: https://abvx.xyz/writing/videos/h7kOnAtn188

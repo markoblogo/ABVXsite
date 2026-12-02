@@ -9264,6 +9264,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Caveman trim-2: Cut AI Agent Token Usage with a Tiny 3.6MB Local Compression Model",
+      "summary": "Why waste thousands of tokens feeding your AI coding agent information it doesn't actually need? Caveman, the popular open-source AI agent optimization tool with nearly 125,000 GitHub stars, has introduced trim-2, a tiny",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/CwHTrmggsuk",
+      "publishedAt": "2026-12-02T18:32:36.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=CwHTrmggsuk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Chat on Steroids: Turn ChatGPT into a Codex-Style AI Coding Agent",
       "summary": "What if you could turn your regular ChatGPT conversation into a fully featured AI coding environment with access to local files, terminal commands, development tools, and multiple AI agents? Chat on Steroids is an indepe",
       "canonicalUrl": "https://abvx.xyz/writing/videos/n_xvDWrKHzc",
@@ -9691,6 +9714,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=oj9jj1KGnUs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Claude Code Dynamic Workflows: Multi-Agent Orchestration Without Context Window Overload",
+      "summary": "What happens when an AI coding agent analyzes 50 files, launches ten subagents, and sends every intermediate result back into the main conversation? The context window fills up, prompt caching can become less efficient, ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/20KRl-gLzgA",
+      "publishedAt": "2026-12-02T18:39:05.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=20KRl-gLzgA"
         }
       ],
       "related": []
@@ -10624,7 +10670,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T18:22:09.828Z",
+      "updatedAt": "2026-12-02T18:48:34.632Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20456,6 +20502,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=H8eYfYb-k3s"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Telegram Dictator Beta: New AI Agent Harness for macOS with Telegram Chat Integration",
+      "summary": "Telegram has released the beta version of Dictator, its new AI agent harness for macOS. Following an earlier demonstration of the project, users can now install the application and explore its integration with Telegram c",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/R7tLy8WPIyg",
+      "publishedAt": "2026-12-02T18:46:52.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=R7tLy8WPIyg"
         }
       ],
       "related": []

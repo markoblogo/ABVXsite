@@ -137,6 +137,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/1Y0feA5hb1k
   Summary: What if robots could think and react five times faster without upgrading their hardware? And what if they became more accurate at the same time? Meet NVIDIA VFlash, a new visual planning framework designed to make AI-pow
 
+- Claude Code Dynamic Workflows: Multi-Agent Orchestration Without Context Window Overload
+  URL: https://abvx.xyz/writing/videos/20KRl-gLzgA
+  Summary: What happens when an AI coding agent analyzes 50 files, launches ten subagents, and sends every intermediate result back into the main conversation? The context window fills up, prompt caching can become less efficient,
+
 - AI Filmmaking: Two Trailers, Two Workflows | Beyond the Render #1
   URL: https://abvx.xyz/writing/videos/20s-xWA4tag
   Summary: Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea
@@ -576,6 +580,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - REA-Marketing: AI Skill for Competitor Research, Ad Analysis & Marketing Strategy
   URL: https://abvx.xyz/writing/videos/CTu1UebyfY4
   Summary: What if you could reverse-engineer the marketing strategy of any successful brand and use its insights to build your own advertising campaigns? REA-Marketing is a new AI marketing skill designed to analyze brand strategi
+
+- Caveman trim-2: Cut AI Agent Token Usage with a Tiny 3.6MB Local Compression Model
+  URL: https://abvx.xyz/writing/videos/CwHTrmggsuk
+  Summary: Why waste thousands of tokens feeding your AI coding agent information it doesn't actually need? Caveman, the popular open-source AI agent optimization tool with nearly 125,000 GitHub stars, has introduced trim-2, a tiny
 
 - Claude Code Turns Machines Into Interactive 3D Simulators | Teardown Skill
   URL: https://abvx.xyz/writing/videos/cXIt9LAb5vE
@@ -1636,6 +1644,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - AI Turned the Original Prince of Persia Into a Photorealistic Movie
   URL: https://abvx.xyz/writing/videos/R2d5LM8bHEk
   Summary: Remember the original Prince of Persia? The legendary 1989 computer game with its pixelated characters, deadly traps, impossible jumps, and unforgettable atmosphere? Well, someone decided to give it a serious cinematic u
+
+- Telegram Dictator Beta: New AI Agent Harness for macOS with Telegram Chat Integration
+  URL: https://abvx.xyz/writing/videos/R7tLy8WPIyg
+  Summary: Telegram has released the beta version of Dictator, its new AI agent harness for macOS. Following an earlier demonstration of the project, users can now install the application and explore its integration with Telegram c
 
 - Claude Opus 5.6: 4 Incredible AI 3D Animations | Creative Coding Showcase
   URL: https://abvx.xyz/writing/videos/RdGQIupIeS4

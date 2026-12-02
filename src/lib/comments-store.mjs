@@ -12,7 +12,7 @@ export function createCommentBlobStore(client={get,put,list}) {
  }
  return {
   async create(item){await client.put(pathname(item.page,item.id),JSON.stringify(item),{access:'private',addRandomSuffix:false,allowOverwrite:false,contentType:'application/json'})},
-  async get(id){const items=await this.list();return items.find(item=>item.id===id)||null},
+  async get(id,page){return (await read(pathname(page,id)))?.item||null},
   async list(page){
    const result=[];let cursor;const searchPrefix=page?prefix+pageKey(page)+'/':prefix;
    do {

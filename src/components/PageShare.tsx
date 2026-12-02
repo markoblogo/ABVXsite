@@ -26,13 +26,8 @@ export default function PageShare() {
   if (!ready || !path || !supportsPage(path)) return null;
 
   function shareUrl() {
-    const candidate = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')?.href;
-    try {
-      const parsed = new URL(candidate || location.href);
-      return parsed.hostname === location.hostname ? parsed.href : location.origin + location.pathname;
-    } catch {
-      return location.origin + location.pathname;
-    }
+    // The route is current during navigation; the document head may still be stale.
+    return location.origin + path;
   }
 
   async function copyLink() {
@@ -54,8 +49,7 @@ export default function PageShare() {
 
   function external(base: string) {
     const url = encodeURIComponent(shareUrl());
-    const title = encodeURIComponent(document.title);
-    return base.replace('{url}', url).replace('{title}', title);
+    return base.replace('{url}', url);
   }
 
   return (
@@ -63,18 +57,18 @@ export default function PageShare() {
     <section className="page-share" aria-label="Share this page">
       <h2>Share this page</h2>
       <div className="page-share__actions">
-        <PageLikes key={path} page={new URL(shareUrl()).pathname} />
+        <PageLikes key={path} page={path} />
         <button type="button" onClick={copyLink}>Copy link</button>
         {typeof navigator !== 'undefined' && typeof navigator.share === 'function'
           ? <button type="button" onClick={nativeShare}>Share</button> : null}
         <a href={external('https://www.linkedin.com/sharing/share-offsite/?url={url}')} target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href={external('https://www.facebook.com/sharer/sharer.php?u={url}')} target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a href={external('https://twitter.com/intent/tweet?url={url}&text={title}')} target="_blank" rel="noopener noreferrer">X</a>
-        <a href={external('https://t.me/share/url?url={url}&text={title}')} target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href={external('https://twitter.com/intent/tweet?url={url}')} target="_blank" rel="noopener noreferrer">X</a>
+        <a href={external('https://t.me/share/url?url={url}')} target="_blank" rel="noopener noreferrer">Telegram</a>
       </div>
       <p role="status" aria-live="polite">{message}</p>
     </section>
-    <PageComments key={path} page={new URL(shareUrl()).pathname} />
+    <PageComments key={path} page={path} />
     </>
   );
 }

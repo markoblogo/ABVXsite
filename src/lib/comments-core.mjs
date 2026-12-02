@@ -29,9 +29,9 @@ export function createCommentService(store) {
       return (await store.list(page)).filter(x=>x.page===page && (x.status==='approved' || (owner && x.status==='pending' && x.ownerHash===owner))).map(publicComment);
     },
     async pending() { return (await store.list()).filter(x=>x.status==='pending').map(publicComment); },
-    async moderate({id,status}) {
-      if (!idPattern.test(id || '') || !['approved','rejected'].includes(status)) throw new Error('Invalid moderation action');
-      const item=await store.get(id); if (!item) throw new Error('Comment not found');
+    async moderate({id,page,status}) {
+      if (!validPage(page) || !idPattern.test(id || '') || !['approved','rejected'].includes(status)) throw new Error('Invalid moderation action');
+      const item=await store.get(id,page); if (!item || item.page !== page) throw new Error('Comment not found');
       if (item.status !== 'pending') throw new Error('Comment already moderated');
       await store.update({...item,status});
       return publicComment({...item,status});

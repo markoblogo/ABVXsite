@@ -12,11 +12,11 @@ export function createCommentsHandler({store,token,enabled,allow}) {
    sameOrigin=origin.host===host && origin.protocol===protocol+':';
   } catch {}
   if(!sameOrigin)return reply({error:'Invalid request.'},403);
-  if(Number(request.headers.get('content-length')||0)>6000)return reply({error:'Request too large.'},413);
+  if(Number(request.headers.get('content-length')||0)>16000)return reply({error:'Request too large.'},413);
   try{
    const reader=request.body?.getReader();if(!reader)return reply({error:'Invalid request.'},400);
    const chunks=[];let size=0;
-   try{for(;;){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>6000){await reader.cancel();return reply({error:'Request too large.'},413)}chunks.push(value)}}finally{reader.releaseLock()}
+   try{for(;;){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>16000){await reader.cancel();return reply({error:'Request too large.'},413)}chunks.push(value)}}finally{reader.releaseLock()}
    const data=JSON.parse(Buffer.concat(chunks).toString('utf8')),service=createCommentService(store);
    const ip=(request.headers.get('x-vercel-forwarded-for')||'').split(',')[0].trim();
    if(data.action==='list'){

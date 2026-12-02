@@ -8,12 +8,19 @@ test('complete flow keeps pending text private, blocks unauthorized moderation a
  assert.equal((await (await handler(req({action:'list',page,session:bob}))).json()).comments.length,0);
  assert.equal((await (await handler(req({action:'list',page,session:alice}))).json()).comments.length,1);
  assert.equal((await handler(req({action:'pending'}))).status,401);
- assert.equal((await handler(req({action:'moderate',id:item.id,status:'approved'},'wrong'))).status,401);
- assert.equal((await handler(req({action:'moderate',id:item.id,status:'approved'},token))).status,200);
+ assert.equal((await handler(req({action:'moderate',id:item.id,page:'/writing/one',status:'approved'},'wrong'))).status,401);
+ assert.equal((await handler(req({action:'moderate',id:item.id,page:'/writing/one',status:'approved'},token))).status,200);
  assert.equal((await (await handler(req({action:'list',page,session:bob}))).json()).comments[0].body,'A thought');
  assert.equal((await handler(req({action:'pending'},token,'https://bad.example'))).status,403);
 });
 test('disabled service, oversized content and denied rate fail closed',async()=>{
  const opts={store:memory(),token,allow:async()=>false};assert.equal((await createCommentsHandler({...opts,enabled:false})(req({action:'list',page}))).status,503);
- const h=createCommentsHandler({...opts,enabled:true});assert.equal((await h(req({action:'submit',page,name:'x',body:'x',session:alice}))).status,429);assert.equal((await h(req({action:'submit',body:'x'.repeat(8000)}))).status,413);
+ const h=createCommentsHandler({...opts,enabled:true});assert.equal((await h(req({action:'submit',page,name:'x',body:'x',session:alice}))).status,429);assert.equal((await h(req({action:'submit',body:'x'.repeat(20000)}))).status,413);
+});
+test('UTF-8 request budget accepts the full permitted Cyrillic and CJK text',async()=>{
+ const h=createCommentsHandler({store:memory(),token,enabled:true,allow:async()=>true});
+ for(const body of ['я'.repeat(3000),'漢'.repeat(3000)]){
+  const r=await h(req({action:'submit',page,name:'Читатель',body,session:alice}));
+  assert.equal(r.status,201);assert.equal((await r.json()).comment.body,body);
+ }
 });

@@ -11,5 +11,14 @@ test('private storage filters by page and retains pending secrecy after reload',
  const item=await service.submit({page:'/writing/one',name:'One',body:'hidden',session:a});await service.submit({page:'/books/two',name:'Two',body:'other',session:b});
  assert.equal((await store.list('/writing/one')).length,1);assert.deepEqual(await service.list({page:'/writing/one',session:b}),[]);
  assert.equal((await service.list({page:'/writing/one',session:a}))[0].body,'hidden');
- await service.moderate({id:item.id,status:'approved'});assert.equal((await service.list({page:'/writing/one'}))[0].body,'hidden');
+ await service.moderate({id:item.id,page:'/writing/one',status:'approved'});assert.equal((await service.list({page:'/writing/one'}))[0].body,'hidden');
+});
+test('a moderation lookup reads only its page/id record, regardless of history',async()=>{
+ const base=fake();const seen=[];
+ const client={...base,async get(path,opts){seen.push(path);return base.get(path,opts)},async list(){throw Error('History scan forbidden during a decision')}};
+ const store=createCommentBlobStore(client),service=createCommentService(store);
+ const item=await service.submit({page:'/writing/one',name:'Reader',body:'Pending',session:'a'.repeat(64)});
+ await service.moderate({page:item.page,id:item.id,status:'rejected'});
+ assert.equal(seen.length,2);assert.equal(seen[0],seen[1]);
+ await assert.rejects(()=>service.moderate({id:item.id,status:'approved'}));
 });

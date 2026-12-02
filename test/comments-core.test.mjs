@@ -10,14 +10,14 @@ test('pending comments are visible only to their session until approved',async()
  assert.equal((await service.list({page,session:b})).length,0);
  assert.equal((await service.list({page})).length,0);
  assert.equal((await service.list({page:'/writing/other',session:a})).length,0);
- await service.moderate({id:item.id,status:'approved'});
+ await service.moderate({id:item.id,page,status:'approved'});
  assert.equal((await service.list({page,session:b}))[0].body,'Hello');
- await assert.rejects(()=>service.moderate({id:item.id,status:'rejected'}));
+ await assert.rejects(()=>service.moderate({id:item.id,page,status:'rejected'}));
 });
 test('rejected comments are hidden even from their author and validation fails closed',async()=>{
  const service=createCommentService(memory()),session='a'.repeat(64),page='/books/example';
  const item=await service.submit({page,name:'N',body:'B',session});
- await service.moderate({id:item.id,status:'rejected'});
+ await service.moderate({id:item.id,page,status:'rejected'});
  assert.deepEqual(await service.list({page,session}),[]);
  await assert.rejects(()=>service.submit({page:'https://elsewhere.test',name:'N',body:'B',session}));
  await assert.rejects(()=>service.submit({page,name:'N',body:'B',session:'bad'}));

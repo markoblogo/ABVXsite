@@ -10555,7 +10555,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T12:24:46.274Z",
+      "updatedAt": "2026-12-02T12:50:30.663Z",
       "tags": [],
       "links": [],
       "related": []
@@ -10671,6 +10671,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=rqKXx_Z5AR0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "CounterStrike-1K: 1,000+ Hours of Pro CS2 Gameplay for AI Agents and World Models",
+      "summary": "What happens when artificial intelligence learns from more than 1,000 hours of professional Counter-Strike 2 gameplay? CounterStrike-1K is a massive research dataset designed for multi-agent imitation learning, computer ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/qHAC03DsTtU",
+      "publishedAt": "2026-12-02T12:32:41.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=qHAC03DsTtU"
         }
       ],
       "related": []
@@ -11293,6 +11316,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=xiUkE1jhTw8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Firecrawl Growth Teardown: Reverse-Engineer Company Growth Strategies with ChatGPT & Claude",
+      "summary": "What if you could reverse-engineer the growth strategy of a successful company and discover exactly what contributed to its biggest growth milestones? Firecrawl has introduced Growth Teardown, a new AI agent skill for Ch",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-iXpDEP4-pg",
+      "publishedAt": "2026-12-02T12:25:40.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-iXpDEP4-pg"
         }
       ],
       "related": []

@@ -9040,6 +9040,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can a Fly’s Brain Wiring Make It Walk?",
+      "summary": "A fly’s wiring map, its body and its movement controller are different ingredients. A walking animation alone does not tell us how much each one contributes. This short overview looks at Mauricio Muñoz Arias’s November 2",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/XGivYH6Yzh4",
+      "publishedAt": "2026-12-02T20:06:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=XGivYH6Yzh4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can AI Build Your Database? Prisma Plugin Tested",
       "summary": "Can an AI assistant create a database—and can you verify what it saved? I tested the official Prisma Codex plugin on a separate Free Plan database in Paris. The test created a table, saved a fictional 20-minute run, chan",
       "canonicalUrl": "https://abvx.xyz/writing/videos/OknfCwdyXIc",
@@ -10693,7 +10716,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T19:15:14.601Z",
+      "updatedAt": "2026-12-02T20:17:49.530Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20604,6 +20627,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Telegram’s New Recommendation Feed: Pavel Durov Just Changed How Channels Could Grow",
+      "summary": "Pavel Durov just announced one of the most significant changes to Telegram's content distribution mechanics: a personalized news feed with algorithmic recommendations. In this excerpt from his presentation at Blockchain ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/UyWR5IhAcSI",
+      "publishedAt": "2026-12-02T20:15:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=UyWR5IhAcSI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Tencent Hy-Nomas: Open-Source AI World Model Runs on a Single RTX 4090!",
       "summary": "What if you could generate entire interactive worlds using AI, control them with text prompts, and explore them by moving the camera? And what if you could run the whole thing on a single consumer GPU? Meet Hy-Nomas, a n",
       "canonicalUrl": "https://abvx.xyz/writing/videos/3n9RCoXGbuQ",
@@ -22213,6 +22259,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=FQy5IYL7LDY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Turn Video into 4D Gaussian Splats: Free Camera Movement, Relighting & AI Reshooting",
+      "summary": "What if you could record a video with a single camera and later change the camera angle, lighting, and movement without reshooting the original scene? Developer metamike has published two open-source projects exploring e",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/UZXeaZkSOsk",
+      "publishedAt": "2026-12-02T20:03:33.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=UZXeaZkSOsk"
         }
       ],
       "related": []

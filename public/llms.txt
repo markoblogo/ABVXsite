@@ -1905,9 +1905,17 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/uYTY8g7XLm4
   Summary: AI Battlegrounds is getting a Unity treatment. Here's a look at the Unity port, including an optimized version you can explore yourself. The interesting part of AI-assisted game development isn't just generating impressi
 
+- Telegram’s New Recommendation Feed: Pavel Durov Just Changed How Channels Could Grow
+  URL: https://abvx.xyz/writing/videos/UyWR5IhAcSI
+  Summary: Pavel Durov just announced one of the most significant changes to Telegram's content distribution mechanics: a personalized news feed with algorithmic recommendations. In this excerpt from his presentation at Blockchain
+
 - Time Capsule | Pokras Lampas — Calligrafuturism at Lennauchfilm
   URL: https://abvx.xyz/writing/videos/uyzSYiktQb0
   Summary: Pokras Lampas turns a brick facade into a message for future generations. TIME _ CAPSULE explores his calligrafuturist mural at Lennauchfilm in St Petersburg through moving photographs, original footage and an instrument
+
+- Turn Video into 4D Gaussian Splats: Free Camera Movement, Relighting & AI Reshooting
+  URL: https://abvx.xyz/writing/videos/UZXeaZkSOsk
+  Summary: What if you could record a video with a single camera and later change the camera angle, lighting, and movement without reshooting the original scene? Developer metamike has published two open-source projects exploring e
 
 - P-H3-Image: Pruna Turned MiniMax H3 Into a 5× Faster AI Image Generator | ComfyUI
   URL: https://abvx.xyz/writing/videos/V-nCEmr9kZw
@@ -2068,6 +2076,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Meshy AI Turns Any Photo Into a 3D-Printable Relief | Image to 3D in Seconds
   URL: https://abvx.xyz/writing/videos/xghzzaHgVwc
   Summary: What if you could turn an ordinary photograph into a physical 3D sculpture? Not just generate a 3D image. Actually create a raised relief that you can print, engrave, or turn into a decorative object. Meet Meshy's new 3D
+
+- Can a Fly’s Brain Wiring Make It Walk?
+  URL: https://abvx.xyz/writing/videos/XGivYH6Yzh4
+  Summary: A fly’s wiring map, its body and its movement controller are different ingredients. A walking animation alone does not tell us how much each one contributes. This short overview looks at Mauricio Muñoz Arias’s November 2
 
 - Find Video Clips Without Filenames — EmbeddingGemma 2
   URL: https://abvx.xyz/writing/videos/xiUkE1jhTw8

@@ -7257,6 +7257,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "17 Essential AI Design Resources for Vibe Coding, UI/UX and Creative Web Development",
+      "summary": "Building websites and applications with AI? Your results are only as good as your creative direction and the resources you give your AI coding agent. Here are 17 useful design resources covering website inspiration, UI c",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/8bv8KDtH1ug",
+      "publishedAt": "2026-12-02T21:32:43.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=8bv8KDtH1ug"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "20-Minute Easy Run | Return to Running | RUN//SIGNAL M01: The First Relay",
       "summary": "Your first mission starts inside the protected perimeter of Haven Nine. You have 20 minutes, five shelters, and one dispatcher on the radio. RUN//SIGNAL is an audio-first sci-fi running series. Each workout is a mission ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/XYRVeefj6aM",
@@ -10716,7 +10739,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T20:40:59.035Z",
+      "updatedAt": "2026-12-02T21:43:44.236Z",
       "tags": [],
       "links": [],
       "related": []

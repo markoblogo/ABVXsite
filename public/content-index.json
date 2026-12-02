@@ -10739,7 +10739,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T21:43:44.236Z",
+      "updatedAt": "2026-12-02T22:15:58.439Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15469,6 +15469,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=LzgnvledcWY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Marble Is Shutting Down. Can You Keep Your Worlds?",
+      "summary": "Marble is shutting down. What can you keep when a cloud world-building service goes away? We check the current Free-account limitation, revisit our archived Marble forest recording, then run two local portability probes ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/xqCqthwYvAA",
+      "publishedAt": "2026-12-02T22:03:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=xqCqthwYvAA"
         }
       ],
       "related": []

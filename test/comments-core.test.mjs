@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {createCommentService, validModeratorToken} from '../src/lib/comments-core.mjs';
+import {createCommentService, validModeratorToken, validPage} from '../src/lib/comments-core.mjs';
 function memory() {let records=new Map();return {async create(x){records.set(x.id,x)},async list(){return [...records.values()]},async get(id){return records.get(id)},async update(x){records.set(x.id,x)}}}
 test('pending comments are visible only to their session until approved',async()=>{
  const service=createCommentService(memory()),a='a'.repeat(64),b='b'.repeat(64),page='/writing/example';
@@ -32,4 +32,14 @@ test('page lookup asks storage for a single page, never the full moderation queu
  await service.submit({page,name:'Reader',body:'Hello',session:'a'.repeat(64)});
  await service.list({page,session:'b'.repeat(64)});
  assert.equal(observed,page);
+});
+
+test('existing case-sensitive video routes accept reactions without changing their IDs',async()=>{
+ for(const page of ['/writing/videos/g4YEousQIag','/writing/videos/A_b-CdEf123','/fr/writing/videos/g4YEousQIag']){
+  assert.equal(validPage(page),true);
+  const service=createCommentService(memory());const item=await service.submit({page,name:'Reader',body:'Video comment',session:'a'.repeat(64)});
+  assert.equal(item.page,page);assert.equal((await service.list({page,session:'a'.repeat(64)})).length,1);
+ }
+ assert.equal(validPage('/writing/videos/../../secrets'),false);
+ assert.equal(validPage('/writing/videos/g4YEousQIag?user=1'),false);
 });

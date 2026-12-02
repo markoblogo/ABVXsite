@@ -4,10 +4,11 @@ const hash = value => createHash('sha256').update(value).digest('hex');
 const sessionPattern = /^[a-f0-9]{64}$/;
 const idPattern = /^[a-f0-9]{32}$/;
 const pagePattern = /^\/(?:[a-z0-9-]+\/)*[a-z0-9-]+\/?$/;
+const videoPagePattern = /^\/(?:en\/|fr\/|uk\/)?writing\/videos\/[A-Za-z0-9_-]{11}\/?$/;
 const publicComment = ({id,page,name,body,createdAt,status}) => ({id,page,name,body,createdAt,status});
 
 export function validPage(page) {
-  return typeof page === 'string' && page.length <= 240 && pagePattern.test(page) &&
+  return typeof page === 'string' && page.length <= 240 && (pagePattern.test(page) || videoPagePattern.test(page)) &&
     (/^\/(?:(?:en|fr|uk)\/)?(?:writing|books|work|ecosystems)\//.test(page) ||
      ['/books','/writing','/focus','/systems','/good-dogs-of-the-apocalypse'].includes(page));
 }

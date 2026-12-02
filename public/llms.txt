@@ -1293,6 +1293,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/n92y2-xy8EE
   Summary: SpaceX has officially announced the target date for Starship Flight 15: no earlier than November 13, 2026. And this could be one of the most important rocket launches in history. Because for the first time, SpaceX plans
 
+- Rakazo Exact: Rust-Based Electron Alternative with 4x Less RAM and 10x Smaller Downloads
+  URL: https://abvx.xyz/writing/videos/n9hucqF6Uuc
+  Summary: Is the era of resource-hungry Electron applications finally coming to an end? Rakazo Exact is a new version of the open-source Grok bot, rebuilt using Exact, a Rust-based cross-platform application framework from Expo. T
+
 - Does Anthropic Need $600 Billion a Year? The $1 Trillion AI Compute Bet
   URL: https://abvx.xyz/writing/videos/N9PI0gL_rWI
   Summary: Financial Times has a provocative question about Anthropic: how much revenue would the company need to justify its enormous AI computing commitments? The headline number is roughly $600 BILLION a year. Not because Anthro

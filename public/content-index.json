@@ -10624,7 +10624,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T17:40:46.419Z",
+      "updatedAt": "2026-12-02T17:51:52.242Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19076,6 +19076,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=tyhMWxCJrEg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Rakazo Exact: Rust-Based Electron Alternative with 4x Less RAM and 10x Smaller Downloads",
+      "summary": "Is the era of resource-hungry Electron applications finally coming to an end? Rakazo Exact is a new version of the open-source Grok bot, rebuilt using Exact, a Rust-based cross-platform application framework from Expo. T",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/n9hucqF6Uuc",
+      "publishedAt": "2026-12-02T17:41:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=n9hucqF6Uuc"
         }
       ],
       "related": []

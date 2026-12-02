@@ -10739,7 +10739,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T23:15:52.062Z",
+      "updatedAt": "2026-12-02T23:51:15.777Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20111,6 +20111,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=lky20OJaAqo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Simulon Spaces: Turn Images Into Interactive 3D Film Sets and Shoot VFX on Your Phone",
+      "summary": "What if you could step inside a photograph, populate it with virtual characters and 3D objects, and shoot an entire visual effects sequence using nothing but your smartphone? Simulon has introduced Spaces, a new tool tha",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/qSj0EHVoOdw",
+      "publishedAt": "2026-12-02T23:32:57.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=qSj0EHVoOdw"
         }
       ],
       "related": []

@@ -7125,8 +7125,9 @@
       "title": "Run macOS Apps on Windows? Meet WSM, the WSL-Inspired Experiment",
       "url": "https://www.youtube.com/watch?v=rAZqylAHEDA",
       "publishedAt": "2026-12-03T15:44:51.000Z",
+      "excerpt": "Can you run macOS apps on Windows 11? WSM (Windows Subsystem for macOS) is an experimental project inspired by WSL. It runs macOS locally in a virtual machine and displays supported Mac apps in separate windows alongside",
       "coverImage": "https://i.ytimg.com/vi/rAZqylAHEDA/hqdefault.jpg",
-      "videoDescription": "",
+      "videoDescription": "Can you run macOS apps on Windows 11? WSM (Windows Subsystem for macOS) is an experimental project inspired by WSL. It runs macOS locally in a virtual machine and displays supported Mac apps in separate windows alongside your Windows apps. The project demo shows Safari open right on the Windows desktop.\n\nWSM lets you launch apps from its library, import supported .dmg, .pkg, and .app files, and use Windows shortcuts, a shared clipboard, and access to Windows drives. A virtual GPU exposes Metal support to the macOS environment.\n\nThis isn’t native macOS app support or an official Windows feature. App compatibility varies, and the current installer is unsigned.\n\nWSM project and demos:\nhttps://github.com/mxhm11cr/WSM\n\nRelease notes:\nhttps://github.com/mxhm11cr/WSM/releases\n\n#Windows11 #macOS #WSM",
       "addedAt": "2026-12-03T15:45:30.680Z",
       "addedAtBasis": "observed"
     },

@@ -1691,7 +1691,7 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 
 - Run macOS Apps on Windows? Meet WSM, the WSL-Inspired Experiment
   URL: https://abvx.xyz/writing/videos/rAZqylAHEDA
-  Summary: Run macOS Apps on Windows? Meet WSM, the WSL-Inspired Experiment
+  Summary: Can you run macOS apps on Windows 11? WSM (Windows Subsystem for macOS) is an experimental project inspired by WSL. It runs macOS locally in a virtual machine and displays supported Mac apps in separate windows alongside
 
 - Claude Opus 5.6: 4 Incredible AI 3D Animations | Creative Coding Showcase
   URL: https://abvx.xyz/writing/videos/RdGQIupIeS4

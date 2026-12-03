@@ -4812,6 +4812,17 @@
     },
     {
       "source": "youtube",
+      "title": "Cut a Cable, Watch the Internet Reroute: GOB",
+      "url": "https://www.youtube.com/watch?v=gzJKkAVAZsM",
+      "publishedAt": "2026-12-03T18:49:37.000Z",
+      "excerpt": "What happens when an undersea cable is cut? Global Optical Backbone, by uixNinja, turns cable routes and landing stations into an interactive browser globe. This short review uses my original screen recording to explore ",
+      "coverImage": "https://i.ytimg.com/vi/gzJKkAVAZsM/hqdefault.jpg",
+      "videoDescription": "What happens when an undersea cable is cut? Global Optical Backbone, by uixNinja, turns cable routes and landing stations into an interactive browser globe. This short review uses my original screen recording to explore city pairs, route details, simulated cable cuts, regional outages and recovery.\n\nThe project currently displays 714 subsea cables alongside terrestrial links, landing stations and internet exchange points. These are counts shown by the interface at the time of this review, not an independently verified global inventory.\n\nImportant distinction: the route paths, hops and delays shown here belong to the simulation. This is not a live traceroute, captured packet traffic, a benchmark of your connection or evidence of real cable outages. Some interactions are shortened for the edit. The large moving millisecond readout follows the animation; the smaller RTT readout describes the modelled round-trip estimate.\n\nEXPLORE THE PROJECT\nGlobal Optical Backbone: https://gob.uixninja.com/\nCreator: uixNinja — https://x.com/uixninja/status/2126764139125121102\n\nPRODUCTION\nOriginal screencast supplied by ABVX. The project interface and data visualisations belong to their respective creators; this is an attributed commentary/review. No third-party footage or source recording audio was added.\nEnglish synthetic narration: local Kokoro af_heart. Original quiet instrumental score: ABVX / Framewright, composed locally without borrowed samples. Existing Framewright closing ident retains its original sound.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#InternetInfrastructure #SubmarineCables #DataVisualization",
+      "addedAt": "2026-12-03T19:14:13.061Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Why Hotels Are Putting AI Under Your Mattress",
       "url": "https://www.youtube.com/watch?v=h0T9PxMdvmg",
       "publishedAt": "2026-11-21T16:58:49.000Z",

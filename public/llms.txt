@@ -849,6 +849,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/gYt51ZVaNeE
   Summary: OpenAI just released GPT-Live-1.1 in the API, along with a new standby mode that makes long-running voice AI conversations significantly cheaper. And honestly, the standby feature might be the more important update. Unti
 
+- Cut a Cable, Watch the Internet Reroute: GOB
+  URL: https://abvx.xyz/writing/videos/gzJKkAVAZsM
+  Summary: What happens when an undersea cable is cut? Global Optical Backbone, by uixNinja, turns cable routes and landing stations into an interactive browser globe. This short review uses my original screen recording to explore
+
 - Why Hotels Are Putting AI Under Your Mattress
   URL: https://abvx.xyz/writing/videos/h0T9PxMdvmg
   Summary: There might be AI under your hotel mattress. Its job is to catch bed bugs. Spotta’s Bed Pod sits between the mattress and the bed frame. A pheromone lure draws an insect inside, a camera photographs it, and Spotta’s syst

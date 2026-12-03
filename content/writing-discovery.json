@@ -3558,6 +3558,17 @@
     },
     {
       "source": "youtube",
+      "title": "MemLLM Explained: Moving AI Attention Into an SSD",
+      "url": "https://www.youtube.com/watch?v=8NE8ZgS691s",
+      "publishedAt": "2026-12-03T15:24:48.000Z",
+      "excerpt": "Could an SSD do part of the work of AI? MemLLM proposes moving attention closer to cached context, while the host GPU keeps the model weights and other layers. This explainer follows the data through the proposed archite",
+      "coverImage": "https://i.ytimg.com/vi/8NE8ZgS691s/hqdefault.jpg",
+      "videoDescription": "Could an SSD do part of the work of AI? MemLLM proposes moving attention closer to cached context, while the host GPU keeps the model weights and other layers.\n\nThis explainer follows the data through the proposed architecture, shows where the host still participates, and puts the authors’ reported 4.06× average end-to-end speedup in its evaluation context. The study combines hardware prototypes, measured GPU execution and simulation. This is not our benchmark of a retail SSD.\n\nCHAPTERS\n00:00 Could an SSD help with AI?\n00:13 The cost of moving context\n00:28 Compute near the cache\n00:42 What stays on the GPU\n00:58 Selected updates and system roles\n01:14 The reported speedup\n01:27 How the result was evaluated\n01:42 Limits and requirements\n\nPRIMARY SOURCE\nKang et al., MemLLM (15 October 2026): https://arxiv.org/abs/2610.22579\nPaper and author results figure: https://arxiv.org/html/2610.22579v1/\n\nREAL FOOTAGE & PHOTO\nPortable SSD footage: Cemrecan Yurtman / Pexels — https://www.pexels.com/video/compact-portable-ssd-with-usb-c-connection-30730786/\nSSD dock footage: Ángel Fernández / Pexels — https://www.pexels.com/ru-ru/video/ssd-36460608/\nFootage licence: https://www.pexels.com/license/\nNVMe photograph: Kent Madsen, “WesterDigital-Black-NVMe-SSD,” cropped, CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:WesterDigital-Black-NVMe-SSD.jpg\nLicence: https://creativecommons.org/licenses/by-sa/2.0/\nThe real hardware footage and photo are illustrative commercial devices, not MemLLM prototypes. The cropped photograph retains its CC BY-SA 2.0 licence. The cover uses a Pexels video frame.\n\nPRODUCTION\nOriginal explanatory diagrams and animations: ABVX / Framewright. Their moving signals illustrate roles and data paths; they are not measured traffic or chip layouts. The accepted 3D concept sequence uses kg-to-3d; the source-role mapping was prepared with the domain-modeling method. Author results figure is shown as an attributed commentary excerpt.\nEnglish synthetic narration: Kokoro. Original instrumental score: ABVX / Framewright. Source-video audio omitted. Canonical Framewright closing ident uses its original sound.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#MemLLM #ComputationalStorage #SSD #RAG #AIResearch",
+      "addedAt": "2026-12-03T15:32:18.947Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Gemini 4 Hydrogen Built a Robocode Champion in Just 15 Minutes",
       "url": "https://www.youtube.com/watch?v=8uzK5wmKdYQ",
       "publishedAt": "2026-11-14T18:43:42.000Z",

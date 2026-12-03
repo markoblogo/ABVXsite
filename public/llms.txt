@@ -393,6 +393,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/8L2dUiwqyhM
   Summary: Gemini computer use on Mac raises a practical question: if an AI agent finds the right file, should it be allowed to send it? In this 47-second example, we show what a video handoff can look like when a human makes the f
 
+- MemLLM Explained: Moving AI Attention Into an SSD
+  URL: https://abvx.xyz/writing/videos/8NE8ZgS691s
+  Summary: Could an SSD do part of the work of AI? MemLLM proposes moving attention closer to cached context, while the host GPU keeps the model weights and other layers. This explainer follows the data through the proposed archite
+
 - Gemini 4 Hydrogen Built a Robocode Champion in Just 15 Minutes
   URL: https://abvx.xyz/writing/videos/8uzK5wmKdYQ
   Summary: The Gemini 4 Hydrogen experiments continue. This time, I gave Google's AI coding agent a classic programming game from 2001: Robocode. 15 minutes later, I had a champion tank bot. If you remember Robocode, you know the c

@@ -10762,7 +10762,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-03T14:44:15.896Z",
+      "updatedAt": "2026-12-03T15:32:18.947Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15702,6 +15702,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Y45MXRfjOdM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "MemLLM Explained: Moving AI Attention Into an SSD",
+      "summary": "Could an SSD do part of the work of AI? MemLLM proposes moving attention closer to cached context, while the host GPU keeps the model weights and other layers. This explainer follows the data through the proposed archite",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/8NE8ZgS691s",
+      "publishedAt": "2026-12-03T15:24:48.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=8NE8ZgS691s"
         }
       ],
       "related": []

@@ -10529,6 +10529,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude, Stop Time. What Could Go Wrong? #Claude #AI #Animation",
+      "summary": "A fictional AI cartoon: a man asks Claude Fable 9 to stop time. After twenty minutes of thinking, it asks for an Arduino, two wires and a glass of tap water. Then the time-control dial appears. The original animated stor",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/vFnOpvYp00o",
+      "publishedAt": "2026-12-03T19:21:20.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=vFnOpvYp00o"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude's Weirdest Plugin? A Home Distillery",
       "summary": "One maker calls a home distillery an AI вЂњpluginвЂќвЂ”and the final reveal makes the joke even better. We adapted the Russian narration and on-screen captions into English. Source clip: https://www.yaplakal.com/forum3/t",
       "canonicalUrl": "https://abvx.xyz/writing/videos/928ZiGl0m8w",
@@ -10808,7 +10831,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-03T19:14:13.061Z",
+      "updatedAt": "2026-12-03T19:39:24.146Z",
       "tags": [],
       "links": [],
       "related": []

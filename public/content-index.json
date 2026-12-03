@@ -10762,7 +10762,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-03T08:06:26.724Z",
+      "updatedAt": "2026-12-03T14:44:15.896Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17602,6 +17602,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=jvkKRFkEDDk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Princeton's Living Neuron Computer: What 3D-MIND Can Recognize",
+      "summary": "What can a computer built with living neurons recognize? This source-led explainer looks at Princeton’s 3D-MIND: a cultured neural network integrated with flexible electronics, electrical stimulation and a trained readou",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/R5LPqd1CvyQ",
+      "publishedAt": "2026-12-03T14:12:54.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=R5LPqd1CvyQ"
         }
       ],
       "related": []

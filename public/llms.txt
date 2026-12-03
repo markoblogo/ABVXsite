@@ -1677,6 +1677,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/R2d5LM8bHEk
   Summary: Remember the original Prince of Persia? The legendary 1989 computer game with its pixelated characters, deadly traps, impossible jumps, and unforgettable atmosphere? Well, someone decided to give it a serious cinematic u
 
+- Princeton's Living Neuron Computer: What 3D-MIND Can Recognize
+  URL: https://abvx.xyz/writing/videos/R5LPqd1CvyQ
+  Summary: What can a computer built with living neurons recognize? This source-led explainer looks at Princeton’s 3D-MIND: a cultured neural network integrated with flexible electronics, electrical stimulation and a trained readou
+
 - Telegram Dictator Beta: New AI Agent Harness for macOS with Telegram Chat Integration
   URL: https://abvx.xyz/writing/videos/R7tLy8WPIyg
   Summary: Telegram has released the beta version of Dictator, its new AI agent harness for macOS. Following an earlier demonstration of the project, users can now install the application and explore its integration with Telegram c

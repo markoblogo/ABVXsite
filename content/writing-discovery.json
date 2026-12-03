@@ -7089,6 +7089,17 @@
     },
     {
       "source": "youtube",
+      "title": "Princeton's Living Neuron Computer: What 3D-MIND Can Recognize",
+      "url": "https://www.youtube.com/watch?v=R5LPqd1CvyQ",
+      "publishedAt": "2026-12-03T14:12:54.000Z",
+      "excerpt": "What can a computer built with living neurons recognize? This source-led explainer looks at Princeton’s 3D-MIND: a cultured neural network integrated with flexible electronics, electrical stimulation and a trained readou",
+      "coverImage": "https://i.ytimg.com/vi/R5LPqd1CvyQ/hqdefault.jpg",
+      "videoDescription": "What can a computer built with living neurons recognize? This source-led explainer looks at Princeton’s 3D-MIND: a cultured neural network integrated with flexible electronics, electrical stimulation and a trained readout.\n\nWe explain the difference between spatial and temporal input patterns, show the actual device and the authors’ microscopy reconstruction, and separate the demonstrated laboratory task from future questions about efficiency and more complex computation. The study was published in April 2026.\n\nCHAPTERS\n00:00 Living neurons on a chip\n00:11 How the 3D interface works\n00:23 Input, response and readout\n00:33 Where the signal enters\n00:43 Timing as information\n01:01 What the experiment showed\n01:14 Following a changing network\n01:25 Questions for the next experiment\n01:36 The next challenge\n\nPRIMARY SOURCES\nPrinceton Engineering: https://engineering.princeton.edu/news/2026/04/27/new-3d-device-harnesses-living-brain-cells-computing\nPaper: Mritunjay, Sturm & Fu, “A three-dimensional micro-instrumented neural network device,” Nature Electronics (23 April 2026): https://doi.org/10.1038/s41928-026-01608-1\nOfficial researcher video: https://www.youtube.com/watch?v=gZp9Wh58TRM\nSupplementary Video 1, “Multiple layers of 3D-MIND,” and figure details: https://www.nature.com/articles/s41928-026-01608-1\n\nCREDITS & PRODUCTION\nDevice and team photographs: Wright Señeres / Princeton University.\nArtist’s illustration: Kate Zvorykina / Ella Maru Studio, via Princeton Engineering.\nResearch figures and reconstruction excerpts: Kumar Mritunjay, James C. Sturm and Tian-Ming Fu / Nature Electronics.\nExplanatory animations: ABVX / Framewright, using Three.js and the Papermorph engine. Their signals, labels and classes are authored teaching examples, not experimental data or a reproduction of the biological network.\nEnglish synthetic narration: Kokoro. Original instrumental score: ABVX / Framewright. Original source-video audio is omitted.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#Biocomputing #Neuroscience #LivingNeurons #Princeton #AIResearch",
+      "addedAt": "2026-12-03T14:44:15.896Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Telegram Dictator Beta: New AI Agent Harness for macOS with Telegram Chat Integration",
       "url": "https://www.youtube.com/watch?v=R7tLy8WPIyg",
       "publishedAt": "2026-12-02T18:46:52.000Z",

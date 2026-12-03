@@ -10808,7 +10808,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-03T17:29:25.801Z",
+      "updatedAt": "2026-12-03T18:18:47.541Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21766,6 +21766,29 @@
           "Serve in a small bowl, spread on bread, or use as a condiment alongside steak or Olivier salad."
         ]
       }
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "The Street Cleaners’ Union Can Relax 🤖☔ #Robots #Robotics #FunnyRobots",
+      "summary": "The street cleaners’ union can sleep easy. Those jobs look safe for now. But look at that little raincoat. Absolutely adorable. A humorous edit of the supplied robot clip. English synthetic commentary and original comic ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/J03OKjSH2yY",
+      "publishedAt": "2026-12-03T18:01:27.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=J03OKjSH2yY"
+        }
+      ],
+      "related": []
     },
     {
       "type": "writing",

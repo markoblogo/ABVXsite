@@ -1305,6 +1305,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/mkLiCHl5DL0
   Summary: Claude Fable 5.2 spent eight hours recreating ancient Babylon as it might have looked around 600 BC, turning historical research into an interactive 3D world you can explore yourself. And the most interesting part? The A
 
+- A Country on 7 ESP32 Boards: Elections, Revolts and a Daily Newspaper
+  URL: https://abvx.xyz/writing/videos/mOjSYm2Qx7k
+  Summary: A tiny republic with elections, revolts, its own newspaper — and a reset button. A tour of Microcontrôland using original hardware photos, real website recordings, an actual museum walkthrough and original explanatory 3D
+
 - Claude AI Turns P&ID Engineering Drawings Into Interactive 3D Models in Blender
   URL: https://abvx.xyz/writing/videos/mqmKmLvP7EU
   Summary: What if a complex industrial engineering diagram could be transformed into an interactive 3D environment that explains how an entire facility operates? A new open-source, two-stage AI workflow combines Claude, knowledge

@@ -6076,6 +6076,17 @@
     },
     {
       "source": "youtube",
+      "title": "A Country on 7 ESP32 Boards: Elections, Revolts and a Daily Newspaper",
+      "url": "https://www.youtube.com/watch?v=mOjSYm2Qx7k",
+      "publishedAt": "2026-12-03T22:21:37.000Z",
+      "excerpt": "A tiny republic with elections, revolts, its own newspaper — and a reset button. A tour of Microcontrôland using original hardware photos, real website recordings, an actual museum walkthrough and original explanatory 3D",
+      "coverImage": "https://i.ytimg.com/vi/mOjSYm2Qx7k/hqdefault.jpg",
+      "videoDescription": "A tiny republic with elections, revolts, its own newspaper — and a reset button.\n\nA tour of Microcontrôland using original hardware photos, real website recordings, an actual museum walkthrough and original explanatory 3D/motion graphics. The diagrams are schematic, including the newspaper-output symbol; the gateway publishes to the website.\n\nThe 6.4 W power draw and roughly 91 KB of neural weights are figures reported by the project, measured on version 0.11 in late November/early December 2026. Six reigns include returning leaders. This is a maker/art/simulation project, not evidence of conscious citizens or a real national economy.\n\nCHAPTERS\n0:00 A republic in a box\n0:12 6.4 watts\n0:25 Six regions, 120 networks\n0:42 81 connections per citizen\n0:55 The seventh board\n1:07 Real currencies, simulated resources\n1:23 From income to political pressure\n1:39 Six reigns, two overthrows\n1:51 A newspaper every evening\n2:06 The byte economy\n2:20 Culture from data\n2:34 A very small state\n2:47 A republic with a reset button\n\nPRIMARY SOURCES\nProject and hardware: https://www.microcontroland.org/en/projet.html\nRules and neural-network decisions: https://www.microcontroland.org/en/regles.html\nHistory: https://www.microcontroland.org/en/histoire.html\nMeasured footprint: https://www.microcontroland.org/en/empreinte.html\nNewspaper: https://www.microcontroland.org/en/\nByte-trading issue, 2 December: https://www.microcontroland.org/en/#jour-55\nNational Museum: https://www.microcontroland.org/en/musee.html\nPublished data: https://branbriere.github.io/microcontroland-data/\n\nSite footage captured 3 December 2026; dynamic figures are a dated snapshot. Hardware photos: Microcontrôland project, including the image supplied for this review. Narration is synthetic English; soundtrack, explanatory graphics and editing are original to this video.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#ESP32 #Microcontroland #ArtificialLife #NeuralNetworks #MakerProjects",
+      "addedAt": "2026-12-03T22:29:13.699Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Claude AI Turns P&ID Engineering Drawings Into Interactive 3D Models in Blender",
       "url": "https://www.youtube.com/watch?v=mqmKmLvP7EU",
       "publishedAt": "2026-11-27T23:18:50.000Z",

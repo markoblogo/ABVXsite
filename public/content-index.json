@@ -10762,7 +10762,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-03T15:32:18.947Z",
+      "updatedAt": "2026-12-03T15:45:30.680Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19825,6 +19825,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=nCi3q6RBRWQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Run macOS Apps on Windows? Meet WSM, the WSL-Inspired Experiment",
+      "summary": "Run macOS Apps on Windows? Meet WSM, the WSL-Inspired Experiment",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/rAZqylAHEDA",
+      "publishedAt": "2026-12-03T15:44:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=rAZqylAHEDA"
         }
       ],
       "related": []

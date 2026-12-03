@@ -4427,6 +4427,17 @@
     },
     {
       "source": "youtube",
+      "title": "Gemini 4 Live Proactive Video: An AI That Watches You Code",
+      "url": "https://www.youtube.com/watch?v=Ex167LViE4U",
+      "publishedAt": "2026-12-03T17:10:10.000Z",
+      "excerpt": "Share your screen while you code. If something changes that’s worth flagging, Gemini can speak up. Otherwise, it stays quiet. That’s the idea behind Proactive Video in Google’s new Gemini 4 Live: you don’t have to interr",
+      "coverImage": "https://i.ytimg.com/vi/Ex167LViE4U/hqdefault.jpg",
+      "videoDescription": "Share your screen while you code. If something changes that’s worth flagging, Gemini can speak up. Otherwise, it stays quiet. That’s the idea behind Proactive Video in Google’s new Gemini 4 Live: you don’t have to interrupt what you’re doing to ask the AI to look.\n\nGoogle reports 0.39 seconds to first audio in its benchmark, more than three times faster than Gemini 3.8 Live on that metric. Gemini 4 Live also scored 79.6% on Tau Voice v2 in high-thinking mode. The 0.39 seconds measures when the model starts speaking, not how long it takes to spot or fix a bug.\n\nGoogle announced Gemini 4 Live alongside Gemini 4 Live Translate. This video focuses on Proactive Video and what it could mean for coding with a screen-aware voice assistant.\n\nGoogle’s announcement and benchmarks:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\n\n#Gemini4Live #ProactiveVideo #AICoding",
+      "addedAt": "2026-12-03T17:15:25.971Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Gemini Skills Sharing: Why Your Teammate Can’t Open a Drive File",
       "url": "https://www.youtube.com/watch?v=Ezrab-CrWqM",
       "publishedAt": "2026-11-24T13:16:46.000Z",
@@ -6550,6 +6561,17 @@
     },
     {
       "source": "youtube",
+      "title": "Gemini 4 Live & Live Translate: 0.39s Voice and Real-Time Translation",
+      "url": "https://www.youtube.com/watch?v=oT3AK5fJbnQ",
+      "publishedAt": "2026-12-03T16:55:33.000Z",
+      "excerpt": "Google DeepMind introduced Gemini 4 Live and Gemini 4 Live Translate. They tackle two different delays: how long you wait for an AI voice to start responding, and how long you wait to hear a translation. Gemini 4 Live re",
+      "coverImage": "https://i.ytimg.com/vi/oT3AK5fJbnQ/hqdefault.jpg",
+      "videoDescription": "Google DeepMind introduced Gemini 4 Live and Gemini 4 Live Translate. They tackle two different delays: how long you wait for an AI voice to start responding, and how long you wait to hear a translation.\n\nGemini 4 Live reaches first audio in 0.39 seconds in Google’s benchmark. That’s when it starts speaking, not when it finishes a task. Developers can adjust the thinking level for a quick reply or a more complex tool call. At high thinking, Google reports 79.6% on Tau Voice v2, up from 65.1% for Gemini 3.8 Live. With proactive video enabled, it can also watch a live camera or screen feed and speak up when something changes, before you ask.\n\nGemini 4 Live Translate supports live speech translation across 70+ languages and starts translating in under two seconds in Google’s tests. Improved echo handling helps keep it from translating its own voice coming out of the speaker.\n\nBoth models are rolling out in Google AI Studio and the Gemini Live API with 2,000+ preset voices. Gemini 4 Live also supports custom voice replication for eligible Tier 3 API projects with verified verbal consent. Live Translate is rolling out in Google Translate and Google Meet.\n\nGoogle’s announcement and benchmarks:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\n\nTry Gemini 4 Live in Google AI Studio:\nhttps://aistudio.google.com/live?model=gemini-4-live\n\nTry Gemini 4 Live Translate in Google AI Studio:\nhttps://aistudio.google.com/live?model=gemini-4-live-translate\n\n#Gemini4Live #GoogleDeepMind #LiveTranslation",
+      "addedAt": "2026-12-03T17:15:25.971Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "J3lly B3ing: A Relaxing Jellyfish Game in a Pixel Ocean",
       "url": "https://www.youtube.com/watch?v=OUbxnkNFBkA",
       "publishedAt": "2026-11-26T03:55:40.000Z",
@@ -7503,6 +7525,17 @@
       "coverImage": "https://i.ytimg.com/vi/sVa-etX-YxQ/hqdefault.jpg",
       "videoDescription": "Drop an egg. Change the surface. Should an AI's prediction change too?\n\nThis short ASCII comic explains the idea behind PAN 2, a world model announced by the Institute of Foundation Models on November 10, 2026. A starting scene and a written action become a simulated continuation. The interesting question is whether that continuation responds to a changed condition for the right reason.\n\nWe separate the model's two described jobs - planning events and generating moving images - from the evidence needed to trust a prediction. A convincing clip is a starting point. Comparable initial conditions, a controlled change and a real observation are what make a useful test.\n\nIMPORTANT CONTEXT\nThe ASCII scenes are original illustrations made for this film. They are not PAN 2 outputs, an independent benchmark, or footage of a real egg experiment. IFM's announcement describes egg-and-surface examples and identifies long-term consistency as an open challenge; we have not independently reproduced its results.\n\nPRIMARY SOURCE\nInstitute of Foundation Models, PAN 2 announcement, November 10, 2026:\nhttps://ifm.ai/pan2/press-release/\n\nPRODUCTION\nOriginal monochrome ASCII/comic animation with a lime accent, animated in Manim Community. Synthetic English Fola narration, original music and sound design. Independent editorial explainer; no model-provider sponsorship.\n\nWhat single change would you test first: the surface, the drop height, or the object?\n\nMore visual stories: https://www.youtube.com/@ABV_Creative\nTikTok: https://www.tiktok.com/@lumierenoire.films\n\n#WorldModels #ArtificialIntelligence #PAN2",
       "addedAt": "2026-11-17T01:24:09.699Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Claude Programmatic Tool Calling: Run Multiple Tool Calls from Python",
+      "url": "https://www.youtube.com/watch?v=swwPLCu5v_k",
+      "publishedAt": "2026-12-03T17:02:58.000Z",
+      "excerpt": "What if Claude could query three datasets, filter the rows, and return a summary without reading every raw result into its context? That’s what programmatic tool calling lets you do in the Claude API. Enable Code Executi",
+      "coverImage": "https://i.ytimg.com/vi/swwPLCu5v_k/hqdefault.jpg",
+      "videoDescription": "What if Claude could query three datasets, filter the rows, and return a summary without reading every raw result into its context? That’s what programmatic tool calling lets you do in the Claude API.\n\nEnable Code Execution and add allowed_callers: [\"code_execution_20260120\"] to your tool definition. Claude can then write Python that calls the tool as an async function, loops over inputs, branches on results, or runs independent calls in parallel with asyncio.gather.\n\nYour app still handles the tool_use requests. The difference is where the results go: return tool_result with the same container ID to resume the running script. The intermediate results go back to Python; Claude sees the script’s final output. That can mean fewer model turns and less context spent on raw data.\n\nTwo details matter: keep the container ID while the script is waiting, and describe exactly what your tool returns so Claude can parse it. allowed_callers tells Claude how to use the tool; it isn’t a security boundary.\n\nOfficial Claude API documentation:\nhttps://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling\n\n#ClaudeAPI #ToolCalling #AIAgents",
+      "addedAt": "2026-12-03T17:15:25.971Z",
       "addedAtBasis": "observed"
     },
     {

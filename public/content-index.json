@@ -10506,6 +10506,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Programmatic Tool Calling: Run Multiple Tool Calls from Python",
+      "summary": "What if Claude could query three datasets, filter the rows, and return a summary without reading every raw result into its context? That’s what programmatic tool calling lets you do in the Claude API. Enable Code Executi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/swwPLCu5v_k",
+      "publishedAt": "2026-12-03T17:02:58.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=swwPLCu5v_k"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude's Weirdest Plugin? A Home Distillery",
       "summary": "One maker calls a home distillery an AI вЂњpluginвЂќвЂ”and the final reveal makes the joke even better. We adapted the Russian narration and on-screen captions into English. Source clip: https://www.yaplakal.com/forum3/t",
       "canonicalUrl": "https://abvx.xyz/writing/videos/928ZiGl0m8w",
@@ -10785,7 +10808,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-03T16:54:07.352Z",
+      "updatedAt": "2026-12-03T17:15:25.971Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12216,6 +12239,52 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=k9s_jHPZ5pI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Gemini 4 Live & Live Translate: 0.39s Voice and Real-Time Translation",
+      "summary": "Google DeepMind introduced Gemini 4 Live and Gemini 4 Live Translate. They tackle two different delays: how long you wait for an AI voice to start responding, and how long you wait to hear a translation. Gemini 4 Live re",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/oT3AK5fJbnQ",
+      "publishedAt": "2026-12-03T16:55:33.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=oT3AK5fJbnQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Gemini 4 Live Proactive Video: An AI That Watches You Code",
+      "summary": "Share your screen while you code. If something changes that’s worth flagging, Gemini can speak up. Otherwise, it stays quiet. That’s the idea behind Proactive Video in Google’s new Gemini 4 Live: you don’t have to interr",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Ex167LViE4U",
+      "publishedAt": "2026-12-03T17:10:10.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Ex167LViE4U"
         }
       ],
       "related": []

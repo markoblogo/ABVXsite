@@ -709,6 +709,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/eWheRM41ZaU
   Summary: An endless pop-up book you can walk through. Welcome to Papertrails. Join a tiny yellow-hatted traveller on a quiet journey through paper forests, little cottages, rivers and snowy villages. Trees and scenery rise from t
 
+- Gemini 4 Live Proactive Video: An AI That Watches You Code
+  URL: https://abvx.xyz/writing/videos/Ex167LViE4U
+  Summary: Share your screen while you code. If something changes that’s worth flagging, Gemini can speak up. Otherwise, it stays quiet. That’s the idea behind Proactive Video in Google’s new Gemini 4 Live: you don’t have to interr
+
 - Gemini Skills Sharing: Why Your Teammate Can’t Open a Drive File
   URL: https://abvx.xyz/writing/videos/Ezrab-CrWqM
   Summary: Shared a Gemini Skill but your teammate still can’t open an attached Google Drive file? The skill and the file have separate permissions. Here’s how to spot the missing one before handing off a project. We follow a ficti
@@ -1481,6 +1485,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/OSdUyqUevZ4
   Summary: ByteDance wants to make VR videos as easy to create as TikToks. Seedance Space, built on Seedance 2.5, generates 180° stereoscopic video with a separate view for each eye. You can look around the scene and see depth, but
 
+- Gemini 4 Live & Live Translate: 0.39s Voice and Real-Time Translation
+  URL: https://abvx.xyz/writing/videos/oT3AK5fJbnQ
+  Summary: Google DeepMind introduced Gemini 4 Live and Gemini 4 Live Translate. They tackle two different delays: how long you wait for an AI voice to start responding, and how long you wait to hear a translation. Gemini 4 Live re
+
 - J3lly B3ing: A Relaxing Jellyfish Game in a Pixel Ocean
   URL: https://abvx.xyz/writing/videos/OUbxnkNFBkA
   Summary: Play j3lly b3ing by ma水マ母: https://mamamamajelly.itch.io/j3lly-b3ing A quiet swim through a shimmering pixel ocean: kelp, coral, shoals of fish, and a tiny moon jellyfish carried by the current. You can steer with the ar
@@ -1828,6 +1836,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Can AI Predict a Falling Egg? PAN 2 Explained in ASCII
   URL: https://abvx.xyz/writing/videos/sVa-etX-YxQ
   Summary: Drop an egg. Change the surface. Should an AI's prediction change too? This short ASCII comic explains the idea behind PAN 2, a world model announced by the Institute of Foundation Models on November 10, 2026. A starting
+
+- Claude Programmatic Tool Calling: Run Multiple Tool Calls from Python
+  URL: https://abvx.xyz/writing/videos/swwPLCu5v_k
+  Summary: What if Claude could query three datasets, filter the rows, and return a summary without reading every raw result into its context? That’s what programmatic tool calling lets you do in the Claude API. Enable Code Executi
 
 - Running Qwen3 on a 24KB Bare-Metal OS: x86 Assembly vs llama.cpp on Linux
   URL: https://abvx.xyz/writing/videos/sxNOIkx2UH4

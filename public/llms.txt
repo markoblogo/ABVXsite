@@ -1965,6 +1965,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/V-nCEmr9kZw
   Summary: What if one of the most powerful AI video models could become an incredibly fast image generator? Not by simply asking it to generate a single frame. By rebuilding its architecture specifically for image generation. Meet
 
+- Mistral Crashtral: AI Simulates Car Crash Tests in Seconds
+  URL: https://abvx.xyz/writing/videos/v0mYGvMZ6I0
+  Summary: What if a car crash simulation that can take up to 24 hours could give engineers a first prediction in seconds? Mistral Crash Dynamics, aka Crashtral, is a physics foundation model that predicts how a whole vehicle defor
+
 - AllWeb3 Explained: What Counts as Proof for Creator Rewards?
   URL: https://abvx.xyz/writing/videos/v4q1PecYvTE
   Summary: The campaign looked successful. The report was polished. But what did the creator actually deliver? AllWeb3 wants to connect Web3 projects and creators through performance-based campaigns and verified results. This docum

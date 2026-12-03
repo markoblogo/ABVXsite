@@ -10785,7 +10785,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-03T16:44:03.581Z",
+      "updatedAt": "2026-12-03T16:54:07.352Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16079,6 +16079,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=3B-mYw9RQls"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Mistral Crashtral: AI Simulates Car Crash Tests in Seconds",
+      "summary": "What if a car crash simulation that can take up to 24 hours could give engineers a first prediction in seconds? Mistral Crash Dynamics, aka Crashtral, is a physics foundation model that predicts how a whole vehicle defor",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/v0mYGvMZ6I0",
+      "publishedAt": "2026-12-03T16:46:04.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=v0mYGvMZ6I0"
         }
       ],
       "related": []

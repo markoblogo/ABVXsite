@@ -7893,6 +7893,17 @@
     },
     {
       "source": "youtube",
+      "title": "Mistral Crashtral: AI Simulates Car Crash Tests in Seconds",
+      "url": "https://www.youtube.com/watch?v=v0mYGvMZ6I0",
+      "publishedAt": "2026-12-03T16:46:04.000Z",
+      "excerpt": "What if a car crash simulation that can take up to 24 hours could give engineers a first prediction in seconds? Mistral Crash Dynamics, aka Crashtral, is a physics foundation model that predicts how a whole vehicle defor",
+      "coverImage": "https://i.ytimg.com/vi/v0mYGvMZ6I0/hqdefault.jpg",
+      "videoDescription": "What if a car crash simulation that can take up to 24 hours could give engineers a first prediction in seconds? Mistral Crash Dynamics, aka Crashtral, is a physics foundation model that predicts how a whole vehicle deforms over the course of a frontal impact. It estimates displacement, stress, and permanent deformation, frame by frame.\n\nMistral’s largest Crashtral model has 1.5 billion parameters and was pretrained on 40,000 full-vehicle crash simulations across eight vehicles. The company reports millimeter-scale displacement accuracy on benchmark cases and support for production meshes with more than 20 million nodes. In one test on a finer mesh, the pretrained model needed 18 times fewer simulations than training from scratch to reach the same displacement accuracy.\n\nThe payoff is faster design iteration: engineers can screen more variants before running detailed finite element analysis (FEA) and physical crash tests. If you’re wondering about Blender, so am I. For now, what Mistral has shown is a browser demo, not a Blender plug-in. Open weights are planned for January 2027.\n\nMistral announcement and interactive demo:\nhttps://mistral.ai/news/mistral-crash-dynamics\n\nCrashtral research paper:\nhttps://arxiv.org/abs/2612.04257\n\n#MistralAI #Crashtral #CrashSimulation",
+      "addedAt": "2026-12-03T16:54:07.352Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "AllWeb3 Explained: What Counts as Proof for Creator Rewards?",
       "url": "https://www.youtube.com/watch?v=v4q1PecYvTE",
       "publishedAt": "2026-11-18T19:39:06.000Z",

@@ -265,6 +265,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/5J-4pE1HbOQ
   Summary: Tripo AI just released Tripo Orbit, a free, high-performance 3D model viewer for Windows and macOS that lets you inspect complex 3D assets without opening Blender, Maya, or another heavyweight 3D application. And it's fa
 
+- The AI Sandbox Price War: Agent37 vs Vercel, E2B and Daytona
+  URL: https://abvx.xyz/writing/videos/5JLwTNTtSt8
+  Summary: How much does it cost to run 100 AI coding sandboxes for an hour? After Vercel challenged Agent37’s original comparison over active CPU time, Agent37 published a new estimate. At 5% active CPU, it put the hourly sandbox
+
 - Google Antigravity Gets Native Jupyter Notebook Support! | AI Coding & Data Science
   URL: https://abvx.xyz/writing/videos/5lTjnUg3i_Q
   Summary: Google just made Antigravity a little more useful for developers, researchers, and anyone working with AI-generated code and data. Google Antigravity now supports Jupyter Notebooks natively. And yes, that means you can f
@@ -1472,6 +1476,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - AI Video Reverse Engineering: HyperFrames vs REA-Video vs ComfyUI Video Breakdown
   URL: https://abvx.xyz/writing/videos/orQYqXbm5DM
   Summary: What if you could take an existing video, break it down shot by shot, understand exactly how it was made, and generate a detailed plan for recreating it using AI video models, motion graphics, or traditional production t
+
+- ByteDance’s Seedance Space: Is This TikTok for VR?
+  URL: https://abvx.xyz/writing/videos/OSdUyqUevZ4
+  Summary: ByteDance wants to make VR videos as easy to create as TikToks. Seedance Space, built on Seedance 2.5, generates 180° stereoscopic video with a separate view for each eye. You can look around the scene and see depth, but
 
 - J3lly B3ing: A Relaxing Jellyfish Game in a Pixel Ocean
   URL: https://abvx.xyz/writing/videos/OUbxnkNFBkA

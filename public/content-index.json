@@ -9086,6 +9086,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "ByteDance’s Seedance Space: Is This TikTok for VR?",
+      "summary": "ByteDance wants to make VR videos as easy to create as TikToks. Seedance Space, built on Seedance 2.5, generates 180° stereoscopic video with a separate view for each eye. You can look around the scene and see depth, but",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/OSdUyqUevZ4",
+      "publishedAt": "2026-12-03T16:36:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=OSdUyqUevZ4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can a Fly’s Brain Wiring Make It Walk?",
       "summary": "A fly’s wiring map, its body and its movement controller are different ingredients. A walking animation alone does not tell us how much each one contributes. This short overview looks at Mauricio Muñoz Arias’s November 2",
       "canonicalUrl": "https://abvx.xyz/writing/videos/XGivYH6Yzh4",
@@ -10762,7 +10785,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-03T15:45:30.680Z",
+      "updatedAt": "2026-12-03T16:44:03.581Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21067,6 +21090,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=xaGggJR8RrM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "The AI Sandbox Price War: Agent37 vs Vercel, E2B and Daytona",
+      "summary": "How much does it cost to run 100 AI coding sandboxes for an hour? After Vercel challenged Agent37’s original comparison over active CPU time, Agent37 published a new estimate. At 5% active CPU, it put the hourly sandbox ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/5JLwTNTtSt8",
+      "publishedAt": "2026-12-03T16:20:06.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=5JLwTNTtSt8"
         }
       ],
       "related": []

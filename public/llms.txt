@@ -197,6 +197,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/3n9RCoXGbuQ
   Summary: What if you could generate entire interactive worlds using AI, control them with text prompts, and explore them by moving the camera? And what if you could run the whole thing on a single consumer GPU? Meet Hy-Nomas, a n
 
+- OpenAI SVG & 3D Design: GPT-6.2 Astra Turns AI Images into Editable SVG, 3D and CAD Assets
+  URL: https://abvx.xyz/writing/videos/3Q_INfulDgA
+  Summary: OpenAI has introduced SVG & 3D Design, a new Codex plugin that combines GPT-6.2 Astra, GPT Image, vector graphics, procedural 3D modeling, animation, and parametric CAD within a single creative workflow. But the most int
+
 - From the Pantheon to ChatGPT — A Window to the Sky
   URL: https://abvx.xyz/writing/videos/3qA7K-G0VXk
   Summary: A circle of sky inside Rome’s Pantheon. A few geometric lines. Then a change of perspective. A 37-second visual rhyme between stone, sky and the blue orb of ChatGPT Voice — made from photographs, animated construction dr

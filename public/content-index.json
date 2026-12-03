@@ -10739,7 +10739,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-02T23:51:15.777Z",
+      "updatedAt": "2026-12-03T00:44:50.968Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16931,6 +16931,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=gYt51ZVaNeE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI SVG & 3D Design: GPT-6.2 Astra Turns AI Images into Editable SVG, 3D and CAD Assets",
+      "summary": "OpenAI has introduced SVG & 3D Design, a new Codex plugin that combines GPT-6.2 Astra, GPT Image, vector graphics, procedural 3D modeling, animation, and parametric CAD within a single creative workflow. But the most int",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/3Q_INfulDgA",
+      "publishedAt": "2026-12-03T00:17:43.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=3Q_INfulDgA"
         }
       ],
       "related": []

@@ -2095,7 +2095,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!Z6yv!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F227099159%2F006c8aba-6f96-4cac-abe1-b1a0d12d7d8f%2Ftranscoded-1795994260.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!Be1Z!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e4691e2-05b3-4677-b3fd-f3a9f505b7b9_1536x1024.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2427,6 +2427,16 @@
       "excerpt": "Well, this is going to upset some people. Linus Torvalds has published a series of Linux kernel patches written with Claude Code. Yes, that Linus Torvalds. The man who created Linux, maintains its kernel, and has spent d",
       "coverImage": "https://substackcdn.com/image/fetch/$s_!e4dG!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b1851f1-7089-4b00-94b6-0569f6359788_1280x859.jpeg",
       "addedAt": "2026-10-12T16:24:25.823Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "substack",
+      "title": "Mentimeter Raised My Price. I Replaced It in Half an Hour.",
+      "url": "https://abvx.substack.com/p/mentimeter-raised-my-price-i-replaced",
+      "publishedAt": "2026-12-03T19:45:25.000Z",
+      "excerpt": "I cancelled Mentimeter today. It asked me why, which was sporting of it. I told it the truth. But first, a word in its defence. Mentimeter is very good at getting a room full of people to do something other than look pol",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!Be1Z!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e4691e2-05b3-4677-b3fd-f3a9f505b7b9_1536x1024.png",
+      "addedAt": "2026-12-03T19:51:57.891Z",
       "addedAtBasis": "observed"
     },
     {

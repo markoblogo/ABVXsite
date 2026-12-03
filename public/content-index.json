@@ -7691,6 +7691,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "A Robot for Cleaning Floors… Right? #Robotics #HumanoidRobot #RobotHumor #Shorts",
+      "summary": "Somnia Robotics has been busy. A tongue-in-cheek vertical recut of a robot rollover demonstration — “floor cleaning” is the joke. Footage: Somnia Robotics, supplied by the owner. English commentary and edit: ABVX. Music:",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/GVK6yJOJ8Xs",
+      "publishedAt": "2026-12-03T00:32:48.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=GVK6yJOJ8Xs"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "video-feed",
       "section": "writing",
       "ecosystem": "Writing",
@@ -10739,7 +10762,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-03T00:44:50.968Z",
+      "updatedAt": "2026-12-03T01:12:19.977Z",
       "tags": [],
       "links": [],
       "related": []

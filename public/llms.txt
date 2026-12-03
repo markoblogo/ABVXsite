@@ -1333,6 +1333,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/mt0MOEpoj1c
   Summary: We have officially reached a new milestone in AI-generated content. AI can now produce videos faster than humans can watch them. And the internet is responding exactly as you'd expect. With infinite AI slop. AI infrastru
 
+- The Golden Line: A Claude-Coded Train World You Can Explore
+  URL: https://abvx.xyz/writing/videos/MTBlh8wIyoc
+  Summary: An endless steam-train journey that you can explore inside a browser. The Golden Line is a real-time Three.js/WebGPU world, with public source code and several controllable cameras. This review combines the supplied cine
+
 - Viggle Remake: Open-Weight AI Video Editing vs Higgsfield Miracle
   URL: https://abvx.xyz/writing/videos/Mw9YxTombVY
   Summary: Viggle AI just released Viggle-Remake, an open-weight video-to-video editing system built on MiniMax-H3 that brings cinematic AI video transformations to local GPUs. Think Higgsfield Miracle-style video editing, but with

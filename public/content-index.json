@@ -10877,7 +10877,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-03T22:29:13.699Z",
+      "updatedAt": "2026-12-03T23:51:20.408Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21425,6 +21425,29 @@
         }
       ],
       "collection": "kitchen-notes"
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "The Golden Line: A Claude-Coded Train World You Can Explore",
+      "summary": "An endless steam-train journey that you can explore inside a browser. The Golden Line is a real-time Three.js/WebGPU world, with public source code and several controllable cameras. This review combines the supplied cine",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MTBlh8wIyoc",
+      "publishedAt": "2026-12-03T23:29:22.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MTBlh8wIyoc"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",

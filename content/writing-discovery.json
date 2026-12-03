@@ -6153,6 +6153,17 @@
     },
     {
       "source": "youtube",
+      "title": "The Golden Line: A Claude-Coded Train World You Can Explore",
+      "url": "https://www.youtube.com/watch?v=MTBlh8wIyoc",
+      "publishedAt": "2026-12-03T23:29:22.000Z",
+      "excerpt": "An endless steam-train journey that you can explore inside a browser. The Golden Line is a real-time Three.js/WebGPU world, with public source code and several controllable cameras. This review combines the supplied cine",
+      "coverImage": "https://i.ytimg.com/vi/MTBlh8wIyoc/hqdefault.jpg",
+      "videoDescription": "An endless steam-train journey that you can explore inside a browser. The Golden Line is a real-time Three.js/WebGPU world, with public source code and several controllable cameras.\n\nThis review combines the supplied cinematic demonstration with our own live desktop and portrait captures: the locomotive, carriage, viaduct and driver's cab, plus a jump from golden hour into dusk. The author says Claude Sonnet Next built it in Claude Code; this is the creator's attribution, not an independently verified model provenance claim.\n\nThe project documents procedural geometry, streamed scenery, GPU vegetation and synthesised Web Audio rather than imported models or recorded sound samples. It needs a desktop WebGPU browser; it is not a mobile release. Our live capture rate varied by shot, so the supplied cinematic render and the live recordings should not be read as a performance benchmark.\n\nTry the live project: https://starknightt.github.io/golden-line/\nSource, controls and implementation notes: https://github.com/StarKnightt/golden-line\nOriginal creative brief: https://github.com/StarKnightt/golden-line/blob/master/PROMPT.md\nCreator: Prasenjit Nayak / StarKnightt — https://prasen.dev/\n\nCHAPTERS\n0:00 A world you can ride\n0:10 The Golden Line\n0:24 A world made in code\n0:39 Choose your view\n0:53 The line keeps going\n1:08 One changing evening\n1:22 A small world, worth exploring\n1:36 Try the live ride\n\nCREDITS AND PRODUCTION\nGolden Line world and supplied demonstration: Prasenjit Nayak / StarKnightt. Source repository: MIT. Own browser recordings and editing captured for this review. Narration: synthetic English. Original quiet score and Framewright ending; source demonstration audio is omitted.\n\nTwo retained production probes: native camera control/capture in both aspects, and a Blender Standard/AgX comparison for preserving an already rendered SDR image. These are bounded technical tests, not general engine, colour-calibration or audience benchmarks.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#GoldenLine #ClaudeCode #ThreeJS #WebGPU #CreativeCoding",
+      "addedAt": "2026-12-03T23:51:20.408Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Viggle Remake: Open-Weight AI Video Editing vs Higgsfield Miracle",
       "url": "https://www.youtube.com/watch?v=Mw9YxTombVY",
       "publishedAt": "2026-11-11T12:01:09.000Z",

@@ -2069,6 +2069,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/VUY6y3JeXak
   Summary: What if you could take a picture of an everyday object and instantly see what's inside? Not with an X-ray. Not by physically taking it apart. Just one photo and generative AI. Meet Liquid Photos, an experimental AI-power
 
+- Clipstral Video Search: We Tested Mistral’s Model on Our Clips
+  URL: https://abvx.xyz/writing/videos/vYGGJdo4w1g
+  Summary: Can a sentence find the right video when the filename tells you nothing? We tested Mistral’s Clipstral on twelve short clips, then turned the actual results into a moving search demonstration. Four basic queries put an e
+
 - FLUX 3 Image Klein vs Krea 3: Two New AI Image Models That Change the Game
   URL: https://abvx.xyz/writing/videos/vZ2iE97Qncs
   Summary: Two new AI image models just dropped. And they're approaching the same problem from completely different directions. Black Forest Labs released FLUX 3 Image Klein. Krea launched Krea 3. One focuses on powerful, affordabl

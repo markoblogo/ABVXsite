@@ -10690,6 +10690,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Clipstral Video Search: We Tested Mistral’s Model on Our Clips",
+      "summary": "Can a sentence find the right video when the filename tells you nothing? We tested Mistral’s Clipstral on twelve short clips, then turned the actual results into a moving search demonstration. Four basic queries put an e",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/vYGGJdo4w1g",
+      "publishedAt": "2026-12-04T01:57:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=vYGGJdo4w1g"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Codex Brought My Childhood PS1 Game Back to Life on Mac in 90 Minutes | Sheep, Dog 'n' Wolf",
       "summary": "Sometimes AI feels less like technology and more like a magician that can take you straight back to childhood. Let me tell you a story. I was eight years old when I got my first PlayStation. It was New Year's Eve. I open",
       "canonicalUrl": "https://abvx.xyz/writing/videos/FywKwcaiEUE",
@@ -10877,7 +10900,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T00:51:04.814Z",
+      "updatedAt": "2026-12-04T02:19:46.889Z",
       "tags": [],
       "links": [],
       "related": []

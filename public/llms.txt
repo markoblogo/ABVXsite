@@ -113,6 +113,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/0rjA5WGFIZA
   Summary: Cursor is officially becoming Grok Build, marking a major transformation in the AI coding ecosystem following SpaceX's acquisition of Cursor in August 2026 at an implied equity valuation of $60 billion. The rebranding br
 
+- Edit One Second of Animation Without Breaking the Rest | Blender + Reanimate
+  URL: https://abvx.xyz/writing/videos/0vVDVUjM_x8
+  Summary: How do you change one second of an animation without disturbing the rest? We test a higher bounce in Blender, then show why matching the first and last frames can still hide the wrong motion. The first controlled test ed
+
 - Claude AI Brain Surgery on a Mouse? What Exin Reported
   URL: https://abvx.xyz/writing/videos/0wvAwUAZEFo
   Summary: An AI agent choosing a treatment and controlling a surgical robot sounds like science fiction. Exin Therapeutics says it tested that idea in a mouse model of epilepsy — with a human surgeon, a supervising veterinarian an

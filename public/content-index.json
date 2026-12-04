@@ -10900,7 +10900,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T13:13:39.170Z",
+      "updatedAt": "2026-12-04T15:50:13.667Z",
       "tags": [],
       "links": [],
       "related": []
@@ -11339,6 +11339,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=WLBxcM5JQ3U"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Diverge Review: A Social Space for Creative Thinking",
+      "summary": "Diverge brings conversations, books, art and creative challenges into one inviting space for original thinking. Here is a quick look at how you can share a perspective, discover an unexpected connection and explore a sma",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/qggHinBTIC4",
+      "publishedAt": "2026-12-04T15:38:12.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=qggHinBTIC4"
         }
       ],
       "related": []

@@ -10946,7 +10946,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T19:37:09.072Z",
+      "updatedAt": "2026-12-04T19:50:40.267Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19934,6 +19934,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=HhNpeHLAtP4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Qwen4-35B-A3B: Alibaba's Open AI Model with 1M Context, Hybrid Attention & Agentic Coding",
+      "summary": "Alibaba has finally released Qwen4-35B-A3B, the first open-weight model in the new Qwen4 family, featuring a hybrid architecture optimized for long-context reasoning, multimodal understanding, efficient inference, and co",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/mhK8cCJ7aeU",
+      "publishedAt": "2026-12-04T19:43:53.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=mhK8cCJ7aeU"
         }
       ],
       "related": []

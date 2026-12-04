@@ -1333,6 +1333,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/MfaQeGwm0Lg
   Summary: Someone built a sailing simulator, put the world's leading AI models behind the wheel, and discovered something fascinating about how these models actually solve problems. Or, more accurately, behind the rudder. Develope
 
+- Qwen4-35B-A3B: Alibaba's Open AI Model with 1M Context, Hybrid Attention & Agentic Coding
+  URL: https://abvx.xyz/writing/videos/mhK8cCJ7aeU
+  Summary: Alibaba has finally released Qwen4-35B-A3B, the first open-weight model in the new Qwen4 family, featuring a hybrid architecture optimized for long-context reasoning, multimodal understanding, efficient inference, and co
+
 - Raenest Explained: Your Client Paid in Stablecoins. Now What?
   URL: https://abvx.xyz/writing/videos/MjyiSHqRZRE
   Summary: Your client says "paid". But paid in what - and when does that become money you can actually use? This Raenest explainer follows an illustrative freelancer payment through the questions that matter: the asset, the receiv

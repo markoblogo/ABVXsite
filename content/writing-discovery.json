@@ -4492,6 +4492,17 @@
     },
     {
       "source": "youtube",
+      "title": "Mrdoob’s Erosion: A Procedural Canyon Running in Your Browser",
+      "url": "https://www.youtube.com/watch?v=fCpgoUS-L8c",
+      "publishedAt": "2026-12-04T00:26:15.000Z",
+      "excerpt": "A mirror ball rolls through a sandstone slot canyon generated in code. Erosion is day 19 of mrdoob’s Codevember 2026: a small browser world with procedural rock, falling sand, bounced illumination and a controllable came",
+      "coverImage": "https://i.ytimg.com/vi/fCpgoUS-L8c/hqdefault.jpg",
+      "videoDescription": "A mirror ball rolls through a sandstone slot canyon generated in code. Erosion is day 19 of mrdoob’s Codevember 2026: a small browser world with procedural rock, falling sand, bounced illumination and a controllable camera.\n\nThis review combines the supplied portrait demonstration with our own landscape recordings of the actual project. The visual reference is Antelope Canyon in Arizona; this is generated scenery, not footage filmed there. The repository describes daily creative agentic coding experiments. We do not attribute this entry to a particular AI model.\n\nTry Erosion: https://mrdoob.github.io/codevember-2026/19/\nSource and project notes: https://github.com/mrdoob/codevember-2026/tree/main/19\nCodevember repository: https://github.com/mrdoob/codevember-2026\nCreator: mrdoob — https://mrdoob.com/\n\nLeave the demo running for the automatic ball journey, or use the documented keyboard/touch controls. Drag to orbit, scroll to zoom, Space to pause, R to restore the walk, M to mute and H to hide the interface. A compatible WebGPU browser is required; initial lighting preparation can take time. These are documented controls, not a cross-device compatibility test.\n\nCHAPTERS\n0:00 A canyon made of code\n0:10 Inspired by sandstone\n0:23 Light makes the place\n0:37 Take over the ball\n0:50 Through light and shade\n1:05 A small world worth exploring\n\nCREDITS AND PRODUCTION\nWorld and code: mrdoob / Codevember 2026. Repository licence: MIT. Supplied demonstration plus own browser captures, edited for this review. Narration: synthetic English. Original quiet instrumental score and canonical Framewright logo/sound ending; source audio omitted.\n\nTwo retained production experiments: native automatic versus fixed exposure on the same camera/ball path after the native light bake, and an editable MotionCanvas light-path illustration. The illustration is a schematic, not calibrated light transport. Own captures use SDR output, fixed 6900 K white balance and disabled automatic white balance; exposure varies only in the labelled comparison. Capture timing was advanced at a fixed simulation step, so the finished 30 fps video is not a real-time performance benchmark. Owner-supplied footage retains its original look.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#Erosion #Codevember #mrdoob #WebGPU #CreativeCoding",
+      "addedAt": "2026-12-04T00:51:04.814Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Hyper3D Rigging: AI Creates & Edits 3D Skeletons With Text Prompts | 250+ Animations",
       "url": "https://www.youtube.com/watch?v=fcVLl0CcoXo",
       "publishedAt": "2026-11-05T19:29:33.000Z",

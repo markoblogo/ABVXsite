@@ -729,6 +729,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/f4FOeK8bSvk
   Summary: Remember when GTA San Andreas missions were about stealing cars, escaping the police, and surviving Los Santos? Well, it's 2026. Now CJ has to build an AI startup using Claude Code. Someone created a custom GTA San Andre
 
+- Mrdoob’s Erosion: A Procedural Canyon Running in Your Browser
+  URL: https://abvx.xyz/writing/videos/fCpgoUS-L8c
+  Summary: A mirror ball rolls through a sandstone slot canyon generated in code. Erosion is day 19 of mrdoob’s Codevember 2026: a small browser world with procedural rock, falling sand, bounced illumination and a controllable came
+
 - Hyper3D Rigging: AI Creates & Edits 3D Skeletons With Text Prompts | 250+ Animations
   URL: https://abvx.xyz/writing/videos/fcVLl0CcoXo
   Summary: Remember when rigging a 3D character meant manually placing bones, painting skin weights, and spending hours fixing broken deformations? Well, apparently, now you can just tell AI: "Add tail bones." And it actually build

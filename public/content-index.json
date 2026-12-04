@@ -10877,7 +10877,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-03T23:51:20.408Z",
+      "updatedAt": "2026-12-04T00:51:04.814Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16424,6 +16424,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=gknj7mp3kOo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Mrdoob’s Erosion: A Procedural Canyon Running in Your Browser",
+      "summary": "A mirror ball rolls through a sandstone slot canyon generated in code. Erosion is day 19 of mrdoob’s Codevember 2026: a small browser world with procedural rock, falling sand, bounced illumination and a controllable came",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/fCpgoUS-L8c",
+      "publishedAt": "2026-12-04T00:26:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=fCpgoUS-L8c"
         }
       ],
       "related": []

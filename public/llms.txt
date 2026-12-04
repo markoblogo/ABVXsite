@@ -1653,6 +1653,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/QbM4RIa9TJc
   Summary: In October 2026, Fields Medalist Terence Tao told Numberphile that solving the Riemann Hypothesis would require something beyond the AI systems available at the time. He suggested that humans and AI might get there aroun
 
+- Claude Code Harness Audit: Find and Fix Inefficient AI Agent Architecture
+  URL: https://abvx.xyz/writing/videos/qcB4lfUVM8I
+  Summary: Your AI model has become smarter. But is your agent harness still designed around the limitations of older models? Anthropic has introduced a new harness-audit command in Claude Code 2.1.335, designed to identify outdate
+
 - Брокеридж зернових та олійних: безкоштовний практичний гід MN7R
   URL: https://abvx.xyz/writing/videos/qer7WfdIWLI
   Summary: Як працює ринок зернових та олійних — від першого офера до контракту та виконання угоди? Безкоштовний практичний гід MN7R українською допомагає побачити зв’язок між товаром, якістю, ціною, логістикою та людьми. 📘 Завант
@@ -2100,6 +2104,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Code Tried to Make Me Watch 60 Videos at Once. I'm Scared.
   URL: https://abvx.xyz/writing/videos/vZW-Z4pYqzU
   Summary: I was watching Claude Code coordinate its army of AI agents. And suddenly, things got a little terrifying. The task? Working with 60 videos simultaneously. Claude decided that the most efficient way for me to review the
+
+- OpenCode Mobile: Control Your AI Coding Agent from Anywhere with QR Code Login
+  URL: https://abvx.xyz/writing/videos/w4o8vT89npc
+  Summary: OpenCode has officially gone mobile! You can now connect to your AI coding environment directly from your smartphone, continue development sessions, communicate with your AI agent by voice, and manage ongoing tasks from
 
 - Same Street, Three Moods | Light Changes the Story
   URL: https://abvx.xyz/writing/videos/wBaKQ_i7dsA

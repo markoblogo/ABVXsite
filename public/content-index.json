@@ -9931,6 +9931,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Code Harness Audit: Find and Fix Inefficient AI Agent Architecture",
+      "summary": "Your AI model has become smarter. But is your agent harness still designed around the limitations of older models? Anthropic has introduced a new harness-audit command in Claude Code 2.1.335, designed to identify outdate",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/qcB4lfUVM8I",
+      "publishedAt": "2026-12-04T17:50:34.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=qcB4lfUVM8I"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Code Has Hidden Features. This /stack Mod Reveals Everything",
       "summary": "Think you know what's running inside your Claude Code sessions? You might be surprised. Meet /stack, a free, open-source Claude Code mod that reveals practically everything installed, configured, and available in your AI",
       "canonicalUrl": "https://abvx.xyz/writing/videos/sZpOYudsSDY",
@@ -10900,7 +10923,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T17:12:02.444Z",
+      "updatedAt": "2026-12-04T18:15:51.693Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17368,6 +17391,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Bva17o5pCJQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenCode Mobile: Control Your AI Coding Agent from Anywhere with QR Code Login",
+      "summary": "OpenCode has officially gone mobile! You can now connect to your AI coding environment directly from your smartphone, continue development sessions, communicate with your AI agent by voice, and manage ongoing tasks from ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/w4o8vT89npc",
+      "publishedAt": "2026-12-04T17:56:36.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=w4o8vT89npc"
         }
       ],
       "related": []

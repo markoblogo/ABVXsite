@@ -10923,7 +10923,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T18:28:20.807Z",
+      "updatedAt": "2026-12-04T18:38:34.887Z",
       "tags": [],
       "links": [],
       "related": []
@@ -11995,6 +11995,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=KilojLKFvK4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Forma: Blender Reimagined in Rust for AI Agents | 77x Faster 3D Modeling",
+      "summary": "Does an AI agent really need an entire Blender installation to create a 3D model? Forma is an open-source, lightweight 3D modeling engine written entirely in Rust and designed specifically for AI agents. Instead of contr",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/snZ3qQmSjdo",
+      "publishedAt": "2026-12-04T18:34:49.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=snZ3qQmSjdo"
         }
       ],
       "related": []

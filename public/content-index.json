@@ -10900,7 +10900,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T11:50:55.385Z",
+      "updatedAt": "2026-12-04T13:13:39.170Z",
       "tags": [],
       "links": [],
       "related": []
@@ -24192,6 +24192,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=xuO__yvDhHo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why Subtitles Go Out of Sync After a Cut | FilmCraft & Parakeet MLX",
+      "summary": "Why do subtitles go out of sync after a cut, even when the words are correct? We remove 0.8 seconds from an original 20-second clip, then compare native caption sync in FilmCraft with rebuilding subtitles from the final ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7QGfC0fhTts",
+      "publishedAt": "2026-12-04T13:03:42.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7QGfC0fhTts"
         }
       ],
       "related": []

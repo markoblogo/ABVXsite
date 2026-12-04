@@ -10969,7 +10969,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T20:13:10.677Z",
+      "updatedAt": "2026-12-04T20:23:28.935Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17940,6 +17940,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ywZeKg8rwe0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "PLAUD Note Pro in ZERO CENSUS | A Sci-Fi Agreement",
+      "summary": "“Keep both bodies alive. Erase nothing.” A spoken agreement becomes part of the record in this short ZERO CENSUS scene featuring PLAUD Note Pro. From the episode WHOSE BODY IS THIS?, currently in development: Jun has sto",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/RraR8qh5nQ8",
+      "publishedAt": "2026-12-04T20:19:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=RraR8qh5nQ8"
         }
       ],
       "related": []

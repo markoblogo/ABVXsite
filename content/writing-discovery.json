@@ -2115,7 +2115,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!bgpM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9000db17-65f2-46e0-9d86-fcf879285c25_1536x1024.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!Be1Z!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e4691e2-05b3-4677-b3fd-f3a9f505b7b9_1536x1024.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -7509,6 +7509,17 @@
       "coverImage": "https://i.ytimg.com/vi/rqKXx_Z5AR0/hqdefault.jpg",
       "videoDescription": "Prepare for meetings, practise interview answers, and keep useful context close during multilingual conversations. Meet CoqPi, a local-first desktop communication assistant.\n\nThis 23-second cinematic app demo uses CoqPi’s actual React components: meeting preparation, conversation practice, and the answer-first call panel. The screens contain synthetic demonstration data. No microphone recording or live AI generation was used to produce this video.\n\nExplore CoqPi: https://github.com/markoblogo/CoqPi\nOur video-production methods: https://github.com/markoblogo/framewright\n\nCreated with Flute by Web Prodigies, using camera movement and depth of field around real React UI. Original instrumental music was created locally and added after the Flute export.\nFlute: https://github.com/webprodigies-org/flute\n\nCoqPi is an MVP. Real-call latency and speaker attribution still require further validation. Its OpenAI-backed features send selected audio or text to OpenAI.\n\n#CoqPi #AIAssistant #ProductDemo",
       "addedAt": "2026-10-14T17:17:24.655Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "PLAUD Note Pro in ZERO CENSUS | A Sci-Fi Agreement",
+      "url": "https://www.youtube.com/watch?v=RraR8qh5nQ8",
+      "publishedAt": "2026-12-04T20:19:02.000Z",
+      "excerpt": "“Keep both bodies alive. Erase nothing.” A spoken agreement becomes part of the record in this short ZERO CENSUS scene featuring PLAUD Note Pro. From the episode WHOSE BODY IS THIS?, currently in development: Jun has sto",
+      "coverImage": "https://i.ytimg.com/vi/RraR8qh5nQ8/hqdefault.jpg",
+      "videoDescription": "“Keep both bodies alive. Erase nothing.” A spoken agreement becomes part of the record in this short ZERO CENSUS scene featuring PLAUD Note Pro.\n\nFrom the episode WHOSE BODY IS THIS?, currently in development: Jun has stopped the deletion. The patient and Claire now state the terms aloud, while a brief manga-style archive recalls how recorded agreements survived the arrival of AGI. The scene returns to the two preserved bodies—and the unresolved question of identity.\n\nThis is a fictional story excerpt and a PLAUD partner integration. The pre-AGI history and the status of recorded agreements belong to the ZERO CENSUS universe.\n\nPRODUCTION\nRealistic AI-generated visuals, a moving manga archive and synthetic English character voices, with a separate archive narrator. New device/archive shots were created in Zopia alongside selected existing Nereo test material. Additional character footage: sandboxman / Takeover. Editing, original series graphics, sound and the FW × PLAUD ending were assembled in Framewright. English subtitles are available separately.\n\nPLAUD Note Pro: https://www.plaud.ai/products/plaud-note-pro\nZopia: https://zopia.ai/\nNereo: https://www.nereo.io/\n\nExplore the ZERO CENSUS universe:\nConcept trailer: https://youtu.be/tdlC5eSYSdE\nTrailer II: https://youtu.be/O2skpeL-RjY\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#ZeroCensus #PLAUD #PlaudNotePro #SciFi #AIShortFilm",
+      "addedAt": "2026-12-04T20:23:28.935Z",
       "addedAtBasis": "observed"
     },
     {

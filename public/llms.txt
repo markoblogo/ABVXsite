@@ -285,6 +285,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/5LVHNeGF554
   Summary: Has artificial intelligence just solved one of the most important open problems in mathematics and theoretical computer science? On November 24, 2026, OpenAI released a preprint titled "The Matrix Multiplication Exponent
 
+- Laravel Rust Is Official: 18x Higher Throughput Than PHP | The Future of Backend Development
+  URL: https://abvx.xyz/writing/videos/5lvmDN8sDZI
+  Summary: Apparently, nobody is safe from being rewritten in Rust. Not even Laravel. Laravel has introduced Laravel Rust, an official full-stack web framework built with Rust, delivering approximately 18 times higher request throu
+
 - vLLM-GR: Open-Source Generative Recommendation Engine with Shared KV Cache
   URL: https://abvx.xyz/writing/videos/5qqTq-xj1Ic
   Summary: The vLLM project has introduced vLLM-GR, an open-source inference extension designed specifically for generative recommendation models. Instead of generating conversational responses like traditional large language model
@@ -1944,6 +1948,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude AI Animation Showdown: Python vs Remotion vs Three.js vs Blender | Same Prompt
   URL: https://abvx.xyz/writing/videos/tmnlZ0lrjrI
   Summary: Why do some animations created with Claude look like animated films, while others look like PowerPoint presentations? The difference is not necessarily the AI model or the prompt. It is often the choice of tools availabl
+
+- Arkivism: Free AI Search Engine for 4 Million Public Domain Images and 27,000 Videos
+  URL: https://abvx.xyz/writing/videos/ttrLcrjjAns
+  Summary: Imagine searching millions of historical photographs, paintings, scientific illustrations, and archival videos using natural language instead of complicated archive catalogs and exact keywords. Arkivism is a free semanti
 
 - AI Job Interview Goes Wrong: She Asked the AI Recruiter to Repeat One Letter 100 Times
   URL: https://abvx.xyz/writing/videos/tVabEzGsRlU

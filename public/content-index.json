@@ -8626,6 +8626,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Arkivism: Free AI Search Engine for 4 Million Public Domain Images and 27,000 Videos",
+      "summary": "Imagine searching millions of historical photographs, paintings, scientific illustrations, and archival videos using natural language instead of complicated archive catalogs and exact keywords. Arkivism is a free semanti",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ttrLcrjjAns",
+      "publishedAt": "2026-12-04T18:49:12.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ttrLcrjjAns"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AsciiTheme — ASCII Themes & Widgets for JavaScript Websites",
       "summary": "Give your website an optional ASCII look with AsciiTheme, an open-source JavaScript library with four themes and interactive widgets. This short demo shows the light, dark, sepia, and matrix themes, plus progress bars, s",
       "canonicalUrl": "https://abvx.xyz/writing/videos/y2OW5f8QEXo",
@@ -10923,7 +10946,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T18:38:34.887Z",
+      "updatedAt": "2026-12-04T18:50:40.586Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15676,6 +15699,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=QUfoeGezQAs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Laravel Rust Is Official: 18x Higher Throughput Than PHP | The Future of Backend Development",
+      "summary": "Apparently, nobody is safe from being rewritten in Rust. Not even Laravel. Laravel has introduced Laravel Rust, an official full-stack web framework built with Rust, delivering approximately 18 times higher request throu",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/5lvmDN8sDZI",
+      "publishedAt": "2026-12-04T18:41:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=5lvmDN8sDZI"
         }
       ],
       "related": []

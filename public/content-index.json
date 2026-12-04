@@ -8270,6 +8270,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Alex Jones vs Nora AI: The AI Avatar That Finally Decided to Hang Up",
+      "summary": "Artificial intelligence has defeated chess grandmasters, written complex software, and helped scientists investigate mathematical problems. But then it encountered Alex Jones. In November 2026, Nuance Labs introduced Emm",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Dq6BzJVhQN4",
+      "publishedAt": "2026-12-04T19:52:26.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Dq6BzJVhQN4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "All Tests Passed. Why AI Code Can Still Be Wrong",
       "summary": "The tests are green. The patch can still miss the requirement that matters. InfraDev studies coding-agent changes to AI infrastructure. This short explainer shows why checking the expected output is different from checki",
       "canonicalUrl": "https://abvx.xyz/writing/videos/h3xC5FRlW30",
@@ -10946,7 +10969,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T19:50:40.267Z",
+      "updatedAt": "2026-12-04T20:13:10.677Z",
       "tags": [],
       "links": [],
       "related": []

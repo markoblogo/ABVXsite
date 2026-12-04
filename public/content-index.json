@@ -10900,7 +10900,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T08:00:29.125Z",
+      "updatedAt": "2026-12-04T09:50:26.372Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23257,6 +23257,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=lQ89C2f-bno"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Video Flicker or a Bad Cut? A Frame-by-Frame Check",
+      "summary": "Is that a brightness pulse, a lighting change, or a cut? This short editing guide shows a practical way to inspect the picture before choosing a repair. We made a controlled 12-second example from one continuous moving s",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Gsb9rFFK1kw",
+      "publishedAt": "2026-12-04T09:26:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Gsb9rFFK1kw"
         }
       ],
       "related": []

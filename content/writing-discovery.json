@@ -2115,7 +2115,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!ysVN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe34b07f8-203c-4317-83df-33bb4893dd1d_1536x1024.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!OrgJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4837db54-2455-4eec-ab0f-77d774820a98_1536x1024.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -4750,6 +4750,17 @@
       "coverImage": "https://i.ytimg.com/vi/GPfkz36JWbI/hqdefault.jpg",
       "videoDescription": "One man. Two selves. A familiar nightmare in a different language.\n\nExplore Robert Louis Stevenson's The Strange Case of Dr. Jekyll and Mr. Hyde in a layered edition with English, Toki Pona and sitelen pona. This short book trailer includes a real Toki Pona reading and a glimpse of the vocabulary game created around the book.\n\nBOOK AND EDITION DETAILS\nhttps://abvx.xyz/books/the-strange-case-of-dr-jekyll-and-mr-hyde-in-toki-pona\n\nPLAY THE READING DUEL\nhttps://playmcp.io/g/g_Zr0bwMnL\nChoose the Toki Pona meaning: correct answers help Jekyll, mistakes strengthen Hyde. First to five; a rotating bank of 29 words gives each replay a different selection.\n\nPRODUCTION\nCreated with Framewright using a game-based virtual set, authored typography and actual scripted gameplay footage. English narration: Supertonic3F1 synthetic voice. Toki Pona reading: a real recording by the book creator. Visual performances were generated for the game. The excerpt graphics are designed typography, not a facsimile of a printed page.\n\n#TokiPona #JekyllAndHyde #SitelenPona",
       "addedAt": "2026-10-19T11:53:28.752Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Video Flicker or a Bad Cut? A Frame-by-Frame Check",
+      "url": "https://www.youtube.com/watch?v=Gsb9rFFK1kw",
+      "publishedAt": "2026-12-04T09:26:30.000Z",
+      "excerpt": "Is that a brightness pulse, a lighting change, or a cut? This short editing guide shows a practical way to inspect the picture before choosing a repair. We made a controlled 12-second example from one continuous moving s",
+      "coverImage": "https://i.ytimg.com/vi/Gsb9rFFK1kw/hqdefault.jpg",
+      "videoDescription": "Is that a brightness pulse, a lighting change, or a cut? This short editing guide shows a practical way to inspect the picture before choosing a repair.\n\nWe made a controlled 12-second example from one continuous moving shot: added brightness pulses, a hard crop edit at six seconds, and a gradual transition. FrameLens, using its default fast-cut detector, found the hard edit exactly at frame 144 and reported no extra cuts during the pulses. The gradual transition was not reported. This is one controlled example; wider accuracy remains unmeasured.\n\nThe second production test turns the actual frame measurements into a native editable draw.io diagram. Its curve is useful context, but average brightness alone cannot classify every transition. For your own edit: play the suspect moment, step across its boundary, and compare the objects and their motion. Then choose exposure repair, transition work, or an edit adjustment.\n\nCHAPTERS\n0:00 Flicker or a cut?\n0:21 Our controlled test\n0:35 Read the measured signal\n0:47 The transition it missed\n1:02 Three checks before repair\n\nTOOLS AND METHOD\nFrameLens: https://github.com/suqivision/framelens-ai\nPySceneDetect detector documentation: https://www.scenedetect.com/docs/api/detectors.html\nNative editable graphics: https://github.com/MitchStares/drawio-design\nDiagram playback was animated in our existing local editing adapter. The graphic clock shows source time. It is a replay of measurements, not live inference speed. The slow boundary replay is labelled in the film.\n\nFOOTAGE CREDITS\nEditing workspace — Jakub Zerdzicki / Pexels: https://www.pexels.com/video/modern-photo-editing-workspace-setup-36512046/\nCamera detail — Cemrecan Yurtman / Pexels: https://www.pexels.com/video/professional-camera-close-up-for-cinematography-30728857/\nNight street — Marc Espejo / Pexels: https://www.pexels.com/video/nighttime-street-view-with-cars-in-motion-37281800/\nPexels licence: https://www.pexels.com/license/\nStock camera/street footage is illustrative. Brightness pulses and crop edits in the test were added by us. Original source audio omitted.\n\nEnglish synthetic narration, original quiet instrumental score and the canonical Framewright logo/sound ending. YouTube subtitles are supplied separately.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#VideoEditing #Flicker #JumpCuts #FrameLens #Filmmaking",
+      "addedAt": "2026-12-04T09:50:26.372Z",
       "addedAtBasis": "observed"
     },
     {

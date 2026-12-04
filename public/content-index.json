@@ -10969,7 +10969,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T20:50:29.014Z",
+      "updatedAt": "2026-12-04T23:36:48.060Z",
       "tags": [],
       "links": [],
       "related": []
@@ -25049,6 +25049,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=O2skpeL-RjY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "ZERO CENSUS — Whose Body Is This? | Episode I",
+      "summary": "One registered identity. Two local voices. A routine body replacement becomes a question the registry cannot answer. Jun is asked to stop the deletion of an earlier session. The replacement is alive. The old shell is sil",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/1-qA1gc_ofk",
+      "publishedAt": "2026-12-04T23:28:47.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=1-qA1gc_ofk"
         }
       ],
       "related": []

@@ -10900,7 +10900,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T15:50:13.667Z",
+      "updatedAt": "2026-12-04T17:12:02.444Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22860,6 +22860,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=OHU26SiXCoU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Trustable Review: Testing Document Checks, Sources and Report Exports",
+      "summary": "What does Trustable actually check—and what do its percentages mean? We tested its document input, source attachments, claim-by-claim review, passage navigation and PDF/JSON exports, then checked a real published article",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Lbj1eOANkFU",
+      "publishedAt": "2026-12-04T16:56:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Lbj1eOANkFU"
         }
       ],
       "related": []

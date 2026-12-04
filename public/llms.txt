@@ -1209,6 +1209,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/lb-8Pn9K_bs
   Summary: OpenAI just launched Businesses in ChatGPT, allowing companies to claim their business profiles, manage product information, and even create their own AI agents directly inside ChatGPT. This could fundamentally change ho
 
+- Trustable Review: Testing Document Checks, Sources and Report Exports
+  URL: https://abvx.xyz/writing/videos/Lbj1eOANkFU
+  Summary: What does Trustable actually check—and what do its percentages mean? We tested its document input, source attachments, claim-by-claim review, passage navigation and PDF/JSON exports, then checked a real published article
+
 - App Store Compliance: AI Skill for Apple App Store & Google Play Pre-Release Audits
   URL: https://abvx.xyz/writing/videos/LePJdp6t9Rg
   Summary: Building an application with AI is becoming easier. Getting it approved by Apple App Store and Google Play is another challenge entirely. App Store Compliance is an open-source AI agent skill designed to audit your appli

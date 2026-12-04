@@ -10969,7 +10969,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T20:23:28.935Z",
+      "updatedAt": "2026-12-04T20:50:29.014Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16865,6 +16865,29 @@
         }
       ],
       "collection": "kitchen-notes"
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "My Year-End Productivity 🧠🛷 #AIHumor #Productivity #AIMemes",
+      "summary": "AI assistants: pulling the whole operation forward. My brain: technically still on the team. A little winter meme about what keeps my productivity going at the end of the year. The original model labels and “My Brain” pu",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/3f7oosNlGKY",
+      "publishedAt": "2026-12-04T20:35:29.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=3f7oosNlGKY"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",

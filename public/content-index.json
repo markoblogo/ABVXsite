@@ -10900,7 +10900,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T02:19:46.889Z",
+      "updatedAt": "2026-12-04T08:00:29.125Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19601,6 +19601,42 @@
       "links": [],
       "publishedAt": "2026-12-03",
       "updatedAt": "2026-12-03",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #89 — Looking Beyond the Wound",
+      "summary": "Ten translated notebook fragments on looking beyond the wound.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-89-looking-beyond-the-wound",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #90 — Helplessness and the Wish to Control",
+      "summary": "Ten translated notebook fragments on helplessness and the wish to control.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-90-helplessness-and-the-wish-to-control",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
       "related": []
     },
     {

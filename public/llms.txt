@@ -221,6 +221,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/3WcaSS67C54
   Summary: ArcBrush 1.7 is here, bringing real-time 3D material previews, PBR texture creation, a built-in pixel art editor, Photoshop PSD support, and new tools for digital artists and game developers. ArcBrush is a node-based ima
 
+- FLUX 3.1 vs Nano Banana 2.1: Faster, Cheaper AI Images. But Where Are the Open Weights?
+  URL: https://abvx.xyz/writing/videos/3Y8UvVmO_Bw
+  Summary: Black Forest Labs has released FLUX 3.1 Image, promising faster AI image generation, significantly lower API prices, improved editing capabilities, and quality that nominally surpasses Google's Nano Banana 2.1. Sounds gr
+
 - Stop Folding the Same Paper Plane: 109 Designs to Try
   URL: https://abvx.xyz/writing/videos/3zh2QfO5iXM
   Summary: Still folding the same paper dart? Foldable Flight has 109 paper airplane designs to explore—and a useful way to choose your next one by paper size, difficulty and flight style. In this short website tour, we browse the

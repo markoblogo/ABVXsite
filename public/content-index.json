@@ -10946,7 +10946,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-04T18:50:40.586Z",
+      "updatedAt": "2026-12-04T19:37:09.072Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13352,6 +13352,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=GmJzHfmfha0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google Pillowfort: Create 2D and 3D Games with AI | The Future of Vibe Coding for Games",
+      "summary": "Google Labs now has two platforms exploring the future of AI-powered game creation: Playground and Pillowfort. Pillowfort is a new experimental tool that allows users to create small 2D and 3D games by combining drawing,",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/9W2JrMCu5lE",
+      "publishedAt": "2026-12-04T19:12:55.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=9W2JrMCu5lE"
         }
       ],
       "related": []
@@ -16908,6 +16931,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Sdeo924zVf0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Nereo AI Review: Five Image and Video Tests, Actual Credit Costs",
+      "summary": "What can Nereo actually produce, and how many credits does a useful attempt cost? This practical Nereo review follows five image and video tests, with native downloads, visible limitations and the actual credit deduction",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/EokWX6u3RT0",
+      "publishedAt": "2026-12-04T19:18:48.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=EokWX6u3RT0"
         }
       ],
       "related": []

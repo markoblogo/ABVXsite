@@ -449,6 +449,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/9Pd1Wd-AS9w
   Summary: Forget those tiny self-balancing Arduino robots. Researchers just taught a neural network to balance a FIVE-TON construction loader on two wheels. And that's only the beginning. Meet Heavy Metal Acrobatics, a robotics re
 
+- Google Pillowfort: Create 2D and 3D Games with AI | The Future of Vibe Coding for Games
+  URL: https://abvx.xyz/writing/videos/9W2JrMCu5lE
+  Summary: Google Labs now has two platforms exploring the future of AI-powered game creation: Playground and Pillowfort. Pillowfort is a new experimental tool that allows users to create small 2D and 3D games by combining drawing,
+
 - Quantum Gravity from the Null Cone — New Paper Explained
   URL: https://abvx.xyz/writing/videos/9wFEHvzcsKM
   Summary: Can gravity be described quantum mechanically without the usual perturbative infinities? This visual explainer follows a new null-cone proposal by Stanford physicist Venkatesa Chandrasekaran. We walk through light cones
@@ -712,6 +716,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - ByteDance Seed Audio 1.5: 6-Minute AI Audio Generation, Video Dubbing & Voice Cloning
   URL: https://abvx.xyz/writing/videos/eoFbt0zh1Vc
   Summary: ByteDance has introduced Seed Audio 1.5, a multimodal AI audio generation model capable of producing complete soundscapes, multi-character dialogue, sound effects, ambient audio, background music, and multilingual video
+
+- Nereo AI Review: Five Image and Video Tests, Actual Credit Costs
+  URL: https://abvx.xyz/writing/videos/EokWX6u3RT0
+  Summary: What can Nereo actually produce, and how many credits does a useful attempt cost? This practical Nereo review follows five image and video tests, with native downloads, visible limitations and the actual credit deduction
 
 - Kimi K3.1 Pro Generates Interactive 3D Worlds From Text | Three.js + AI
   URL: https://abvx.xyz/writing/videos/eqqcp_RuzB0

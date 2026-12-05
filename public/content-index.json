@@ -11038,7 +11038,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T17:11:43.598Z",
+      "updatedAt": "2026-12-05T17:52:20.669Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20334,6 +20334,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=n9hucqF6Uuc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "RAM Altman: Stealing RAM to Hit a Quarterly Target | Browser Game First Look",
+      "summary": "The shareholders need more RAM. Unfortunately, it is inside your computer. RAM Altman turns that premise into a free browser game with sneaking, tiny suburban houses and a quarterly memory target. In this first look, I u",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/69JM1mmBjXI",
+      "publishedAt": "2026-12-05T17:46:28.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=69JM1mmBjXI"
         }
       ],
       "related": []

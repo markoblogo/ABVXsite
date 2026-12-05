@@ -11038,7 +11038,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T15:22:43.718Z",
+      "updatedAt": "2026-12-05T16:13:43.510Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23891,6 +23891,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=5qqTq-xj1Ic"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Wan 4.0 (Black Falcon): 6 Stunning 45-Second AI Video Tests in 1080p",
+      "summary": "Wan 4.0 appears to have entered the AI video generation race, and the first results are seriously impressive. A mysterious video generation model called Black Falcon has appeared on Higgsfield Arena, reportedly taking th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/bPCDvrejxQI",
+      "publishedAt": "2026-12-05T15:56:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=bPCDvrejxQI"
         }
       ],
       "related": []

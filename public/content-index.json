@@ -10969,7 +10969,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T09:01:09.734Z",
+      "updatedAt": "2026-12-05T11:38:41.112Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14112,6 +14112,29 @@
           "Spicy ginger beer: add a 2–3 mm slice of fresh hot pepper to one freshly filled bottle and leave it through the same secondary fermentation period."
         ]
       }
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Horizon Lock and Stabilization: What Does the Crop Remove?",
+      "summary": "Horizon lock can straighten your footage while removing important parts of the shot. This short practical guide shows what to inspect before you accept the crop. We built a controlled Blender scene with the same camera p",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MdKhuVPx4t4",
+      "publishedAt": "2026-12-05T11:24:52.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MdKhuVPx4t4"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",

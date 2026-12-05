@@ -1333,6 +1333,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/mCIEj22D2y4
   Summary: OpenAI just launched ChatGPT Wallet, allowing its dots AI agents to complete purchases on your behalf without accessing your actual credit card details. Your AI agent can now find a product, navigate checkout, and pay fo
 
+- Horizon Lock and Stabilization: What Does the Crop Remove?
+  URL: https://abvx.xyz/writing/videos/MdKhuVPx4t4
+  Summary: Horizon lock can straighten your footage while removing important parts of the shot. This short practical guide shows what to inspect before you accept the crop. We built a controlled Blender scene with the same camera p
+
 - Go-Snow Update: Interactive Desktop Snow, Worms-Style Gameplay and a Voxel Cat
   URL: https://abvx.xyz/writing/videos/mDr_qAoewZg
   Summary: What started as a simple desktop snow effect has evolved into an interactive winter playground featuring snow physics, destructible snowmen, Worms-inspired gameplay, explosions, and an unpredictable orange voxel cat. Go-

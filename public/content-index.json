@@ -11038,7 +11038,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T15:13:00.243Z",
+      "updatedAt": "2026-12-05T15:22:43.718Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20725,6 +20725,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=sxNOIkx2UH4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Running Qwen3.6-35B on RTX 3090 Without Linux or CUDA | 528KB Bare-Metal AI Engine",
+      "summary": "Who needs Linux, CUDA, NVIDIA drivers, or even a conventional operating system to run a large language model? Developer alesha-pro has demonstrated Qwen3.6-35B-A3B running directly on an NVIDIA RTX 3090 with a 64K contex",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/RgGA-aFtEXk",
+      "publishedAt": "2026-12-05T15:16:32.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=RgGA-aFtEXk"
         }
       ],
       "related": []

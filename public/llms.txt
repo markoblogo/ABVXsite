@@ -2025,6 +2025,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/tmnlZ0lrjrI
   Summary: Why do some animations created with Claude look like animated films, while others look like PowerPoint presentations? The difference is not necessarily the AI model or the prompt. It is often the choice of tools availabl
 
+- Brik Review: Custom AI Design Tools Tested on Images and Video
+  URL: https://abvx.xyz/writing/videos/TQttD_92l2w
+  Summary: Brik is a browser-based creative platform by Wix where a prompt can become an adjustable design tool. I tested it with existing images and video from our science-fiction series ZERO CENSUS, then checked the downloaded fi
+
 - Arkivism: Free AI Search Engine for 4 Million Public Domain Images and 27,000 Videos
   URL: https://abvx.xyz/writing/videos/ttrLcrjjAns
   Summary: Imagine searching millions of historical photographs, paintings, scientific illustrations, and archival videos using natural language instead of complicated archive catalogs and exact keywords. Arkivism is a free semanti

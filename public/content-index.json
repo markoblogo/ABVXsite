@@ -9109,6 +9109,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Brik Review: Custom AI Design Tools Tested on Images and Video",
+      "summary": "Brik is a browser-based creative platform by Wix where a prompt can become an adjustable design tool. I tested it with existing images and video from our science-fiction series ZERO CENSUS, then checked the downloaded fi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/TQttD_92l2w",
+      "publishedAt": "2026-12-05T20:41:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=TQttD_92l2w"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Bruno Simon’s Portfolio Let Me Drive Across the Sea",
       "summary": "I opened creative developer Bruno Simon’s portfolio and ended up driving across the sea. This interactive browser world has roads, obstacles, playful objects and plenty of places to explore. In my recording, the keyboard",
       "canonicalUrl": "https://abvx.xyz/writing/videos/_ziZIZ9nj0w",
@@ -11038,7 +11061,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T19:38:26.127Z",
+      "updatedAt": "2026-12-05T20:51:48.641Z",
       "tags": [],
       "links": [],
       "related": []

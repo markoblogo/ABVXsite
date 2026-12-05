@@ -11038,7 +11038,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T18:52:08.692Z",
+      "updatedAt": "2026-12-05T19:38:26.127Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18182,6 +18182,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=NVeMJLidncU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "PlayMyPS5: One Console, Five-Minute Turns, the Whole Internet",
+      "summary": "Remember the friend whose house had the only PlayStation? PlayMyPS5 takes that shared gaming night and opens the queue to the internet: one console, five-minute turns, and a crowd trying to finish the same GTA VI story. ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/gdnkQmjy5Kg",
+      "publishedAt": "2026-12-05T19:19:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=gdnkQmjy5Kg"
         }
       ],
       "related": []

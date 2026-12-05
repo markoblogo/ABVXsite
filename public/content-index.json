@@ -9017,6 +9017,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Borderlands Science: How Gamers Helped Train AI to Study Gut Bacteria",
+      "summary": "Borderlands 3 players helped scientists study the human gut microbiome by solving colourful puzzles. Their solutions later helped train specialised AI agents. This is the story behind Borderlands Science—and what the new",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ArfmxCNCaRU",
+      "publishedAt": "2026-12-05T21:44:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ArfmxCNCaRU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Boris FX Silhouette 2027: AI Rotoscoping, Matte ML & Video Object Removal",
       "summary": "Boris FX has released Silhouette 2027, introducing new AI-powered rotoscoping, intelligent masking, video inpainting, object removal, and improved compositing workflows for professional VFX artists. One of the establishe",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ykfmqaB6rco",
@@ -11061,7 +11084,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T20:51:48.641Z",
+      "updatedAt": "2026-12-05T21:51:53.052Z",
       "tags": [],
       "links": [],
       "related": []

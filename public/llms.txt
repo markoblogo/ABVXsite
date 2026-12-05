@@ -505,6 +505,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/aPUm9hNAkmQ
   Summary: What if you could give Claude Code an entire Mac of its own? Not just terminal access. Not a browser sandbox. An actual macOS desktop, running inside your terminal. Meet terminal-mac, a free, open-source project that let
 
+- Borderlands Science: How Gamers Helped Train AI to Study Gut Bacteria
+  URL: https://abvx.xyz/writing/videos/ArfmxCNCaRU
+  Summary: Borderlands 3 players helped scientists study the human gut microbiome by solving colourful puzzles. Their solutions later helped train specialised AI agents. This is the story behind Borderlands Science—and what the new
+
 - ZBrush 2027 Is Here! New UV Editor, Selection Sets & 3D Layers on iPad
   URL: https://abvx.xyz/writing/videos/ARzcWP-T6RQ
   Summary: Maxon just released ZBrush 2027.0 for desktop and iPad, and this update brings some genuinely useful improvements to digital sculpting. Here's what's new. 1. A Proper UV Editor in ZBrush Desktop This is probably the bigg

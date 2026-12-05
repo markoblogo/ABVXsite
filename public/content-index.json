@@ -8902,6 +8902,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Black Forest Labs FLUNG 8B: Why the Creators of FLUX Are Building a Flow Matching LLM",
+      "summary": "Black Forest Labs, the company behind the FLUX image generation models, has unexpectedly entered the language modeling research space with FLUNG 8B. And yes, this time the weights are available. FLUNG stands for FLUX + l",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/aVag_OmYiCc",
+      "publishedAt": "2026-12-05T14:59:32.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=aVag_OmYiCc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Blend Online: Real-Time Multiplayer Collaboration in Blender",
       "summary": "What if Blender worked like Google Docs, allowing multiple 3D artists to edit the same scene at the same time? Blend Online is a new Blender add-on developed by Pamir Bal that introduces real-time multiplayer collaborati",
       "canonicalUrl": "https://abvx.xyz/writing/videos/46Uv1zGXIUg",
@@ -11015,7 +11038,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T14:51:28.856Z",
+      "updatedAt": "2026-12-05T15:13:00.243Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20108,6 +20131,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=HhNpeHLAtP4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Qwen4-35B-A3B on RTX 3060: 262K Context and 44 Tokens/s with Just 12GB VRAM",
+      "summary": "Running a 35-billion-parameter multimodal AI model with a 262,000-token context window on a single NVIDIA RTX 3060? Apparently, you don't need an expensive workstation to experiment with long-context language models anym",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/fSKMAwmGb2E",
+      "publishedAt": "2026-12-05T15:09:28.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=fSKMAwmGb2E"
         }
       ],
       "related": []

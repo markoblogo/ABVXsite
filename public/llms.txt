@@ -1809,6 +1809,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/R7tLy8WPIyg
   Summary: Telegram has released the beta version of Dictator, its new AI agent harness for macOS. Following an earlier demonstration of the project, users can now install the application and explore its integration with Telegram c
 
+- The Clip Is Real. The Missing Context Changes Everything.
+  URL: https://abvx.xyz/writing/videos/r8hXlXDwvNE
+  Summary: Real words can still lose their meaning when a short video leaves out the condition that belongs to the claim. We demonstrate the edit, repair it, and test whether a visual reviewer notices the difference. This is an ori
+
 - Run macOS Apps on Windows? Meet WSM, the WSL-Inspired Experiment
   URL: https://abvx.xyz/writing/videos/rAZqylAHEDA
   Summary: Can you run macOS apps on Windows 11? WSM (Windows Subsystem for macOS) is an experimental project inspired by WSL. It runs macOS locally in a virtual machine and displays supported Mac apps in separate windows alongside

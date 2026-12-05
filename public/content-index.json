@@ -11038,7 +11038,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T16:13:43.510Z",
+      "updatedAt": "2026-12-05T16:38:24.276Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21934,6 +21934,29 @@
         }
       ],
       "collection": "kitchen-notes"
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "The Clip Is Real. The Missing Context Changes Everything.",
+      "summary": "Real words can still lose their meaning when a short video leaves out the condition that belongs to the claim. We demonstrate the edit, repair it, and test whether a visual reviewer notices the difference. This is an ori",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/r8hXlXDwvNE",
+      "publishedAt": "2026-12-05T16:16:12.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=r8hXlXDwvNE"
+        }
+      ],
+      "related": []
     },
     {
       "type": "working-story",

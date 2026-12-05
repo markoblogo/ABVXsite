@@ -777,6 +777,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/f4FOeK8bSvk
   Summary: Remember when GTA San Andreas missions were about stealing cars, escaping the police, and surviving Los Santos? Well, it's 2026. Now CJ has to build an AI startup using Claude Code. Someone created a custom GTA San Andre
 
+- NVIDIA DGX B200 Startup Sound: What a $515,000 AI Supercomputer Sounds Like
+  URL: https://abvx.xyz/writing/videos/fbzqgt3COz8
+  Summary: Turn up the volume. This is what half a million dollars of artificial intelligence infrastructure sounds like. The NVIDIA DGX B200 is an enterprise AI supercomputer featuring eight NVIDIA Blackwell GPUs inside a single s
+
 - Mrdoob’s Erosion: A Procedural Canyon Running in Your Browser
   URL: https://abvx.xyz/writing/videos/fCpgoUS-L8c
   Summary: A mirror ball rolls through a sandstone slot canyon generated in code. Erosion is day 19 of mrdoob’s Codevember 2026: a small browser world with procedural rock, falling sand, bounced illumination and a controllable came

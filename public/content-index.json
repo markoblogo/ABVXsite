@@ -11038,7 +11038,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T17:52:20.669Z",
+      "updatedAt": "2026-12-05T18:52:08.692Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17299,6 +17299,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=sy-s4Rvn0hI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "NVIDIA DGX B200 Startup Sound: What a $515,000 AI Supercomputer Sounds Like",
+      "summary": "Turn up the volume. This is what half a million dollars of artificial intelligence infrastructure sounds like. The NVIDIA DGX B200 is an enterprise AI supercomputer featuring eight NVIDIA Blackwell GPUs inside a single s",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/fbzqgt3COz8",
+      "publishedAt": "2026-12-05T18:39:16.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=fbzqgt3COz8"
         }
       ],
       "related": []

@@ -1453,6 +1453,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/n5HYXnUWoNY
   Summary: What happens when you give two powerful AI models exactly the same creative challenge? One developer decided to find out. They tested GPT-6 Astra against DeepSeek V4.1-1017 Flash, using the same prompt and maximum reason
 
+- Before You Let AI Rewrite Your Code, Capture One Result
+  URL: https://abvx.xyz/writing/videos/n5zeTdTZA-s
+  Summary: Before you let an AI assistant rewrite a legacy tool, save one result you can run again. A cleaner implementation can still change the answer—even by one cent. We use an original calculator demonstration to show why the
+
 - This Tiny Chip Lets a Test Tube Report Live
   URL: https://abvx.xyz/writing/videos/N6BoSZ4Fykk
   Summary: Two test tubes finish at the same temperature. What happened before that reading? In this explainer, an illustrative chart shows why the entire temperature curve matters. A team working with Stanford, Cornell and other r

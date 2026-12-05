@@ -8833,6 +8833,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Before You Let AI Rewrite Your Code, Capture One Result",
+      "summary": "Before you let an AI assistant rewrite a legacy tool, save one result you can run again. A cleaner implementation can still change the answer—even by one cent. We use an original calculator demonstration to show why the ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/n5zeTdTZA-s",
+      "publishedAt": "2026-12-05T23:13:01.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=n5zeTdTZA-s"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Before You Render the Whole Video, Check These 3 Seconds",
       "summary": "A small title overlap can hide in an otherwise finished edit. We test a practical habit: review the problem range, make one controlled change, then watch the complete final export. This short film uses two real local exp",
       "canonicalUrl": "https://abvx.xyz/writing/videos/nkQaoGb1EAo",
@@ -11084,7 +11107,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T21:51:53.052Z",
+      "updatedAt": "2026-12-05T23:38:34.652Z",
       "tags": [],
       "links": [],
       "related": []

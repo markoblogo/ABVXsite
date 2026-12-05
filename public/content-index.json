@@ -11038,7 +11038,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T16:38:24.276Z",
+      "updatedAt": "2026-12-05T17:11:43.598Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12354,6 +12354,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=3qA7K-G0VXk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Fujitsu Kozuchi PHOTON 35B: Japan's New LLM and Up to 11x Faster AI Inference",
+      "summary": "Japan is making a major move in the global large language model race. On December 4, 2026, Fujitsu introduced Kozuchi PHOTON 35B A3B, a language model trained from scratch in Japan, alongside an architecture that can dra",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/kxRLyT95MBM",
+      "publishedAt": "2026-12-05T17:05:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=kxRLyT95MBM"
         }
       ],
       "related": []

@@ -1233,6 +1233,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Kx1ftrOWQm8
   Summary: Чому ціна на зерно може відрізнятися навіть в один день? Базис поставки, якість, місце й логістика допомагають зрозуміти ціну фізичного аграрного ринку. 📘 «Практичний гайд по спотовому ринку» — безкоштовна українська кн
 
+- Fujitsu Kozuchi PHOTON 35B: Japan's New LLM and Up to 11x Faster AI Inference
+  URL: https://abvx.xyz/writing/videos/kxRLyT95MBM
+  Summary: Japan is making a major move in the global large language model race. On December 4, 2026, Fujitsu introduced Kozuchi PHOTON 35B A3B, a language model trained from scratch in Japan, alongside an architecture that can dra
+
 - Telegram Dictator: A New AI Desktop Agent for Mac With Its Own Linux VM
   URL: https://abvx.xyz/writing/videos/kYh_e3cIx3o
   Summary: Telegram is building its own AI desktop agent for macOS. And they decided to call it Dictator. Yes, seriously. A new preview has appeared on Telegram's macOS beta website, showing a separate AI agent application with its

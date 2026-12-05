@@ -8833,6 +8833,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Before You Render the Whole Video, Check These 3 Seconds",
+      "summary": "A small title overlap can hide in an otherwise finished edit. We test a practical habit: review the problem range, make one controlled change, then watch the complete final export. This short film uses two real local exp",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/nkQaoGb1EAo",
+      "publishedAt": "2026-12-05T14:31:58.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=nkQaoGb1EAo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Bencho: 182 UI Sound Effects with WAV Downloads, React Components & MCP Integration",
       "summary": "Most AI-generated applications focus on visual design, functionality, and animations. But what about sound? Bencho introduces a library of 182 UI sound effects designed to make digital interfaces feel more responsive, in",
       "canonicalUrl": "https://abvx.xyz/writing/videos/s2hpHF2Wr4k",
@@ -10969,7 +10992,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-05T11:38:41.112Z",
+      "updatedAt": "2026-12-05T14:38:06.360Z",
       "tags": [],
       "links": [],
       "related": []

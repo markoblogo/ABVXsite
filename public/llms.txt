@@ -1953,6 +1953,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/sHj9J1fM_4Q
   Summary: We've been promised flying cars for decades. And somehow, we've finally reached the point where someone is actually building one. Meet the Alef Model A, a $300,000 electric flying car designed to drive on ordinary roads,
 
+- Compare CSV Records by ID: Find the Real Change
+  URL: https://abvx.xyz/writing/videos/sJtvfibvfwk
+  Summary: What really changed when every row looks different? We compare fictional CSV snapshots by stable ID, normalise timezones, and trace the result in an editable draw.io diagram. The local test imports the original CSVs into
+
 - ComfyUI Cloud Now Supports Custom Builds: Your Nodes, LoRAs & GPUs via API
   URL: https://abvx.xyz/writing/videos/SK3B0WyrE8Y
   Summary: ComfyUI just made one of its biggest cloud workflow upgrades. You can now package your own custom ComfyUI environment, including custom nodes, models, LoRAs, and Python dependencies, and deploy it to Comfy Cloud. The res

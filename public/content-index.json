@@ -11122,6 +11122,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Compare CSV Records by ID: Find the Real Change",
+      "summary": "What really changed when every row looks different? We compare fictional CSV snapshots by stable ID, normalise timezones, and trace the result in an editable draw.io diagram. The local test imports the original CSVs into",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/sJtvfibvfwk",
+      "publishedAt": "2026-12-06T14:51:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=sJtvfibvfwk"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "editorial-series",
       "section": "writing",
       "ecosystem": "Writing",
@@ -11130,7 +11153,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-06T13:52:07.972Z",
+      "updatedAt": "2026-12-06T15:12:36.028Z",
       "tags": [],
       "links": [],
       "related": []

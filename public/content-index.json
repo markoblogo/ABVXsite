@@ -11176,7 +11176,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-06T17:38:45.439Z",
+      "updatedAt": "2026-12-06T21:12:51.130Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16113,6 +16113,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=YRspiuJsJ20"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Les Folies Douces à Thouaré-sur-Loire : art, Noël et univers Ghibli",
+      "summary": "Une galerie, des créations singulières, une boutique éphémère autour de l’univers Ghibli et une cour qui s’illumine à la nuit tombée : bienvenue aux Folies Douces, à Thouaré-sur-Loire, près de Nantes. Cette courte promen",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/_7LQKnUuX0c",
+      "publishedAt": "2026-12-06T21:08:32.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=_7LQKnUuX0c"
         }
       ],
       "related": []

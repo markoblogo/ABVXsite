@@ -1293,6 +1293,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/LEuUaNL1R4A
   Summary: Remember when upscaling a short AI video meant waiting several minutes, or sometimes even longer? Well, things are getting considerably faster. ComfyUI just added support for RelayVSR, an open-source AI video upscaler ca
 
+- Magnitude: Run Qwen4 35B on a 4GB GPU | Local AI with VRAM, RAM and SSD Offloading
+  URL: https://abvx.xyz/writing/videos/LI8iMRVblQQ
+  Summary: What if your SSD could become an extension of your GPU memory, allowing you to run powerful AI models on hardware you already own? Magnitude is a free, open-source AI inference engine that distributes language model weig
+
 - These Robots Use Living Muscle. Here’s How They Move
   URL: https://abvx.xyz/writing/videos/LIbkbgDCgKM
   Summary: Tiny robots can jump, swim, walk and grip using engineered living muscle. But the key idea in this ETH Zurich research is how the muscle and its soft scaffold are designed together. This short explainer combines real res
@@ -1388,6 +1392,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - ReelMimic: AI Agents Recreate Video Styles in 2D | Claude Code & Codex
   URL: https://abvx.xyz/writing/videos/mdrl-bQF3Zk
   Summary: Someone just brought the golden age of DOS file managers back to life. Except this time, they're running AI agents. Meet AI-Commander, a new open-source terminal interface built by developer Mikhail Malyshev. And I have
+
+- This Snake Escapes Danger by Doing Cartwheels | Incredible Slow-Motion Wildlife Footage
+  URL: https://abvx.xyz/writing/videos/meSzO-BYGKU
+  Summary: Who needs legs when you can escape danger by turning yourself into a wheel? Biologists from Toho University in Japan have studied one of the most unusual escape mechanisms in the animal kingdom: cartwheeling snakes. The
 
 - Claude Opus 5.5 Destroyed GPT-6 & Gemini in an AI Sailing Race | The Autopilot Experiment
   URL: https://abvx.xyz/writing/videos/MfaQeGwm0Lg

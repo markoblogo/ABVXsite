@@ -11153,7 +11153,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-06T16:12:45.243Z",
+      "updatedAt": "2026-12-06T16:22:56.764Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16182,6 +16182,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=r0KhDl19nKc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Magnitude: Run Qwen4 35B on a 4GB GPU | Local AI with VRAM, RAM and SSD Offloading",
+      "summary": "What if your SSD could become an extension of your GPU memory, allowing you to run powerful AI models on hardware you already own? Magnitude is a free, open-source AI inference engine that distributes language model weig",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/LI8iMRVblQQ",
+      "publishedAt": "2026-12-06T16:18:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=LI8iMRVblQQ"
         }
       ],
       "related": []
@@ -23323,6 +23346,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=rGz5ialbeXI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "This Snake Escapes Danger by Doing Cartwheels | Incredible Slow-Motion Wildlife Footage",
+      "summary": "Who needs legs when you can escape danger by turning yourself into a wheel? Biologists from Toho University in Japan have studied one of the most unusual escape mechanisms in the animal kingdom: cartwheeling snakes. The ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/meSzO-BYGKU",
+      "publishedAt": "2026-12-06T16:12:41.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=meSzO-BYGKU"
         }
       ],
       "related": []

@@ -1025,6 +1025,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Hx3SofxSuCc
   Summary: VIDEO REBIRTH just compressed MiniMax-H3 from roughly 31 billion parameters to under 14 billion, and made it generate video AND sound in just six sampling steps. Meet HyperFlow H3 Flash, the latest release in the HyperFl
 
+- FreeDJ-3000 / OpenDeck Review: Browser DJ Tests on Our Music
+  URL: https://abvx.xyz/writing/videos/Hxs8Z5CtWts
+  Summary: Can a club-style DJ deck be useful in a video creator’s music workflow? We test FreeDJ-3000 / OpenDeck in the browser with AI Logic and Techno Viking from our own music stock. Watch tempo adjustment, Master Tempo switchi
+
 - This FREE ASCII Art Generator Turns Photos & Videos Into 4K Retro Visuals
   URL: https://abvx.xyz/writing/videos/hyWZOIu0NjY
   Summary: Here's a beautiful little free tool for turning ordinary images and videos into ASCII art, Braille patterns, halftone graphics, dithering, and even toy-brick mosaics. Meet the ASCII Art Generator from Devault. No Photosh

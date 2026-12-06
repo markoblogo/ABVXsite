@@ -11176,7 +11176,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-06T16:37:45.700Z",
+      "updatedAt": "2026-12-06T17:38:45.439Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12386,6 +12386,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=pByrCDOJ0EM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "FreeDJ-3000 / OpenDeck Review: Browser DJ Tests on Our Music",
+      "summary": "Can a club-style DJ deck be useful in a video creator’s music workflow? We test FreeDJ-3000 / OpenDeck in the browser with AI Logic and Techno Viking from our own music stock. Watch tempo adjustment, Master Tempo switchi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Hxs8Z5CtWts",
+      "publishedAt": "2026-12-06T17:33:47.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Hxs8Z5CtWts"
         }
       ],
       "related": []

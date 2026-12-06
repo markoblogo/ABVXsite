@@ -5416,6 +5416,17 @@
     },
     {
       "source": "youtube",
+      "title": "FreeDJ-3000 / OpenDeck Review: Browser DJ Tests on Our Music",
+      "url": "https://www.youtube.com/watch?v=Hxs8Z5CtWts",
+      "publishedAt": "2026-12-06T17:33:47.000Z",
+      "excerpt": "Can a club-style DJ deck be useful in a video creator’s music workflow? We test FreeDJ-3000 / OpenDeck in the browser with AI Logic and Techno Viking from our own music stock. Watch tempo adjustment, Master Tempo switchi",
+      "coverImage": "https://i.ytimg.com/vi/Hxs8Z5CtWts/hqdefault.jpg",
+      "videoDescription": "Can a club-style DJ deck be useful in a video creator’s music workflow? We test FreeDJ-3000 / OpenDeck in the browser with AI Logic and Techno Viking from our own music stock.\n\nWatch tempo adjustment, Master Tempo switching, hot cue storage and recall, a 4 → 2 → 1 → 2 beat loop, SLIP exit, jog/reverse controls and the alternative XDJ screen. The short loop edit is retained as a listening candidate for future video work.\n\nThe published browser build was mirrored locally without changing its application files, using the documented track URL parameter. Our music stayed local. Recording uses a separate adapter. The two-track equal-power transition is assembled outside the single-deck demo; it changes tempo deliberately and is not a beatmatched native mix.\n\nPro DJ Link, hardware compatibility and the wider desktop/mobile project are discussed from the project documentation. We did not test physical CDJ/XDJ networking or stems. Output and delivery checks do not replace listening or creative review.\n\nSources\nProject and source: https://github.com/audiodestrukt/freedj-3000\nBrowser demo: https://audiodestrukt.github.io/freedj-3000/\nOpenDeck DJ: https://apps.apple.com/app/id6807472453\nBuild reviewed: 253690e; project code GPL-2.0-or-later. Software and music rights are separate.\n\nMusic: AI Logic and Techno Viking, supplied from the creator’s existing music stock. Narration: local synthetic English voice, Kokoro. Screen captures and edit: Framewright.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#FreeDJ3000 #OpenDeckDJ #DJSoftware #OpenSource #MusicForVideo",
+      "addedAt": "2026-12-06T17:38:45.439Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "This FREE ASCII Art Generator Turns Photos & Videos Into 4K Retro Visuals",
       "url": "https://www.youtube.com/watch?v=hyWZOIu0NjY",
       "publishedAt": "2026-11-19T21:00:52.000Z",

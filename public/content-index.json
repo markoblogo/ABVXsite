@@ -11176,7 +11176,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-06T21:12:51.130Z",
+      "updatedAt": "2026-12-06T23:52:01.642Z",
       "tags": [],
       "links": [],
       "related": []
@@ -24341,6 +24341,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Mw9YxTombVY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Virtual Apocalypse: Asteroids, Floods and Terraforming in Your Browser",
+      "summary": "One click, a new coastline. Virtual Apocalypse is a browser sandbox that lets you drop asteroids, open water sources, split the crust and experiment with a planet that keeps reacting. This first look combines supplied ga",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/uQmAo6grUCk",
+      "publishedAt": "2026-12-06T23:50:33.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=uQmAo6grUCk"
         }
       ],
       "related": []

@@ -9516,6 +9516,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Cardboard Shadow City: Lighting Tests in Blender and ThreeRT",
+      "summary": "Can a flat cardboard silhouette become a city skyline? We explore the lighting trick with an original virtual tabletop, real craft footage, and two controlled rendering tests. The first test keeps the skyline, wall, came",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/bvjPt7FnZQw",
+      "publishedAt": "2026-12-06T12:33:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=bvjPt7FnZQw"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "writing",
       "section": "writing",
       "ecosystem": "Writing",
@@ -11107,7 +11130,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-06T10:43:04.576Z",
+      "updatedAt": "2026-12-06T12:52:03.372Z",
       "tags": [],
       "links": [],
       "related": []

@@ -589,6 +589,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Bva17o5pCJQ
   Summary: OpenAI just teamed up with ModRetro to release a $200 retro handheld console that lets you create real Game Boy games using Codex and AI-powered vibe coding. Meet the ModRetro Chromatic: Codex Edition. Instead of spendin
 
+- Cardboard Shadow City: Lighting Tests in Blender and ThreeRT
+  URL: https://abvx.xyz/writing/videos/bvjPt7FnZQw
+  Summary: Can a flat cardboard silhouette become a city skyline? We explore the lighting trick with an original virtual tabletop, real craft footage, and two controlled rendering tests. The first test keeps the skyline, wall, came
+
 - OpenDirector: Free Local AI Filmmaking Studio with MiniMax H3, vLLM-Omni & Video Editing
   URL: https://abvx.xyz/writing/videos/bYoOWkMpCmc
   Summary: Apparently, everyone wants to be a film director now. And AI startups are making absolutely sure we have enough software for that. Meet OpenDirector v0.1.0, a new open-source AI filmmaking platform from ThinkFlowLab, pow

@@ -53,6 +53,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/_fkugk-1FbA
   Summary: What if a robot’s most useful upgrade was a different body? TeCoBot explores that idea with flexible modules that can bend, grip objects and connect to one another. This short laboratory documentary follows real research
 
+- Claude Code Auto Mode Setup: Customize AI Agent Permissions with /auto-mode-setup
+  URL: https://abvx.xyz/writing/videos/_gVZolniEU4
+  Summary: If you're using Auto Mode in Claude Code, there is one command worth running before delegating complex development tasks to your AI agent. The /auto-mode-setup command analyzes your development environment and prepares c
+
 - I Turned an Instagram Reel Into 4 Minutes of Ambient Music Using GPT-6 + Codex
   URL: https://abvx.xyz/writing/videos/_kzkJ6FKM28
   Summary: What if you could turn a random Instagram Reel into an entire ambient music track in just 12 minutes? Here's the experiment. I found a video of a musician creating strange, atmospheric sounds using everyday electrical de
@@ -1504,6 +1508,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - YouTube to TikTok: One Master or Two Layouts? We Tested Both
   URL: https://abvx.xyz/writing/videos/Ndl2VnGJb6o
   Summary: Can a YouTube video become a TikTok simply by cropping its centre—or does it need a separate layout? We tested both workflows on two different 90-second animated films. A used independent landscape and portrait compositi
+
+- Game-Anything: Building a Playable Scene for ZERO
+  URL: https://abvx.xyz/writing/videos/NDzErdaTtZo
+  Summary: Game-Anything is an open-source toolkit for coding agents building browser games. We tested the AGX gallery, completed the first Truss Me! crossing, and built an original Memory Checkpoint prototype for ZERO CENSUS. Reco
 
 - Subvocal: AI Glasses That Turn Silent Speech Into Text at 200+ Words Per Minute
   URL: https://abvx.xyz/writing/videos/NEbmecyitIs

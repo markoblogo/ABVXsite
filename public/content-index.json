@@ -9954,6 +9954,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Code Auto Mode Setup: Customize AI Agent Permissions with /auto-mode-setup",
+      "summary": "If you're using Auto Mode in Claude Code, there is one command worth running before delegating complex development tasks to your AI agent. The /auto-mode-setup command analyzes your development environment and prepares c",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/_gVZolniEU4",
+      "publishedAt": "2026-12-06T16:32:23.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=_gVZolniEU4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Code Budget Fence: Stop AI Agents From Burning Your Weekly Limits",
       "summary": "Ever left Claude Code running overnight, only to discover that one task consumed a huge chunk of your weekly usage limit? Meet Budget Fence, a free, open-source Claude Code mod that lets you control how long your AI codi",
       "canonicalUrl": "https://abvx.xyz/writing/videos/YgFcIXeORKw",
@@ -11153,7 +11176,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-06T16:22:56.764Z",
+      "updatedAt": "2026-12-06T16:37:45.700Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12515,6 +12538,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=cpyETjvPhR8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Game-Anything: Building a Playable Scene for ZERO",
+      "summary": "Game-Anything is an open-source toolkit for coding agents building browser games. We tested the AGX gallery, completed the first Truss Me! crossing, and built an original Memory Checkpoint prototype for ZERO CENSUS. Reco",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NDzErdaTtZo",
+      "publishedAt": "2026-12-06T16:24:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NDzErdaTtZo"
         }
       ],
       "related": []

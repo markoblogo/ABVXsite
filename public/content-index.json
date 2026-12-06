@@ -11130,7 +11130,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-06T13:38:33.865Z",
+      "updatedAt": "2026-12-06T13:52:07.972Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16067,6 +16067,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Kt7Qf4dy_fg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "MacWhisper & Inworld Tested: Six Checks for AI Transcripts",
+      "summary": "Can you trust an AI transcript just because it reads well? We tested MacWhisper's local Small WhisperKit model and Inworld Voice Isolator with two short, inspectable examples. The first test uses original synthetic Engli",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/xV7eNOdO9SA",
+      "publishedAt": "2026-12-06T13:44:46.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=xV7eNOdO9SA"
         }
       ],
       "related": []

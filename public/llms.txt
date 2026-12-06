@@ -1969,6 +1969,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/snZ3qQmSjdo
   Summary: Does an AI agent really need an entire Blender installation to create a 3D model? Forma is an open-source, lightweight 3D modeling engine written entirely in Rust and designed specifically for AI agents. Instead of contr
 
+- Square Kiosk: AI-Powered Self-Service Ordering | Stunning Web Design & 3D Product Animation
+  URL: https://abvx.xyz/writing/videos/SO0JK_FKF9U
+  Summary: How do you present a sophisticated AI-powered hardware product through an engaging digital experience? Square Kiosk is an excellent example of how modern web design, detailed 3D product rendering, motion graphics, and vi
+
 - Google Genie 4 API Is Here: Playable AI Worlds for $0.10 Per Second
   URL: https://abvx.xyz/writing/videos/SQJGzQOYP70
   Summary: Google just opened Genie 4 to developers through the Gemini API and Google AI Studio. And this is a significant step for generative world models. Instead of generating a video that you simply watch, Genie 4 creates an in

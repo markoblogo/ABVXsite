@@ -11130,7 +11130,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-06T12:52:03.372Z",
+      "updatedAt": "2026-12-06T13:38:33.865Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21612,6 +21612,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=7hkMaEjINZA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Square Kiosk: AI-Powered Self-Service Ordering | Stunning Web Design & 3D Product Animation",
+      "summary": "How do you present a sophisticated AI-powered hardware product through an engaging digital experience? Square Kiosk is an excellent example of how modern web design, detailed 3D product rendering, motion graphics, and vi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/SO0JK_FKF9U",
+      "publishedAt": "2026-12-06T13:28:57.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=SO0JK_FKF9U"
         }
       ],
       "related": []

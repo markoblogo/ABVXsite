@@ -857,6 +857,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/G6ZR20RmSRs
   Summary: Ever wanted to learn something new, only to discover that the recommended course is 40 hours long? You bookmark it. Watch the introduction. Promise yourself you'll finish it someday. And never open it again. Well, someon
 
+- Build a Private Medical AI Assistant with MedGemma 2, Ollama and Google Antigravity
+  URL: https://abvx.xyz/writing/videos/g8YS4IsjCgY
+  Summary: What if your entire family could have access to a private AI medical assistant running directly on your own computer, without sending sensitive health information to cloud-based services? A developer has created a local
+
 - Meshy 7.5: AI 3D Model Generation with 50x Polygon Reduction and Automatic Retopology
   URL: https://abvx.xyz/writing/videos/GCOojJ_K_4k
   Summary: Meshy AI has introduced Meshy 7.5, a major update focused on one of the most persistent challenges in 3D production: balancing high visual detail with real-time rendering performance. According to Meshy, the new version

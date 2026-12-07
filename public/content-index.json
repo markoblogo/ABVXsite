@@ -9224,6 +9224,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Build a Private Medical AI Assistant with MedGemma 2, Ollama and Google Antigravity",
+      "summary": "What if your entire family could have access to a private AI medical assistant running directly on your own computer, without sending sensitive health information to cloud-based services? A developer has created a local ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/g8YS4IsjCgY",
+      "publishedAt": "2026-12-07T12:55:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=g8YS4IsjCgY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Burgers, Lipstick & Underwear | Strange Economic Indicators",
       "summary": "What can burgers, lipstick and underwear really tell us about the economy? Discover Burgers, Lipstick & Underwear: What Strange Indicators Really Tell Us About the Economy — a book about surprising economic indicators an",
       "canonicalUrl": "https://abvx.xyz/writing/videos/GVrbTMZxbpg",
@@ -11176,7 +11199,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-07T11:41:27.584Z",
+      "updatedAt": "2026-12-07T13:15:46.301Z",
       "tags": [],
       "links": [],
       "related": []

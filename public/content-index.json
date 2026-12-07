@@ -11222,7 +11222,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-07T19:33:41.940Z",
+      "updatedAt": "2026-12-07T20:12:40.387Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18561,6 +18561,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=RraR8qh5nQ8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Plaud Note Pro: Catch the Idea Before It Disappears",
+      "summary": "My phone already records speech and uses AI. Plaud makes capture easier when getting to the phone is inconvenient: wallet, cap and parked-car setup. Then I connect the files with my custom Pocket OS / Cardputer / Mac wor",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ab2zHdoixOY",
+      "publishedAt": "2026-12-07T19:51:37.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ab2zHdoixOY"
         }
       ],
       "related": []

@@ -3984,6 +3984,17 @@
     },
     {
       "source": "youtube",
+      "title": "Plaud Note Pro: Catch the Idea Before It Disappears",
+      "url": "https://www.youtube.com/watch?v=ab2zHdoixOY",
+      "publishedAt": "2026-12-07T19:51:37.000Z",
+      "excerpt": "My phone already records speech and uses AI. Plaud makes capture easier when getting to the phone is inconvenient: wallet, cap and parked-car setup. Then I connect the files with my custom Pocket OS / Cardputer / Mac wor",
+      "coverImage": "https://i.ytimg.com/vi/ab2zHdoixOY/hqdefault.jpg",
+      "videoDescription": "My phone already records speech and uses AI. Plaud makes capture easier when getting to the phone is inconvenient: wallet, cap and parked-car setup. Then I connect the files with my custom Pocket OS / Cardputer / Mac workflow.\n\nProduct provided for review: Plaud supplied the recorder and one month of premium access for this video.\n\n00:00 One idea. One gesture.\n00:19 Fits what I already carry\n00:41 The cap trick\n01:05 Catch it, then keep moving\n01:16 A place in the car\n01:44 My pocket ecosystem\n02:18 From recording to usable notes\n02:45 Keep the thought\n\nThe silver 3D sequence illustrates the file route: Plaud recording, the phone app, exported transcript, and manual import into the Mac Companion. Cardputer notes arrive separately. It does not show direct wireless recorder control. Close-ups of the real Companion use my actual Plaud transcript exports. The spoken idea uses a separate synthetic voice and is recreated for this film, not a microphone/wind-noise test. Lapel/badge use is my reported experience, not filmed here.\n\nPocket OS / Cardputer — source and documentation:\nhttps://github.com/markoblogo/Pocket-OS-Cardputer-ABV\n\nOfficial button gestures:\nhttps://support.plaud.ai/hc/en-us/articles/50947244050201-Start-recording\n\nOriginal footage and editing: ABV / Framewright. Local first-person synthetic narration, original studio music, illustrative 3D. Original camera sound removed.\n\n#Plaud #PlaudNotePro #Productivity",
+      "addedAt": "2026-12-07T20:12:40.387Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "AI-Commander: A Retro 90s Terminal UI for OpenCode, Hermes & AI Coding Agents | Built in Rust",
       "url": "https://www.youtube.com/watch?v=AFl-mk5EZIA",
       "publishedAt": "2026-11-07T22:45:59.000Z",

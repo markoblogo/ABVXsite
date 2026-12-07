@@ -11222,7 +11222,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-07T19:11:22.587Z",
+      "updatedAt": "2026-12-07T19:33:41.940Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18137,6 +18137,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "OpenAI’s $3 Billion ChatGPT Advertising Revenue: The Cyber Monday Catch",
+      "summary": "OpenAI's advertising business has reached a $3 billion annualized revenue run rate. Impressive, right? Well, there's a catch: the entire figure was calculated using advertising revenue from a single day, Cyber Monday. On",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/OaSHRNr_LjI",
+      "publishedAt": "2026-12-07T19:28:03.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=OaSHRNr_LjI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "OpenCode Mobile: Control Your AI Coding Agent from Anywhere with QR Code Login",
       "summary": "OpenCode has officially gone mobile! You can now connect to your AI coding environment directly from your smartphone, continue development sessions, communicate with your AI agent by voice, and manage ongoing tasks from ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/w4o8vT89npc",
@@ -24193,6 +24216,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=phvfrx8rbcE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Unitree G1 Learns to Juggle 5 Balls While Being Bombarded | Humanoid Robot Training",
+      "summary": "Software developers, graphic designers, and video editors have already been warned about artificial intelligence. Apparently, circus performers are next. Developer Mark Probst is training a Unitree G1 humanoid robot to j",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Y0Y2TckcdhA",
+      "publishedAt": "2026-12-07T19:15:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Y0Y2TckcdhA"
         }
       ],
       "related": []

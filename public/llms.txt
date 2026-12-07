@@ -1837,6 +1837,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/QUfoeGezQAs
   Summary: La P'tite Fumée kicked off their new tour at Warehouse Nantes on October 15, 2026. And I was there to capture it. Eight minutes of live music, hypnotic rhythms, psychedelic energy, and the atmosphere of an unforgettable
 
+- World Labs Atlas: Turn a Single Image Into an Explorable 3D World with Gaussian Splatting
+  URL: https://abvx.xyz/writing/videos/QVRnHV3LdKQ
+  Summary: What if a single photograph of an abandoned factory could become an entire three-dimensional environment that you can walk through, explore, and film from completely new camera angles? World Labs has demonstrated Atlas V
+
 - AI Can Smell Now? Inside Osmo's Scent Technology
   URL: https://abvx.xyz/writing/videos/qwEvrajpM-o
   Summary: Can AI learn to smell - and turn a text prompt into a real fragrance? Osmo is connecting chemical measurements with the way people describe odors. This short explainer follows the process from human scent descriptions to
@@ -2052,6 +2056,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Gemini 4 Carbon Rebuilt the Eiffel Tower in 3D With One Prompt
   URL: https://abvx.xyz/writing/videos/T3zm0bp8d6o
   Summary: Gemini 4 Carbon just turned historical photographs and engineering blueprints into an interactive 3D reconstruction of the Eiffel Tower's construction from 1887 to 1889. All starting from a single prompt. And it wasn't w
+
+- World Labs: Fei-Fei Li’s AI Creates Persistent 3D Worlds from a Single Image
+  URL: https://abvx.xyz/writing/videos/t4swh8Xgpo4
+  Summary: What if a single image could become an entire three-dimensional world that you can freely explore without the AI forgetting what was behind you? Fei-Fei Li's World Labs demonstrates a fundamentally different approach to
 
 - Unrender: AI Turns Any Video Into a Fake 3D Playblast (No Blender)
   URL: https://abvx.xyz/writing/videos/t9_E9crjcw4

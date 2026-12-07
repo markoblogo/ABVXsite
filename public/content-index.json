@@ -11199,7 +11199,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-07T13:15:46.301Z",
+      "updatedAt": "2026-12-07T15:51:13.102Z",
       "tags": [],
       "links": [],
       "related": []
@@ -25469,6 +25469,52 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=vIiy-bfiGns"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "World Labs Atlas: Turn a Single Image Into an Explorable 3D World with Gaussian Splatting",
+      "summary": "What if a single photograph of an abandoned factory could become an entire three-dimensional environment that you can walk through, explore, and film from completely new camera angles? World Labs has demonstrated Atlas V",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/QVRnHV3LdKQ",
+      "publishedAt": "2026-12-07T15:48:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=QVRnHV3LdKQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "World Labs: Fei-Fei Li’s AI Creates Persistent 3D Worlds from a Single Image",
+      "summary": "What if a single image could become an entire three-dimensional world that you can freely explore without the AI forgetting what was behind you? Fei-Fei Li's World Labs demonstrates a fundamentally different approach to ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/t4swh8Xgpo4",
+      "publishedAt": "2026-12-07T15:40:34.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=t4swh8Xgpo4"
         }
       ],
       "related": []

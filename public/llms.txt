@@ -1493,6 +1493,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Mw9YxTombVY
   Summary: Viggle AI just released Viggle-Remake, an open-weight video-to-video editing system built on MiniMax-H3 that brings cinematic AI video transformations to local GPUs. Think Higgsfield Miracle-style video editing, but with
 
+- HappyWan: Alibaba’s New AI Video Model Generates 45-Second Videos with 70 References
+  URL: https://abvx.xyz/writing/videos/MxkvE2KsRZY
+  Summary: What happens when Alibaba combines the teams behind Wan and HappyHorse, two of its most advanced AI video generation technologies? The result is HappyWan, a new all-in-one AI video model capable of generating up to 45 se
+
 - Chat on Steroids: Turn ChatGPT into a Codex-Style AI Coding Agent
   URL: https://abvx.xyz/writing/videos/n_xvDWrKHzc
   Summary: What if you could turn your regular ChatGPT conversation into a fully featured AI coding environment with access to local files, terminal commands, development tools, and multiple AI agents? Chat on Steroids is an indepe

@@ -11245,7 +11245,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-07T23:20:59.785Z",
+      "updatedAt": "2026-12-07T23:50:24.915Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14180,6 +14180,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=vLU1dIXCjWY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "HappyWan: Alibaba’s New AI Video Model Generates 45-Second Videos with 70 References",
+      "summary": "What happens when Alibaba combines the teams behind Wan and HappyHorse, two of its most advanced AI video generation technologies? The result is HappyWan, a new all-in-one AI video model capable of generating up to 45 se",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MxkvE2KsRZY",
+      "publishedAt": "2026-12-07T23:38:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MxkvE2KsRZY"
         }
       ],
       "related": []

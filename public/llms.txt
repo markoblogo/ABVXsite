@@ -649,6 +649,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/cQS3nbBe6JM
   Summary: What if you could turn almost any PC game into something completely different using AI? And what if Claude Code could handle the modding process for you? Meet Universal Modder, an open-source collection of AI agent skill
 
+- Syte-80M: Tiny AI Model Plays Counter-Strike 2 and Defeats 5 Elite Bots in 17 Seconds
+  URL: https://abvx.xyz/writing/videos/CRep2NQDA50
+  Summary: How powerful does an AI model need to be to play Counter-Strike 2? Apparently, just 80 million parameters can be enough to defeat five Elite bots in 17 seconds. Syte-80M, developed by Frisson Labs, is a compact AI model
+
 - Hermes Marketplace Is Here! 1,000+ AI Plugins, Claude Pro/Max, Blender & MCP Tools
   URL: https://abvx.xyz/writing/videos/CSt1BDtCgwM
   Summary: While the AI industry keeps reinventing plugins, connectors, apps, and marketplaces, Nous Research has decided to put everything in one place. Meet Hermes Marketplace, the official plugin and skill directory for Hermes A

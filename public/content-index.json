@@ -11222,7 +11222,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-07T16:15:47.551Z",
+      "updatedAt": "2026-12-07T16:38:03.178Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12653,6 +12653,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=WqjyQsIzono"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Gaussian Splatting as Art: Three Paintings Transform Into Each Other as the Camera Moves",
+      "summary": "What happens when you train a 3D Gaussian Splatting model on three completely different paintings instead of photographs of the same physical environment? The result is a fascinating artistic experiment where paintings g",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Em-MNnPRueE",
+      "publishedAt": "2026-12-07T16:31:34.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Em-MNnPRueE"
         }
       ],
       "related": []

@@ -753,6 +753,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/EL_UutTuAOo
   Summary: Remember when removing an unwanted object from a video meant opening After Effects, tracking masks, rebuilding backgrounds, and spending hours cleaning up individual frames? Well, Adobe just made that considerably easier
 
+- Gaussian Splatting as Art: Three Paintings Transform Into Each Other as the Camera Moves
+  URL: https://abvx.xyz/writing/videos/Em-MNnPRueE
+  Summary: What happens when you train a 3D Gaussian Splatting model on three completely different paintings instead of photographs of the same physical environment? The result is a fascinating artistic experiment where paintings g
+
 - Matrix-Game 4.0 Explained: AI Neural Rendering for Playable Games
   URL: https://abvx.xyz/writing/videos/EMaumbo21Nw
   Summary: What happens when a game engine runs the rules and a video model draws the world? Matrix-Game 4.0 from Skywork AI pairs low-poly game frames with streaming neural rendering. This overview uses the team's demo to show the

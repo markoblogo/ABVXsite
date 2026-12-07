@@ -2195,7 +2195,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!hC63!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f03ad5b-b9fb-428a-827d-d5ec51683a64_1536x1024.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!cKPY!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F228327871%2Fa7edfd83-709f-4bb7-9a4e-daf20eb3b936%2Ftranscoded-00001.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2628,6 +2628,16 @@
       "coverImage": "https://substackcdn.com/image/fetch/$s_!JruK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97a34582-3e02-4f1c-ba82-6f6b367ea66a_1536x1024.png",
       "addedAt": "2026-09-08T20:45:42.000Z",
       "addedAtBasis": "legacy-source"
+    },
+    {
+      "source": "substack",
+      "title": "Real Footage, Real Decisions | Beyond the Render #2",
+      "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
+      "publishedAt": "2026-12-07T23:19:09.000Z",
+      "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!cKPY!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F228327871%2Fa7edfd83-709f-4bb7-9a4e-daf20eb3b936%2Ftranscoded-00001.png",
+      "addedAt": "2026-12-07T23:20:59.785Z",
+      "addedAtBasis": "observed"
     },
     {
       "source": "substack",
@@ -7093,6 +7103,17 @@
       "coverImage": "https://i.ytimg.com/vi/ogc-oZoebH0/hqdefault.jpg",
       "videoDescription": "Spider-Man 2's web-swinging mechanics are now running inside GTA 5. And AI coding agents helped make it possible.\nMeet Web of Los Santos, a GTA V mod that brings Spider-Man 2-inspired movement into Los Santos.\nWeb-swinging between buildings, wall-running, web zips, aerial dives, and gliding, all inside Grand Theft Auto V.\n\nThe mod was developed with AI coding assistance and demonstrates how quickly the barriers between complex software systems are beginning to disappear.\nNot long ago, recreating mechanics from one AAA game inside another required extensive reverse engineering and specialized programming expertise.\nNow AI coding agents are making this kind of experimentation increasingly accessible.\nAnd this is probably just the beginning.\n\nOriginal project:\nhttps://melty.gg/m/web-of-los-santos\nCreated by: Rawin Wannawichit\n\nThe mod is designed for GTA V single-player mode. It uses a reimplementation of Spider-Man 2's movement mechanics, with animations and sounds read from the user's own installed copy.\n\nWhat game mechanics would you love to see brought into another game?\n\n#GTA5 #SpiderMan2 #AICoding",
       "addedAt": "2026-10-13T14:00:31.193Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "AI Video Production Meets Real Footage | Beyond the Render #2",
+      "url": "https://www.youtube.com/watch?v=OGhqLts5ZBM",
+      "publishedAt": "2026-12-07T23:07:32.000Z",
+      "excerpt": "A handheld gallery film, a science-fiction trailer and personal device reviews put our AI-assisted studio to a practical test. Anton looks back at the week: what needed stabilising, reframing, cutting or simply stopping.",
+      "coverImage": "https://i.ytimg.com/vi/OGhqLts5ZBM/hqdefault.jpg",
+      "videoDescription": "A handheld gallery film, a science-fiction trailer and personal device reviews put our AI-assisted studio to a practical test. Anton looks back at the week: what needed stabilising, reframing, cutting or simply stopping.\n\nBeyond the Render is an edited, audio-first conversation about making things with Framewright. This episode uses a local AI version of Anton’s own voice and a generated question voice. The experiences and editorial decisions are his. No live interview or on-camera avatar is implied.\n\n00:00 Welcome back\n00:29 What happened to the course?\n01:34 The gallery window\n03:00 A frame for the story\n04:06 Keep the human moments\n05:14 Where new tools belong\n06:20 A release follows real work\n07:23 Until the next episode\n\nFeatured work:\nGallery visit: https://youtu.be/_7LQKnUuX0c\nZERO CENSUS Episode II trailer: https://youtu.be/7yDxmI2SdJM\nCardputer review: https://youtu.be/NOyXEh2oWAc\nPLAUD English review: https://youtu.be/ab2zHdoixOY\n\nRead Studio Notes 11: https://abvx.xyz/writing/framewright-real-footage-real-decisions-weekly-11\nPrevious episode: https://youtu.be/20s-xWA4tag\nFramewright: https://markoblogo.github.io/framewright/\nRelease 0.13.0: https://github.com/markoblogo/framewright/releases/tag/v0.13.0\n\nThe examples retain their own limitations: stabilisation does not recover source motion blur; the device diagram shows manual file imports, not direct wireless control. No measured whole-production saving or complete tool replacement is claimed.\n\nMusic: own studio stock, Ethereal Void. Original show jingle and Framewright ending. Selected moving excerpts come from the studio’s existing work; their original audio is replaced by this programme’s mix.",
+      "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
     {

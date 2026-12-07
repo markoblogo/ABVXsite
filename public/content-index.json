@@ -8201,6 +8201,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AI Video Production Meets Real Footage | Beyond the Render #2",
+      "summary": "A handheld gallery film, a science-fiction trailer and personal device reviews put our AI-assisted studio to a practical test. Anton looks back at the week: what needed stabilising, reframing, cutting or simply stopping.",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/OGhqLts5ZBM",
+      "publishedAt": "2026-12-07T23:07:32.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=OGhqLts5ZBM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AI Video Reverse Engineering: HyperFrames vs REA-Video vs ComfyUI Video Breakdown",
       "summary": "What if you could take an existing video, break it down shot by shot, understand exactly how it was made, and generate a detailed plan for recreating it using AI video models, motion graphics, or traditional production t",
       "canonicalUrl": "https://abvx.xyz/writing/videos/orQYqXbm5DM",
@@ -11222,7 +11245,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-07T20:37:18.847Z",
+      "updatedAt": "2026-12-07T23:20:59.785Z",
       "tags": [],
       "links": [],
       "related": []

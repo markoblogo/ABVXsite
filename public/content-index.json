@@ -11222,7 +11222,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-07T16:38:03.178Z",
+      "updatedAt": "2026-12-07T17:13:19.908Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17460,6 +17460,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=EokWX6u3RT0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Nerfstudio: Create Photorealistic 3D Scenes from Photos with NeRF and an Interactive Web Viewer",
+      "summary": "Want to experiment with Neural Radiance Fields (NeRF) but don't know where to start? Nerfstudio is an open-source framework that makes neural rendering, novel-view synthesis, and photorealistic 3D scene reconstruction mo",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Ep1KQUys5QA",
+      "publishedAt": "2026-12-07T16:55:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Ep1KQUys5QA"
         }
       ],
       "related": []

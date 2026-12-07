@@ -11222,7 +11222,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-07T20:12:40.387Z",
+      "updatedAt": "2026-12-07T20:37:18.847Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17165,6 +17165,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "My Cardputer ADV: Pocket OS, Music, Books and Plaud",
+      "summary": "A practical tour of my Pocket OS project on Cardputer ADV: music, reading, quick notes, short voice capture, games and the Mac Companion. Real-device footage alternates with enlarged firmware interfaces and a silver 3D f",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NOyXEh2oWAc",
+      "publishedAt": "2026-12-07T20:28:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NOyXEh2oWAc"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "writing",
       "section": "writing",
       "ecosystem": "Writing",
@@ -18538,6 +18561,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ywZeKg8rwe0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Plaud Note Pro : saisir l’idée avant de l’oublier",
+      "summary": "Mon téléphone sait déjà enregistrer et utiliser l’IA. Plaud facilite la capture quand le téléphone n’est pas pratique : portefeuille, casquette et installation dans la voiture à l’arrêt. Puis je rassemble les fichiers av",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/1LOHq6YevHU",
+      "publishedAt": "2026-12-07T20:25:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=1LOHq6YevHU"
         }
       ],
       "related": []

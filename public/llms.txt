@@ -149,6 +149,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/1KnBw2HaSyc
   Summary: Someone just gave the 3ds Max viewport a serious visual upgrade. And it costs just $15. Meet xCavity, a new plugin that brings Blender-style cavity shading, MatCaps, and screen-space lighting effects directly into the na
 
+- Plaud Note Pro : saisir l’idée avant de l’oublier
+  URL: https://abvx.xyz/writing/videos/1LOHq6YevHU
+  Summary: Mon téléphone sait déjà enregistrer et utiliser l’IA. Plaud facilite la capture quand le téléphone n’est pas pratique : portefeuille, casquette et installation dans la voiture à l’arrêt. Puis je rassemble les fichiers av
+
 - NVIDIA VFlash: 5× Faster AI Robot Planning with Better Accuracy | Physical AI
   URL: https://abvx.xyz/writing/videos/1Y0feA5hb1k
   Summary: What if robots could think and react five times faster without upgrading their hardware? And what if they became more accurate at the same time? Meet NVIDIA VFlash, a new visual planning framework designed to make AI-pow
@@ -1572,6 +1576,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Diagram Design: AI Agent Skill for Architecture Diagrams, Flowcharts & HTML Visualizations
   URL: https://abvx.xyz/writing/videos/nOjlvPV-imI
   Summary: Need to visualize a software architecture, business process, system workflow, or complex idea without spending time manually designing diagrams? Diagram-design is a reusable AI agent skill that transforms natural languag
+
+- My Cardputer ADV: Pocket OS, Music, Books and Plaud
+  URL: https://abvx.xyz/writing/videos/NOyXEh2oWAc
+  Summary: A practical tour of my Pocket OS project on Cardputer ADV: music, reading, quick notes, short voice capture, games and the Mac Companion. Real-device footage alternates with enlarged firmware interfaces and a silver 3D f
 
 - Viggle Remake Is Open! AI Character Replacement with MiniMax H3 + ComfyUI
   URL: https://abvx.xyz/writing/videos/NPQV4DgppsQ

@@ -769,6 +769,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/eqqcp_RuzB0
   Summary: What if you could create an entire interactive 3D world just by describing it? No manual modeling. No complicated scene setup. No hours spent writing Three.js code. Just type a prompt and let AI build a world you can act
 
+- 3D Gaussian Splatting Explained: Turning Drone Footage Into Real-Time 3D Environments
+  URL: https://abvx.xyz/writing/videos/EVjSCAt9AEo
+  Summary: What if you could turn ordinary drone footage into a photorealistic 3D environment and then fly through it freely in real time? This video demonstrates the capabilities of 3D Gaussian Splatting, a groundbreaking approach
+
 - Hugging Face PyBot: 1,000 AI Agents Built a Chatbot Without an LLM
   URL: https://abvx.xyz/writing/videos/EW7VBWM4EPA
   Summary: Hugging Face just released PyBot, a chatbot built entirely from Python rules by a swarm of more than 1,000 AI agents. No neural networks. No model weights. No transformers. No training. Just 640,000 lines of Python. And
@@ -1764,6 +1768,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - GitHub Agentic Workflows: Who Checks the Agent—and the Bill?
   URL: https://abvx.xyz/writing/videos/Q9lzhnQEGjQ
   Summary: GitHub Agentic Workflows turns Markdown instructions into AI-powered GitHub Actions workflows. But who checks the agent’s changes—and who watches the bill when it keeps running? This short 3D explainer follows an instruc
+
+- NPBG++: Neural Point-Based Rendering Before Gaussian Splatting and AI World Models
+  URL: https://abvx.xyz/writing/videos/Q9sGPGK6KuE
+  Summary: Before 3D Gaussian Splatting became one of the most popular technologies in computer graphics, researchers were already exploring alternative approaches to neural rendering based on point clouds. Neural Point-Based Graph
 
 - Why a Realistic Robot Simulation Can Still Be Wrong
   URL: https://abvx.xyz/writing/videos/qB9P3oFm6fg

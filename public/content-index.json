@@ -7344,6 +7344,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "3D Gaussian Splatting Explained: Turning Drone Footage Into Real-Time 3D Environments",
+      "summary": "What if you could turn ordinary drone footage into a photorealistic 3D environment and then fly through it freely in real time? This video demonstrates the capabilities of 3D Gaussian Splatting, a groundbreaking approach",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/EVjSCAt9AEo",
+      "publishedAt": "2026-12-07T16:13:04.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=EVjSCAt9AEo"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "writing",
       "section": "writing",
       "ecosystem": "Writing",
@@ -11199,7 +11222,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-07T15:51:13.102Z",
+      "updatedAt": "2026-12-07T16:15:47.551Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17575,6 +17598,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=miuJodOpbVw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "NPBG++: Neural Point-Based Rendering Before Gaussian Splatting and AI World Models",
+      "summary": "Before 3D Gaussian Splatting became one of the most popular technologies in computer graphics, researchers were already exploring alternative approaches to neural rendering based on point clouds. Neural Point-Based Graph",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Q9sGPGK6KuE",
+      "publishedAt": "2026-12-07T16:01:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Q9sGPGK6KuE"
         }
       ],
       "related": []

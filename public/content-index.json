@@ -11176,7 +11176,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-07T01:15:37.389Z",
+      "updatedAt": "2026-12-07T11:41:27.584Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20468,6 +20468,42 @@
       "links": [],
       "publishedAt": "2026-12-06",
       "updatedAt": "2026-12-06",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #95 — Helping Without Losing Your Own Life",
+      "summary": "Ten translated notebook fragments on helping without losing your own life.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-95-helping-without-losing-your-own-life",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #96 — A Self Beyond the Familiar Role",
+      "summary": "Ten translated notebook fragments on a self beyond the familiar role.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-96-a-self-beyond-the-familiar-role",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
       "related": []
     },
     {

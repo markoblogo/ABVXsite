@@ -1417,6 +1417,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/mhK8cCJ7aeU
   Summary: Alibaba has finally released Qwen4-35B-A3B, the first open-weight model in the new Qwen4 family, featuring a hybrid architecture optimized for long-context reasoning, multimodal understanding, efficient inference, and co
 
+- North Sentinel Island: What $58 of Satellite Images Can’t Tell Us
+  URL: https://abvx.xyz/writing/videos/miuJodOpbVw
+  Summary: Can a satellite image tell a person from a piece of driftwood? A $58 experiment at North Sentinel Island turns that question into a story about pixels, contact and the limits of our connected world. Two supplied satellit
+
 - Raenest Explained: Your Client Paid in Stablecoins. Now What?
   URL: https://abvx.xyz/writing/videos/MjyiSHqRZRE
   Summary: Your client says "paid". But paid in what - and when does that become money you can actually use? This Raenest explainer follows an illustrative freelancer payment through the questions that matter: the asset, the receiv

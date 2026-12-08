@@ -1581,6 +1581,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/NeEnBM49c2A
   Summary: World Labs just opened access to Atlas and its developer API, allowing creators to generate and reconstruct explorable 3D environments, render cinematic camera movements, and export scenes as 3D Gaussian Splats. This is
 
+- Quiver AI: Turn Images Into Editable SVG Vector Graphics with Artificial Intelligence
+  URL: https://abvx.xyz/writing/videos/NfinY2ne7o8
+  Summary: I've been following QuiverAI for quite some time, and the progress the team has made in AI-powered image vectorization is genuinely impressive. The quality of its vector graphics is becoming increasingly convincing, maki
+
 - Audio Out of Sync After Joining Clips? Check the Cut
   URL: https://abvx.xyz/writing/videos/nhOBQe4YgBU
   Summary: Audio out of sync after joining clips? Check where the first clip’s audio ends. In this 37-second video editing test, you can hear a 320 ms delay after the cut, then compare the same two clips before and after the fix. W

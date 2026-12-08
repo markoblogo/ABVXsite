@@ -8155,6 +8155,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AI Trains a Coke Can with a $2 Motor to Move by Itself Using Reinforcement Learning",
+      "summary": "Forget multimillion-dollar humanoid robots. The real breakthrough in robotics might be a Coke can equipped with a $2 vibration motor. In this hilarious reinforcement learning experiment, a simulated soda can learns how t",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/OoiTbDAXSoA",
+      "publishedAt": "2026-12-08T18:10:32.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=OoiTbDAXSoA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AI Turned the Original Prince of Persia Into a Photorealistic Movie",
       "summary": "Remember the original Prince of Persia? The legendary 1989 computer game with its pixelated characters, deadly traps, impossible jumps, and unforgettable atmosphere? Well, someone decided to give it a serious cinematic u",
       "canonicalUrl": "https://abvx.xyz/writing/videos/R2d5LM8bHEk",
@@ -11268,7 +11291,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-08T17:50:14.216Z",
+      "updatedAt": "2026-12-08T18:28:02.987Z",
       "tags": [],
       "links": [],
       "related": []

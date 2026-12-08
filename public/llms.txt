@@ -2139,7 +2139,7 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 
 - MiniMax M4 Creates a Solo Leveling-Inspired Survivors Game | AI Vibe Coding
   URL: https://abvx.xyz/writing/videos/tdeBJd4rpzU
-  Summary: MiniMax M4 Creates a Solo Leveling-Inspired Survivors Game | AI Vibe Coding
+  Summary: How good is MiniMax M4 at AI game development? A developer asked the model to analyze Solo Leveling, reverse-engineer its gameplay concepts, and create a survivors-like game inspired by its mechanics and visual identity.
 
 - ZERO CENSUS — Official Concept Trailer | Sci-Fi Thriller | Framewright × Zopia
   URL: https://abvx.xyz/writing/videos/tdlC5eSYSdE
@@ -2544,6 +2544,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - This Developer Made a MacBook Talk Without Speakers. Just the Trackpad.
   URL: https://abvx.xyz/writing/videos/YvheuEyHFPo
   Summary: This developer made a MacBook TALK without using its speakers. Not with Bluetooth. Not with headphones. And definitely not with some hidden audio device. The sound comes straight from the TRACKPAD. Meet NO SPEAKER, an op
+
+- Subtitle Edit on Mac: Fix Captions That Are Too Fast to Read
+  URL: https://abvx.xyz/writing/videos/YWNkvZDjX1A
+  Summary: Can a subtitle file be technically valid and still be too fast to read? We tested MacWhisper and Subtitle Edit on Mac with one controlled English recording, then compared the same shot with the same display window. MacWh
 
 - Plasticity 2026.2 Is Here! Asset Libraries, Curvature Analysis & New NURBS Modeling Tools
   URL: https://abvx.xyz/writing/videos/ywZeKg8rwe0

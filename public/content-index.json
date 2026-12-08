@@ -11291,7 +11291,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-08T18:37:06.915Z",
+      "updatedAt": "2026-12-08T18:50:09.882Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17102,7 +17102,7 @@
       "group": "YouTube",
       "status": "live",
       "title": "MiniMax M4 Creates a Solo Leveling-Inspired Survivors Game | AI Vibe Coding",
-      "summary": "MiniMax M4 Creates a Solo Leveling-Inspired Survivors Game | AI Vibe Coding",
+      "summary": "How good is MiniMax M4 at AI game development? A developer asked the model to analyze Solo Leveling, reverse-engineer its gameplay concepts, and create a survivors-like game inspired by its mechanics and visual identity.",
       "canonicalUrl": "https://abvx.xyz/writing/videos/tdeBJd4rpzU",
       "publishedAt": "2026-12-08T18:36:50.000Z",
       "tags": [
@@ -22420,6 +22420,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=3zh2QfO5iXM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Subtitle Edit on Mac: Fix Captions That Are Too Fast to Read",
+      "summary": "Can a subtitle file be technically valid and still be too fast to read? We tested MacWhisper and Subtitle Edit on Mac with one controlled English recording, then compared the same shot with the same display window. MacWh",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/YWNkvZDjX1A",
+      "publishedAt": "2026-12-08T18:43:34.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=YWNkvZDjX1A"
         }
       ],
       "related": []

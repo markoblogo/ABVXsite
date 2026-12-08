@@ -7856,6 +7856,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AGI Heard There Was Water #AGI #Robots #AIHumor #DataCenter",
+      "summary": "AGI heard “water and room for a data center.” Immediate cardio. A humanoid robot demonstration, reimagined as a data-center speedrun. Satire. Footage: GENISOM AI (visible source mark). Original music and meme edit: Frame",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/CAW_XB1zwmw",
+      "publishedAt": "2026-12-08T00:50:12.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=CAW_XB1zwmw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Agri-Commodity Brokerage | A Practical Guide to Grains & Oilseeds Markets",
       "summary": "A market needs more than a price. Agri-Commodity Brokerage explores the people, products, logistics and terms that connect supply with demand in physical grains and oilseeds markets. Explore the book and download the fre",
       "canonicalUrl": "https://abvx.xyz/writing/videos/H6l1leVo34A",
@@ -11245,7 +11268,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-07T23:50:24.915Z",
+      "updatedAt": "2026-12-08T01:13:58.830Z",
       "tags": [],
       "links": [],
       "related": []

@@ -11268,7 +11268,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-08T01:13:58.830Z",
+      "updatedAt": "2026-12-08T01:50:37.647Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16274,6 +16274,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=_7LQKnUuX0c"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Light Beam: How Anton Repponen Turns Sunlight into a Stage",
+      "summary": "A closer look at Light Beam, Anton Repponen’s photography project made between 2014 and 2023. This short review explores the shapes of sunlight and shadow, the people who enter them, and the small black-and-white composi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/wnvDzrXiSus",
+      "publishedAt": "2026-12-08T01:30:12.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=wnvDzrXiSus"
         }
       ],
       "related": []

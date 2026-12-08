@@ -11291,7 +11291,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-08T18:28:02.987Z",
+      "updatedAt": "2026-12-08T18:37:06.915Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17091,6 +17091,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=3B-mYw9RQls"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "MiniMax M4 Creates a Solo Leveling-Inspired Survivors Game | AI Vibe Coding",
+      "summary": "MiniMax M4 Creates a Solo Leveling-Inspired Survivors Game | AI Vibe Coding",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/tdeBJd4rpzU",
+      "publishedAt": "2026-12-08T18:36:50.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=tdeBJd4rpzU"
         }
       ],
       "related": []

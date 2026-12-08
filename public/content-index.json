@@ -11150,6 +11150,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Cohere Transcribe 2 and Nano: New Open-Source Speech Recognition Models for 14 Languages",
+      "summary": "Cohere has just released two powerful open-weight automatic speech recognition models that could become serious alternatives to OpenAI Whisper. Released on December 7, 2026, Cohere Transcribe 2 and Transcribe 2 Nano comb",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MgsHnr99pD0",
+      "publishedAt": "2026-12-08T23:30:46.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MgsHnr99pD0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "ComfyUI Cloud Now Supports Custom Builds: Your Nodes, LoRAs & GPUs via API",
       "summary": "ComfyUI just made one of its biggest cloud workflow upgrades. You can now package your own custom ComfyUI environment, including custom nodes, models, LoRAs, and Python dependencies, and deploy it to Comfy Cloud. The res",
       "canonicalUrl": "https://abvx.xyz/writing/videos/SK3B0WyrE8Y",
@@ -11314,7 +11337,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-08T20:50:01.822Z",
+      "updatedAt": "2026-12-08T23:37:07.224Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22006,6 +22029,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=lqZj_A4WL-I"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Shutter Encoder vs Shotcut: Is Your Trim Frame-Accurate?",
+      "summary": "Does your exported clip really match the frames you selected? I test Shutter Encoder’s “Cut without re-encoding” against a re-encoded Shotcut export on macOS, using the same H.264 clip with a visible number on every fram",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7xuceczDNNc",
+      "publishedAt": "2026-12-08T23:15:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7xuceczDNNc"
         }
       ],
       "related": []

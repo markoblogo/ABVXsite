@@ -417,6 +417,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/7Tr0AM3Wwgs
   Summary: Meet Emma, a real-time AI video avatar powered by Nuplex 1.0, the new full-duplex audiovisual foundation model from Nuance Labs. Unlike traditional AI avatars that wait for you to finish speaking, Emma can listen, react,
 
+- Shutter Encoder vs Shotcut: Is Your Trim Frame-Accurate?
+  URL: https://abvx.xyz/writing/videos/7xuceczDNNc
+  Summary: Does your exported clip really match the frames you selected? I test Shutter Encoder’s “Cut without re-encoding” against a re-encoded Shotcut export on macOS, using the same H.264 clip with a visible number on every fram
+
 - ZERO CENSUS — WHO ARE YOU? | Episode II Trailer
   URL: https://abvx.xyz/writing/videos/7yDxmI2SdJM
   Summary: Jun recognises a life she never lived. Someone else claims the same memory. Now she has to find them. ZERO CENSUS — Episode II: WHO ARE YOU? Coming soon. The official trailer for the next chapter of our science-fiction s
@@ -1456,6 +1460,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Opus 5.5 Destroyed GPT-6 & Gemini in an AI Sailing Race | The Autopilot Experiment
   URL: https://abvx.xyz/writing/videos/MfaQeGwm0Lg
   Summary: Someone built a sailing simulator, put the world's leading AI models behind the wheel, and discovered something fascinating about how these models actually solve problems. Or, more accurately, behind the rudder. Develope
+
+- Cohere Transcribe 2 and Nano: New Open-Source Speech Recognition Models for 14 Languages
+  URL: https://abvx.xyz/writing/videos/MgsHnr99pD0
+  Summary: Cohere has just released two powerful open-weight automatic speech recognition models that could become serious alternatives to OpenAI Whisper. Released on December 7, 2026, Cohere Transcribe 2 and Transcribe 2 Nano comb
 
 - Qwen4-35B-A3B: Alibaba's Open AI Model with 1M Context, Hybrid Attention & Agentic Coding
   URL: https://abvx.xyz/writing/videos/mhK8cCJ7aeU

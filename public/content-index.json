@@ -9109,6 +9109,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Blender sRGB vs Non-Color: What Survives a GLB Export?",
+      "summary": "The same PNG can look different in Blender—and still produce an identical GLB export. I followed one original texture through its source interpretation, exported material slot and native ThreeRT import. The controlled te",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/GyFi7TRX2JM",
+      "publishedAt": "2026-12-08T20:25:33.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=GyFi7TRX2JM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Blue Lagoon IPO: Iceland’s Geothermal Spa Lists on Nasdaq Iceland",
       "summary": "A day after Anthropic’s Nasdaq debut in the United States, Iceland’s Blue Lagoon began trading on Nasdaq Iceland under BLUE. CNBC put the geothermal spa operator’s IPO valuation at about $787 million. The last frame is m",
       "canonicalUrl": "https://abvx.xyz/writing/videos/7dVALyWwIyY",
@@ -11291,7 +11314,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-08T18:50:09.882Z",
+      "updatedAt": "2026-12-08T20:37:12.433Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17943,6 +17966,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=GegJauCwDRs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "NVIDIA NeDO: Neural Cloth and Soft Body Simulation with Just 113K Parameters",
+      "summary": "What if a tiny neural network with just 113,574 parameters could outperform traditional physics solvers in complex cloth simulation? Researchers from NVIDIA and Dalian University of Technology have introduced Neural Defo",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/iSiKmjbb2Kw",
+      "publishedAt": "2026-12-08T20:29:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=iSiKmjbb2Kw"
         }
       ],
       "related": []

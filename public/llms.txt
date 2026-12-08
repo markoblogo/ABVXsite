@@ -961,6 +961,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/GY5UhZVQG14
   Summary: For years, a robot courier believed he was the only one left. Then a parcel arrived with a small lamp and a message: leave a light on. Someone will find their way. The Last Delivery is an original animated short about lo
 
+- Blender sRGB vs Non-Color: What Survives a GLB Export?
+  URL: https://abvx.xyz/writing/videos/GyFi7TRX2JM
+  Summary: The same PNG can look different in Blender—and still produce an identical GLB export. I followed one original texture through its source interpretation, exported material slot and native ThreeRT import. The controlled te
+
 - Sock Puppet Superstar: VR Gaming Has Peaked  #vr  #sock
   URL: https://abvx.xyz/writing/videos/GyH13m6En2M
   Summary: Meanwhile, VR gaming has reached its peak: a sock puppet giving a full stadium performance. 🧦🎤 This is Sock Puppet Superstar, where opening and closing your hand makes a virtual sock sing. The game is on top; the playe
@@ -1120,6 +1124,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Gemini 4 Neon Built a V12 Engine With a Swarm of AI Agents in 2.5 Hours
   URL: https://abvx.xyz/writing/videos/IS5NYE8TUxc
   Summary: WARNING: The engine audio in this demo is loud. A swarm of AI coding agents just built a detailed 3D V12 engine simulator in approximately 2.5 hours. No Blender. No imported 3D models. Just Three.js, Gemini 4 Neon as the
+
+- NVIDIA NeDO: Neural Cloth and Soft Body Simulation with Just 113K Parameters
+  URL: https://abvx.xyz/writing/videos/iSiKmjbb2Kw
+  Summary: What if a tiny neural network with just 113,574 parameters could outperform traditional physics solvers in complex cloth simulation? Researchers from NVIDIA and Dalian University of Technology have introduced Neural Defo
 
 - 12 Tools to Fix AI Design Slop: UI Components, Motion & DESIGN.md
   URL: https://abvx.xyz/writing/videos/ivSAJBjeOuA

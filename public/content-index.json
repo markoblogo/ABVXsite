@@ -11268,7 +11268,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-08T01:50:37.647Z",
+      "updatedAt": "2026-12-08T10:06:54.756Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20803,6 +20803,42 @@
       "links": [],
       "publishedAt": "2026-12-07",
       "updatedAt": "2026-12-07",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #97 — The Stories We Tell Each Other",
+      "summary": "Ten translated notebook fragments on the stories we tell each other.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-97-the-stories-we-tell-each-other",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #98 — Uncertainty Without Total Control",
+      "summary": "Ten translated notebook fragments on uncertainty without total control.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-98-uncertainty-without-total-control",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
       "related": []
     },
     {

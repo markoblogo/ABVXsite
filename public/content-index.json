@@ -11268,7 +11268,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-08T10:06:54.756Z",
+      "updatedAt": "2026-12-08T17:11:29.493Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16481,6 +16481,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=nBXKHFRsCCY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "MakeMyClip vs Auto-Editor: Silence Removal and Retake Test",
+      "summary": "Can automatic video editing remove the pauses without keeping the wrong take? We tested MakeMyClip 0.7.0 and auto-editor on one controlled English recording, then checked an editable graphics workflow in a retained local",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/pxvPatcIsg8",
+      "publishedAt": "2026-12-08T16:55:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=pxvPatcIsg8"
         }
       ],
       "related": []
@@ -22098,6 +22121,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=h7kOnAtn188"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Soviet BESM-6 Supercomputer vs iPhone 15 Pro: 60 Years of Computing Evolution",
+      "summary": "Turn up the volume. This is what serious computing sounded like in the 1960s. The BESM-6 was one of the most advanced computers developed in the Soviet Union. Designed under the leadership of computer scientist Sergey Le",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Hl8Pq1UD120",
+      "publishedAt": "2026-12-08T16:51:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Hl8Pq1UD120"
         }
       ],
       "related": []

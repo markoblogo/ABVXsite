@@ -1045,6 +1045,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/hhtgIwh_QY4
   Summary: Snapchat just opened its platform to games built with PlayCanvas. And this could be a surprisingly interesting opportunity for indie developers, creative coders, and people building games with AI agents. Because apparent
 
+- Soviet BESM-6 Supercomputer vs iPhone 15 Pro: 60 Years of Computing Evolution
+  URL: https://abvx.xyz/writing/videos/Hl8Pq1UD120
+  Summary: Turn up the volume. This is what serious computing sounded like in the 1960s. The BESM-6 was one of the most advanced computers developed in the Soviet Union. Designed under the leadership of computer scientist Sergey Le
+
 - This Free Claude Code Skill Makes Better Landing Pages | AI Design Skills for Codex
   URL: https://abvx.xyz/writing/videos/hoUnFjAysfQ
   Summary: Hero first. Then benefits. Then the product explanation, social proof, FAQs, and final CTA. Want to try it? The easiest installation method is the Skills CLI: npx skills add elayadesign/ai-design-skills --skill landing-p
@@ -1788,6 +1792,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Spline + ChatGPT: Create Interactive 3D Scenes Just by Prompting | Codex Plugin
   URL: https://abvx.xyz/writing/videos/puzSHTiHyW8
   Summary: What if you could create an entire interactive 3D scene without opening Blender, writing Three.js code, or manually building every object? And what if you could edit the result directly inside ChatGPT? Meet the new Splin
+
+- MakeMyClip vs Auto-Editor: Silence Removal and Retake Test
+  URL: https://abvx.xyz/writing/videos/pxvPatcIsg8
+  Summary: Can automatic video editing remove the pauses without keeping the wrong take? We tested MakeMyClip 0.7.0 and auto-editor on one controlled English recording, then checked an editable graphics workflow in a retained local
 
 - Moss Walker Review: A Relaxing Browser Game That Grows With Every Step
   URL: https://abvx.xyz/writing/videos/q1eNTO8TWQE

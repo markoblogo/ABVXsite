@@ -11268,7 +11268,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-08T17:11:29.493Z",
+      "updatedAt": "2026-12-08T17:50:14.216Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18826,6 +18826,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=gdnkQmjy5Kg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Plnty AI Website Showcase: Beautiful Interactive Web Design for a Creative AI Platform",
+      "summary": "An AI platform for creative professionals should have a website that inspires creativity. Plnty is an excellent example of how to achieve exactly that. This video showcases the official website of Plnty, a collaborative ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/wn_J9g5GdVk",
+      "publishedAt": "2026-12-08T17:35:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=wn_J9g5GdVk"
         }
       ],
       "related": []

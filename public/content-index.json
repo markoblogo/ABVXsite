@@ -10805,6 +10805,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Meets QuickBooks: AI Categorizes 64 Business Transactions in One Conversation",
+      "summary": "What happens when an AI assistant gets direct access to your company's accounting system? Anthropic and Intuit have introduced QuickBooks in Claude, a new integration that allows small business owners to manage their boo",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/y_FxZsS30h8",
+      "publishedAt": "2026-12-09T14:45:42.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=y_FxZsS30h8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Opus 5.5 + Blender MCP: VFX Without a Single AI-Generated Frame",
       "summary": "Claude Opus 5.5 helped direct an entire VFX scene through Blender MCP and Nuke, with Houdini in the pipeline. Not a single frame was AI-generated. This isn't text-to-video. It's an experiment in using an AI agent as a VF",
       "canonicalUrl": "https://abvx.xyz/writing/videos/I1vIAh3K9yo",
@@ -11383,7 +11406,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T14:41:18.665Z",
+      "updatedAt": "2026-12-09T14:51:23.443Z",
       "tags": [],
       "links": [],
       "related": []

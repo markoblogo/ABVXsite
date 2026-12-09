@@ -11452,7 +11452,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T18:29:32.175Z",
+      "updatedAt": "2026-12-09T18:50:38.032Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16504,6 +16504,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=kJMs805wE5U"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Krea Glitch: The AI VFX Agent for Tracking, Reflections and Shot Cleanup",
+      "summary": "Krea AI has introduced its first specialized VFX agent, Glitch. Or perhaps it hasn't. I saw the announcement last night and saved it for later. By the following morning, the original post had disappeared. Fortunately, th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/0b8LDYsPysg",
+      "publishedAt": "2026-12-09T18:39:20.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=0b8LDYsPysg"
         }
       ],
       "related": []

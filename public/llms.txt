@@ -113,6 +113,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/061L0VamfC8
   Summary: Unitree’s robot takes on a bear mascot—then does the finger routine of a cartoon villain. Excellent opponent selection. Slightly alarming victory celebration. This short edit follows the funny part of Unitree’s Embodied
 
+- Krea Glitch: The AI VFX Agent for Tracking, Reflections and Shot Cleanup
+  URL: https://abvx.xyz/writing/videos/0b8LDYsPysg
+  Summary: Krea AI has introduced its first specialized VFX agent, Glitch. Or perhaps it hasn't. I saw the announcement last night and saved it for later. By the following morning, the original post had disappeared. Fortunately, th
+
 - Gemini 4 Hydrogen Turned Google Sheets Into an Animated Pixel Art Canvas
   URL: https://abvx.xyz/writing/videos/0Hng8Jw5R2Q
   Summary: Google DeepMind just turned Google Sheets into an animated pixel art canvas using Gemini 4 Hydrogen and Google Antigravity. Yes. Google Sheets. The spreadsheet application. With thousands of tiny cells acting as pixels.

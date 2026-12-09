@@ -11452,7 +11452,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T18:16:30.588Z",
+      "updatedAt": "2026-12-09T18:29:32.175Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13927,6 +13927,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=77pSgAMICoo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google Gemini Notebook Gets AI Comic Generation Powered by Nano Banana 3",
+      "summary": "What if you could turn an entire research paper, a history lesson, or a complex scientific concept into a comic book with just a few clicks? Google has introduced automatic comic generation in Gemini Notebook, formerly k",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/3s-nlVANrJU",
+      "publishedAt": "2026-12-09T18:23:52.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=3s-nlVANrJU"
         }
       ],
       "related": []

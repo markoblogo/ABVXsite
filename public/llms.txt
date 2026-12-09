@@ -237,6 +237,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/3qR1TD6yvQE
   Summary: Baidu's ERNIE Multimodal team has introduced Unlimited-SVG, an open-source AI model designed to transform raster images into structured, scalable, and editable SVG vector graphics. Unlike traditional image tracing tools,
 
+- Google Gemini Notebook Gets AI Comic Generation Powered by Nano Banana 3
+  URL: https://abvx.xyz/writing/videos/3s-nlVANrJU
+  Summary: What if you could turn an entire research paper, a history lesson, or a complex scientific concept into a comic book with just a few clicks? Google has introduced automatic comic generation in Gemini Notebook, formerly k
+
 - 12 Claude Code Agents Turned 64 Scientific Papers Into an Interactive Physics Lab
   URL: https://abvx.xyz/writing/videos/3t0O8-77oxQ
   Summary: What if you could turn dozens of scientific research papers into an interactive laboratory you can actually experiment with? Not just summaries. Not another chatbot explaining complicated equations. Actual working simula

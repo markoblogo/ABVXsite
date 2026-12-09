@@ -11360,7 +11360,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T02:41:05.162Z",
+      "updatedAt": "2026-12-09T10:38:33.958Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19453,6 +19453,24 @@
       "ecosystem": "Writing",
       "group": null,
       "status": "live",
+      "title": "Psychology Notebook #100 — Learning to Live Beyond Pain",
+      "summary": "Ten translated notebook fragments on learning to live beyond pain.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-100-learning-to-live-beyond-pain",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-09",
+      "updatedAt": "2026-12-09",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
       "title": "Psychology Notebook #11 — Selfhood, Inner Rooms & Being Seen",
       "summary": "Twenty translated notebook fragments on self-definition, being seen, inner conflict and meeting yourself.",
       "language": "en",
@@ -21069,6 +21087,24 @@
       "links": [],
       "publishedAt": "2026-12-08",
       "updatedAt": "2026-12-08",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #99 — Closeness Without Disappearing",
+      "summary": "Ten translated notebook fragments on closeness without disappearing.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-99-closeness-without-disappearing",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-09",
+      "updatedAt": "2026-12-09",
       "related": []
     },
     {

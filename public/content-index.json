@@ -11452,7 +11452,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T17:12:35.244Z",
+      "updatedAt": "2026-12-09T17:38:13.918Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17907,6 +17907,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Nano Banana 3: Build an AI Sprite Sheet and Character Animation Generator with Gemini",
+      "summary": "Stop thinking about AI as a tool for generating individual images. Start thinking about it as a framework for building complete creative solutions. Google's Nano Banana 3 introduces native RGBA transparency and improved ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/eBLSpIrTfe0",
+      "publishedAt": "2026-12-09T17:21:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=eBLSpIrTfe0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Nantes Green Line Walk | From Pixels to City Landmarks - Nantes : suivez la ligne verte",
       "summary": "Follow Nantes’ green line in a 1-minute-40-second illustrated walk: see the complete route on a map, then visit six selected stops from the railway station to the LU Tower. Pixel landscapes briefly reveal generated inter",
       "canonicalUrl": "https://abvx.xyz/writing/videos/IQ3CdzPzFHw",
@@ -23284,6 +23307,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=YxccEh_v6IQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Tencent Hy3D PolyGen 3.0: AI Retopology, Low-Poly 3D Meshes and Native Quads",
+      "summary": "Generating impressive 3D models with AI is becoming relatively easy. Turning those models into usable assets for professional production is another matter entirely. Tencent Hunyuan has released Hy3D PolyGen 3.0, a new AI",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/yAQSJuwJL4Y",
+      "publishedAt": "2026-12-09T17:15:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=yAQSJuwJL4Y"
         }
       ],
       "related": []

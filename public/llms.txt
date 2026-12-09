@@ -777,6 +777,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/eB6HnfiTN8c
   Summary: A millimetre-scale liquid robot squeezes through an array of posts. Its secret is a flexible coat of tiny water-repelling PTFE particles. In this lab demonstration, ultrasound pushes the droplet forward. Contact with the
 
+- Nano Banana 3: Build an AI Sprite Sheet and Character Animation Generator with Gemini
+  URL: https://abvx.xyz/writing/videos/eBLSpIrTfe0
+  Summary: Stop thinking about AI as a tool for generating individual images. Start thinking about it as a framework for building complete creative solutions. Google's Nano Banana 3 introduces native RGBA transparency and improved
+
 - I Made Windows and Mac Work Like One Computer (Deskflow + Syncthing)
   URL: https://abvx.xyz/writing/videos/EEWvJ3Ypl4w
   Summary: I have two computers: a powerful Windows PC for work and a MacBook for everything else. And I was tired of constantly switching keyboards, moving my mouse between devices, and sending screenshots and text to myself throu
@@ -2592,6 +2596,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Duo-Gram Turns a Foldable iPhone into a Tiny 3D Stage
   URL: https://abvx.xyz/writing/videos/Y6H_NeIBgJI
   Summary: Finally, a foldable phone with a party trick: a tiny 3D stage. This short review looks at Duo-Gram, a prototype shared by developer Dino Ignacio (u/dinoignacio). In the supplied demonstration, a droid, a character, a piz
+
+- Tencent Hy3D PolyGen 3.0: AI Retopology, Low-Poly 3D Meshes and Native Quads
+  URL: https://abvx.xyz/writing/videos/yAQSJuwJL4Y
+  Summary: Generating impressive 3D models with AI is becoming relatively easy. Turning those models into usable assets for professional production is another matter entirely. Tencent Hunyuan has released Hy3D PolyGen 3.0, a new AI
 
 - n8n Launches Nod: Open-Source AI Desktop Agent With MCP
   URL: https://abvx.xyz/writing/videos/YCjVZhjXxWY

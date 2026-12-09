@@ -173,6 +173,14 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/20s-xWA4tag
   Summary: Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea
 
+- Perfect’s $70M Bet: An AI Video Feed Made Just for You
+  URL: https://abvx.xyz/writing/videos/2bf5fBEFtJY
+  Summary: Perfect wants to generate a personalized AI video feed instead of choosing from videos that already exist. Its $70M seed round starts with shopping—but would a video made just for you be more useful, or simply more persu
+
+- Claude Artifacts Gallery: Discover and Customize AI-Built Apps with Anthropic’s Claude
+  URL: https://abvx.xyz/writing/videos/2BkKS_G39DA
+  Summary: Why build an application from scratch when someone has already created something similar and Claude can adapt it to your needs? On December 9, 2026, Anthropic introduced Explore, a new gallery of Claude Artifacts where u
+
 - The Protector: Can a $120 LED Pin Stop Deepfakes?
   URL: https://abvx.xyz/writing/videos/2bsYznNO1f0
   Summary: Can a flashing LED badge prove that a video is real? The Protector is a $120 preorder wearable that uses a time-based light pattern as a visible authenticity signal. Here is the idea, the surprisingly odd design history,

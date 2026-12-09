@@ -11360,7 +11360,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T01:13:26.934Z",
+      "updatedAt": "2026-12-09T02:41:05.162Z",
       "tags": [],
       "links": [],
       "related": []
@@ -24660,6 +24660,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=UZXeaZkSOsk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Turn Your Errands Into GTA Missions: Quest Drop Tested",
+      "summary": "Your next GTA-style mission: pick up a coffee. I tested Quest Drop / Send Him GTA Missions, a small web app that turns everyday errands into objectives on a real map. This hands-on review follows my own two-stop demo: co",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/UI9ZRIBrDbs",
+      "publishedAt": "2026-12-09T02:21:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=UI9ZRIBrDbs"
         }
       ],
       "related": []

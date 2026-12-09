@@ -11475,7 +11475,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T22:13:37.237Z",
+      "updatedAt": "2026-12-09T23:12:51.109Z",
       "tags": [],
       "links": [],
       "related": []
@@ -24949,6 +24949,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=SET1GhIdhdc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Three.js Cinematic Skill: AI Agents Turn Reference Images Into Interactive 3D Films",
+      "summary": "What if you could give an AI coding agent a single cinematic reference image and ask it to build an entire interactive 3D environment that looks like a frame from a movie? Michael Heina has released Three.js Cinematic Sk",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/cMaG5m4keR8",
+      "publishedAt": "2026-12-09T22:51:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=cMaG5m4keR8"
         }
       ],
       "related": []

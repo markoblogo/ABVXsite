@@ -681,6 +681,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/CM0Ig3q7pqk
   Summary: What if you could take a viral video, give it to an AI, and turn it into an actual video game? Not just a visual recreation. A fully explorable 3D world. And what if the entire process took just 40 minutes? About a year
 
+- Three.js Cinematic Skill: AI Agents Turn Reference Images Into Interactive 3D Films
+  URL: https://abvx.xyz/writing/videos/cMaG5m4keR8
+  Summary: What if you could give an AI coding agent a single cinematic reference image and ask it to build an entire interactive 3D environment that looks like a frame from a movie? Michael Heina has released Three.js Cinematic Sk
+
 - Event Horizon: An Interactive 3D Black Hole Simulator
   URL: https://abvx.xyz/writing/videos/cMcVebqs5zs
   Summary: Explore Event Horizon, an interactive black hole sandbox you can control in your browser. This 32-second walkthrough switches visual presets, shows the polar jets, and uses the Disk Tilt slider to change the angle of the

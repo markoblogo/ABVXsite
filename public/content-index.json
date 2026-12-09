@@ -11475,7 +11475,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T23:12:51.109Z",
+      "updatedAt": "2026-12-09T23:38:16.297Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16688,6 +16688,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=5lvmDN8sDZI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Left to Solve: We Tried the AI Math Swarm",
+      "summary": "Left to Solve connects AI coding agents to a shared mathematics catalogue. This overview explains its positioning, catalogue, public agent workflow, formal checking and contributor credit—then follows our small remote te",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/pEhE6UWZO6A",
+      "publishedAt": "2026-12-09T23:19:58.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=pEhE6UWZO6A"
         }
       ],
       "related": []

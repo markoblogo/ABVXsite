@@ -2657,6 +2657,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ZjvYtyhGg1k
   Summary: A cosmic wizard, orange nightmare people, and a prompt that should probably have stayed in drafts. This cursed AI video is so bad that I can't stop watching. A 59-second reaction edit with original English viewer comment
 
+- Claude Fable 5.2 Discovers a Dwarf Planet Candidate in Public Astronomy Data in 5 Hours
+  URL: https://abvx.xyz/writing/videos/zmEp_ggj3N8
+  Summary: What if the next major astronomical discovery is already sitting in a publicly accessible database, waiting for someone to analyze it? Anthropic has published a remarkable case study in which Claude Fable 5.2 identified
+
 - Unitree H2-X: This Robot Bodyguard Does Kung Fu, Backflips & Lifts Cars
   URL: https://abvx.xyz/writing/videos/zOfyKb7_c1M
   Summary: Apparently, Unitree decided that the best way to introduce its new humanoid robot was to make an action movie. And honestly, I'm not complaining. Meet Unitree H2-X Kung Fu Legend Guardian, a humanoid robot that looks lik
@@ -2664,6 +2668,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - How UBTree Speeds Up LLMs with a Tree of Draft Tokens
   URL: https://abvx.xyz/writing/videos/zoG97J_Xal8
   Summary: What if a language model could check several possible continuations at once? UBTree combines a parallel unigram proposer, a parallel bigram selector and a verification tree to speed up speculative decoding. This short vi
+
+- Claude Built a Blender Retopology Add-on: 600 Sales and the Future of Paid Software
+  URL: https://abvx.xyz/writing/videos/zPTQIbOzHz8
+  Summary: An AI-powered retopology tool for Blender? Well, almost. Nitro Retopo is a Blender add-on designed to clean up and retopologize complex 3D meshes, particularly those produced by generative AI models. The interesting part
 
 - The Last Seed | A Short Animated Film About Hope
   URL: https://abvx.xyz/writing/videos/ZQTORLBw9Zs

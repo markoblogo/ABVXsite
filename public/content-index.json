@@ -10000,6 +10000,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Built a Blender Retopology Add-on: 600 Sales and the Future of Paid Software",
+      "summary": "An AI-powered retopology tool for Blender? Well, almost. Nitro Retopo is a Blender add-on designed to clean up and retopologize complex 3D meshes, particularly those produced by generative AI models. The interesting part",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/zPTQIbOzHz8",
+      "publishedAt": "2026-12-09T15:01:48.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=zPTQIbOzHz8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Can Now Create Editable Premiere Pro & After Effects Projects with Tesseract",
       "summary": "Claude can already generate animations and videos. But there's always been one annoying problem. What happens when you want to actually edit the result? An AI-generated MP4 isn't an editable Premiere Pro timeline. You ca",
       "canonicalUrl": "https://abvx.xyz/writing/videos/qZFQlbAcW1Y",
@@ -10634,6 +10657,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ZYWFtV13uW8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Claude Fable 5.2 Discovers a Dwarf Planet Candidate in Public Astronomy Data in 5 Hours",
+      "summary": "What if the next major astronomical discovery is already sitting in a publicly accessible database, waiting for someone to analyze it? Anthropic has published a remarkable case study in which Claude Fable 5.2 identified ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/zmEp_ggj3N8",
+      "publishedAt": "2026-12-09T15:08:28.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=zmEp_ggj3N8"
         }
       ],
       "related": []
@@ -11406,7 +11452,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T14:51:23.443Z",
+      "updatedAt": "2026-12-09T15:15:02.604Z",
       "tags": [],
       "links": [],
       "related": []

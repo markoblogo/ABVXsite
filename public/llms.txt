@@ -829,6 +829,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/f4FOeK8bSvk
   Summary: Remember when GTA San Andreas missions were about stealing cars, escaping the police, and surviving Los Santos? Well, it's 2026. Now CJ has to build an AI startup using Claude Code. Someone created a custom GTA San Andre
 
+- Panthalassa Raises $250M to Build Ocean-Powered Floating AI Data Centers
+  URL: https://abvx.xyz/writing/videos/F7pUopa5plk
+  Summary: Everyone is talking about building AI data centers in space. Meanwhile, Panthalassa wants to put them in the middle of the Pacific Ocean. The Portland-based startup has raised $250 million at a $1.95 billion valuation to
+
 - NVIDIA DGX B200 Startup Sound: What a $515,000 AI Supercomputer Sounds Like
   URL: https://abvx.xyz/writing/videos/fbzqgt3COz8
   Summary: Turn up the volume. This is what half a million dollars of artificial intelligence infrastructure sounds like. The NVIDIA DGX B200 is an enterprise AI supercomputer featuring eight NVIDIA Blackwell GPUs inside a single s
@@ -2144,6 +2148,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Programmatic Tool Calling: Run Multiple Tool Calls from Python
   URL: https://abvx.xyz/writing/videos/swwPLCu5v_k
   Summary: What if Claude could query three datasets, filter the rows, and return a summary without reading every raw result into its context? That’s what programmatic tool calling lets you do in the Claude API. Enable Code Executi
+
+- Where We Live: What the 16% Map Really Shows
+  URL: https://abvx.xyz/writing/videos/SxfQcGaOZMY
+  Summary: Where We Live, and Where We Don’t is Alexander Bogachev’s interactive population globe. We explore its blue density columns, land layers, country views, capital comparison and guided story—and read the definition behind
 
 - Running Qwen3 on a 24KB Bare-Metal OS: x86 Assembly vs llama.cpp on Linux
   URL: https://abvx.xyz/writing/videos/sxNOIkx2UH4

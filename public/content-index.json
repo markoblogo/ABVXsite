@@ -11383,7 +11383,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T11:50:37.018Z",
+      "updatedAt": "2026-12-09T12:45:13.746Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15301,6 +15301,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=k4dStFV8d1c"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Asked for a Guard Dog #Robots #Robotics #TechHumor",
+      "summary": "I asked for a guard dog. The engineers heard “final boss.” A short meme edit of the robot-tiger exhibition footage shared by CCTV Military and Beijing Daily. No bark. Just escalation. This is a joke built from exhibition",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/TaSfpiftf-w",
+      "publishedAt": "2026-12-09T12:31:12.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=TaSfpiftf-w"
         }
       ],
       "related": []
@@ -23077,6 +23100,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=T9jUlNohSCY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "The AI Drone Takeover Is Buffering #Claude #Drones #AIHumor",
+      "summary": "The robot uprising has encountered a loading screen. A meme edit of Oleksandr Gorpynich’s Claude + Ryze Tello experiment: the real task was finding a picture on a wall. The author reports about 5.6 seconds of model think",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/QAdltEmNr_A",
+      "publishedAt": "2026-12-09T12:11:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=QAdltEmNr_A"
         }
       ],
       "related": []

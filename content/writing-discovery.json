@@ -2235,7 +2235,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!gytQ!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F228327871%2Fa7edfd83-709f-4bb7-9a4e-daf20eb3b936%2Ftranscoded-1796685698.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!NCig!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72c92ea8-1ef9-449f-b78f-4eb53cd11929_1536x1024.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -7773,6 +7773,17 @@
     },
     {
       "source": "youtube",
+      "title": "The AI Drone Takeover Is Buffering #Claude #Drones #AIHumor",
+      "url": "https://www.youtube.com/watch?v=QAdltEmNr_A",
+      "publishedAt": "2026-12-09T12:11:38.000Z",
+      "excerpt": "The robot uprising has encountered a loading screen. A meme edit of Oleksandr Gorpynich’s Claude + Ryze Tello experiment: the real task was finding a picture on a wall. The author reports about 5.6 seconds of model think",
+      "coverImage": "https://i.ytimg.com/vi/QAdltEmNr_A/hqdefault.jpg",
+      "videoDescription": "The robot uprising has encountered a loading screen.\n\nA meme edit of Oleksandr Gorpynich’s Claude + Ryze Tello experiment: the real task was finding a picture on a wall. The author reports about 5.6 seconds of model thinking and roughly 9 seconds per action cycle.\n\nThe “world domination” interface is a joke. Footage is recut and retimed; this is not a real-time benchmark or a claim about every autonomous drone.\n\nFootage/project: Oleksandr Gorpynich\nSource: https://oleksgorpynich.com/blog/claude-drone\nOriginal soundtrack and meme edit: Framewright.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#Claude #Drones #AIHumor #Robotics #TechHumor",
+      "addedAt": "2026-12-09T12:45:13.746Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Why a Realistic Robot Simulation Can Still Be Wrong",
       "url": "https://www.youtube.com/watch?v=qB9P3oFm6fg",
       "publishedAt": "2026-11-06T12:57:44.000Z",
@@ -8616,6 +8627,17 @@
       "coverImage": "https://i.ytimg.com/vi/T9jUlNohSCY/hqdefault.jpg",
       "videoDescription": "What if the future of AI video generation isn't actually video generation?\nWhat if, instead of asking a diffusion model to hallucinate thousands of pixels across hundreds of frames, we simply let an AI agent build a real 3D scene and render it?\nWell, Mirage just demonstrated exactly that.\nMeet Tesseract, a creative engine designed specifically for AI agents like Claude Code, Codex, Cursor, and ChatGPT.\nAnd this might be one of the most interesting developments in AI-assisted filmmaking.\n\nMirage, the company behind Captions, has built something fundamentally different from traditional text-to-video generators.\nTesseract doesn't generate a finished video by predicting what every frame should look like. It gives an AI agent the tools to construct an editable scene, control its components, and render the result using a native graphics engine.\nHere's how Tesseract works.\nThe system combines two main components:\nTesseract Runtime: A native creative engine accessed through a command-line tool called tsrct.\nAgent Skills: Specialized instructions that teach AI agents how to create videos, motion graphics, 3D scenes, and visual designs.\nThe agent doesn't need to click through hundreds of menus in Blender, Unreal Engine, or After Effects.\nInstead, you describe what you want in natural language.\n\nFor example:\n\"Create a cinematic nighttime kitchen. Rain is falling outside, the floor is reflective, and the camera slowly moves toward the window.\"\nYour agent translates that brief into a structured Tesseract project.\nAnd here's the critical difference: the project remains editable.\n\nInside the .tsrct document, the agent can control:\n3D geometry: Objects, meshes, shapes, and their spatial relationships.\nMaterials: Physically based surfaces, roughness, reflections, and transparency.\nLighting: Individual lights, shadows, and atmospheric effects.\nCameras: Position, focal length, movement, and animation.\nTimeline: Keyframes, animation curves, layers, and transitions.\nAudio: Sound effects, dialogue, music, and synchronization.\n\nVersion 0.5.0 introduced editable 3D scenes, polygon modeling, physically based materials, camera animation, and path-traced rendering.\n\nThe engine supports both:\nRaster rendering: Faster previews for checking composition, camera movement, and animation.\nGPU path tracing: Higher-quality offline rendering with realistic reflections, indirect illumination, refraction, and shadows.\nAnd here's where the story gets particularly interesting.\n\nNow we're giving AI agents the ability to understand and manipulate the scenes behind those pixels. The difference between generating an image of a world and actually constructing that world.\n\nTesseract by Mirage: https://mirage.app/tesseract\nOfficial GitHub repository and Agent Skills: https://github.com/mirage-hq/Tesseract\n3D and path tracing release: https://mirage.app/tesseract/updates/3d-and-path-tracing\nOriginal kitchen demonstration by Mirage: https://x.com/trymirage/status/2118749780478177788\nAdobe project conversion compatibility: https://dev.mirage.app/tesseract/converters/compatibility\n\n#Tesseract #ClaudeCode #MirageAI #AI3D #AIFilmmaking #PathTracing #AIAgents #GenerativeAI",
       "addedAt": "2026-11-09T17:12:28.189Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "I Asked for a Guard Dog #Robots #Robotics #TechHumor",
+      "url": "https://www.youtube.com/watch?v=TaSfpiftf-w",
+      "publishedAt": "2026-12-09T12:31:12.000Z",
+      "excerpt": "I asked for a guard dog. The engineers heard “final boss.” A short meme edit of the robot-tiger exhibition footage shared by CCTV Military and Beijing Daily. No bark. Just escalation. This is a joke built from exhibition",
+      "coverImage": "https://i.ytimg.com/vi/TaSfpiftf-w/hqdefault.jpg",
+      "videoDescription": "I asked for a guard dog. The engineers heard “final boss.”\n\nA short meme edit of the robot-tiger exhibition footage shared by CCTV Military and Beijing Daily. No bark. Just escalation.\n\nThis is a joke built from exhibition footage,not a demonstration of autonomous targeting or combat performance. Rise and walking shots are retimed for comedy.\n\nFootage: CCTV Military / Beijing Daily\nContext/source: https://xinwen.bjd.com.cn/content/s6b13fcffe4b0e42f8f03c3d9.html\nOriginal soundtrack and meme edit: Framewright.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#RobotDog #Robotics #RobotMeme #ChineseRobots #TechHumor",
+      "addedAt": "2026-12-09T12:45:13.746Z",
       "addedAtBasis": "observed"
     },
     {

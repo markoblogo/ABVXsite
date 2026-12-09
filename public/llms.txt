@@ -1853,6 +1853,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Q9sGPGK6KuE
   Summary: Before 3D Gaussian Splatting became one of the most popular technologies in computer graphics, researchers were already exploring alternative approaches to neural rendering based on point clouds. Neural Point-Based Graph
 
+- The AI Drone Takeover Is Buffering #Claude #Drones #AIHumor
+  URL: https://abvx.xyz/writing/videos/QAdltEmNr_A
+  Summary: The robot uprising has encountered a loading screen. A meme edit of Oleksandr Gorpynich’s Claude + Ryze Tello experiment: the real task was finding a picture on a wall. The author reports about 5.6 seconds of model think
+
 - Why a Realistic Robot Simulation Can Still Be Wrong
   URL: https://abvx.xyz/writing/videos/qB9P3oFm6fg
   Summary: Two identical blocks. The same starting speed. Different stopping distances. A robot simulation can look convincing and still get the physics wrong. This short explainer examines the Real2Sim challenge through Google's A
@@ -2160,6 +2164,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Tesseract by Mirage: Claude Can Now Create Photorealistic 3D Videos Without Diffusion!
   URL: https://abvx.xyz/writing/videos/T9jUlNohSCY
   Summary: What if the future of AI video generation isn't actually video generation? What if, instead of asking a diffusion model to hallucinate thousands of pixels across hundreds of frames, we simply let an AI agent build a real
+
+- I Asked for a Guard Dog #Robots #Robotics #TechHumor
+  URL: https://abvx.xyz/writing/videos/TaSfpiftf-w
+  Summary: I asked for a guard dog. The engineers heard “final boss.” A short meme edit of the robot-tiger exhibition footage shared by CCTV Military and Beijing Daily. No bark. Just escalation. This is a joke built from exhibition
 
 - AI Filmmaking Is Getting Insane: 45 Days and $100K for Nexus
   URL: https://abvx.xyz/writing/videos/Tbpv22FFvXI

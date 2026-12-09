@@ -11452,7 +11452,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T16:30:30.772Z",
+      "updatedAt": "2026-12-09T17:12:35.244Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12328,6 +12328,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=yeVG1Dy4CiA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Fast-DPDFNet: Real-Time AI Voice Noise Removal Built with Gemini 4 Carbon",
+      "summary": "Imagine joining a video conference from a busy street, a crowded café, or even an airplane during takeoff, while everyone else hears only your voice. Fast-DPDFNet is an open-source, real-time speech enhancement tool repo",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/bW1WikPj3KI",
+      "publishedAt": "2026-12-09T16:57:22.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=bW1WikPj3KI"
         }
       ],
       "related": []
@@ -14019,6 +14042,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=rZNwwWLLY8Q"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google Nano Banana 3: Editable Layers, SVG Generation and Advanced AI Image Editing",
+      "summary": "Google has officially released Nano Banana 3, and this time the most important improvements are not about generating prettier images. They are about making AI-generated images genuinely editable. Announced on December 8,",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/9Ec72cA3hIk",
+      "publishedAt": "2026-12-09T16:47:14.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=9Ec72cA3hIk"
         }
       ],
       "related": []
@@ -21904,6 +21950,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=2Dir5coXoco"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Rosette Nebula: 5,000 Years of Light, One Ordinary Day",
+      "summary": "Rent is due. Messages go unanswered. Meanwhile, light from the Rosette Nebula keeps arriving after a journey of roughly 5,000 years. This short science film uses an astronomical photograph, NASA visualizations and animat",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-Ar4A7CqDsM",
+      "publishedAt": "2026-12-09T16:50:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-Ar4A7CqDsM"
         }
       ],
       "related": []

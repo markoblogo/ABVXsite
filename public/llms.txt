@@ -77,6 +77,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/-8oBX51Y-cY
   Summary: Ever found an amazing animation on a website and wished you could recreate it in your own project? Not just something similar. The actual movement, timing, transitions, and visual effects. Meet /reanimate, a new open-sou
 
+- Rosette Nebula: 5,000 Years of Light, One Ordinary Day
+  URL: https://abvx.xyz/writing/videos/-Ar4A7CqDsM
+  Summary: Rent is due. Messages go unanswered. Meanwhile, light from the Rosette Nebula keeps arriving after a journey of roughly 5,000 years. This short science film uses an astronomical photograph, NASA visualizations and animat
+
 - Profit vs Cash Flow: $400 Profit, $0 in the Bank
   URL: https://abvx.xyz/writing/videos/-htT4oQiOpI
   Summary: Profit vs cash flow, explained with one simple example: $400 in gross profit, but no cash in the bank yet. A quick financial intelligence lesson for entrepreneurs: buy $800 of stock, sell it for $1,200 on credit, and wai
@@ -473,6 +477,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/9bYUOdPirnk
   Summary: What if you could create an entire animated film without using a traditional AI video generator? Meet Cinecode, a new free, open-source filmmaking skill that lets Claude Code and Cursor turn simple prompts into complete
 
+- Google Nano Banana 3: Editable Layers, SVG Generation and Advanced AI Image Editing
+  URL: https://abvx.xyz/writing/videos/9Ec72cA3hIk
+  Summary: Google has officially released Nano Banana 3, and this time the most important improvements are not about generating prettier images. They are about making AI-generated images genuinely editable. Announced on December 8,
+
 - AssBench: AI’s Strangest 3D Coding Benchmark
   URL: https://abvx.xyz/writing/videos/9JRQmK6UOgQ
   Summary: One prompt, very different results. AssBench asks AI models to code an interactive 3D human figure in swimwear—and some attempts look more like furniture than anatomy. This review starts with the recorded leaders: Claude
@@ -616,6 +624,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Cardboard Shadow City: Lighting Tests in Blender and ThreeRT
   URL: https://abvx.xyz/writing/videos/bvjPt7FnZQw
   Summary: Can a flat cardboard silhouette become a city skyline? We explore the lighting trick with an original virtual tabletop, real craft footage, and two controlled rendering tests. The first test keeps the skyline, wall, came
+
+- Fast-DPDFNet: Real-Time AI Voice Noise Removal Built with Gemini 4 Carbon
+  URL: https://abvx.xyz/writing/videos/bW1WikPj3KI
+  Summary: Imagine joining a video conference from a busy street, a crowded café, or even an airplane during takeoff, while everyone else hears only your voice. Fast-DPDFNet is an open-source, real-time speech enhancement tool repo
 
 - OpenDirector: Free Local AI Filmmaking Studio with MiniMax H3, vLLM-Omni & Video Editing
   URL: https://abvx.xyz/writing/videos/bYoOWkMpCmc

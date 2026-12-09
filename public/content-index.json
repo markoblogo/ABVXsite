@@ -11360,7 +11360,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T00:32:19.572Z",
+      "updatedAt": "2026-12-09T01:13:26.934Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14548,6 +14548,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=CSt1BDtCgwM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "HeyPCB Tested: 42,000 Boards, Real Files and a Wrong-Chip Match",
+      "summary": "HeyPCB’s Explore page displayed 42,195 boards when I tested it. But can you go from a natural-language request to a design that actually meets your requirements? I tried two concrete searches, downloaded the real KiCad f",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/toaWKCa6uMA",
+      "publishedAt": "2026-12-09T00:52:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=toaWKCa6uMA"
         }
       ],
       "related": []

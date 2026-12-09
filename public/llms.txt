@@ -885,6 +885,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/g4YEousQIag
   Summary: Ever asked Claude Code or Codex to build a beautiful website? And somehow ended up with the same generic SaaS landing page? Purple gradients. Rounded cards. Predictable layouts. We've all been there. Well, someone just m
 
+- PrevisWorld: Why Rough Blender Animations Produce More Realistic AI Videos
+  URL: https://abvx.xyz/writing/videos/g6MWg_iAo-Q
+  Summary: What if making your Blender animation more detailed actually makes your final AI-generated video worse? A new research benchmark called PrevisWorld, developed by researchers at Alibaba, challenges one of the increasingly
+
 - Claudemy: Turn Any Topic Into a Personal AI Course with Claude Code | Free AI Skill
   URL: https://abvx.xyz/writing/videos/G6ZR20RmSRs
   Summary: Ever wanted to learn something new, only to discover that the recommended course is 40 hours long? You bookmark it. Watch the introduction. Promise yourself you'll finish it someday. And never open it again. Well, someon
@@ -1596,6 +1600,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Audio Out of Sync After Joining Clips? Check the Cut
   URL: https://abvx.xyz/writing/videos/nhOBQe4YgBU
   Summary: Audio out of sync after joining clips? Check where the first clip’s audio ends. In this 37-second video editing test, you can hear a 320 ms delay after the cut, then compare the same two clips before and after the fix. W
+
+- AI, Rats and Bird Poop: The Coral Reef Connection
+  URL: https://abvx.xyz/writing/videos/NKNzPMeytEg
+  Summary: AI is helping conservationists find invasive rats. The surprising connection to coral reefs runs through seabirds — and their poop. Seabirds feed at sea and bring ocean nutrients back to nesting islands. Those nutrients
 
 - Before You Render the Whole Video, Check These 3 Seconds
   URL: https://abvx.xyz/writing/videos/nkQaoGb1EAo

@@ -8316,6 +8316,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AI, Rats and Bird Poop: The Coral Reef Connection",
+      "summary": "AI is helping conservationists find invasive rats. The surprising connection to coral reefs runs through seabirds — and their poop. Seabirds feed at sea and bring ocean nutrients back to nesting islands. Those nutrients ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NKNzPMeytEg",
+      "publishedAt": "2026-12-09T00:01:46.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NKNzPMeytEg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Aina Ring: A $399 AI Smart Ring That Lets You Control AI Agents With Your Thumb",
       "summary": "Apparently, pulling your phone out of your pocket to approve an AI agent's actions is now considered too much work. So someone built a ring that lets you do it with your thumb. Meet Aina Ring, a new AI-powered smart ring",
       "canonicalUrl": "https://abvx.xyz/writing/videos/6sUZW9DNMX4",
@@ -11337,7 +11360,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-08T23:37:07.224Z",
+      "updatedAt": "2026-12-09T00:32:19.572Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19099,6 +19122,29 @@
       ],
       "publishedAt": "2026-09-27",
       "updatedAt": "2026-10-04",
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "PrevisWorld: Why Rough Blender Animations Produce More Realistic AI Videos",
+      "summary": "What if making your Blender animation more detailed actually makes your final AI-generated video worse? A new research benchmark called PrevisWorld, developed by researchers at Alibaba, challenges one of the increasingly",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/g6MWg_iAo-Q",
+      "publishedAt": "2026-12-08T23:49:28.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=g6MWg_iAo-Q"
+        }
+      ],
       "related": []
     },
     {

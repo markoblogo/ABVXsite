@@ -11452,7 +11452,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T19:38:53.537Z",
+      "updatedAt": "2026-12-09T20:14:15.384Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18012,6 +18012,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=YCjVZhjXxWY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Nano Banana 3 Relight: Turn a Single Image Into an Interactive 3D Scene with Three.js",
+      "summary": "What if a single AI-generated image could become an interactive 3D environment with dynamic lighting, physical interactions, camera movement, and exportable geometry? PlayBanana3, an open-source project by Shikhar, demon",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/r9pVUtkyG7A",
+      "publishedAt": "2026-12-09T19:52:40.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=r9pVUtkyG7A"
         }
       ],
       "related": []

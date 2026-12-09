@@ -849,6 +849,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/FNEre5wzJz8
   Summary: Here's a landing page that understands how to sell an interactive product. Meet Premotio, a motion design library with its own browser-based animation editor. The website is full of movement, interactive sections, visual
 
+- HeyPCB: Vibe Coding for Hardware, PCB Design, Electronics and Firmware
+  URL: https://abvx.xyz/writing/videos/fOQCYKWW9AE
+  Summary: Vibe coding has officially escaped the software industry and entered the physical world. HeyPCB is an AI-powered hardware design platform that allows you to describe an electronic device in natural language and turn that
+
 - How Twitch Gamers Help Detect Wildfires | FireCatchers by Havas Play
   URL: https://abvx.xyz/writing/videos/FP17TQdOaGw
   Summary: What if waiting for your favorite Twitch streamer could actually help save a forest? Not by donating money. Not by watching an advertisement. Just by paying attention. Meet FireCatchers, one of the smartest examples of c
@@ -1004,6 +1008,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - All Tests Passed. Why AI Code Can Still Be Wrong
   URL: https://abvx.xyz/writing/videos/h3xC5FRlW30
   Summary: The tests are green. The patch can still miss the requirement that matters. InfraDev studies coding-agent changes to AI infrastructure. This short explainer shows why checking the expected output is different from checki
+
+- Vidu S3 Released: Real-Time 1080p AI Avatars, Open Weights and Serious Restrictions
+  URL: https://abvx.xyz/writing/videos/H4MBKYqX5BM
+  Summary: In a rather unexpected move, Chinese AI company ShengShu Technology has released the model weights for Vidu S3, a family of AI models capable of generating interactive talking avatars and editing video streams in real ti
 
 - Agri-Commodity Brokerage | A Practical Guide to Grains & Oilseeds Markets
   URL: https://abvx.xyz/writing/videos/H6l1leVo34A
@@ -1200,6 +1208,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Copilot Memory vs Dreaming: What Changes Automatically?
   URL: https://abvx.xyz/writing/videos/JMIzP3zy90k
   Summary: What can GitHub Copilot remember—and what can Dreaming change without a pull request? In 96 seconds: saved context, source checks, background maintenance and the controls worth checking before you opt in. The key distinc
+
+- From Pokémon GO to Robots: Niantic Vega Explained
+  URL: https://abvx.xyz/writing/videos/jmld1BP7PmA
+  Summary: Pokémon GO, 3D maps and robot navigation meet in Niantic Spatial’s new Vega announcement. What is the real connection—and what do the impressive numbers actually measure? We explain optional PokéStop scanning, posed imag
 
 - Arduview: The Retro Console With a See-Through OLED Screen
   URL: https://abvx.xyz/writing/videos/JmnUBkwZ-C0

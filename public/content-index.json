@@ -11383,7 +11383,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T13:40:43.788Z",
+      "updatedAt": "2026-12-09T14:41:18.665Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12702,6 +12702,29 @@
         }
       ],
       "collection": "kitchen-notes"
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "From Pokémon GO to Robots: Niantic Vega Explained",
+      "summary": "Pokémon GO, 3D maps and robot navigation meet in Niantic Spatial’s new Vega announcement. What is the real connection—and what do the impressive numbers actually measure? We explain optional PokéStop scanning, posed imag",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/jmld1BP7PmA",
+      "publishedAt": "2026-12-09T14:37:47.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=jmld1BP7PmA"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",
@@ -14594,6 +14617,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=toaWKCa6uMA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "HeyPCB: Vibe Coding for Hardware, PCB Design, Electronics and Firmware",
+      "summary": "Vibe coding has officially escaped the software industry and entered the physical world. HeyPCB is an AI-powered hardware design platform that allows you to describe an electronic device in natural language and turn that",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/fOQCYKWW9AE",
+      "publishedAt": "2026-12-09T14:29:14.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=fOQCYKWW9AE"
         }
       ],
       "related": []
@@ -25185,6 +25231,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Gsb9rFFK1kw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Vidu S3 Released: Real-Time 1080p AI Avatars, Open Weights and Serious Restrictions",
+      "summary": "In a rather unexpected move, Chinese AI company ShengShu Technology has released the model weights for Vidu S3, a family of AI models capable of generating interactive talking avatars and editing video streams in real ti",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/H4MBKYqX5BM",
+      "publishedAt": "2026-12-09T14:34:34.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=H4MBKYqX5BM"
         }
       ],
       "related": []

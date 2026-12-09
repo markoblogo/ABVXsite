@@ -11452,7 +11452,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T18:50:38.032Z",
+      "updatedAt": "2026-12-09T19:11:42.060Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17289,6 +17289,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=vMS6kFXSUU4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Meta Muse Charm: A $299 AI Pet, But Do You Need It?",
+      "summary": "Meta Muse Charm puts a personal AI agent in a keychain-sized device. This source-based overview asks whether a dedicated companion saves attention—or simply adds another object to charge and carry. This is NOT a hands-on",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/kJtUvQzZUVg",
+      "publishedAt": "2026-12-09T18:55:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=kJtUvQzZUVg"
         }
       ],
       "related": []

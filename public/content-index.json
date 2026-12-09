@@ -11452,7 +11452,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T19:11:42.060Z",
+      "updatedAt": "2026-12-09T19:38:53.537Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14203,6 +14203,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=IAVe_P2QDVY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google Stitch Loop: Autonomous AI Agent That Fixes Code and Reduces Technical Debt 24/7",
+      "summary": "Most AI coding agents stop working once your code is shipped. Google's new Stitch Loop is designed to keep working long after deployment. Announced by Google Labs on November 18, 2026, Stitch Loop is a persistent AI prod",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/U5W4ySVmvZQ",
+      "publishedAt": "2026-12-09T19:29:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=U5W4ySVmvZQ"
         }
       ],
       "related": []

@@ -2281,6 +2281,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/u1SKVK2L2bc
   Summary: What if physics textbooks weren't just pages of formulas and static diagrams? What if you could actually step inside the illustrations, experiment with physical forces, and discover how the world works? Meet Every Joule,
 
+- Google Stitch Loop: Autonomous AI Agent That Fixes Code and Reduces Technical Debt 24/7
+  URL: https://abvx.xyz/writing/videos/U5W4ySVmvZQ
+  Summary: Most AI coding agents stop working once your code is shipped. Google's new Stitch Loop is designed to keep working long after deployment. Announced by Google Labs on November 18, 2026, Stitch Loop is a persistent AI prod
+
 - Claude Opus 5.5 Created This Animated 3D Shark in 45 Minutes | Blender + Tripo AI
   URL: https://abvx.xyz/writing/videos/u7HuTkQFvo4
   Summary: What if you could create a fully rigged and animated 3D creature in less than an hour? Not just a pretty 3D model. An actual character with a skeleton, swimming animations, and a convincing bite. This entire shark was cr

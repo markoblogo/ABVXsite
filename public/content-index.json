@@ -11452,7 +11452,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T15:27:53.169Z",
+      "updatedAt": "2026-12-09T15:50:51.167Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12006,6 +12006,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=YZ9RZd7RihE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Duo-Gram Turns a Foldable iPhone into a Tiny 3D Stage",
+      "summary": "Finally, a foldable phone with a party trick: a tiny 3D stage. This short review looks at Duo-Gram, a prototype shared by developer Dino Ignacio (u/dinoignacio). In the supplied demonstration, a droid, a character, a piz",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Y6H_NeIBgJI",
+      "publishedAt": "2026-12-09T15:40:06.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Y6H_NeIBgJI"
         }
       ],
       "related": []

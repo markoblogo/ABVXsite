@@ -7677,6 +7677,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "A Motion Graphic That Waits for You",
+      "summary": "When an explanation moves too fast, pressing Play again is not always enough. I tested an interactive lamp graphic you can stop, reverse and inspect — using Motion Canvas and Canvas UI. This review follows one original d",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/rkbz1mXtwdQ",
+      "publishedAt": "2026-12-09T11:40:35.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=rkbz1mXtwdQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "A One-Minute Dream Walk | Guided Visualization in a Moonlit Garden",
       "summary": "Step into a moonlit garden for a one-minute guided visualization: lanterns, moving water, a quiet pavilion and a gentle English voice. A short cinematic escape with ambient piano and night sounds. Created using PlayMCP. ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/oyQXmJI4aK0",
@@ -11360,7 +11383,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T10:38:33.958Z",
+      "updatedAt": "2026-12-09T11:50:37.018Z",
       "tags": [],
       "links": [],
       "related": []

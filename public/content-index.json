@@ -11452,7 +11452,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T15:50:51.167Z",
+      "updatedAt": "2026-12-09T16:30:30.772Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13605,6 +13605,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=gm4LecfmGYk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GliderX: Skimming Alien Water, Built Around Sound",
+      "summary": "GliderX · Water Rift is a browser flight playground from vakovalskii: a reflective ground-effect craft, an alien ocean, canyons and a sound system built around what the vehicle is doing. I played the public build with ke",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/AcRFUNyUAcI",
+      "publishedAt": "2026-12-09T16:16:46.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=AcRFUNyUAcI"
         }
       ],
       "related": []

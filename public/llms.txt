@@ -509,6 +509,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ab2zHdoixOY
   Summary: My phone already records speech and uses AI. Plaud makes capture easier when getting to the phone is inconvenient: wallet, cap and parked-car setup. Then I connect the files with my custom Pocket OS / Cardputer / Mac wor
 
+- GliderX: Skimming Alien Water, Built Around Sound
+  URL: https://abvx.xyz/writing/videos/AcRFUNyUAcI
+  Summary: GliderX · Water Rift is a browser flight playground from vakovalskii: a reflective ground-effect craft, an alien ocean, canyons and a sound system built around what the vehicle is doing. I played the public build with ke
+
 - AI-Commander: A Retro 90s Terminal UI for OpenCode, Hermes & AI Coding Agents | Built in Rust
   URL: https://abvx.xyz/writing/videos/AFl-mk5EZIA
   Summary: Someone just brought the golden age of DOS file managers back to life. Except this time, they're running AI agents. Meet AI-Commander, a new open-source terminal interface built by developer Mikhail Malyshev. And I have

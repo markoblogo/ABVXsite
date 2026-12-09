@@ -11383,7 +11383,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T12:45:13.746Z",
+      "updatedAt": "2026-12-09T13:40:43.788Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22042,6 +22042,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=BV58rMMTIBM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Scientists Gave a Drone Real Moth Antennae — Now It Can Smell",
+      "summary": "A drone with real moth antennae can detect a pheromone and turn toward the side that senses it first. Here is how biology, signal timing and onboard electronics work together. The University of Tokyo team mounted two ele",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/W7XlU15T_Nw",
+      "publishedAt": "2026-12-09T13:25:10.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=W7XlU15T_Nw"
         }
       ],
       "related": []

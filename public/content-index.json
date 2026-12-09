@@ -11452,7 +11452,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T17:38:13.918Z",
+      "updatedAt": "2026-12-09T18:16:30.588Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17331,6 +17331,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Meta's Universal Brain Model: What It Can Actually Decode",
+      "summary": "Meta FAIR's Universal Brain Model uses a shared encoder for EEG, MEG, intracranial EEG, fMRI and fNIRS. The paper describes roughly 113,000 hours from 526 public studies and more than 35,000 people. This science overview",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MfsXBn0Q-Og",
+      "publishedAt": "2026-12-09T17:48:01.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MfsXBn0Q-Og"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "MetaWrap: Turn Any AI-Generated 3D Character Into a MetaHuman | Blender + Unreal Engine 5",
       "summary": "AI can generate impressive 3D characters in seconds. But there's always been one annoying problem. Beautiful geometry doesn't automatically mean a production-ready character. Messy topology. Unpredictable edge loops. Dif",
       "canonicalUrl": "https://abvx.xyz/writing/videos/-MHxEB4KJrM",
@@ -18541,6 +18564,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=VPqHDX-Jtn8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI and Mazda: AI Agents Redesign Car Parts and Optimize Aerodynamics with Codex",
+      "summary": "What happens when AI coding agents stop building websites and start designing cars? OpenAI and Mazda have published the results of their collaboration on AI-assisted automotive engineering, demonstrating how Codex, GPT-6",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/E7Cie4H2c5k",
+      "publishedAt": "2026-12-09T18:12:22.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=E7Cie4H2c5k"
         }
       ],
       "related": []

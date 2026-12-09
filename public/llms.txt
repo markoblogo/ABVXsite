@@ -769,6 +769,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/DYthnFER_l4
   Summary: Electronic Arts has released PERF-GS, an open-source, cross-platform differentiable training engine for 3D Gaussian Splatting capable of reconstructing scenes in approximately 10 seconds on an NVIDIA RTX 4090 without req
 
+- OpenAI and Mazda: AI Agents Redesign Car Parts and Optimize Aerodynamics with Codex
+  URL: https://abvx.xyz/writing/videos/E7Cie4H2c5k
+  Summary: What happens when AI coding agents stop building websites and start designing cars? OpenAI and Mazda have published the results of their collaboration on AI-assisted automotive engineering, demonstrating how Codex, GPT-6
+
 - 244 Pixel Art Animations Made with Claude Code | Free VFX Library + AI Skill
   URL: https://abvx.xyz/writing/videos/e7OuakMC4cA
   Summary: What if you could create hundreds of beautiful pixel art animations without drawing a single sprite? No Photoshop. No Aseprite. No pre-made image assets. Just Claude Code, JavaScript, and a surprisingly effective creativ
@@ -1500,6 +1504,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Opus 5.5 Destroyed GPT-6 & Gemini in an AI Sailing Race | The Autopilot Experiment
   URL: https://abvx.xyz/writing/videos/MfaQeGwm0Lg
   Summary: Someone built a sailing simulator, put the world's leading AI models behind the wheel, and discovered something fascinating about how these models actually solve problems. Or, more accurately, behind the rudder. Develope
+
+- Meta's Universal Brain Model: What It Can Actually Decode
+  URL: https://abvx.xyz/writing/videos/MfsXBn0Q-Og
+  Summary: Meta FAIR's Universal Brain Model uses a shared encoder for EEG, MEG, intracranial EEG, fMRI and fNIRS. The paper describes roughly 113,000 hours from 526 public studies and more than 35,000 people. This science overview
 
 - Cohere Transcribe 2 and Nano: New Open-Source Speech Recognition Models for 14 Languages
   URL: https://abvx.xyz/writing/videos/MgsHnr99pD0

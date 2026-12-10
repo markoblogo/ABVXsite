@@ -1225,6 +1225,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/IQeH4VAVyZo
   Summary: An elevator sent the word “Gravity” through a brick wall. One bit took a minute. At the University of Queensland, researchers moved a roughly 1.8-tonne elevator counterweight between two positions to encode zeros and one
 
+- Dexter-1 0.8B: Tiny AI Model Achieves State-of-the-Art Browser Control with Frontier AI
+  URL: https://abvx.xyz/writing/videos/IRw_FbbZ-pg
+  Summary: Does an AI model really need hundreds of billions of parameters to operate a computer effectively? Steelman Labs has emerged from stealth with Dexter-1 0.8B, a compact Vision-Language-Action (VLA) model designed specific
+
 - Gemini 4 Neon Built a V12 Engine With a Swarm of AI Agents in 2.5 Hours
   URL: https://abvx.xyz/writing/videos/IS5NYE8TUxc
   Summary: WARNING: The engine audio in this demo is loud. A swarm of AI coding agents just built a detailed 3D V12 engine simulator in approximately 2.5 hours. No Blender. No imported 3D models. Just Three.js, Gemini 4 Neon as the
@@ -2272,6 +2276,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Where We Live: What the 16% Map Really Shows
   URL: https://abvx.xyz/writing/videos/SxfQcGaOZMY
   Summary: Where We Live, and Where We Don’t is Alexander Bogachev’s interactive population globe. We explore its blue density columns, land layers, country views, capital comparison and guided story—and read the definition behind
+
+- AI Afterlife: When Talking to the Dead Becomes a Subscription Business
+  URL: https://abvx.xyz/writing/videos/sXlzm1oF4hM
+  Summary: What happens when grief becomes a subscription-based business model? Sun Kai, one of the founders of the Chinese AI company Silicon Intelligence, regularly calls his mother to discuss his problems at work and the difficu
 
 - Running Qwen3 on a 24KB Bare-Metal OS: x86 Assembly vs llama.cpp on Linux
   URL: https://abvx.xyz/writing/videos/sxNOIkx2UH4

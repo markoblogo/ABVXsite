@@ -11544,7 +11544,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T20:13:25.742Z",
+      "updatedAt": "2026-12-10T20:51:00.646Z",
       "tags": [],
       "links": [],
       "related": []
@@ -24847,6 +24847,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=-ZjoRw8TY_Q"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "This 3D City Runs on Open Data — I Tested Living Nicosia",
+      "summary": "A miniature city with moving traffic, transit feeds and a historical layer — directly in your browser. I explored Living Nicosia in English and checked what is observed, estimated or simulated. The review combines the su",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ONLSEYOFfU8",
+      "publishedAt": "2026-12-10T20:28:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ONLSEYOFfU8"
         }
       ],
       "related": []

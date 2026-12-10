@@ -7626,6 +7626,17 @@
     },
     {
       "source": "youtube",
+      "title": "This 3D City Runs on Open Data — I Tested Living Nicosia",
+      "url": "https://www.youtube.com/watch?v=ONLSEYOFfU8",
+      "publishedAt": "2026-12-10T20:28:21.000Z",
+      "excerpt": "A miniature city with moving traffic, transit feeds and a historical layer — directly in your browser. I explored Living Nicosia in English and checked what is observed, estimated or simulated. The review combines the su",
+      "coverImage": "https://i.ytimg.com/vi/ONLSEYOFfU8/hqdefault.jpg",
+      "videoDescription": "A miniature city with moving traffic, transit feeds and a historical layer — directly in your browser. I explored Living Nicosia in English and checked what is observed, estimated or simulated.\n\nThe review combines the supplied Living Nicosia launch film with our real browser operations: view presets, layers, lighting and the 1963 air photograph. In our 10 December 2026 session, the Nicosia bus source showed a fetch error and data marked 78 minutes old. Other feeds were updating. The launch ride-along is labelled separately; it is not evidence that a fresh bus feed was available in our test.\n\nBuilding heights use survey records, mapped heights or floor counts where available, with estimates elsewhere. Street cars and their signal timing are simulated. The historical air photograph is beneath today's geometry. A lighting preview is separate from current weather and transit conditions. This was a functional review, not a survey-accuracy or frame-rate benchmark.\n\nProduction experiment: one bounded Three.js Cinematic Scenes comparison, using the same original urban illustration, camera, light and time for a plain PBR/ACES baseline and a native cinematic post chain. A second camera was tested and corrected for clipping. No paid image/video generation. Our illustrative city is not a reconstruction of Nicosia. Its short shots are labelled in the film; the comparison is available in the review package.\n\nExplore the project\nhttps://nicosia.abasis.ai/\n\nProduction experiment — Michael Heina / MIT code\nhttps://github.com/michaelheina/threejs-cinematic-skill-for-agents\n\nCredits: supplied launch footage — Living Nicosia. Own browser capture, original explanatory 3D and music. Map data includes OpenStreetMap contributors; see the project's source panel for individual providers and licences. The 1963 orthophoto is credited by the project to the Department of Lands and Surveys, CC BY 4.0, via data.gov.cy.\nhttps://www.openstreetmap.org/copyright\n\nEnglish narration and separate English subtitles. Canonical Framewright ending with sound.\n\n00:00 A city you can click\n00:12 What Living Nicosia combines\n00:26 Measured, mapped or estimated?\n00:47 Traffic is simulated\n01:01 The launch bus demonstration\n01:14 Trying the real controls\n01:27 Our source freshness check\n01:45 Lighting preview\n02:02 The 1963 layer\n02:19 Verdict\n\nFramewright — Build. Test. Create.\nhttps://markoblogo.github.io/framewright/",
+      "addedAt": "2026-12-10T20:51:00.646Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Ideogram 4.6: Native 4K, Precise AI Editing & Open Weights Coming?",
       "url": "https://www.youtube.com/watch?v=OnnURAcgtXo",
       "publishedAt": "2026-11-20T22:22:28.000Z",

@@ -1785,6 +1785,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/OknfCwdyXIc
   Summary: Can an AI assistant create a database—and can you verify what it saved? I tested the official Prisma Codex plugin on a separate Free Plan database in Paris. The test created a table, saved a fictional 20-minute run, chan
 
+- This 3D City Runs on Open Data — I Tested Living Nicosia
+  URL: https://abvx.xyz/writing/videos/ONLSEYOFfU8
+  Summary: A miniature city with moving traffic, transit feeds and a historical layer — directly in your browser. I explored Living Nicosia in English and checked what is observed, estimated or simulated. The review combines the su
+
 - Ideogram 4.6: Native 4K, Precise AI Editing & Open Weights Coming?
   URL: https://abvx.xyz/writing/videos/OnnURAcgtXo
   Summary: Ideogram just released version 4.6, featuring native 4K image generation and much more precise editing across multiple revisions. And there's a twist: Ideogram says it will SKIP releasing open weights for 4.5 and go stra

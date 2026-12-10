@@ -11544,7 +11544,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T20:51:00.646Z",
+      "updatedAt": "2026-12-10T21:13:09.704Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13937,6 +13937,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Google AI Ultra Opens Access to OpenClaw, OpenCode, Hermes Agent and Third-Party AI Agents",
+      "summary": "Google has just made its AI Ultra subscription considerably more attractive for developers, vibe coders, and autonomous AI agent enthusiasts. On December 9, 2026, Google announced a new pilot program allowing AI Ultra su",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ViIrWoaPrLI",
+      "publishedAt": "2026-12-10T20:48:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ViIrWoaPrLI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Google Antigravity Gets Native Jupyter Notebook Support! | AI Coding & Data Science",
       "summary": "Google just made Antigravity a little more useful for developers, researchers, and anyone working with AI-generated code and data. Google Antigravity now supports Jupyter Notebooks natively. And yes, that means you can f",
       "canonicalUrl": "https://abvx.xyz/writing/videos/5lTjnUg3i_Q",
@@ -13996,6 +14019,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=OXFTDnCt1RE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google Decision Lab: Run Offline AI Agents on Your Smartphone with Gemma 4",
+      "summary": "What if AI agents could make intelligent decisions directly on your smartphone without an internet connection, cloud infrastructure, or even generating a single output token? Google has introduced Decision Lab, a new exp",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Jqn22bz-vTE",
+      "publishedAt": "2026-12-10T20:59:26.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Jqn22bz-vTE"
         }
       ],
       "related": []

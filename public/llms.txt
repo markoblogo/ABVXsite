@@ -2289,6 +2289,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/tVabEzGsRlU
   Summary: Forget the Voight-Kampff test from Blade Runner. Apparently, all you need is the letter A. During what appears to be an AI-powered job interview, a candidate decided to test whether her interviewer was actually human. He
 
+- Why 30 FPS Can Still Look Choppy
+  URL: https://abvx.xyz/writing/videos/ty79GWa6ubo
+  Summary: A video can say 30 FPS and still freeze, repeat pictures or jump ahead. We test the difference between a frame-rate label and actual motion using FrameLens analysis and Shotcut exports. The experiment uses three original
+
 - Rail Terminal Operations Walkthrough | Transit Speed Mándok Demo
   URL: https://abvx.xyz/writing/videos/tyhMWxCJrEg
   Summary: Follow a wagon through the Transit Speed Mándok terminal demo. Import its waybill, confirm arrivals, record mobile weighing, allocate cargo to a truck or stock, and close an empty return. The walkthrough also covers onwa

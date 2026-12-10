@@ -8994,6 +8994,17 @@
     },
     {
       "source": "youtube",
+      "title": "Why 30 FPS Can Still Look Choppy",
+      "url": "https://www.youtube.com/watch?v=ty79GWa6ubo",
+      "publishedAt": "2026-12-10T00:49:18.000Z",
+      "excerpt": "A video can say 30 FPS and still freeze, repeat pictures or jump ahead. We test the difference between a frame-rate label and actual motion using FrameLens analysis and Shotcut exports. The experiment uses three original",
+      "coverImage": "https://i.ytimg.com/vi/ty79GWa6ubo/hqdefault.jpg",
+      "videoDescription": "A video can say 30 FPS and still freeze, repeat pictures or jump ahead. We test the difference between a frame-rate label and actual motion using FrameLens analysis and Shotcut exports.\n\nThe experiment uses three original eight-second controls: clean 30 FPS, a 30 FPS file with a deliberately held picture, and a legitimate variable-frame-rate source that switches between 30 and 15 pictures per second.\n\nThe held source contains thirteen consecutive copies of source frame 059. Shotcut's native 30 FPS export preserves the same decoded picture sequence: regular output timestamps do not reconstruct missing motion. But repeats can also be expected. Exporting our 210-picture VFR control into 240 constant-rate slots produces 30 repeats to preserve timing.\n\nFrameLens reports a static camera and one shot for these controls. That camera classification is useful for its intended task; it is not a smooth-playback certificate. The film presents retained native-core results, not a recorded GUI workflow. Shotcut is tested through its bundled MLT renderer.\n\nTry this on your own footage: find the moment that looks wrong, step through its pictures, inspect their timing, and compare the retained original with the export before changing settings. The controlled sound-pulse check shown here is separate from a general audio-sync or listening test.\n\n00:00 Same frame rate, different motion\n00:14 What timed slots actually mean\n00:36 FrameLens: camera analysis versus cadence\n00:55 Shotcut: the freeze survives export\n01:15 When VFR and repeated pictures are legitimate\n01:41 Pictures need timing and context\n01:53 A separate sound-pulse check\n02:06 What to check in your own footage\n\nTools and references:\nFrameLens — https://github.com/suqivision/framelens-ai\nShotcut FAQ — https://shotcut.org/FAQ/\nShotcut 26.11.15 — https://github.com/mltframework/shotcut/releases/tag/v26.11.15\n\nOriginal test footage, 3D explanations and score were created for this film. Illustrative stock footage: Ludovic Delot (Pexels 15517230), Jakub Zerdzicki (Pexels 36512046), Cemrecan Yurtman (Pexels 30728857). Stock source audio is omitted.\nhttps://www.pexels.com/video/15517230/\nhttps://www.pexels.com/video/36512046/\nhttps://www.pexels.com/video/30728857/\nPexels license — https://www.pexels.com/license/\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#VideoEditing #FrameRate #Shotcut #VFR #Framewright",
+      "addedAt": "2026-12-10T01:04:05.753Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Rail Terminal Operations Walkthrough | Transit Speed Mándok Demo",
       "url": "https://www.youtube.com/watch?v=tyhMWxCJrEg",
       "publishedAt": "2026-11-23T00:51:55.000Z",

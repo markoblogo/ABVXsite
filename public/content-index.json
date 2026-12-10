@@ -11475,7 +11475,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-09T23:38:16.297Z",
+      "updatedAt": "2026-12-10T01:04:05.753Z",
       "tags": [],
       "links": [],
       "related": []
@@ -26579,6 +26579,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=QPFxE_G9yHY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why 30 FPS Can Still Look Choppy",
+      "summary": "A video can say 30 FPS and still freeze, repeat pictures or jump ahead. We test the difference between a frame-rate label and actual motion using FrameLens analysis and Shotcut exports. The experiment uses three original",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ty79GWa6ubo",
+      "publishedAt": "2026-12-10T00:49:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ty79GWa6ubo"
         }
       ],
       "related": []

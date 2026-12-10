@@ -11498,7 +11498,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T19:23:50.685Z",
+      "updatedAt": "2026-12-10T19:38:23.080Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18207,7 +18207,7 @@
       "group": "YouTube",
       "status": "live",
       "title": "Nano Banana 3: Turn Static Images Into 60 FPS 2.5D Parallax Videos with Antigravity",
-      "summary": "Nano Banana 3: Turn Static Images Into 60 FPS 2.5D Parallax Videos with Antigravity",
+      "summary": "What if you could turn a single illustration into a cinematic 60 FPS video without asking an AI video model to redraw your characters in every frame? A new open-source agent skill called banana3-25d-parallax uses Google ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/kGFolEftSW8",
       "publishedAt": "2026-12-10T19:23:39.000Z",
       "tags": [
@@ -23711,6 +23711,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=yAQSJuwJL4Y"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Tencent WorldRender: AI Video World Model with 3D Control and Persistent Visual Memory",
+      "summary": "What happens when an AI-generated video world finally remembers what was behind the camera? Tencent ARC has introduced WorldRender, a research framework for generating interactive video worlds with persistent visual memo",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/_hal0ruPSKA",
+      "publishedAt": "2026-12-10T19:35:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=_hal0ruPSKA"
         }
       ],
       "related": []

@@ -61,6 +61,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/_gVZolniEU4
   Summary: If you're using Auto Mode in Claude Code, there is one command worth running before delegating complex development tasks to your AI agent. The /auto-mode-setup command analyzes your development environment and prepares c
 
+- Tencent WorldRender: AI Video World Model with 3D Control and Persistent Visual Memory
+  URL: https://abvx.xyz/writing/videos/_hal0ruPSKA
+  Summary: What happens when an AI-generated video world finally remembers what was behind the camera? Tencent ARC has introduced WorldRender, a research framework for generating interactive video worlds with persistent visual memo
+
 - I Turned an Instagram Reel Into 4 Minutes of Ambient Music Using GPT-6 + Codex
   URL: https://abvx.xyz/writing/videos/_kzkJ6FKM28
   Summary: What if you could turn a random Instagram Reel into an entire ambient music track in just 12 minutes? Here's the experiment. I found a video of a musician creating strange, atmospheric sounds using everyday electrical de
@@ -1351,7 +1355,7 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 
 - Nano Banana 3: Turn Static Images Into 60 FPS 2.5D Parallax Videos with Antigravity
   URL: https://abvx.xyz/writing/videos/kGFolEftSW8
-  Summary: Nano Banana 3: Turn Static Images Into 60 FPS 2.5D Parallax Videos with Antigravity
+  Summary: What if you could turn a single illustration into a cinematic 60 FPS video without asking an AI video model to redraw your characters in every frame? A new open-source agent skill called banana3-25d-parallax uses Google
 
 - Nantes in Pixel Art: Airport to the Loire, LU Tower & the Castle | Nantes: de l’aéroport à la Loire
   URL: https://abvx.xyz/writing/videos/kh-MTl8K5pE

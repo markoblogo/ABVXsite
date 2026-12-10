@@ -1845,6 +1845,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/oyQXmJI4aK0
   Summary: Step into a moonlit garden for a one-minute guided visualization: lanterns, moving water, a quiet pavilion and a gentle English voice. A short cinematic escape with ambient piano and night sounds. Created using PlayMCP.
 
+- Nano Banana 3 Visual Perception: Depth Maps, 3D Normals, Segmentation and Camera Physics
+  URL: https://abvx.xyz/writing/videos/P_WWlqEP_1U
+  Summary: I keep saying that Nano Banana 3 is no longer just an AI image generator. It is becoming a general-purpose engine for visual computing. Google has integrated research from its Vision Banana project into Nano Banana 3, en
+
 - Junie Local: Can Your Computer Run It?
   URL: https://abvx.xyz/writing/videos/pAClkR9eIZ8
   Summary: Junie Local runs coding-model inference on your own machine—but local doesn't mean lightweight. Here are the Mac and Windows hardware requirements to check before you download. This 93-second explainer separates the inte

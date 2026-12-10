@@ -11498,7 +11498,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T19:38:23.080Z",
+      "updatedAt": "2026-12-10T19:50:56.413Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18173,6 +18173,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=r9pVUtkyG7A"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Nano Banana 3 Visual Perception: Depth Maps, 3D Normals, Segmentation and Camera Physics",
+      "summary": "I keep saying that Nano Banana 3 is no longer just an AI image generator. It is becoming a general-purpose engine for visual computing. Google has integrated research from its Vision Banana project into Nano Banana 3, en",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/P_WWlqEP_1U",
+      "publishedAt": "2026-12-10T19:42:57.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=P_WWlqEP_1U"
         }
       ],
       "related": []

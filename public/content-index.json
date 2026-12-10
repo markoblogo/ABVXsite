@@ -11636,7 +11636,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T23:13:59.069Z",
+      "updatedAt": "2026-12-10T23:25:33.876Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16467,6 +16467,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=OnnURAcgtXo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "iDroid: Running iOS 27.2 on Android Without Root at Up to 120 FPS?",
+      "summary": "What happens when an Android smartphone suddenly decides it wants to be an iPhone? Developer weishu has released iDroid, an open-source experimental project that runs the iOS 27.2.1 user space directly inside an ordinary",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NyCCQNZ8UZQ",
+      "publishedAt": "2026-12-10T23:16:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NyCCQNZ8UZQ"
         }
       ],
       "related": []
@@ -27237,6 +27260,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=7QGfC0fhTts"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why This Packaging Says More With Less — Exsak Hemam",
+      "summary": "A closer look at Exsak Hemam’s packaging portfolio: expressive chocolate boxes, restrained skincare, silver fragrance presentations, candles, tea and a surprisingly considered baking soda box. This English art review exp",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/477USY-AjmY",
+      "publishedAt": "2026-12-10T23:24:20.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=477USY-AjmY"
         }
       ],
       "related": []

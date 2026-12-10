@@ -285,6 +285,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/46Uv1zGXIUg
   Summary: What if Blender worked like Google Docs, allowing multiple 3D artists to edit the same scene at the same time? Blend Online is a new Blender add-on developed by Pamir Bal that introduces real-time multiplayer collaborati
 
+- Why This Packaging Says More With Less — Exsak Hemam
+  URL: https://abvx.xyz/writing/videos/477USY-AjmY
+  Summary: A closer look at Exsak Hemam’s packaging portfolio: expressive chocolate boxes, restrained skincare, silver fragrance presentations, candles, tea and a surprisingly considered baking soda box. This English art review exp
+
 - ComfyUI Cupid3D: Image-to-3D Reconstruction with Camera Matching for VFX
   URL: https://abvx.xyz/writing/videos/4aAWLMJzOxI
   Summary: ComfyUI-Cupid3D introduces a powerful approach to single-image 3D reconstruction by generating not only a 3D mesh from a photograph but also a reconstructed camera matching the original image perspective. Unlike conventi
@@ -1764,6 +1768,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - PlayMCP Review: I Made 3 AI Games — Tools, Challenges & Costs
   URL: https://abvx.xyz/writing/videos/NVeMJLidncU
   Summary: What is PlayMCP, and how do you turn an idea and a music track into a playable game? This hands-on review covers the agent workflow, creative tools, testing, hosting, community challenges and my three published experimen
+
+- iDroid: Running iOS 27.2 on Android Without Root at Up to 120 FPS?
+  URL: https://abvx.xyz/writing/videos/NyCCQNZ8UZQ
+  Summary: What happens when an Android smartphone suddenly decides it wants to be an iPhone? Developer weishu has released iDroid, an open-source experimental project that runs the iOS 27.2.1 user space directly inside an ordinary
 
 - Climbing the Corporate Ladder in the AI Era #robot #robots
   URL: https://abvx.xyz/writing/videos/nyPvg1_TzGI

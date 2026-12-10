@@ -10621,6 +10621,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Duet: Anthropic’s Proactive AI Assistant Takes On OpenAI Dots",
+      "summary": "Anthropic is betting on an AI assistant for your working life. OpenAI is betting on an AI assistant for your entire life. On December 10, 2026, Anthropic officially launched Claude Duet beyond its research preview, remov",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/wkx5W8_saTg",
+      "publishedAt": "2026-12-10T19:04:27.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=wkx5W8_saTg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Fable 5.2 Built a Game in 8 Hours. Here's the Real Breakthrough",
       "summary": "Claude Fable 5.2 and Mythos 5.2 are here. AI can now build playable games from a single prompt, work on complex projects for hours, and coordinate increasingly sophisticated software systems. But does that mean game deve",
       "canonicalUrl": "https://abvx.xyz/writing/videos/pmD9KZeVvAQ",
@@ -11475,7 +11498,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T16:50:10.340Z",
+      "updatedAt": "2026-12-10T19:12:46.454Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17597,6 +17620,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=XvpETa8sODw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Midjourney V9 Released: Live Image Generation, Reasoning Mode and 4K Upscaling",
+      "summary": "Midjourney V9 is officially here, bringing real-time image previews, improved prompt understanding, advanced typography, a new editing model, and 4K upscaling. Released on December 9, 2026, V9 replaces V8.2 as the defaul",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-dS69uTjAbI",
+      "publishedAt": "2026-12-10T18:56:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-dS69uTjAbI"
         }
       ],
       "related": []

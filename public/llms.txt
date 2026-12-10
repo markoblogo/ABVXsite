@@ -1137,6 +1137,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Hl8Pq1UD120
   Summary: Turn up the volume. This is what serious computing sounded like in the 1960s. The BESM-6 was one of the most advanced computers developed in the Soviet Union. Designed under the leadership of computer scientist Sergey Le
 
+- FLUX 3.1 Video: Great for Animation, but Can It Compete with Seedance, Kling and HappyWan?
+  URL: https://abvx.xyz/writing/videos/hnBOZYz-VGU
+  Summary: Black Forest Labs has released FLUX 3.1 Video, its latest multimodal AI video generation model. But in an increasingly competitive market dominated by Seedance, Kling, HappyWan, and Google Gemini Omni, is it enough? FLUX
+
 - This Free Claude Code Skill Makes Better Landing Pages | AI Design Skills for Codex
   URL: https://abvx.xyz/writing/videos/hoUnFjAysfQ
   Summary: Hero first. Then benefits. Then the product explanation, social proof, FAQs, and final CTA. Want to try it? The easiest installation method is the Skills CLI: npx skills add elayadesign/ai-design-skills --skill landing-p

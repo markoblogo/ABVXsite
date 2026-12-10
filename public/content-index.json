@@ -11544,7 +11544,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T21:13:09.704Z",
+      "updatedAt": "2026-12-10T21:38:21.588Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12616,6 +12616,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=G_5lLwn6Veo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "FLUX 3.1 Video: Great for Animation, but Can It Compete with Seedance, Kling and HappyWan?",
+      "summary": "Black Forest Labs has released FLUX 3.1 Video, its latest multimodal AI video generation model. But in an increasingly competitive market dominated by Seedance, Kling, HappyWan, and Google Gemini Omni, is it enough? FLUX",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/hnBOZYz-VGU",
+      "publishedAt": "2026-12-10T21:20:52.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=hnBOZYz-VGU"
         }
       ],
       "related": []

@@ -9751,6 +9751,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can Your Breathing Reveal Antidepressant Use? MIT’s New AI",
+      "summary": "Could a bedside sensor infer antidepressant exposure from breathing during sleep? MIT researchers report a promising AI biomarker—but “84% accurate” is not what the main result means. We explain the contactless radio sen",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ILpl3o1-aeU",
+      "publishedAt": "2026-12-10T22:46:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ILpl3o1-aeU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "CapCut Is Coming to ChatGPT! AI Video Editing Just Got Interesting",
       "summary": "Apparently, CapCut couldn't just sit back and watch creators automate their video editing workflows with Claude Code and DaVinci Resolve. So now CapCut is coming directly to ChatGPT. Announced at CapCut World LA on Octob",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ppz1g7gRDds",
@@ -11590,7 +11613,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T22:38:11.299Z",
+      "updatedAt": "2026-12-10T22:51:26.459Z",
       "tags": [],
       "links": [],
       "related": []

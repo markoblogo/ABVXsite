@@ -1213,6 +1213,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ilAv4VVCR50
   Summary: Meshy AI is back with UltraTex, a new AI system for generating high-quality 4K PBR textures from a single reference image and an existing 3D mesh. And this one is particularly interesting. Because making a 3D object look
 
+- Can Your Breathing Reveal Antidepressant Use? MIT’s New AI
+  URL: https://abvx.xyz/writing/videos/ILpl3o1-aeU
+  Summary: Could a bedside sensor infer antidepressant exposure from breathing during sleep? MIT researchers report a promising AI biomarker—but “84% accurate” is not what the main result means. We explain the contactless radio sen
+
 - Nantes Green Line Walk | From Pixels to City Landmarks - Nantes : suivez la ligne verte
   URL: https://abvx.xyz/writing/videos/IQ3CdzPzFHw
   Summary: Follow Nantes’ green line in a 1-minute-40-second illustrated walk: see the complete route on a map, then visit six selected stops from the railway station to the LU Tower. Pixel landscapes briefly reveal generated inter

@@ -633,6 +633,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/bPCDvrejxQI
   Summary: Wan 4.0 appears to have entered the AI video generation race, and the first results are seriously impressive. A mysterious video generation model called Black Falcon has appeared on Higgsfield Arena, reportedly taking th
 
+- Can Hair Dye Become a Brain Sensor? The eHair Experiment
+  URL: https://abvx.xyz/writing/videos/BRO2wVHQnjI
+  Summary: Researchers turned ordinary hair into part of an EEG electrode. Could a future brain sensor use your hairstyle instead of fighting it? Here is what the eHair study demonstrated—and what a human version would still need t
+
 - 8 New GitHub Copilot MCP Connectors: Read vs Write Permissions
   URL: https://abvx.xyz/writing/videos/BT__AcsRm3c
   Summary: GitHub Copilot just added eight more verified MCP connectors in public preview. Connecting your apps can give an AI agent useful context — but access to information is not the same thing as permission to change it. The n
@@ -668,6 +672,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - 16 Google Labs AI Experiments You Should Try: From World Models to Autonomous Agents
   URL: https://abvx.xyz/writing/videos/C3O2Va82-QU
   Summary: Everyone is talking about Gemini, Nano Banana, and the latest AI model releases. Meanwhile, Google Labs is quietly building an entire ecosystem of experimental AI applications that many people have completely overlooked.
+
+- Black Forest Labs Acquires Mimic Robotics: FLUX Moves Into Physical AI and Robotics
+  URL: https://abvx.xyz/writing/videos/c8LUhSN-fEc
+  Summary: Black Forest Labs, the company behind the FLUX family of generative AI models, is moving beyond images and videos into the physical world. On December 10, 2026, Black Forest Labs announced the acquisition of Swiss roboti
 
 - AGI Heard There Was Water #AGI #Robots #AIHumor #DataCenter
   URL: https://abvx.xyz/writing/videos/CAW_XB1zwmw

@@ -9086,6 +9086,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Black Forest Labs Acquires Mimic Robotics: FLUX Moves Into Physical AI and Robotics",
+      "summary": "Black Forest Labs, the company behind the FLUX family of generative AI models, is moving beyond images and videos into the physical world. On December 10, 2026, Black Forest Labs announced the acquisition of Swiss roboti",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/c8LUhSN-fEc",
+      "publishedAt": "2026-12-10T21:47:12.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=c8LUhSN-fEc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Black Forest Labs FLUNG 8B: Why the Creators of FLUX Are Building a Flow Matching LLM",
       "summary": "Black Forest Labs, the company behind the FLUX image generation models, has unexpectedly entered the language modeling research space with FLUNG 8B. And yes, this time the weights are available. FLUNG stands for FLUX + l",
       "canonicalUrl": "https://abvx.xyz/writing/videos/aVag_OmYiCc",
@@ -9605,6 +9628,29 @@
       ],
       "publishedAt": "2026-10-19",
       "updatedAt": "2026-10-19",
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Can Hair Dye Become a Brain Sensor? The eHair Experiment",
+      "summary": "Researchers turned ordinary hair into part of an EEG electrode. Could a future brain sensor use your hairstyle instead of fighting it? Here is what the eHair study demonstrated—and what a human version would still need t",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/BRO2wVHQnjI",
+      "publishedAt": "2026-12-10T21:31:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=BRO2wVHQnjI"
+        }
+      ],
       "related": []
     },
     {
@@ -11544,7 +11590,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T21:38:21.588Z",
+      "updatedAt": "2026-12-10T21:51:30.185Z",
       "tags": [],
       "links": [],
       "related": []

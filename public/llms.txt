@@ -441,6 +441,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/7KjDxXOmLBM
   Summary: What if you could replace Meta AI on your Ray-Ban smart glasses with Claude, ChatGPT, Gemini, Grok, or your own AI agent connected to personal tools through MCP? That's exactly what the open-source project Visor makes po
 
+- FLUX 3.1 Video: 8 Multimodal References, Lower Prices and Still No Open Weights?
+  URL: https://abvx.xyz/writing/videos/7l5a1DTLi9k
+  Summary: Black Forest Labs has released FLUX 3.1 Video, introducing comprehensive multimodal reference support, improved character consistency, faster generation, and significantly lower prices. According to the company, the new
+
 - Why Subtitles Go Out of Sync After a Cut | FilmCraft & Parakeet MLX
   URL: https://abvx.xyz/writing/videos/7QGfC0fhTts
   Summary: Why do subtitles go out of sync after a cut, even when the words are correct? We remove 0.8 seconds from an original 20-second clip, then compare native caption sync in FilmCraft with rebuilding subtitles from the final

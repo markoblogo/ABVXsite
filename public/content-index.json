@@ -11590,7 +11590,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T21:51:30.185Z",
+      "updatedAt": "2026-12-10T22:38:11.299Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12662,6 +12662,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=G_5lLwn6Veo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "FLUX 3.1 Video: 8 Multimodal References, Lower Prices and Still No Open Weights?",
+      "summary": "Black Forest Labs has released FLUX 3.1 Video, introducing comprehensive multimodal reference support, improved character consistency, faster generation, and significantly lower prices. According to the company, the new ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7l5a1DTLi9k",
+      "publishedAt": "2026-12-10T22:27:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7l5a1DTLi9k"
         }
       ],
       "related": []

@@ -11475,7 +11475,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T11:44:58.575Z",
+      "updatedAt": "2026-12-10T13:16:32.472Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15189,6 +15189,29 @@
         }
       ],
       "collection": "kitchen-notes"
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How Thirsty Is ChatGPT? Follow the Water Bill",
+      "summary": "How thirsty is ChatGPT? A dinner suggestion and a long agent job live in the same statistics. We unpack OpenAI’s July 2026 measurements with a lamp, a spoon, a bottle and one rather oversized parcel. Electricity per quer",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/kmetMMc52LM",
+      "publishedAt": "2026-12-10T13:00:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=kmetMMc52LM"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",

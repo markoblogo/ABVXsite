@@ -569,6 +569,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/auIkJty3hrM
   Summary: Apple finally made a foldable iPhone. Naturally, someone immediately installed Windows 11 on it. And honestly? Now we're talking. Fold the iPhone Duo like a tiny laptop: • Windows 11 on the upper screen. • Virtual keyboa
 
+- I Tested DK Neuro: A 3D Lab for Understanding LLMs
+  URL: https://abvx.xyz/writing/videos/aV7EmKaxFB0
+  Summary: Can a 3D interface make language models easier to understand? I tested DK Neuro in English: a prompt, token and stage controls, memory forwarding, an uploaded image, and a real material-color edit in its HTML/Three.js sa
+
 - Black Forest Labs FLUNG 8B: Why the Creators of FLUX Are Building a Flow Matching LLM
   URL: https://abvx.xyz/writing/videos/aVag_OmYiCc
   Summary: Black Forest Labs, the company behind the FLUX image generation models, has unexpectedly entered the language modeling research space with FLUNG 8B. And yes, this time the weights are available. FLUNG stands for FLUX + l

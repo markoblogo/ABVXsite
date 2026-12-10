@@ -11475,7 +11475,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T13:16:32.472Z",
+      "updatedAt": "2026-12-10T16:50:10.340Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16055,6 +16055,29 @@
       "links": [],
       "publishedAt": "2026-10-14",
       "updatedAt": "2026-10-14",
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Tested DK Neuro: A 3D Lab for Understanding LLMs",
+      "summary": "Can a 3D interface make language models easier to understand? I tested DK Neuro in English: a prompt, token and stage controls, memory forwarding, an uploaded image, and a real material-color edit in its HTML/Three.js sa",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/aV7EmKaxFB0",
+      "publishedAt": "2026-12-10T16:37:22.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=aV7EmKaxFB0"
+        }
+      ],
       "related": []
     },
     {

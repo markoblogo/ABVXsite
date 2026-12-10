@@ -7257,6 +7257,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "16 Google Labs AI Experiments You Should Try: From World Models to Autonomous Agents",
+      "summary": "Everyone is talking about Gemini, Nano Banana, and the latest AI model releases. Meanwhile, Google Labs is quietly building an entire ecosystem of experimental AI applications that many people have completely overlooked.",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/C3O2Va82-QU",
+      "publishedAt": "2026-12-10T20:05:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=C3O2Va82-QU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "17 Essential AI Design Resources for Vibe Coding, UI/UX and Creative Web Development",
       "summary": "Building websites and applications with AI? Your results are only as good as your creative direction and the resources you give your AI coding agent. Here are 17 useful design resources covering website inspiration, UI c",
       "canonicalUrl": "https://abvx.xyz/writing/videos/8bv8KDtH1ug",
@@ -9885,6 +9908,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "ChatGPT Real Estate Plugin: OpenAI Automates Property Listings, Virtual Staging and Sales",
+      "summary": "OpenAI has released a dedicated ChatGPT plugin for real estate agents. Or perhaps for people who would prefer not to need a real estate agent. Introduced on December 8, 2026, the Real Estate Agent plugin brings property ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7A8r79LmijY",
+      "publishedAt": "2026-12-10T20:11:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7A8r79LmijY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "China's Very Friendly Delivery Assistants #Robots #AI #Humor",
       "summary": "China keeps training its army of very friendly delivery assistants. Tight spaces? No problem. Contactless delivery? Very contactless. Please leave five stars. The courier is still outside. A satirical recut of military-r",
       "canonicalUrl": "https://abvx.xyz/writing/videos/v6SWTJ0tqaw",
@@ -11498,7 +11544,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T19:50:56.413Z",
+      "updatedAt": "2026-12-10T20:13:25.742Z",
       "tags": [],
       "links": [],
       "related": []

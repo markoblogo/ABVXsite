@@ -405,6 +405,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/77pSgAMICoo
   Summary: Google Gemini has a hidden Easter egg, and unlocking it takes just five clicks! If you open Google Gemini on your desktop and click the model selector five times, a secret interactive interface resembling the periodic ta
 
+- ChatGPT Real Estate Plugin: OpenAI Automates Property Listings, Virtual Staging and Sales
+  URL: https://abvx.xyz/writing/videos/7A8r79LmijY
+  Summary: OpenAI has released a dedicated ChatGPT plugin for real estate agents. Or perhaps for people who would prefer not to need a real estate agent. Introduced on December 8, 2026, the Real Estate Agent plugin brings property
+
 - Claude Duet: Anthropic's New Proactive AI Agent Runs on Opus 5.5
   URL: https://abvx.xyz/writing/videos/7bWabPwlwX4
   Summary: Anthropic just entered the race for the ultimate personal AI assistant. Meet Claude Duet, a new proactive AI agent powered by Claude Opus 5.5. And unlike regular Claude, this one doesn't just sit around waiting for your
@@ -660,6 +664,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - OpenDirector: Free Local AI Filmmaking Studio with MiniMax H3, vLLM-Omni & Video Editing
   URL: https://abvx.xyz/writing/videos/bYoOWkMpCmc
   Summary: Apparently, everyone wants to be a film director now. And AI startups are making absolutely sure we have enough software for that. Meet OpenDirector v0.1.0, a new open-source AI filmmaking platform from ThinkFlowLab, pow
+
+- 16 Google Labs AI Experiments You Should Try: From World Models to Autonomous Agents
+  URL: https://abvx.xyz/writing/videos/C3O2Va82-QU
+  Summary: Everyone is talking about Gemini, Nano Banana, and the latest AI model releases. Meanwhile, Google Labs is quietly building an entire ecosystem of experimental AI applications that many people have completely overlooked.
 
 - AGI Heard There Was Water #AGI #Robots #AIHumor #DataCenter
   URL: https://abvx.xyz/writing/videos/CAW_XB1zwmw

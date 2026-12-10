@@ -11475,7 +11475,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T01:04:05.753Z",
+      "updatedAt": "2026-12-10T11:44:58.575Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19992,6 +19992,42 @@
       "links": [],
       "publishedAt": "2026-12-09",
       "updatedAt": "2026-12-09",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #101 — Suffering and Invisible Bargains",
+      "summary": "Four translated notebook fragments on suffering and invisible bargains.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-101-suffering-and-invisible-bargains",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #102 — Getting Unstuck",
+      "summary": "Four translated notebook fragments on getting unstuck.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-102-getting-unstuck",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
       "related": []
     },
     {

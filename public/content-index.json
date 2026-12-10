@@ -11636,7 +11636,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T23:25:33.876Z",
+      "updatedAt": "2026-12-10T23:37:14.544Z",
       "tags": [],
       "links": [],
       "related": []
@@ -27532,6 +27532,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ANLG1Yv-0cI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "xQc Builds a Roblox Game with AI: Is Creative Taste More Important Than Coding?",
+      "summary": "The most interesting software of the future might be created by people who have never written a single line of code but have spent years developing good taste. Popular streamer xQc demonstrated exactly this during a live",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/yYEv0vRNTM4",
+      "publishedAt": "2026-12-10T23:28:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=yYEv0vRNTM4"
         }
       ],
       "related": []

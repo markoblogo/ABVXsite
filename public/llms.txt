@@ -2793,6 +2793,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/YxccEh_v6IQ
   Summary: Tencent has introduced Hy3D 3.6, the latest generation of its Hunyuan3D AI model for professional 3D asset creation, featuring improved high-poly geometry, enhanced surface detail, and high-quality PBR materials. The new
 
+- xQc Builds a Roblox Game with AI: Is Creative Taste More Important Than Coding?
+  URL: https://abvx.xyz/writing/videos/yYEv0vRNTM4
+  Summary: The most interesting software of the future might be created by people who have never written a single line of code but have spent years developing good taste. Popular streamer xQc demonstrated exactly this during a live
+
 - Dreamina Motion Studio: AI Motion Graphics Without After Effects + Alternatives
   URL: https://abvx.xyz/writing/videos/YZ9RZd7RihE
   Summary: Dreamina AI just launched Motion Studio, a new AI-powered workspace that turns text prompts into code-rendered motion graphics. Describe an animation, provide your text and visual assets, choose a style, and let AI gener

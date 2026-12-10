@@ -11498,7 +11498,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T19:12:46.454Z",
+      "updatedAt": "2026-12-10T19:23:50.685Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18196,6 +18196,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=eBLSpIrTfe0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Nano Banana 3: Turn Static Images Into 60 FPS 2.5D Parallax Videos with Antigravity",
+      "summary": "Nano Banana 3: Turn Static Images Into 60 FPS 2.5D Parallax Videos with Antigravity",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/kGFolEftSW8",
+      "publishedAt": "2026-12-10T19:23:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=kGFolEftSW8"
         }
       ],
       "related": []

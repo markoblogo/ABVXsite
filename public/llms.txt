@@ -145,6 +145,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/0wvAwUAZEFo
   Summary: An AI agent choosing a treatment and controlling a surgical robot sounds like science fiction. Exin Therapeutics says it tested that idea in a mouse model of epilepsy — with a human surgeon, a supervising veterinarian an
 
+- Nano Banana 3 + Claude Code: Build Realistic Hardware-Inspired Web Interfaces
+  URL: https://abvx.xyz/writing/videos/0zCigSEKAo4
+  Summary: Why do so many AI-generated applications look exactly the same? Flat interfaces, predictable layouts, generic buttons, and the same uninspiring visual aesthetics. Perhaps it's time to bring some personality back into sof
+
 - Facade Code: Run and Orchestrate 17 AI Coding Agents in VS Code from Your Phone
   URL: https://abvx.xyz/writing/videos/0zfrNc223pc
   Summary: What if Claude Code, OpenAI Codex, and other AI coding agents could work together, exchange messages, delegate tasks, and collaborate across multiple computers? Facade Code is a free, open-source multi-agent orchestrator

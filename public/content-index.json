@@ -11682,7 +11682,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T17:38:14.504Z",
+      "updatedAt": "2026-12-11T17:51:16.013Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18518,6 +18518,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=YCjVZhjXxWY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Nano Banana 3 + Claude Code: Build Realistic Hardware-Inspired Web Interfaces",
+      "summary": "Why do so many AI-generated applications look exactly the same? Flat interfaces, predictable layouts, generic buttons, and the same uninspiring visual aesthetics. Perhaps it's time to bring some personality back into sof",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/0zCigSEKAo4",
+      "publishedAt": "2026-12-11T17:44:05.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=0zCigSEKAo4"
         }
       ],
       "related": []

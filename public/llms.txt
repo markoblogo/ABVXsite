@@ -113,6 +113,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/-VfmvCVWkSs
   Summary: Well, I guess it's time to uninstall Hermes Desktop and move back into the terminal. Hermes Agent v0.23.0 just added native inline image rendering. And honestly, this is exactly the kind of small improvement that makes t
 
+- GPT-6.3 Astra Deep Dive: Video Understanding, Persistent Mode, Benchmarks and Pricing
+  URL: https://abvx.xyz/writing/videos/-YeQ5ef2yJ0
+  Summary: OpenAI has released GPT-6.3 Astra, introducing native audio understanding, agentic video analysis, extended autonomous reasoning, improved engineering capabilities, and significantly higher usage limits. But beyond the i
+
 - This “AI Interview” Went Off Script Fast
   URL: https://abvx.xyz/writing/videos/-ZjoRw8TY_Q
   Summary: An entry-level interview. A demand for the biggest office. Then a plan to become CEO. Somewhere along the way, the interviewer loses control of his own conversation. This clip, circulating as an AI job interview, turns a
@@ -2476,6 +2480,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Virtual Apocalypse: Asteroids, Floods and Terraforming in Your Browser
   URL: https://abvx.xyz/writing/videos/uQmAo6grUCk
   Summary: One click, a new coastline. Virtual Apocalypse is a browser sandbox that lets you drop asteroids, open water sources, split the crust and experiment with a planet that keeps reacting. This first look combines supplied ga
+
+- My Chair Has a Side Hustle #Robots #Robotics #FunnyTech
+  URL: https://abvx.xyz/writing/videos/US3Ag41QE_0
+  Summary: Finally: a bar stool that does the beer run. Then you get off... and the stool gets up. Great. Now I need a chair for my chair. A short comedy edit of a transforming rideable robot demonstration. English commentary and a
 
 - MiniMax H3 + 360 Orbit LoRA Turns AI Video Into 3D Gaussian Splats | Houdini 22
   URL: https://abvx.xyz/writing/videos/uuvpa2r_fLQ

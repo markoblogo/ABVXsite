@@ -11728,7 +11728,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T21:23:02.379Z",
+      "updatedAt": "2026-12-11T21:51:05.660Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14755,6 +14755,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=laqCGxM9_es"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Deep Dive: Video Understanding, Persistent Mode, Benchmarks and Pricing",
+      "summary": "OpenAI has released GPT-6.3 Astra, introducing native audio understanding, agentic video analysis, extended autonomous reasoning, improved engineering capabilities, and significantly higher usage limits. But beyond the i",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-YeQ5ef2yJ0",
+      "publishedAt": "2026-12-11T21:28:16.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-YeQ5ef2yJ0"
         }
       ],
       "related": []
@@ -18402,6 +18425,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=NOyXEh2oWAc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "My Chair Has a Side Hustle #Robots #Robotics #FunnyTech",
+      "summary": "Finally: a bar stool that does the beer run. Then you get off... and the stool gets up. Great. Now I need a chair for my chair. A short comedy edit of a transforming rideable robot demonstration. English commentary and a",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/US3Ag41QE_0",
+      "publishedAt": "2026-12-11T21:33:23.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=US3Ag41QE_0"
         }
       ],
       "related": []

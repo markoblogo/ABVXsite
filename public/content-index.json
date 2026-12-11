@@ -11636,7 +11636,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T03:46:36.368Z",
+      "updatedAt": "2026-12-11T04:41:51.947Z",
       "tags": [],
       "links": [],
       "related": []
@@ -26141,6 +26141,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Unreal Engine 5.9: AI Agents, Browser Games, Unreal Canvas and New Licensing Rules",
+      "summary": "Epic Games has officially released Unreal Engine 5.9, bringing AI coding agents directly into the editor, expanding Python automation, introducing generative asset creation, and enabling Unreal Engine projects to run in ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/rHtbT_atWwA",
+      "publishedAt": "2026-12-11T04:14:09.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=rHtbT_atWwA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Unreal Engine 5.9: AI Agents, Unreal MCP, Canvas & WebGPU",
       "summary": "Epic Games just released Unreal Engine 5.9 Preview, bringing AI coding agents directly into Unreal Editor, a new generative workspace called Unreal Canvas, and experimental browser exports using WebAssembly and WebGPU. B",
       "canonicalUrl": "https://abvx.xyz/writing/videos/r_Un8eTLLUc",
@@ -27249,6 +27272,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=uvM-jWwibOQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why Equal Peaks Can Still Sound Uneven",
+      "summary": "Two audio files reach the same peak level. One still sounds much louder. Hear the difference, then see what changes when we match loudness instead. Our controlled example uses the same synthetic English phrase twice. A h",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ioWw9lj-PW4",
+      "publishedAt": "2026-12-11T04:10:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ioWw9lj-PW4"
         }
       ],
       "related": []

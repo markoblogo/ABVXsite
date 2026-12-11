@@ -1225,6 +1225,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ILpl3o1-aeU
   Summary: Could a bedside sensor infer antidepressant exposure from breathing during sleep? MIT researchers report a promising AI biomarker—but “84% accurate” is not what the main result means. We explain the contactless radio sen
 
+- Why Equal Peaks Can Still Sound Uneven
+  URL: https://abvx.xyz/writing/videos/ioWw9lj-PW4
+  Summary: Two audio files reach the same peak level. One still sounds much louder. Hear the difference, then see what changes when we match loudness instead. Our controlled example uses the same synthetic English phrase twice. A h
+
 - Nantes Green Line Walk | From Pixels to City Landmarks - Nantes : suivez la ligne verte
   URL: https://abvx.xyz/writing/videos/IQ3CdzPzFHw
   Summary: Follow Nantes’ green line in a 1-minute-40-second illustrated walk: see the complete route on a map, then visit six selected stops from the railway station to the LU Tower. Pixel landscapes briefly reveal generated inter
@@ -2160,6 +2164,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - This Smart Ring Tells You When to Pray
   URL: https://abvx.xyz/writing/videos/rGz5ialbeXI
   Summary: Your watch says take a walk. This ring says pray. The Elah Ring S1 can vibrate or light up a cross when it detects certain stress-related signals. Its app also has FaithMate, an AI faith companion. Glorify takes a differ
+
+- Unreal Engine 5.9: AI Agents, Browser Games, Unreal Canvas and New Licensing Rules
+  URL: https://abvx.xyz/writing/videos/rHtbT_atWwA
+  Summary: Epic Games has officially released Unreal Engine 5.9, bringing AI coding agents directly into the editor, expanding Python automation, introducing generative asset creation, and enabling Unreal Engine projects to run in
 
 - A Motion Graphic That Waits for You
   URL: https://abvx.xyz/writing/videos/rkbz1mXtwdQ

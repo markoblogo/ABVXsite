@@ -1637,6 +1637,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/mhK8cCJ7aeU
   Summary: Alibaba has finally released Qwen4-35B-A3B, the first open-weight model in the new Qwen4 family, featuring a hybrid architecture optimized for long-context reasoning, multimodal understanding, efficient inference, and co
 
+- GPT-6.3 Astra Native Video and Audio Understanding: A New Era of Multimodal AI
+  URL: https://abvx.xyz/writing/videos/mirfEhr2rIg
+  Summary: What happens when an AI model can actually see movement, hear sounds, and understand how they relate to each other? OpenAI's GPT-6.3 Astra introduces native audiovisual understanding, representing an important step beyon
+
 - North Sentinel Island: What $58 of Satellite Images Can’t Tell Us
   URL: https://abvx.xyz/writing/videos/miuJodOpbVw
   Summary: Can a satellite image tell a person from a piece of driftwood? A $58 experiment at North Sentinel Island turns that question into a story about pixels, contact and the limits of our connected world. Two supplied satellit

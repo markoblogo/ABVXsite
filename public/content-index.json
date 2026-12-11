@@ -11636,7 +11636,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T04:41:51.947Z",
+      "updatedAt": "2026-12-11T12:20:48.425Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23080,6 +23080,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=LJuv9zXsgbc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Satyress: The Robot That Looks Like a Final Boss",
+      "summary": "It looks like a demon got a robotics grant. But Satyress’s Threehalves has a much more practical pitch: a teleoperated body for dangerous work. We explore the project’s website, tool connectors, modular design, physical ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/WTLqGA_lPHU",
+      "publishedAt": "2026-12-11T11:56:40.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=WTLqGA_lPHU"
         }
       ],
       "related": []

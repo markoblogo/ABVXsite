@@ -1897,6 +1897,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ouJDqEFmrBA
   Summary: Google Sheets is apparently a 3D rendering engine now. Google has demonstrated the capabilities of Gemini 4 Neon and the /swarm multi-agent mode in Google Antigravity by transforming a photograph of a neon sign into an i
 
+- Can You Trust a Software Roadmap? Inside 4ier Zoo
+  URL: https://abvx.xyz/writing/videos/oV0I1VCD1l4
+  Summary: Most software roadmaps promise the future. 4ier Zoo also explains what its developer deliberately will not build. We explore the public workshop behind Elephant Walk, Meerkat Watch and the in-development Otter Idle. This
+
 - The Pope vs Anthropic: Should AI Help Humanity Defeat Death?
   URL: https://abvx.xyz/writing/videos/OW1weOBWRVA
   Summary: Could AI help humanity defeat disease, aging, and eventually death? Anthropic CEO Dario Amodei thinks artificial intelligence could bring extraordinary medical breakthroughs within the next decade. Pope Leo XIV has a ver

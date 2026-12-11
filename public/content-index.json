@@ -9797,6 +9797,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Trust a Software Roadmap? Inside 4ier Zoo",
+      "summary": "Most software roadmaps promise the future. 4ier Zoo also explains what its developer deliberately will not build. We explore the public workshop behind Elephant Walk, Meerkat Watch and the in-development Otter Idle. This",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/oV0I1VCD1l4",
+      "publishedAt": "2026-12-11T17:28:25.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=oV0I1VCD1l4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can Your Breathing Reveal Antidepressant Use? MIT’s New AI",
       "summary": "Could a bedside sensor infer antidepressant exposure from breathing during sleep? MIT researchers report a promising AI biomarker—but “84% accurate” is not what the main result means. We explain the contactless radio sen",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ILpl3o1-aeU",
@@ -11659,7 +11682,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T17:25:19.382Z",
+      "updatedAt": "2026-12-11T17:38:14.504Z",
       "tags": [],
       "links": [],
       "related": []

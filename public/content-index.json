@@ -11728,7 +11728,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T22:51:08.810Z",
+      "updatedAt": "2026-12-11T23:13:37.575Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17910,6 +17910,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=vMS6kFXSUU4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Meta Grog3D: Open-Weight AI Generates Complete 3D Scenes from Uncalibrated Photos",
+      "summary": "What if you could reconstruct an entire 3D environment from a handful of ordinary photographs, including parts of the scene that were never visible to the original cameras? Meta has introduced Grog3D, an open-weight rese",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Fw1uRxuENx4",
+      "publishedAt": "2026-12-11T23:07:56.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Fw1uRxuENx4"
         }
       ],
       "related": []

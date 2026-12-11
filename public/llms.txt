@@ -137,6 +137,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/0Hng8Jw5R2Q
   Summary: Google DeepMind just turned Google Sheets into an animated pixel art canvas using Gemini 4 Hydrogen and Google Antigravity. Yes. Google Sheets. The spreadsheet application. With thousands of tiny cells acting as pixels.
 
+- AI Real2Sim: Turning Ordinary Video Into Editable 3D Scenes and Animations in Blender
+  URL: https://abvx.xyz/writing/videos/0LC46BGnpOQ
+  Summary: An MP4 video goes in. A fully editable, animated Blender scene comes out. Gracia, in collaboration with a researcher from Skild AI, has introduced Ego2Twin, a new Real2Sim benchmark designed to evaluate the ability of fr
+
 - Gemini 4 Carbon Built a 3D Renderer From Scratch (No Blender)
   URL: https://abvx.xyz/writing/videos/0QESmDPIdLc
   Summary: Gemini 4 Carbon just built its own 3D rendering pipeline using C++ and NVIDIA CUDA, then created a 60-second physics-based animation without Blender or traditional keyframe animation. This isn't AI-generated video. It's
@@ -1836,6 +1840,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Fable 5.2 Made a 4K CGI Film With Blender & Python for $5.75
   URL: https://abvx.xyz/writing/videos/NZBLlMLytSs
   Summary: Claude Fable 5.2 just created an entire 4K CGI short using Python, Blender, RunPod, and ElevenLabs, starting from a single prompt. The reported GPU rendering cost? Just $5.75. In an experiment by Riley Brown, Claude was
+
+- Dubai’s Robot Camel Jockeys: The Unexpected Side of Robotics and Automation
+  URL: https://abvx.xyz/writing/videos/nzyYx86CveU
+  Summary: Automation has claimed another profession. This time, it's camel jockeys. In Dubai and other parts of the Arabian Gulf, traditional camel racing has undergone an extraordinary technological transformation. Instead of hum
 
 - Echo-3: Turn iPhone Videos Into Photorealistic 3D Worlds | AI Gaussian Splatting
   URL: https://abvx.xyz/writing/videos/o-bbORoN3FM

@@ -8155,6 +8155,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AI Real2Sim: Turning Ordinary Video Into Editable 3D Scenes and Animations in Blender",
+      "summary": "An MP4 video goes in. A fully editable, animated Blender scene comes out. Gracia, in collaboration with a researcher from Skild AI, has introduced Ego2Twin, a new Real2Sim benchmark designed to evaluate the ability of fr",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/0LC46BGnpOQ",
+      "publishedAt": "2026-12-11T23:21:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=0LC46BGnpOQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AI Rewrote curl. Who Maintains It Now?",
       "summary": "AI can rewrite a codebase. But who reviews the next fix, keeps up with upstream, and supports the people who depend on it? This short animated explainer looks at Rust rewrites of curl through the argument made by curl fo",
       "canonicalUrl": "https://abvx.xyz/writing/videos/oObZ_K32IDI",
@@ -11728,7 +11751,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T23:13:37.575Z",
+      "updatedAt": "2026-12-11T23:24:41.596Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12305,6 +12328,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=YZ9RZd7RihE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Dubai’s Robot Camel Jockeys: The Unexpected Side of Robotics and Automation",
+      "summary": "Automation has claimed another profession. This time, it's camel jockeys. In Dubai and other parts of the Arabian Gulf, traditional camel racing has undergone an extraordinary technological transformation. Instead of hum",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/nzyYx86CveU",
+      "publishedAt": "2026-12-11T23:14:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=nzyYx86CveU"
         }
       ],
       "related": []

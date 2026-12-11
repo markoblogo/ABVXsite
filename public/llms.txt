@@ -693,6 +693,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/bvjPt7FnZQw
   Summary: Can a flat cardboard silhouette become a city skyline? We explore the lighting trick with an original virtual tabletop, real craft footage, and two controlled rendering tests. The first test keeps the skyline, wall, came
 
+- Ideogram Plans 3D Generation Before Video: CEO Reveals AI Model Roadmap and Open-Weight Strategy
+  URL: https://abvx.xyz/writing/videos/BvqitpMhoCc
+  Summary: While much of the generative AI industry is racing toward video generation, Ideogram appears to be taking a rather different route: 3D first, video later. Following the release of Ideogram 4.6 Dev, founder and CEO Mohamm
+
 - Fast-DPDFNet: Real-Time AI Voice Noise Removal Built with Gemini 4 Carbon
   URL: https://abvx.xyz/writing/videos/bW1WikPj3KI
   Summary: Imagine joining a video conference from a busy street, a crowded café, or even an airplane during takeoff, while everyone else hears only your voice. Fast-DPDFNet is an open-source, real-time speech enhancement tool repo

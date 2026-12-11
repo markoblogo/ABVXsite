@@ -11751,7 +11751,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T23:24:41.596Z",
+      "updatedAt": "2026-12-11T23:37:04.982Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16720,6 +16720,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=OnnURAcgtXo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Ideogram Plans 3D Generation Before Video: CEO Reveals AI Model Roadmap and Open-Weight Strategy",
+      "summary": "While much of the generative AI industry is racing toward video generation, Ideogram appears to be taking a rather different route: 3D first, video later. Following the release of Ideogram 4.6 Dev, founder and CEO Mohamm",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/BvqitpMhoCc",
+      "publishedAt": "2026-12-11T23:33:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=BvqitpMhoCc"
         }
       ],
       "related": []

@@ -11636,7 +11636,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T01:29:09.259Z",
+      "updatedAt": "2026-12-11T02:44:07.973Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18294,6 +18294,29 @@
           "Dip the slices in batter and fry in a preheated pan with butter or butter and vegetable oil. Cook both sides until the batter is golden, cooked through and slightly crispy."
         ]
       }
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "My Favorite Startup Has Horns #Satyress #Robotics #HeavyMetal",
+      "summary": "The robot apocalypse can wait. The amp has to get to the gig. Satyress' horned robot carries a guitar stack, and that is apparently all it takes to become my favorite startup. A short comedy edit with original English co",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/KHLXf6Kuebk",
+      "publishedAt": "2026-12-11T02:13:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=KHLXf6Kuebk"
+        }
+      ],
+      "related": []
     },
     {
       "type": "writing",

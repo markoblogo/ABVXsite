@@ -11636,7 +11636,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T00:36:09.853Z",
+      "updatedAt": "2026-12-11T01:29:09.259Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19093,6 +19093,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=SrWeTSaQ4DQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "One Keyboard, Five Platforms? Elephant Walk First Look",
+      "summary": "One desk, several devices, one keyboard and mouse. Elephant Walk is a local software KVM with an unusual mobile angle: the developer lists Mac, Windows, Linux, Android, iPhone and iPad. This English first look combines t",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/fvLlqTOi4QY",
+      "publishedAt": "2026-12-11T01:04:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=fvLlqTOi4QY"
         }
       ],
       "related": []

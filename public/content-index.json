@@ -11728,7 +11728,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T22:13:47.531Z",
+      "updatedAt": "2026-12-11T22:51:08.810Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18702,6 +18702,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=YCjVZhjXxWY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Nano Banana 3 + Antigravity: Building a 74-Layer Interactive 4K Product Showcase with AI",
+      "summary": "What happens when you stop treating Nano Banana 3 as an image generator and start using it as a visual computing engine? Google Developer Relations engineer Genevieve has demonstrated an impressive interactive jewelry sh",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-fD-e6BS61w",
+      "publishedAt": "2026-12-11T22:29:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-fD-e6BS61w"
         }
       ],
       "related": []
@@ -25711,6 +25734,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=eB6HnfiTN8c"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "This Robot Is Made of Cookies — and Powered by Baking Soda",
+      "summary": "Most robots deliver dinner. This one could become dinner. Researchers have built an edible tensegrity robot from cookie rods and gelatin membranes, powered by carbon dioxide from citric acid and baking soda. We unpack th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MoY8w8m-_oY",
+      "publishedAt": "2026-12-11T22:35:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MoY8w8m-_oY"
         }
       ],
       "related": []

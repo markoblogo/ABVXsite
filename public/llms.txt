@@ -89,6 +89,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/-dS69uTjAbI
   Summary: Midjourney V9 is officially here, bringing real-time image previews, improved prompt understanding, advanced typography, a new editing model, and 4K upscaling. Released on December 9, 2026, V9 replaces V8.2 as the defaul
 
+- Nano Banana 3 + Antigravity: Building a 74-Layer Interactive 4K Product Showcase with AI
+  URL: https://abvx.xyz/writing/videos/-fD-e6BS61w
+  Summary: What happens when you stop treating Nano Banana 3 as an image generator and start using it as a visual computing engine? Google Developer Relations engineer Genevieve has demonstrated an impressive interactive jewelry sh
+
 - Profit vs Cash Flow: $400 Profit, $0 in the Bank
   URL: https://abvx.xyz/writing/videos/-htT4oQiOpI
   Summary: Profit vs cash flow, explained with one simple example: $400 in gross profit, but no cash in the bank yet. A quick financial intelligence lesson for entrepreneurs: buy $800 of stock, sell it for $1,200 on credit, and wai
@@ -1656,6 +1660,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - A Country on 7 ESP32 Boards: Elections, Revolts and a Daily Newspaper
   URL: https://abvx.xyz/writing/videos/mOjSYm2Qx7k
   Summary: A tiny republic with elections, revolts, its own newspaper — and a reset button. A tour of Microcontrôland using original hardware photos, real website recordings, an actual museum walkthrough and original explanatory 3D
+
+- This Robot Is Made of Cookies — and Powered by Baking Soda
+  URL: https://abvx.xyz/writing/videos/MoY8w8m-_oY
+  Summary: Most robots deliver dinner. This one could become dinner. Researchers have built an edible tensegrity robot from cookie rods and gelatin membranes, powered by carbon dioxide from citric acid and baking soda. We unpack th
 
 - Claude AI Turns P&ID Engineering Drawings Into Interactive 3D Models in Blender
   URL: https://abvx.xyz/writing/videos/mqmKmLvP7EU

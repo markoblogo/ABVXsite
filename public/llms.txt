@@ -1961,6 +1961,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Pk_omlAY0KY
   Summary: Google just gave Gemini Notebook, formerly NotebookLM, a surprisingly powerful new feature: it can turn your notes, documents, and research into interactive websites with a single prompt. Just type: "make me a site" And
 
+- Better Than Apple Liquid Glass? Free and Open-Source Liquid Glass for the Web
+  URL: https://abvx.xyz/writing/videos/pLoQfl1c2gw
+  Summary: What if Apple's Liquid Glass design language could be brought to the web, with even more creative freedom, completely free and open source? Liquid Glass UI is an impressive React component library that recreates dynamic
+
 - Claude Code /ship: Automated GitHub Pull Requests, Code Reviews & CI Fixes
   URL: https://abvx.xyz/writing/videos/PlqmGTPLG-o
   Summary: Anthropic has introduced the new /ship command in Claude Code, bringing AI-powered automation to the entire GitHub pull request workflow, from opening a PR to reviewing code, monitoring CI checks, and addressing reviewer

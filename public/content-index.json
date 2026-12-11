@@ -9109,6 +9109,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Better Than Apple Liquid Glass? Free and Open-Source Liquid Glass for the Web",
+      "summary": "What if Apple's Liquid Glass design language could be brought to the web, with even more creative freedom, completely free and open source? Liquid Glass UI is an impressive React component library that recreates dynamic ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/pLoQfl1c2gw",
+      "publishedAt": "2026-12-11T17:22:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=pLoQfl1c2gw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Black Forest Labs Acquires Mimic Robotics: FLUX Moves Into Physical AI and Robotics",
       "summary": "Black Forest Labs, the company behind the FLUX family of generative AI models, is moving beyond images and videos into the physical world. On December 10, 2026, Black Forest Labs announced the acquisition of Swiss roboti",
       "canonicalUrl": "https://abvx.xyz/writing/videos/c8LUhSN-fEc",
@@ -11636,7 +11659,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T16:42:46.258Z",
+      "updatedAt": "2026-12-11T17:25:19.382Z",
       "tags": [],
       "links": [],
       "related": []

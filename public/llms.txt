@@ -485,6 +485,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/8bv8KDtH1ug
   Summary: Building websites and applications with AI? Your results are only as good as your creative direction and the resources you give your AI coding agent. Here are 17 useful design resources covering website inspiration, UI c
 
+- GPT-6.3 Astra Released: OpenAI’s New AI Model Takes On Claude Fable 5.2
+  URL: https://abvx.xyz/writing/videos/8kBIHc2tf6I
+  Summary: OpenAI has officially released GPT-6.3 Astra, its new flagship AI model for coding, engineering, visual design, scientific research, and complex professional work. Announced on December 11, 2026, the model introduces nat
+
 - Gemini Computer Use on Mac: Where Should the Agent Stop?
   URL: https://abvx.xyz/writing/videos/8L2dUiwqyhM
   Summary: Gemini computer use on Mac raises a practical question: if an AI agent finds the right file, should it be allowed to send it? In this 47-second example, we show what a video handoff can look like when a human makes the f

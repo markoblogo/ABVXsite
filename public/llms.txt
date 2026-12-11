@@ -2113,6 +2113,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/QVRnHV3LdKQ
   Summary: What if a single photograph of an abandoned factory could become an entire three-dimensional environment that you can walk through, explore, and film from completely new camera angles? World Labs has demonstrated Atlas V
 
+- Solvaix: Six Claude AI Agents Design an 8-Story Building’s Engineering Systems in 4.5 Hours
+  URL: https://abvx.xyz/writing/videos/QVYBrdonH2k
+  Summary: What happens when six autonomous AI agents become an engineering design team responsible for the mechanical, electrical, and plumbing systems of an entire eight-story office building? Solvaix demonstrated exactly this us
+
 - AI Can Smell Now? Inside Osmo's Scent Technology
   URL: https://abvx.xyz/writing/videos/qwEvrajpM-o
   Summary: Can AI learn to smell - and turn a text prompt into a real fragrance? Osmo is connecting chemical measurements with the way people describe odors. This short explainer follows the process from human scent descriptions to
@@ -2657,6 +2661,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/WqjyQsIzono
   Summary: Remember when school promised that learning would be fun, only to hand you another textbook chapter and a chemistry test? What if artificial intelligence could turn almost any subject into an interactive game instead? Ga
 
+- Google Gemini Smart Glasses Launch at $395: Live Translation, AI Vision and Google Maps
+  URL: https://abvx.xyz/writing/videos/wrzmwrKfCBk
+  Summary: Google's Gemini-powered smart glasses are officially on sale, bringing artificial intelligence directly into your everyday field of vision. Released on December 10, 2026, Google Intelligent Eyewear combines Samsung's har
+
 - Satyress: The Robot That Looks Like a Final Boss
   URL: https://abvx.xyz/writing/videos/WTLqGA_lPHU
   Summary: It looks like a demon got a robotics grant. But Satyress’s Threehalves has a much more practical pitch: a teleoperated body for dangerous work. We explore the project’s website, tool connectors, modular design, physical
@@ -2712,6 +2720,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Can a Fly’s Brain Wiring Make It Walk?
   URL: https://abvx.xyz/writing/videos/XGivYH6Yzh4
   Summary: A fly’s wiring map, its body and its movement controller are different ingredients. A walking animation alone does not tell us how much each one contributes. This short overview looks at Mauricio Muñoz Arias’s November 2
+
+- Alibaba Qwen-SVG: Generate Editable Images, Videos, Text and Audio as SVG Code
+  URL: https://abvx.xyz/writing/videos/xHeGMZ1EiOw
+  Summary: What if images, videos, typography, animation, speech, sound effects, and music could all be represented using a single editable code format? Alibaba's Qwen team has introduced Qwen-SVG, a new approach to multimodal cont
 
 - Find Video Clips Without Filenames — EmbeddingGemma 2
   URL: https://abvx.xyz/writing/videos/xiUkE1jhTw8

@@ -8477,6 +8477,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Alibaba Qwen-SVG: Generate Editable Images, Videos, Text and Audio as SVG Code",
+      "summary": "What if images, videos, typography, animation, speech, sound effects, and music could all be represented using a single editable code format? Alibaba's Qwen team has introduced Qwen-SVG, a new approach to multimodal cont",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/xHeGMZ1EiOw",
+      "publishedAt": "2026-12-11T18:13:09.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=xHeGMZ1EiOw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "All Tests Passed. Why AI Code Can Still Be Wrong",
       "summary": "The tests are green. The patch can still miss the requirement that matters. InfraDev studies coding-agent changes to AI infrastructure. This short explainer shows why checking the expected output is different from checki",
       "canonicalUrl": "https://abvx.xyz/writing/videos/h3xC5FRlW30",
@@ -11682,7 +11705,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T17:51:16.013Z",
+      "updatedAt": "2026-12-11T18:17:41.689Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14318,6 +14341,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Pk_omlAY0KY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google Gemini Smart Glasses Launch at $395: Live Translation, AI Vision and Google Maps",
+      "summary": "Google's Gemini-powered smart glasses are officially on sale, bringing artificial intelligence directly into your everyday field of vision. Released on December 10, 2026, Google Intelligent Eyewear combines Samsung's har",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/wrzmwrKfCBk",
+      "publishedAt": "2026-12-11T18:03:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=wrzmwrKfCBk"
         }
       ],
       "related": []
@@ -23563,6 +23609,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=GyH13m6En2M"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Solvaix: Six Claude AI Agents Design an 8-Story Building’s Engineering Systems in 4.5 Hours",
+      "summary": "What happens when six autonomous AI agents become an engineering design team responsible for the mechanical, electrical, and plumbing systems of an entire eight-story office building? Solvaix demonstrated exactly this us",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/QVYBrdonH2k",
+      "publishedAt": "2026-12-11T17:55:25.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=QVYBrdonH2k"
         }
       ],
       "related": []

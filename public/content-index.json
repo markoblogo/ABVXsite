@@ -11636,7 +11636,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-10T23:37:14.544Z",
+      "updatedAt": "2026-12-11T00:36:09.853Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18794,6 +18794,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=miuJodOpbVw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Nova Star – The Unknown: AI Music Video Made with Seedance 2.5, Midjourney and Suno V6",
+      "summary": "The era of AI-generated music artists is becoming increasingly interesting. Virtual pop artist Nova Star has released a new music video, \"The Unknown,\" created using a combination of advanced generative AI models and tra",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NnG0q0aM2oU",
+      "publishedAt": "2026-12-11T00:27:05.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NnG0q0aM2oU"
         }
       ],
       "related": []

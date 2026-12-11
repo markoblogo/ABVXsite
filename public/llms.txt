@@ -577,6 +577,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/aPUm9hNAkmQ
   Summary: What if you could give Claude Code an entire Mac of its own? Not just terminal access. Not a browser sandbox. An actual macOS desktop, running inside your terminal. Meet terminal-mac, a free, open-source project that let
 
+- MurmurLayer Pro Review: Less Busywork Between AI Video Shots
+  URL: https://abvx.xyz/writing/videos/aQnkoP1PGpE
+  Summary: MurmurLayer Pro is a browser toolkit for the work between AI-generated shots. We tried it on existing ZERO CENSUS references and clips, rather than relying on a website demo. Three practical checks, one integrated workfl
+
 - Borderlands Science: How Gamers Helped Train AI to Study Gut Bacteria
   URL: https://abvx.xyz/writing/videos/ArfmxCNCaRU
   Summary: Borderlands 3 players helped scientists study the human gut microbiome by solving colourful puzzles. Their solutions later helped train specialised AI agents. This is the story behind Borderlands Science—and what the new

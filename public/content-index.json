@@ -11636,7 +11636,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T13:29:02.728Z",
+      "updatedAt": "2026-12-11T16:42:46.258Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18172,6 +18172,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=fCpgoUS-L8c"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "MurmurLayer Pro Review: Less Busywork Between AI Video Shots",
+      "summary": "MurmurLayer Pro is a browser toolkit for the work between AI-generated shots. We tried it on existing ZERO CENSUS references and clips, rather than relying on a website demo. Three practical checks, one integrated workfl",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/aQnkoP1PGpE",
+      "publishedAt": "2026-12-11T16:34:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=aQnkoP1PGpE"
         }
       ],
       "related": []

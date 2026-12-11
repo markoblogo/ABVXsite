@@ -8925,6 +8925,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Astra 6.3 Recreates London’s Lost Crystal Palace in Blender | AI Architectural Reconstruction",
+      "summary": "The first demonstrations of Astra 6.3 are starting to appear, and this one is particularly impressive: a digital reconstruction of London's lost Crystal Palace, created in Blender. Rather than simply generating an image ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/w-zdgdKEAJI",
+      "publishedAt": "2026-12-11T21:09:36.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=w-zdgdKEAJI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Audio Out of Sync After Joining Clips? Check the Cut",
       "summary": "Audio out of sync after joining clips? Check where the first clip’s audio ends. In this 37-second video editing test, you can hear a 320 ms delay after the cut, then compare the same two clips before and after the fix. W",
       "canonicalUrl": "https://abvx.xyz/writing/videos/nhOBQe4YgBU",
@@ -11705,7 +11728,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T18:17:41.689Z",
+      "updatedAt": "2026-12-11T21:13:05.305Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16536,6 +16559,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=yGDGlZd0Ts4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Icon Design Skill for Claude Code, Codex and Cursor: Create Custom App Icons with AI",
+      "summary": "AI coding agents can build entire applications, but getting them to create visually consistent, professionally designed icons is still surprisingly difficult. Interface designer and engineer Jaksen has released Icon Desi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/JxFOHqMN7ao",
+      "publishedAt": "2026-12-11T21:03:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=JxFOHqMN7ao"
         }
       ],
       "related": []

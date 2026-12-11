@@ -1357,6 +1357,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/JWr9MsPSLVQ
   Summary: What do Zopia AI video generations actually cost? We test one original robot scene across Vidu Q3 Turbo, Vidu Q4 Preview and MiniMax H3 Turbo, compare the results and check the real credit charges. This practical Zopia r
 
+- Icon Design Skill for Claude Code, Codex and Cursor: Create Custom App Icons with AI
+  URL: https://abvx.xyz/writing/videos/JxFOHqMN7ao
+  Summary: AI coding agents can build entire applications, but getting them to create visually consistent, professionally designed icons is still surprisingly difficult. Interface designer and engineer Jaksen has released Icon Desi
+
 - ROAM: How a Robot Dog Navigates the Alps
   URL: https://abvx.xyz/writing/videos/jXwycfvA6zE
   Summary: How does a robot dog tell a safe trail from a dangerous shortcut? ROAM connects vision-language reasoning with learned navigation and locomotion. This short explainer combines attributed excerpts from the researchers' de
@@ -2592,6 +2596,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Code Tried to Make Me Watch 60 Videos at Once. I'm Scared.
   URL: https://abvx.xyz/writing/videos/vZW-Z4pYqzU
   Summary: I was watching Claude Code coordinate its army of AI agents. And suddenly, things got a little terrifying. The task? Working with 60 videos simultaneously. Claude decided that the most efficient way for me to review the
+
+- Astra 6.3 Recreates London’s Lost Crystal Palace in Blender | AI Architectural Reconstruction
+  URL: https://abvx.xyz/writing/videos/w-zdgdKEAJI
+  Summary: The first demonstrations of Astra 6.3 are starting to appear, and this one is particularly impressive: a digital reconstruction of London's lost Crystal Palace, created in Blender. Rather than simply generating an image
 
 - OpenCode Mobile: Control Your AI Coding Agent from Anywhere with QR Code Login
   URL: https://abvx.xyz/writing/videos/w4o8vT89npc

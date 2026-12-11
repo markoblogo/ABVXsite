@@ -11636,7 +11636,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T12:20:48.425Z",
+      "updatedAt": "2026-12-11T13:29:02.728Z",
       "tags": [],
       "links": [],
       "related": []
@@ -27548,6 +27548,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=G4-8YyrV1lk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why Your MP4 Plays Locally but Stalls Online",
+      "summary": "A video plays instantly on your computer,then makes everyone stare at a loading screen online. The problem can be the way the MP4 is packed. We tested HandBrake CLI1.11.2 with Web Optimized off and on,and inspected the a",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/HVRE8iXEiig",
+      "publishedAt": "2026-12-11T13:18:45.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=HVRE8iXEiig"
         }
       ],
       "related": []

@@ -1173,6 +1173,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/hTUPukNw61U
   Summary: Krea has introduced Motion, a new AI-powered environment for creating motion graphics, animated visual content, and experimental digital animations. After spending several weeks developing and refining generative animati
 
+- Why Your MP4 Plays Locally but Stalls Online
+  URL: https://abvx.xyz/writing/videos/HVRE8iXEiig
+  Summary: A video plays instantly on your computer,then makes everyone stare at a loading screen online. The problem can be the way the MP4 is packed. We tested HandBrake CLI1.11.2 with Web Optimized off and on,and inspected the a
+
 - HyperFlow H3 Flash: 14B AI Video + Stereo Audio in 6 Steps | ComfyUI & GGUF
   URL: https://abvx.xyz/writing/videos/Hx3SofxSuCc
   Summary: VIDEO REBIRTH just compressed MiniMax-H3 from roughly 31 billion parameters to under 14 billion, and made it generate video AND sound in just six sampling steps. Meet HyperFlow H3 Flash, the latest release in the HyperFl

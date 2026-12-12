@@ -7879,6 +7879,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "ACE Music V1 Flash: Open-Weight AI Music Generation on Your PC with Just 8GB VRAM",
+      "summary": "Is it finally time to stop paying monthly subscriptions for AI music generation? The ACE Music team has released ACE Music V1 Flash, a powerful open-weight music generation model designed to create complete songs directl",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/bFwE1QRJ9rU",
+      "publishedAt": "2026-12-12T08:52:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=bFwE1QRJ9rU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Adobe Deep Brush: AI Turns Flat Photos Into Depth-Aware Painting",
       "summary": "Adobe just introduced Project Deep Brush, an experimental AI-powered painting tool that understands the geometry, depth, and lighting of an ordinary 2D photograph. And the results are surprisingly impressive. Imagine pai",
       "canonicalUrl": "https://abvx.xyz/writing/videos/R-1V9oZIASA",
@@ -11797,7 +11820,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-12T01:50:28.932Z",
+      "updatedAt": "2026-12-12T09:14:46.191Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12581,6 +12604,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=hHAxCL6PWjI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Even Begging Got Automated #Robots #AI #Automation",
+      "summary": "If robots and AI take your job, begging might sound like a backup plan. Then you see this robot. Even Plan B has been automated. And it takes contactless. A quick robotics comedy edit built around an actual clip: a human",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/PZkZhRppxno",
+      "publishedAt": "2026-12-12T09:01:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=PZkZhRppxno"
         }
       ],
       "related": []
@@ -15399,6 +15445,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=CSt1BDtCgwM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "HeyGen HyperFrames Auto-Edits: AI Automatically Turns Raw Footage Into Edited Videos",
+      "summary": "What if you could upload your raw footage and let an AI editor decide how to turn it into an engaging video without writing a single prompt? HeyGen has introduced Auto-Edits in HyperFrames Studio, a new automated video e",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/WeUoHFYhQUI",
+      "publishedAt": "2026-12-12T08:44:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=WeUoHFYhQUI"
         }
       ],
       "related": []

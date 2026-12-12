@@ -657,6 +657,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/bEHg3noIvFg
   Summary: Google AI Studio just got two major upgrades: you can now buy custom domains directly from Build mode and install AI-generated Android apps on your phone through Google Play. And this is exactly the direction I want to s
 
+- ACE Music V1 Flash: Open-Weight AI Music Generation on Your PC with Just 8GB VRAM
+  URL: https://abvx.xyz/writing/videos/bFwE1QRJ9rU
+  Summary: Is it finally time to stop paying monthly subscriptions for AI music generation? The ACE Music team has released ACE Music V1 Flash, a powerful open-weight music generation model designed to create complete songs directl
+
 - How We Made ZERO CENSUS with Zopia | AI Trailer Models, Costs & Mistakes
   URL: https://abvx.xyz/writing/videos/bL1nmnVPh4A
   Summary: How we made ZERO CENSUS, a 2:30 science-fiction concept trailer, using Framewright and Zopia. This practical making-of follows the references, character design, keyframes, video models, editing, sound and real generation
@@ -2061,6 +2065,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/pxvPatcIsg8
   Summary: Can automatic video editing remove the pauses without keeping the wrong take? We tested MakeMyClip 0.7.0 and auto-editor on one controlled English recording, then checked an editable graphics workflow in a retained local
 
+- Even Begging Got Automated #Robots #AI #Automation
+  URL: https://abvx.xyz/writing/videos/PZkZhRppxno
+  Summary: If robots and AI take your job, begging might sound like a backup plan. Then you see this robot. Even Plan B has been automated. And it takes contactless. A quick robotics comedy edit built around an actual clip: a human
+
 - Moss Walker Review: A Relaxing Browser Game That Grows With Every Step
   URL: https://abvx.xyz/writing/videos/q1eNTO8TWQE
   Summary: Every step leaves a little more green behind. Moss Walker turns a quiet walk into a trail of grass, flowers and colour. This review follows our own recorded wander through its misty landscape: flower-covered hills, glowi
@@ -2680,6 +2688,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Menton, France: From the Market to the Sea | A 40-Second Escape
   URL: https://abvx.xyz/writing/videos/WEEGy8Ks3ig
   Summary: Taste a different side of Menton, France: a morning at Halles du Marché, local bites, a café pause, old-town lanes and a moment by the sea. A 40-second French Riviera escape from AzurMenton. Plan your own morning with th
+
+- HeyGen HyperFrames Auto-Edits: AI Automatically Turns Raw Footage Into Edited Videos
+  URL: https://abvx.xyz/writing/videos/WeUoHFYhQUI
+  Summary: What if you could upload your raw footage and let an AI editor decide how to turn it into an engaging video without writing a single prompt? HeyGen has introduced Auto-Edits in HyperFrames Studio, a new automated video e
 
 - 25-Minute Guided Easy Run | RUN//SIGNAL M03: Window Three
   URL: https://abvx.xyz/writing/videos/wfFjqxWzwNs

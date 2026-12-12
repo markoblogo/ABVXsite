@@ -177,6 +177,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/1gTkltk6MPQ
   Summary: What if an AI agent could handle an entire 3D production pipeline? Meet Tripo Agentic Canvas, a new AI-powered workspace inside Tripo Studio. And this is a pretty interesting step toward autonomous 3D production. Here's
 
+- Grok Bot Point and Chat: AI That Understands Anything You Point at on Your Mac
+  URL: https://abvx.xyz/writing/videos/1HrxIAKfml4
+  Summary: What if you could point at anything on your computer screen and immediately ask your AI assistant about it, without switching applications, copying text, or manually uploading screenshots? Grok Bot 1.11.1, released on De
+
 - xCavity Brings Blender-Style Viewport Shading to 3ds Max! Cavity, MatCaps & SSGI for $15
   URL: https://abvx.xyz/writing/videos/1KnBw2HaSyc
   Summary: Someone just gave the 3ds Max viewport a serious visual upgrade. And it costs just $15. Meet xCavity, a new plugin that brings Blender-style cavity shading, MatCaps, and screen-space lighting effects directly into the na
@@ -2044,6 +2048,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Google Gemini Notebook Turns Your Documents Into Interactive Websites
   URL: https://abvx.xyz/writing/videos/Pk_omlAY0KY
   Summary: Google just gave Gemini Notebook, formerly NotebookLM, a surprisingly powerful new feature: it can turn your notes, documents, and research into interactive websites with a single prompt. Just type: "make me a site" And
+
+- GPT-6.3 Astra for Music Production: AI That Listens, Analyzes and Critiques Your Tracks
+  URL: https://abvx.xyz/writing/videos/pkS33ojatpE
+  Summary: Forget about generating music with artificial intelligence for a moment. What if you simply listened to music together with an AI model? Following all the recent experiments with Suno, ACE Music, and local music generati
 
 - Better Than Apple Liquid Glass? Free and Open-Source Liquid Glass for the Web
   URL: https://abvx.xyz/writing/videos/pLoQfl1c2gw

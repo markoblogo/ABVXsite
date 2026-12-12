@@ -11889,7 +11889,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-12T23:37:59.638Z",
+      "updatedAt": "2026-12-12T23:50:44.057Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15064,6 +15064,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "GPT-6.3 Astra for Music Production: AI That Listens, Analyzes and Critiques Your Tracks",
+      "summary": "Forget about generating music with artificial intelligence for a moment. What if you simply listened to music together with an AI model? Following all the recent experiments with Suno, ACE Music, and local music generati",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/pkS33ojatpE",
+      "publishedAt": "2026-12-12T23:34:27.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=pkS33ojatpE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "GPT-6.3 Astra Native Video and Audio Understanding: A New Era of Multimodal AI",
       "summary": "What happens when an AI model can actually see movement, hear sounds, and understand how they relate to each other? OpenAI's GPT-6.3 Astra introduces native audiovisual understanding, representing an important step beyon",
       "canonicalUrl": "https://abvx.xyz/writing/videos/mirfEhr2rIg",
@@ -15146,6 +15169,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=jU8g0r5kBDo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Grok Bot Point and Chat: AI That Understands Anything You Point at on Your Mac",
+      "summary": "What if you could point at anything on your computer screen and immediately ask your AI assistant about it, without switching applications, copying text, or manually uploading screenshots? Grok Bot 1.11.1, released on De",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/1HrxIAKfml4",
+      "publishedAt": "2026-12-12T23:48:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=1HrxIAKfml4"
         }
       ],
       "related": []

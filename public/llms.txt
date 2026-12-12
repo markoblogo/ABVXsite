@@ -469,6 +469,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/7QGfC0fhTts
   Summary: Why do subtitles go out of sync after a cut, even when the words are correct? We remove 0.8 seconds from an original 20-second clip, then compare native caption sync in FilmCraft with rebuilding subtitles from the final
 
+- Nano Banana 3 World360: Generate Immersive 8K VR Environments with Depth and Relighting
+  URL: https://abvx.xyz/writing/videos/7SyL3ab4RBE
+  Summary: What if you could generate an immersive 8K virtual reality environment, complete with dynamic lighting, spatial depth, surface normals, and interactive visual effects, for approximately $2.40? World360 is an open-source
+
 - Nuplex 1.0: The AI Avatar That Listens and Talks at the Same Time
   URL: https://abvx.xyz/writing/videos/7Tr0AM3Wwgs
   Summary: Meet Emma, a real-time AI video avatar powered by Nuplex 1.0, the new full-duplex audiovisual foundation model from Nuance Labs. Unlike traditional AI avatars that wait for you to finish speaking, Emma can listen, react,
@@ -1309,6 +1313,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/J7Ve8RvOTYY
   Summary: Take a 44-second virtual tour of a digital Babylon: a blue gateway, city views, the riverside, a temple tower, rooftops and a night panorama. Explore the original interactive world: https://claude.ai/artifact/CTjrZXVdUgK
 
+- Nano Banana 3 Generates Animation and Sound in a Single Image Using Spectrograms
+  URL: https://abvx.xyz/writing/videos/j9kQb-2zDJY
+  Summary: Perhaps the most unexpected application of Google's Nano Banana 3 is using an image generation model to generate sound. Not by connecting it to a separate audio generation model, but by asking it to draw the sound itself
+
 - H3 Motion: Control AI Video With Motion Paths | MiniMax H3 + ComfyUI
   URL: https://abvx.xyz/writing/videos/jBbTc6RvAJE
   Summary: What if you could animate any object in a photo simply by drawing where you want it to move? No complicated keyframes. No manual masking across hundreds of frames. Just select an object, draw its trajectory, and let AI h
@@ -1800,6 +1808,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Nova Star – The Unknown: AI Music Video Made with Seedance 2.5, Midjourney and Suno V6
   URL: https://abvx.xyz/writing/videos/NnG0q0aM2oU
   Summary: The era of AI-generated music artists is becoming increasingly interesting. Virtual pop artist Nova Star has released a new music video, "The Unknown," created using a combination of advanced generative AI models and tra
+
+- 630 Animation Styles, With the C++ Included — We Tested It
+  URL: https://abvx.xyz/writing/videos/NOH3IyUQjmo
+  Summary: C++ 3D Styles is a visual library of 630 animated studies, with recipes and downloadable source. We explore the gallery, rebuild a six-second wireframe scene on a Mac, check a controlled colour edit, and try the same ren
 
 - He Emailed Salesforce's CEO 53 Times. Here's How He Finally Got a Reply
   URL: https://abvx.xyz/writing/videos/NOi2yqMGaP0
@@ -2781,6 +2793,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/XOv4GafWnqY
   Summary: Your AI coding agent just modified 15 files, added 800 lines of code, and proudly announced: "All done. Everything works." Great. But do you actually understand what it changed? Meet diff-tour, a free, open-source tool t
 
+- 80 AI Image Edits: Seedream 5.5 vs Nano Banana 3, GPT Image 5, Ideogram, Qwen and MiniMax
+  URL: https://abvx.xyz/writing/videos/xpzNleTRM-g
+  Summary: How well can modern AI image editing models preserve a person's identity after dozens of consecutive edits? One original portrait. Six leading AI image editing models. 80 editing iterations. The objective of this experim
+
 - Best AI Models for Research: Opus 5.5 vs GPT-6.1 vs DeepSeek | OpenResearch Index
   URL: https://abvx.xyz/writing/videos/XQ-F_3Nc74c
   Summary: Which AI model should you use for scientific research, literature reviews, machine learning experiments, and autonomous research workflows? The new OpenResearch Intelligence Index from alphaXiv evaluates whether AI model
@@ -2804,6 +2820,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - 20-Minute Easy Run | Return to Running | RUN//SIGNAL M01: The First Relay
   URL: https://abvx.xyz/writing/videos/XYRVeefj6aM
   Summary: Your first mission starts inside the protected perimeter of Haven Nine. You have 20 minutes, five shelters, and one dispatcher on the radio. RUN//SIGNAL is an audio-first sci-fi running series. Each workout is a mission
+
+- GPT-6.3 Astra Recreates Real Video with C++ Rendering: An Incredible Side-by-Side Comparison
+  URL: https://abvx.xyz/writing/videos/xZsgyeEj2rc
+  Summary: Real camera footage on one side. A computational reconstruction created using GPT-6.3 Astra and C++ rendering on the other. The visual similarity is astonishing. This video demonstrates a fascinating approach to AI-power
 
 - Claude Meets QuickBooks: AI Categorizes 64 Business Transactions in One Conversation
   URL: https://abvx.xyz/writing/videos/y_FxZsS30h8

@@ -7522,6 +7522,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "630 Animation Styles, With the C++ Included — We Tested It",
+      "summary": "C++ 3D Styles is a visual library of 630 animated studies, with recipes and downloadable source. We explore the gallery, rebuild a six-second wireframe scene on a Mac, check a controlled colour edit, and try the same ren",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NOH3IyUQjmo",
+      "publishedAt": "2026-12-12T00:28:29.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NOH3IyUQjmo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "703 Claude Opus 5.5 Video Prompts You Can Copy for Free | AI Motion Graphics & Animation",
       "summary": "What if you could browse hundreds of impressive AI-generated animations and get the prompts behind them? Not just watch the results. Copy the prompts, study how they work, and create your own versions. Someone has put to",
       "canonicalUrl": "https://abvx.xyz/writing/videos/dSBsgH4bpNY",
@@ -7581,6 +7604,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=BT__AcsRm3c"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "80 AI Image Edits: Seedream 5.5 vs Nano Banana 3, GPT Image 5, Ideogram, Qwen and MiniMax",
+      "summary": "How well can modern AI image editing models preserve a person's identity after dozens of consecutive edits? One original portrait. Six leading AI image editing models. 80 editing iterations. The objective of this experim",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/xpzNleTRM-g",
+      "publishedAt": "2026-12-11T23:57:09.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=xpzNleTRM-g"
         }
       ],
       "related": []
@@ -11751,7 +11797,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-11T23:37:04.982Z",
+      "updatedAt": "2026-12-12T00:36:34.454Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14847,6 +14893,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=mirfEhr2rIg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Recreates Real Video with C++ Rendering: An Incredible Side-by-Side Comparison",
+      "summary": "Real camera footage on one side. A computational reconstruction created using GPT-6.3 Astra and C++ rendering on the other. The visual similarity is astonishing. This video demonstrates a fascinating approach to AI-power",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/xZsgyeEj2rc",
+      "publishedAt": "2026-12-12T00:22:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=xZsgyeEj2rc"
         }
       ],
       "related": []
@@ -18850,6 +18919,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Nano Banana 3 Generates Animation and Sound in a Single Image Using Spectrograms",
+      "summary": "Perhaps the most unexpected application of Google's Nano Banana 3 is using an image generation model to generate sound. Not by connecting it to a separate audio generation model, but by asking it to draw the sound itself",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/j9kQb-2zDJY",
+      "publishedAt": "2026-12-12T00:12:36.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=j9kQb-2zDJY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Nano Banana 3 Relight: Turn a Single Image Into an Interactive 3D Scene with Three.js",
       "summary": "What if a single AI-generated image could become an interactive 3D environment with dynamic lighting, physical interactions, camera movement, and exportable geometry? PlayBanana3, an open-source project by Shikhar, demon",
       "canonicalUrl": "https://abvx.xyz/writing/videos/r9pVUtkyG7A",
@@ -18886,6 +18978,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=P_WWlqEP_1U"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Nano Banana 3 World360: Generate Immersive 8K VR Environments with Depth and Relighting",
+      "summary": "What if you could generate an immersive 8K virtual reality environment, complete with dynamic lighting, spatial depth, surface normals, and interactive visual effects, for approximately $2.40? World360 is an open-source ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7SyL3ab4RBE",
+      "publishedAt": "2026-12-12T00:05:10.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7SyL3ab4RBE"
         }
       ],
       "related": []

@@ -9820,6 +9820,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can an AI Agent Play KORG Kaossilator on My Android Phone?",
+      "summary": "Can an AI agent play KORG Kaossilator on a real Android phone? I handed over the controls and got a four-bar piano hook, a bass line and a piece of electronic music called Glass Transit. There are two players in this rev",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/GEy_J6Lx2s8",
+      "publishedAt": "2026-12-12T20:35:52.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=GEy_J6Lx2s8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can Hair Dye Become a Brain Sensor? The eHair Experiment",
       "summary": "Researchers turned ordinary hair into part of an EEG electrode. Could a future brain sensor use your hairstyle instead of fighting it? Here is what the eHair study demonstrated—and what a human version would still need t",
       "canonicalUrl": "https://abvx.xyz/writing/videos/BRO2wVHQnjI",
@@ -11820,7 +11843,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-12T20:13:26.460Z",
+      "updatedAt": "2026-12-12T20:50:39.093Z",
       "tags": [],
       "links": [],
       "related": []

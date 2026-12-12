@@ -2057,6 +2057,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/PmhWa-V00zc
   Summary: Découvrez « Jeanne la bataillonneuse, suivi de Miss Adrienne » de Géo Chkouroupiy, en traduction française dans la collection Modernisme ukrainien. La guerre et la révolution de 1917. Puis l’usine, le chômage et les mira
 
+- From AI Portrait to MetaHuman in 2 Hours with Nano Banana 3, Meshy 7.5 and Claude Code
+  URL: https://abvx.xyz/writing/videos/pnr0xHdCHiM
+  Summary: From a single AI-generated portrait to a fully rigged digital human capable of smiling, expressing emotions, and performing facial animations in Unreal Engine. In less than two hours, an independent creator transformed a
+
 - Giga AI: A Stunning Interactive Website for AI Agents | Web Design & Motion Graphics
   URL: https://abvx.xyz/writing/videos/PoOxfMsBP9E
   Summary: What if an AI company's website didn't just tell you what its product does, but actually let you experience it? Meet Giga AI, a customer support automation platform with a seriously impressive interactive website. And th
@@ -2856,6 +2860,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Microsoft TokenEconomizer: Cut Claude Code & Codex Costs by Up to 30.9%
   URL: https://abvx.xyz/writing/videos/XvpETa8sODw
   Summary: What if your AI coding agents could do the same work while spending significantly less money? Without switching to a cheaper model. Without rewriting your prompts. And without sacrificing much, if any, performance? Micro
+
+- Afterlight: Exploring an Abandoned Swimming Pool in Your Browser
+  URL: https://abvx.xyz/writing/videos/Xwt3Tiq74Cc
+  Summary: The pool is closed. So why is the water still moving? Afterlight: Piscine des Ormes is a 3D swimming pool you can explore in your browser. In this short walkthrough I visit all six starting points and test what happens w
 
 - 20-Minute Easy Run | Return to Running | RUN//SIGNAL M01: The First Relay
   URL: https://abvx.xyz/writing/videos/XYRVeefj6aM

@@ -7879,6 +7879,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "ABVx – Glass Transit | Electronic Music Video Made with KORG Kaossilator",
+      "summary": "Glass Transit began with four bars played on an Android phone. Turn up the bass and follow that little KORG Kaossilator melody through a big beat instrumental, a broken transmission and a last ride home. The first time y",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/zIWyQFYYhXs",
+      "publishedAt": "2026-12-12T22:42:33.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=zIWyQFYYhXs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "ACE Music V1 Flash: Open-Weight AI Music Generation on Your PC with Just 8GB VRAM",
       "summary": "Is it finally time to stop paying monthly subscriptions for AI music generation? The ACE Music team has released ACE Music V1 Flash, a powerful open-weight music generation model designed to create complete songs directl",
       "canonicalUrl": "https://abvx.xyz/writing/videos/bFwE1QRJ9rU",
@@ -11843,7 +11866,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-12T22:12:42.360Z",
+      "updatedAt": "2026-12-12T22:50:22.102Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18094,6 +18117,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=8NE8ZgS691s"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Meng To’s AI Agent Skills: Nearly 300 Creative Recipes for Web Design, Games and Animation",
+      "summary": "What if you could give your AI coding agent the creative techniques of an experienced designer instead of repeatedly asking it to make your website look better? Designer and Design+Code founder Meng To has released an ex",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/BLw6QaI1mBM",
+      "publishedAt": "2026-12-12T22:38:55.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=BLw6QaI1mBM"
         }
       ],
       "related": []

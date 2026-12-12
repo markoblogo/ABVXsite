@@ -11889,7 +11889,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-12T23:21:54.398Z",
+      "updatedAt": "2026-12-12T23:37:59.638Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15008,6 +15008,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=laqCGxM9_es"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Creates a Brostep Track and 4K Festival Laser Show with One Python Script",
+      "summary": "No Suno. No Seedance. No stock footage. No prerecorded samples. Just GPT-6.3 Astra, Python, mathematics, and creative direction. FRACTURE is an experimental 30-second audiovisual performance combining an original hard-hi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/mIex3fPqJ8Y",
+      "publishedAt": "2026-12-12T23:25:42.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=mIex3fPqJ8Y"
         }
       ],
       "related": []

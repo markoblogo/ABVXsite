@@ -1681,6 +1681,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/mhK8cCJ7aeU
   Summary: Alibaba has finally released Qwen4-35B-A3B, the first open-weight model in the new Qwen4 family, featuring a hybrid architecture optimized for long-context reasoning, multimodal understanding, efficient inference, and co
 
+- GPT-6.3 Astra Creates a Brostep Track and 4K Festival Laser Show with One Python Script
+  URL: https://abvx.xyz/writing/videos/mIex3fPqJ8Y
+  Summary: No Suno. No Seedance. No stock footage. No prerecorded samples. Just GPT-6.3 Astra, Python, mathematics, and creative direction. FRACTURE is an experimental 30-second audiovisual performance combining an original hard-hi
+
 - GPT-6.3 Astra Native Video and Audio Understanding: A New Era of Multimodal AI
   URL: https://abvx.xyz/writing/videos/mirfEhr2rIg
   Summary: What happens when an AI model can actually see movement, hear sounds, and understand how they relate to each other? OpenAI's GPT-6.3 Astra introduces native audiovisual understanding, representing an important step beyon

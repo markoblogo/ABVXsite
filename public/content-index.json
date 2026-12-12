@@ -11820,7 +11820,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-12T09:14:46.191Z",
+      "updatedAt": "2026-12-12T11:50:38.405Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15775,6 +15775,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=wHOpypqPyCs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How Grant Haffner Makes a Still Painting Feel Like a Road Trip",
+      "summary": "How fast can a painting go? Take a drive through eight road landscapes by American artist Grant Haffner. Watch the space between the telephone poles, the flash of pink at the edge of the asphalt and the way a yellow line",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/W_sBznJkUJo",
+      "publishedAt": "2026-12-12T11:50:33.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=W_sBznJkUJo"
         }
       ],
       "related": []

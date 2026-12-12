@@ -11843,7 +11843,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-12T20:50:39.093Z",
+      "updatedAt": "2026-12-12T22:12:42.360Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15031,6 +15031,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=8kBIHc2tf6I"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra vs Gemini 4 Carbon: Impressive 3D Modeling Results in Unreal Engine 5",
+      "summary": "All right, I'll admit it. GPT-6.3 Astra is seriously good at 3D modeling. I switched an existing Unreal Engine 5 project from Google Gemini 4 Carbon to OpenAI's GPT-6.3 Astra, and the improvement in scene quality, object",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/jU8g0r5kBDo",
+      "publishedAt": "2026-12-12T21:43:12.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=jU8g0r5kBDo"
         }
       ],
       "related": []

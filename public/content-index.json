@@ -11797,7 +11797,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-12T00:36:34.454Z",
+      "updatedAt": "2026-12-12T01:50:28.932Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21053,6 +21053,42 @@
       "links": [],
       "publishedAt": "2026-12-11",
       "updatedAt": "2026-12-11",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #105 — Comfort and the Stories We Believe",
+      "summary": "Ten translated notebook fragments on comfort and the stories we believe.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-105-comfort-and-the-stories-we-believe",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-12",
+      "updatedAt": "2026-12-12",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #106 — Fairness, Freedom and Other People",
+      "summary": "Ten translated notebook fragments on fairness, freedom and other people.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-106-fairness-freedom-and-other-people",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-12",
+      "updatedAt": "2026-12-12",
       "related": []
     },
     {

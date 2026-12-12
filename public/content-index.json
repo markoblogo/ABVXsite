@@ -11820,7 +11820,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-12T12:43:30.746Z",
+      "updatedAt": "2026-12-12T18:16:13.122Z",
       "tags": [],
       "links": [],
       "related": []
@@ -28810,6 +28810,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=1-qA1gc_ofk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "ZERO CENSUS II — Who Are You? | A Sci-Fi Short Film About Shared Memories",
+      "summary": "Jun remembers the weight of an object before she can picture it. She knows which way to turn on a street she has never walked. And somewhere across the city, another woman remembers answering to her name. ZERO CENSUS ret",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/QoESXOrgWMc",
+      "publishedAt": "2026-12-12T17:58:43.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=QoESXOrgWMc"
         }
       ],
       "related": []

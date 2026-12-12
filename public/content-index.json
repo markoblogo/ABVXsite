@@ -11820,7 +11820,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-12T11:50:38.405Z",
+      "updatedAt": "2026-12-12T12:43:30.746Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12212,6 +12212,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=nOjlvPV-imI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Did AI Find the SS Vedamore? Testing a WWI Shipwreck Claim",
+      "summary": "Did AI locate the SS Vedamore, a British merchant steamer lost off Ireland in 1917? Rohan Philip reports that about two and a half hours with Astra 6.3 led him to an unidentified wreck. We went back to a wartime telegram",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/fH_TRIImOAY",
+      "publishedAt": "2026-12-12T12:22:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=fH_TRIImOAY"
         }
       ],
       "related": []

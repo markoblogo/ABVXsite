@@ -11820,7 +11820,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-12T18:16:13.122Z",
+      "updatedAt": "2026-12-12T20:13:26.460Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15238,6 +15238,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=MxkvE2KsRZY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "He Asked ChatGPT for Computer Help. It Warned Him About a Stroke",
+      "summary": "A man asked ChatGPT for computer help. Why did the conversation turn into a stroke warning? A phone call gives us a clue that a screenshot of his typing alone would miss. Sudden trouble speaking or understanding speech i",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/wMh1NyTRVQE",
+      "publishedAt": "2026-12-12T19:54:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=wMh1NyTRVQE"
         }
       ],
       "related": []

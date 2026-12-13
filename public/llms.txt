@@ -657,6 +657,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/B8qB8E37SiQ
   Summary: Everyone is training AI models to generate images. Alljoined is exploring the reverse problem: can AI figure out what a person is SEEING from electrical signals recorded on their scalp? No brain implants. No surgery. Jus
 
+- Three.js vs Metal Compute vs Blender Cycles — One Sci-Fi Scene on Apple M4
+  URL: https://abvx.xyz/writing/videos/BaEAvh-BLqQ
+  Summary: Three.js, Metal Compute or Blender Cycles? Watch the light around one button in a sci-fi film set. We rendered two camera moves three ways on the same Apple M4 Mac. A close look at the shadow, the speaker grille and a gl
+
 - I Asked a Free AI Model to Create a Motion Graphics Showreel. This Is What It Made
   URL: https://abvx.xyz/writing/videos/bAfDgoZdGrY
   Summary: What happens when you ask an AI model to prove it's a world-class motion designer? Meet Space Bunny Alpha, a mysterious AI model that appeared on OpenRouter and OpenCode with impressive coding capabilities and a 1-millio
@@ -808,6 +812,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Caveman trim-2: Cut AI Agent Token Usage with a Tiny 3.6MB Local Compression Model
   URL: https://abvx.xyz/writing/videos/CwHTrmggsuk
   Summary: Why waste thousands of tokens feeding your AI coding agent information it doesn't actually need? Caveman, the popular open-source AI agent optimization tool with nearly 125,000 GitHub stars, has introduced trim-2, a tiny
+
+- GPT-6.3 Astra Reconstructs Handwritten Text Without Seeing the Paper | Multimodal AI
+  URL: https://abvx.xyz/writing/videos/Cx0i6g5gMwU
+  Summary: What if an AI model could reconstruct your handwritten text without ever seeing the paper, the tip of your pen, or a single letter? Following the recent experiments with keyboard input recognition, another remarkable dem
 
 - Claude Code Turns Machines Into Interactive 3D Simulators | Teardown Skill
   URL: https://abvx.xyz/writing/videos/cXIt9LAb5vE

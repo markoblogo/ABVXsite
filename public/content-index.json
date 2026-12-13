@@ -11981,7 +11981,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-13T20:50:45.507Z",
+      "updatedAt": "2026-12-13T21:12:33.890Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15353,6 +15353,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=SgVGq9FsA4Y"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Reconstructs Handwritten Text Without Seeing the Paper | Multimodal AI",
+      "summary": "What if an AI model could reconstruct your handwritten text without ever seeing the paper, the tip of your pen, or a single letter? Following the recent experiments with keyboard input recognition, another remarkable dem",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Cx0i6g5gMwU",
+      "publishedAt": "2026-12-13T20:56:28.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Cx0i6g5gMwU"
         }
       ],
       "related": []
@@ -26979,6 +27002,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=pp8lubdLfNM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Three.js vs Metal Compute vs Blender Cycles — One Sci-Fi Scene on Apple M4",
+      "summary": "Three.js, Metal Compute or Blender Cycles? Watch the light around one button in a sci-fi film set. We rendered two camera moves three ways on the same Apple M4 Mac. A close look at the shadow, the speaker grille and a gl",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/BaEAvh-BLqQ",
+      "publishedAt": "2026-12-13T21:03:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=BaEAvh-BLqQ"
         }
       ],
       "related": []

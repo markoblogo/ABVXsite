@@ -1545,6 +1545,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/L0Guy-OF6aw
   Summary: What if you could edit a single frame of a video and automatically transfer those visual effects across the entire shot, entirely on your local GPU? AInVFX has released Paint a Plate 1.12.0, an open-source ComfyUI extens
 
+- Why Transparent Video Turns Black in Safari | Chrome vs Safari WebM Test
+  URL: https://abvx.xyz/writing/videos/L4GLBHHPrI4
+  Summary: A rotating scanner plays on a white page in two browsers. In Chrome you can see the page between the rings. In Safari the same animation sits inside a solid black rectangle. The file opens, the clock runs and every orbit
+
 - GPT-6.2 Astra Built a Realistic 3D Light Bulb With WebGL Physics
   URL: https://abvx.xyz/writing/videos/laqCGxM9_es
   Summary: OpenAI just launched GPT-6.2 Astra and Sol, and I decided to test the new Astra with a deceptively simple 3D challenge. Build a realistic glass light bulb hanging from a twisted cable, entirely in WebGL, with realistic m
@@ -2444,6 +2448,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Meshy ThreeRT: Real-Time Path Tracing at 60 FPS With Three.js-Style Code
   URL: https://abvx.xyz/writing/videos/T2tYmFGZhKA
   Summary: MeshyAI just open-sourced ThreeRT, a real-time path tracing engine built with Rust, wgpu, and a familiar Three.js-style API. And according to the developers, it can render complex scenes at 60 FPS on an Apple M3 Max lapt
+
+- Can You Hear the Cut? How to Loop Room Tone Without a Click
+  URL: https://abvx.xyz/writing/videos/t32NzqnOzD4
+  Summary: One room ticks. The other seems to go on forever. Both use the same four seconds of air. Put on headphones, set a comfortable volume and listen to A and B before checking the waveforms. Can you hear where the recording s
 
 - Gemini 4 Carbon Rebuilt the Eiffel Tower in 3D With One Prompt
   URL: https://abvx.xyz/writing/videos/T3zm0bp8d6o

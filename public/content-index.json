@@ -10004,6 +10004,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Hear the Cut? How to Loop Room Tone Without a Click",
+      "summary": "One room ticks. The other seems to go on forever. Both use the same four seconds of air. Put on headphones, set a comfortable volume and listen to A and B before checking the waveforms. Can you hear where the recording s",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/t32NzqnOzD4",
+      "publishedAt": "2026-12-13T00:12:50.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=t32NzqnOzD4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Trust a Software Roadmap? Inside 4ier Zoo",
       "summary": "Most software roadmaps promise the future. 4ier Zoo also explains what its developer deliberately will not build. We explore the public workshop behind Elephant Walk, Meerkat Watch and the in-development Otter Idle. This",
       "canonicalUrl": "https://abvx.xyz/writing/videos/oV0I1VCD1l4",
@@ -11889,7 +11912,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-13T00:01:20.934Z",
+      "updatedAt": "2026-12-13T00:40:47.886Z",
       "tags": [],
       "links": [],
       "related": []
@@ -28426,6 +28449,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=477USY-AjmY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why Transparent Video Turns Black in Safari | Chrome vs Safari WebM Test",
+      "summary": "A rotating scanner plays on a white page in two browsers. In Chrome you can see the page between the rings. In Safari the same animation sits inside a solid black rectangle. The file opens, the clock runs and every orbit",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/L4GLBHHPrI4",
+      "publishedAt": "2026-12-12T23:53:45.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=L4GLBHHPrI4"
         }
       ],
       "related": []

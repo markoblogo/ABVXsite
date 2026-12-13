@@ -11889,7 +11889,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-12T23:50:44.057Z",
+      "updatedAt": "2026-12-13T00:01:20.934Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21434,6 +21434,42 @@
       "links": [],
       "publishedAt": "2026-12-12",
       "updatedAt": "2026-12-12",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #107 — Freedom and the Wish for Control",
+      "summary": "Ten translated notebook fragments on freedom and the wish for control.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-107-freedom-and-the-wish-for-control",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-13",
+      "updatedAt": "2026-12-13",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #108 — The Cost of Staying Hidden",
+      "summary": "Ten translated notebook fragments on the cost of staying hidden.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-108-the-cost-of-staying-hidden",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-13",
+      "updatedAt": "2026-12-13",
       "related": []
     },
     {

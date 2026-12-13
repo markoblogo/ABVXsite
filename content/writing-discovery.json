@@ -2325,7 +2325,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!gytQ!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F228327871%2Fa7edfd83-709f-4bb7-9a4e-daf20eb3b936%2Ftranscoded-1796685698.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!5MNe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a3459ae-425b-4c28-889d-2fc61095d63c_1536x1024.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2681,6 +2681,16 @@
     },
     {
       "source": "substack",
+      "title": "Kai-Fu Lee Has Some Uncomfortable Advice for Europe: Stop Trying to Win the AI Race",
+      "url": "https://abvx.substack.com/p/kai-fu-lee-has-some-uncomfortable",
+      "publishedAt": "2026-12-13T23:08:43.000Z",
+      "excerpt": "A remarkably convenient business philosophy There is, however, a small detail worth mentioning. As Euronews points out, Lee’s company, 01.AI, is in the business of adapting Chinese AI technology to the needs of organisat",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!5MNe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a3459ae-425b-4c28-889d-2fc61095d63c_1536x1024.png",
+      "addedAt": "2026-12-13T23:12:18.957Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "substack",
       "title": "Laid-Off Developers Are Using AI to Rebuild the SaaS Companies That Fired Them",
       "url": "https://abvx.substack.com/p/laid-off-developers-are-using-ai",
       "publishedAt": "2026-11-04T14:21:23.000Z",
@@ -2785,7 +2795,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!gytQ!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F228327871%2Fa7edfd83-709f-4bb7-9a4e-daf20eb3b936%2Ftranscoded-1796685698.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!5MNe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a3459ae-425b-4c28-889d-2fc61095d63c_1536x1024.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -8771,6 +8781,17 @@
       "coverImage": "https://i.ytimg.com/vi/qB9P3oFm6fg/hqdefault.jpg",
       "videoDescription": "Two identical blocks. The same starting speed. Different stopping distances. A robot simulation can look convincing and still get the physics wrong.\n\nThis short explainer examines the Real2Sim challenge through Google's Argon robotics demonstration and our own MuJoCo friction experiment: what must a digital twin match beyond its appearance?\n\nWe look at geometry, cameras, mass, inertia, friction, collision shapes and joints—and why contact timing and forces matter when comparing a simulation with recorded behaviour.\n\nCHAPTERS\n0:00 Same start, different outcome\n0:13 Google's Real2Sim demonstration\n0:30 The visible layer\n0:41 Hidden physical properties\n0:52 Our MuJoCo friction experiment\n1:09 Compare with measurements\n1:24 What the demonstration does—and doesn't—prove\n1:38 The question a useful twin must answer\n\nSOURCES\nGoogle Developers — Gemini 4 Argon for Robotics, 13 October 2026:\nhttps://developers.googleblog.com/gemini-4-argon-for-robotics/\n\nMuJoCo — official project and Python documentation:\nhttps://mujoco.org/\nhttps://mujoco.readthedocs.io/en/stable/python.html\n\nABOUT THIS VIDEO\nThe block comparison is an independent toy experiment calculated in MuJoCo, not a reproduction of Google's robot or a real-object calibration. The robot-arm graphics are explanatory diagrams. Google's results are attributed to its developer demonstration; we do not claim that any video can automatically become a validated simulator.\n\nCreated with AI-assisted writing and synthetic English narration, original animated graphics, and an original quiet sound bed. No third-party demonstration footage is used.\n\nWhich would you test first: appearance, friction, or contact timing?\n\n#Robotics #DigitalTwins #Real2Sim",
       "addedAt": "2026-11-06T13:13:25.222Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Kaida – Never Bet Against Elon: The Coming Explosion of AI Music Artists in 2027",
+      "url": "https://www.youtube.com/watch?v=QbBr4EPPfCw",
+      "publishedAt": "2026-12-13T23:05:12.000Z",
+      "excerpt": "Another virtual singer, another AI music video, and another reason to discuss the future of the music industry. DJ SHO has released a new music video featuring his virtual singer Kaida, performing a song titled \"Never Be",
+      "coverImage": "https://i.ytimg.com/vi/QbBr4EPPfCw/hqdefault.jpg",
+      "videoDescription": "Another virtual singer, another AI music video, and another reason to discuss the future of the music industry.\n\nDJ SHO has released a new music video featuring his virtual singer Kaida, performing a song titled \"Never Bet Against Elon.\"\n\nThe creator describes it as a lighthearted weekend song in the slopcore style. The music video features Tesla and SpaceX, while covering all of Elon Musk's other companies would apparently require an entire feature film.\n\nThe Rise of AI Music Artists\n\nI've previously covered two other virtual AI singers, Mila Zima and Nova Star.\n\nThese projects consistently generate considerable discussion, attracting both enthusiastic supporters and passionate critics.\n\nOne of the most common criticisms is that AI-generated female singers tend to look remarkably similar.\n\nAnd to some extent, that criticism is understandable. Many creators rely on similar aesthetic conventions, image generation models, and familiar representations of pop stars.\n\nBut why should virtual artists look like conventional human performers in the first place?\n\nBeyond Beautiful AI Singers\n\nI believe 2027 could bring an explosion of virtual musical artists.\n\nNot just another generation of attractive digital pop singers, but an entirely new spectrum of performers:\n\n- Virtual male singers\n- AI-generated rock bands\n- Alien musicians\n- Robotic electronic music producers\n- Animated creatures\n- Fictional musical ensembles\n- Singing insects\n- Heavy metal dinosaurs\n- Entirely imaginary species with their own musical identities\n\nPersonally, I'm waiting for a duet between a Tyrannosaurus rex and a praying mantis.\n\nComplaining that all AI singers look the same might become considerably more difficult after that.\n\nFrom AI Music Generation to Virtual Entertainment\n\nCreating a virtual artist involves much more than generating a song or producing an attractive music video.\n\nThe real creative challenge is establishing a recognizable identity, developing a distinctive musical style, building a visual universe, and giving audiences a reason to return.\n\nArtificial intelligence removes many traditional physical and financial constraints.\n\nA virtual performer does not need to be human. A band does not need to exist physically. A music video does not need to obey the laws of reality.\n\nThe most interesting question is what creators will do with that freedom.\n\nHuman Creativity Still Matters\n\nAs AI music and video generation become increasingly accessible, technical execution alone will no longer be enough to distinguish one virtual artist from another.\n\nOriginality, humor, musical taste, storytelling, character development, and artistic direction will become increasingly important.\n\nThe future of AI entertainment should not simply reproduce the existing music industry with artificial performers.\n\nIt should create artists and experiences that could never have existed before.\n\nExplore the Original Music Video\n\nDJ SHO featuring Kaida: \"Never Bet Against Elon\"\nhttps://x.com/DJ_SHO974/status/2131111500366622957\n\nPrevious AI Artist Reviews\n\nMila Zima and the real economics of AI filmmaking:\nThe Real Cost of AI Filmmaking: 471 Takes for 73 Shots\nhttps://abvx.xyz/writing/real-cost-ai-filmmaking-471-takes-73-shots\n\nNova Star: \"The Unknown\"\nhttps://youtu.be/NnG0q0aM2oU\n\nWill 2027 become the year virtual AI artists enter mainstream entertainment?\n\nAnd what would you rather listen to: another beautiful virtual pop star or a prehistoric electronic music duo?\n\nShare your thoughts in the comments.\n\nSubscribe for more AI music videos, virtual artists, AI filmmaking, generative music, digital entertainment, and independent analysis of creative AI technologies.\n\n#Kaida #DJSHO #NeverBetAgainstElon #AIMusic #AIArtist #VirtualSinger #Slopcore #AIMusicVideo #AIFilmmaking #GenerativeAI #AI2027",
+      "addedAt": "2026-12-13T23:12:18.957Z",
       "addedAtBasis": "observed"
     },
     {

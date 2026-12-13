@@ -2513,6 +2513,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/TBY5TcF4Vac
   Summary: What happens when AI generates mathematics — or business software — that is too large to review line by line? Explore an interactive map of the Riemann Hypothesis formal proof developed by mathematician Levent Alpöge wit
 
+- Qwen4-35B-A3B at 195 Tokens/s on RTX 3060: Betelgeuse Takes Local AI to Another Level
+  URL: https://abvx.xyz/writing/videos/tdaJSSAo4rk
+  Summary: Who said you need an expensive workstation or a data center GPU to run a powerful 35-billion-parameter language model at impressive speeds? Betelgeuse, an optimized inference engine based on llama.cpp, demonstrates Qwen4
+
 - MiniMax M4 Creates a Solo Leveling-Inspired Survivors Game | AI Vibe Coding
   URL: https://abvx.xyz/writing/videos/tdeBJd4rpzU
   Summary: How good is MiniMax M4 at AI game development? A developer asked the model to analyze Solo Leveling, reverse-engineer its gameplay concepts, and create a survivors-like game inspired by its mechanics and visual identity.

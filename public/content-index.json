@@ -11958,7 +11958,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-13T18:16:47.453Z",
+      "updatedAt": "2026-12-13T18:50:39.155Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23409,6 +23409,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=NfinY2ne7o8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Qwen4-35B-A3B at 195 Tokens/s on RTX 3060: Betelgeuse Takes Local AI to Another Level",
+      "summary": "Who said you need an expensive workstation or a data center GPU to run a powerful 35-billion-parameter language model at impressive speeds? Betelgeuse, an optimized inference engine based on llama.cpp, demonstrates Qwen4",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/tdaJSSAo4rk",
+      "publishedAt": "2026-12-13T18:48:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=tdaJSSAo4rk"
         }
       ],
       "related": []

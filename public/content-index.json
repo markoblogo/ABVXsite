@@ -10050,6 +10050,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Read This Screen Recording? 360p vs 720p in a 6-Label Test",
+      "summary": "Can you read the last line on the moving screen? Try writing it down before the answer appears. Then watch the third row. A single character changes what our software thinks the operator should select. We exported the sa",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Z33KcHqpHbg",
+      "publishedAt": "2026-12-13T01:47:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Z33KcHqpHbg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Trust a Software Roadmap? Inside 4ier Zoo",
       "summary": "Most software roadmaps promise the future. 4ier Zoo also explains what its developer deliberately will not build. We explore the public workshop behind Elephant Walk, Meerkat Watch and the in-development Otter Idle. This",
       "canonicalUrl": "https://abvx.xyz/writing/videos/oV0I1VCD1l4",
@@ -11935,7 +11958,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-13T01:44:59.555Z",
+      "updatedAt": "2026-12-13T02:21:33.355Z",
       "tags": [],
       "links": [],
       "related": []

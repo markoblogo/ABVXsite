@@ -3029,6 +3029,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/YZx5Z5La5KY
   Summary: What if you could remove background conversations, music, traffic, and room noise from a recording WITHOUT making the speaker sound like a synthetic robot? Inworld just open-sourced Voice Isolator, an AI audio-cleanup mo
 
+- Can You Read This Screen Recording? 360p vs 720p in a 6-Label Test
+  URL: https://abvx.xyz/writing/videos/Z33KcHqpHbg
+  Summary: Can you read the last line on the moving screen? Try writing it down before the answer appears. Then watch the third row. A single character changes what our software thinks the operator should select. We exported the sa
+
 - NVIDIA Nemotron 3.5 Transcribe: The New King of Open-Weight Speech Recognition?
   URL: https://abvx.xyz/writing/videos/Z6k0B_8FqKA
   Summary: What if AI could transcribe an entire meeting, distinguish every speaker, translate conversations, and tell you exactly when each word was spoken? Even when several people are talking over each other? Meet NVIDIA Nemotro

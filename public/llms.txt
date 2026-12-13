@@ -453,6 +453,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/7dVALyWwIyY
   Summary: A day after Anthropic’s Nasdaq debut in the United States, Iceland’s Blue Lagoon began trading on Nasdaq Iceland under BLUE. CNBC put the geothermal spa operator’s IPO valuation at about $787 million. The last frame is m
 
+- GPT-6.3 Astra in Action: Two Projects in One Day Without Hitting the Codex Limit
+  URL: https://abvx.xyz/writing/videos/7ercdRlXukA
+  Summary: Two projects. One day. Less than a single Codex usage allowance. I've been testing the newly released GPT-6.3 Astra, and the results are becoming increasingly impressive. This video showcases two projects created in a si
+
 - He Built an AI Personal Finance Manager With Claude Code | Open Net Worth
   URL: https://abvx.xyz/writing/videos/7Ety5a_noP4
   Summary: One developer spent five months building an entire AI-powered personal finance platform with Claude Code. The result? Open Net Worth, a free, open-source alternative to traditional budgeting and wealth-tracking apps, wit
@@ -2336,6 +2340,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - ChatGPT Can Now Turn AI-Generated Logos Into Editable SVGs
   URL: https://abvx.xyz/writing/videos/RsxiDWDj2Rg
   Summary: ChatGPT can already design your logo. Now it can turn that logo into an editable vector file, right inside the chat. Meet Vectorize, a ChatGPT plugin that converts AI-generated logos and images into scalable SVG graphics.
+
+- Why Your Voice Disappears in Mono | Polarity vs 1 ms Delay
+  URL: https://abvx.xyz/writing/videos/rZ2b1P4ricU
+  Summary: You can hear the voice on the left. You can hear it on the right. Put both channels together in mono and the words disappear. Then a second test changes the timing by just one millisecond. This time the voice stays, but
 
 - Google Meet Now Translates Speech in Real Time Across 63 Languages
   URL: https://abvx.xyz/writing/videos/rZNwwWLLY8Q

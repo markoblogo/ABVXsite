@@ -11935,7 +11935,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-13T01:28:49.891Z",
+      "updatedAt": "2026-12-13T01:44:59.555Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15192,6 +15192,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=pkS33ojatpE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra in Action: Two Projects in One Day Without Hitting the Codex Limit",
+      "summary": "Two projects. One day. Less than a single Codex usage allowance. I've been testing the newly released GPT-6.3 Astra, and the results are becoming increasingly impressive. This video showcases two projects created in a si",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7ercdRlXukA",
+      "publishedAt": "2026-12-13T01:22:16.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7ercdRlXukA"
         }
       ],
       "related": []
@@ -28701,6 +28724,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=HVRE8iXEiig"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why Your Voice Disappears in Mono | Polarity vs 1 ms Delay",
+      "summary": "You can hear the voice on the left. You can hear it on the right. Put both channels together in mono and the words disappear. Then a second test changes the timing by just one millisecond. This time the voice stays, but ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/rZ2b1P4ricU",
+      "publishedAt": "2026-12-13T01:24:20.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=rZ2b1P4ricU"
         }
       ],
       "related": []

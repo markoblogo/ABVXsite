@@ -1057,6 +1057,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/g8YS4IsjCgY
   Summary: What if your entire family could have access to a private AI medical assistant running directly on your own computer, without sending sensitive health information to cloud-based services? A developer has created a local
 
+- GPT-6.3 Astra: C++ vs Three.js for AI Video Rendering and Token Efficiency
+  URL: https://abvx.xyz/writing/videos/gC49-zu_4_g
+  Summary: Which technology should you choose when asking GPT-6.3 Astra to create a cinematic video entirely through code: Three.js or C++? A developer has conducted an interesting side-by-side comparison using the same AI model to
+
 - Meshy 7.5: AI 3D Model Generation with 50x Polygon Reduction and Automatic Retopology
   URL: https://abvx.xyz/writing/videos/GCOojJ_K_4k
   Summary: Meshy AI has introduced Meshy 7.5, a major update focused on one of the most persistent challenges in 3D production: balancing high visual detail with real-time rendering performance. According to Meshy, the new version

@@ -11981,7 +11981,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-13T20:37:56.456Z",
+      "updatedAt": "2026-12-13T20:50:45.507Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15445,6 +15445,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=jU8g0r5kBDo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra: C++ vs Three.js for AI Video Rendering and Token Efficiency",
+      "summary": "Which technology should you choose when asking GPT-6.3 Astra to create a cinematic video entirely through code: Three.js or C++? A developer has conducted an interesting side-by-side comparison using the same AI model to",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/gC49-zu_4_g",
+      "publishedAt": "2026-12-13T20:41:22.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=gC49-zu_4_g"
         }
       ],
       "related": []

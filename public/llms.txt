@@ -365,6 +365,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/5qqTq-xj1Ic
   Summary: The vLLM project has introduced vLLM-GR, an open-source inference extension designed specifically for generative recommendation models. Instead of generating conversational responses like traditional large language model
 
+- GPT-6.3 Astra Creates Disturbing Surrealist Videos with Python and GLSL | AI Dark Art
+  URL: https://abvx.xyz/writing/videos/5RHnrAVDUJM
+  Summary: What happens when you give GPT-6.3 Astra complete artistic freedom and ask it to create something genuinely strange and disturbing using nothing but code? No Seedance. No Kling. No Blender. No conventional AI video gener
+
 - ComfyUI-PhotoDeblur: Fix Camera Shake & Motion Blur with HI-Diff and MISCFilter
   URL: https://abvx.xyz/writing/videos/6-VMwHGiQxw
   Summary: That night photo was almost perfect. Except your hands decided to shake at exactly the wrong moment. Meet ComfyUI-PhotoDeblur, a free, open-source node pack by porfeng that helps restore photos affected by camera shake a
@@ -2172,6 +2176,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Neubad / Paper City — A Poster Art Film
   URL: https://abvx.xyz/writing/videos/QlJF7yLcV_g
   Summary: In Lucerne, Switzerland, a former public swimming pool became the Neubad cultural centre. Its online archive collects 725 posters from 2012 to 2026, designed by many different hands. Paper City takes a selection out of t
+
+- Did You Export the Proxy? Why Your 1080p Video Looks Blurry
+  URL: https://abvx.xyz/writing/videos/Qn6XoBuMXFA
+  Summary: Both clips report 1920 × 1080. In one, you can count the small ticks above a serial number. In the other, the same scale looks like a streak of light. Which copy made it into the export? Try the comparison before the rev
 
 - 109M vs 72B: Why Better Training Pairs Matter
   URL: https://abvx.xyz/writing/videos/QNgjNNEpsAM

@@ -11935,7 +11935,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-13T01:05:31.902Z",
+      "updatedAt": "2026-12-13T01:28:49.891Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12399,6 +12399,29 @@
       "links": [],
       "publishedAt": "2026-10-13",
       "updatedAt": "2026-10-13",
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Did You Export the Proxy? Why Your 1080p Video Looks Blurry",
+      "summary": "Both clips report 1920 × 1080. In one, you can count the small ticks above a serial number. In the other, the same scale looks like a streak of light. Which copy made it into the export? Try the comparison before the rev",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Qn6XoBuMXFA",
+      "publishedAt": "2026-12-13T01:07:58.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Qn6XoBuMXFA"
+        }
+      ],
       "related": []
     },
     {
@@ -15100,6 +15123,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=mIex3fPqJ8Y"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Creates Disturbing Surrealist Videos with Python and GLSL | AI Dark Art",
+      "summary": "What happens when you give GPT-6.3 Astra complete artistic freedom and ask it to create something genuinely strange and disturbing using nothing but code? No Seedance. No Kling. No Blender. No conventional AI video gener",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/5RHnrAVDUJM",
+      "publishedAt": "2026-12-13T01:11:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=5RHnrAVDUJM"
         }
       ],
       "related": []

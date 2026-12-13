@@ -6,7 +6,7 @@
   "externalSideEffects": false,
   "generatedAt": "2026-12-13T16:29:03.185Z",
   "source": "cortex-abv/ecosystem-graph.v1.json",
-  "sourceDigest": "187f10145bc3d3ab6aa24b7805eee87038687674a42d31b00d369a5e0358aa24",
+  "sourceDigest": "eeda9cde133697e88282b8c99e0536d523796e818644cbb4f6ea22fc577bfe2e",
   "coverage": {
     "nodes": 24,
     "publicNodes": 20,
@@ -489,19 +489,19 @@
     },
     {
       "id": "ytmamp",
-      "name": "YTMamp",
-      "repository": "markoblogo/YTMamp",
+      "name": "TONFELD",
+      "repository": "markoblogo/TONFELD",
       "visibility": "public",
       "lifecycle": "active",
       "summary": "Compact retro music player for local collections, online radio and YouTube Music. Local FM tuning, saved stations and WAV recording.",
-      "canonicalUrl": "https://github.com/markoblogo/YTMamp/releases/latest",
+      "canonicalUrl": "https://github.com/markoblogo/TONFELD/releases/latest",
       "propagation": {
         "website": true,
         "readme": true,
         "releaseSocial": true,
         "shortLinks": "campaigns_only"
       },
-      "observedHomepageUrl": "https://github.com/markoblogo/YTMamp/releases/latest",
+      "observedHomepageUrl": "https://github.com/markoblogo/TONFELD/releases/latest",
       "release": {
         "tag": "v0.32.4",
         "url": "https://github.com/markoblogo/TONFELD/releases/tag/v0.32.4",
@@ -1915,7 +1915,7 @@
       "type": "integrates_with",
       "to": "ytmamp",
       "status": "active",
-      "summary": "Controls YTMamp through the versioned, token-protected cast API and checks the shared contract in CI.",
+      "summary": "Controls TONFELD through the versioned, token-protected cast API and checks the shared contract in CI.",
       "propagation": {
         "watch": [
           "release",

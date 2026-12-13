@@ -1725,6 +1725,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/mkLiCHl5DL0
   Summary: Claude Fable 5.2 spent eight hours recreating ancient Babylon as it might have looked around 600 BC, turning historical research into an interactive 3D world you can explore yourself. And the most interesting part? The A
 
+- GPT-6.3 Astra Reconstructs Typed Text from Video: A New AI Privacy Risk?
+  URL: https://abvx.xyz/writing/videos/MLWesy_rC4s
+  Summary: You might want to think twice before typing a password while someone nearby is recording a video. A Reddit user conducted a rather unsettling experiment with OpenAI's GPT-6.3 Astra in Codex. He recorded himself typing on
+
 - A Country on 7 ESP32 Boards: Elections, Revolts and a Daily Newspaper
   URL: https://abvx.xyz/writing/videos/mOjSYm2Qx7k
   Summary: A tiny republic with elections, revolts, its own newspaper — and a reset button. A tour of Microcontrôland using original hardware photos, real website recordings, an actual museum walkthrough and original explanatory 3D

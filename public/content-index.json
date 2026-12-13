@@ -11958,7 +11958,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-13T18:50:39.155Z",
+      "updatedAt": "2026-12-13T19:37:24.826Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15284,6 +15284,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=SgVGq9FsA4Y"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Reconstructs Typed Text from Video: A New AI Privacy Risk?",
+      "summary": "You might want to think twice before typing a password while someone nearby is recording a video. A Reddit user conducted a rather unsettling experiment with OpenAI's GPT-6.3 Astra in Codex. He recorded himself typing on",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MLWesy_rC4s",
+      "publishedAt": "2026-12-13T19:14:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MLWesy_rC4s"
         }
       ],
       "related": []

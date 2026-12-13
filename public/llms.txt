@@ -877,6 +877,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/e7OuakMC4cA
   Summary: What if you could create hundreds of beautiful pixel art animations without drawing a single sprite? No Photoshop. No Aseprite. No pre-made image assets. Just Claude Code, JavaScript, and a surprisingly effective creativ
 
+- Your Timeline Opens, but Can You Still Edit It? The 2-Frame Test
+  URL: https://abvx.xyz/writing/videos/ea3nMJWPqbo
+  Summary: Two timelines open. Both play the same eight seconds. Every visible frame matches. Then we ask for a tiny change. Can the shot of a sensor start two frames earlier? This Framewright experiment uses a scene study for ZERO
+
 - This Liquid Robot Squeezes Through Bars
   URL: https://abvx.xyz/writing/videos/eB6HnfiTN8c
   Summary: A millimetre-scale liquid robot squeezes through an array of posts. Its secret is a flexible coat of tiny water-repelling PTFE particles. In this lab demonstration, ultrasound pushes the droplet forward. Contact with the
@@ -2261,6 +2265,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/r9pVUtkyG7A
   Summary: What if a single AI-generated image could become an interactive 3D environment with dynamic lighting, physical interactions, camera movement, and exportable geometry? PlayBanana3, an open-source project by Shikhar, demon
 
+- Crush 1.0: My Favorite Terminal AI Coding Agent for GLM-5.4 and Z.AI Coding Plan
+  URL: https://abvx.xyz/writing/videos/rAhwRXs3rIo
+  Summary: My favorite coding harness for GLM has finally reached version 1.0! Charm released Crush 1.0 on December 10, 2026, introducing a proper interactive terminal, improved context compaction, better session management, and de
+
 - Run macOS Apps on Windows? Meet WSM, the WSL-Inspired Experiment
   URL: https://abvx.xyz/writing/videos/rAZqylAHEDA
   Summary: Can you run macOS apps on Windows 11? WSM (Windows Subsystem for macOS) is an experimental project inspired by WSL. It runs macOS locally in a virtual machine and displays supported Mac apps in separate windows alongside
@@ -2368,6 +2376,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Meet Realbotix Echo: A $85,000 Humanoid Robot Powered by ChatGPT, Claude & Gemini
   URL: https://abvx.xyz/writing/videos/sgsjE9AqBEI
   Summary: Remember when AI assistants were just little text boxes on our screens? Well, apparently, that wasn't human enough. Meet Echo by Realbotix, a humanoid robot with realistic silicone skin, facial expressions, and AI-powere
+
+- GPT-6.3 Astra Persistent Mode: Cinematic GPU Rendering Without Blender
+  URL: https://abvx.xyz/writing/videos/SgVGq9FsA4Y
+  Summary: What if you no longer needed Blender, Unreal Engine, or even a conventional video generation model to create a cinematic 3D sequence? Dominik Kundel tested GPT-6.3 Astra in Persistent Mode with a particularly ambitious a
 
 - Turn Any Video Into ASCII Art for Free | This Retro Art Generator Is Amazing
   URL: https://abvx.xyz/writing/videos/ShcaeYiVVK4
@@ -2820,6 +2832,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - The AI Paid. Where's the Answer? An x402 Reality Check
   URL: https://abvx.xyz/writing/videos/xaGggJR8RrM
   Summary: An AI agent pays an API. The receipt turns green. But did the task actually get a useful answer? This short visual investigation separates two things that automated systems can easily confuse: a settled payment and a ver
+
+- Aftershock: AI Vibe Coding and the Future of Game Development in 2026
+  URL: https://abvx.xyz/writing/videos/xbgPs3DqjwM
+  Summary: If this is what people call AI slop in December 2026, imagine what a dedicated team of humans and autonomous AI agents could build after several weeks of focused development. Aftershock, created by Matt Shumer using GPT-
 
 - I Bought a Bus Stop So I Could Miss Work | BuyMore
   URL: https://abvx.xyz/writing/videos/XBpboKIoozo

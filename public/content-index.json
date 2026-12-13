@@ -8017,6 +8017,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Aftershock: AI Vibe Coding and the Future of Game Development in 2026",
+      "summary": "If this is what people call AI slop in December 2026, imagine what a dedicated team of humans and autonomous AI agents could build after several weeks of focused development. Aftershock, created by Matt Shumer using GPT-",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/xbgPs3DqjwM",
+      "publishedAt": "2026-12-13T01:01:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=xbgPs3DqjwM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AGI Heard There Was Water #AGI #Robots #AIHumor #DataCenter",
       "summary": "AGI heard “water and room for a data center.” Immediate cardio. A humanoid robot demonstration, reimagined as a data-center speedrun. Satire. Footage: GENISOM AI (visible source mark). Original music and meme edit: Frame",
       "canonicalUrl": "https://abvx.xyz/writing/videos/CAW_XB1zwmw",
@@ -11912,7 +11935,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-13T00:40:47.886Z",
+      "updatedAt": "2026-12-13T01:05:31.902Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12051,6 +12074,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=qHAC03DsTtU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Crush 1.0: My Favorite Terminal AI Coding Agent for GLM-5.4 and Z.AI Coding Plan",
+      "summary": "My favorite coding harness for GLM has finally reached version 1.0! Charm released Crush 1.0 on December 10, 2026, introducing a proper interactive terminal, improved context compaction, better session management, and de",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/rAhwRXs3rIo",
+      "publishedAt": "2026-12-13T00:44:09.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=rAhwRXs3rIo"
         }
       ],
       "related": []
@@ -15123,6 +15169,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=mirfEhr2rIg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Persistent Mode: Cinematic GPU Rendering Without Blender",
+      "summary": "What if you no longer needed Blender, Unreal Engine, or even a conventional video generation model to create a cinematic 3D sequence? Dominik Kundel tested GPT-6.3 Astra in Persistent Mode with a particularly ambitious a",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/SgVGq9FsA4Y",
+      "publishedAt": "2026-12-13T00:56:27.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=SgVGq9FsA4Y"
         }
       ],
       "related": []
@@ -28940,6 +29009,29 @@
       "links": [],
       "publishedAt": "2026-10-14",
       "updatedAt": "2026-10-14",
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Your Timeline Opens, but Can You Still Edit It? The 2-Frame Test",
+      "summary": "Two timelines open. Both play the same eight seconds. Every visible frame matches. Then we ask for a tiny change. Can the shot of a sensor start two frames earlier? This Framewright experiment uses a scene study for ZERO",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ea3nMJWPqbo",
+      "publishedAt": "2026-12-13T00:48:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ea3nMJWPqbo"
+        }
+      ],
       "related": []
     },
     {

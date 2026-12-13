@@ -11958,7 +11958,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-13T02:21:33.355Z",
+      "updatedAt": "2026-12-13T02:43:40.411Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20128,6 +20128,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=vD_pNbzvoiM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "One Frame Too Late: How to Check Screen Recording Redactions",
+      "summary": "Did you catch the message in the first six seconds? A black rectangle covers it for almost the entire shot. Pause on frame 18 and you can read the code. We made a fictional notification, deliberately let it slip through ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/h1uzMCFx_Ew",
+      "publishedAt": "2026-12-13T02:24:32.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=h1uzMCFx_Ew"
         }
       ],
       "related": []

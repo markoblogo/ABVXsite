@@ -9201,6 +9201,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Baku: A Lightweight Headless Blender Alternative Designed for AI Coding Agents",
+      "summary": "What happens when you redesign Blender specifically for AI coding agents rather than human 3D artists? Meet Baku, an independent, open-source project from Anomaly that provides a headless version of Blender with persiste",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/GWfFR_y6Oos",
+      "publishedAt": "2026-12-13T20:16:28.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=GWfFR_y6Oos"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Bambu Lab H3C Is INSANE! 9 Print Heads, 6-Second Swaps & AI-Designed Hardware",
       "summary": "What if you could design an entire electronic device with AI and then manufacture its physical components at home? Well, November 2026 is making that future look considerably closer. Bambu Lab just introduced the H3C, it",
       "canonicalUrl": "https://abvx.xyz/writing/videos/jylE3yG54ho",
@@ -11958,7 +11981,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-13T19:37:24.826Z",
+      "updatedAt": "2026-12-13T20:37:56.456Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12811,6 +12834,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=hHAxCL6PWjI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Evangelion UI: Sci-Fi Interface Components Inspired by Neon Genesis Evangelion",
+      "summary": "What if your next web application looked like a control terminal straight out of Neon Genesis Evangelion? Evangelion UI (EVA-UI) is a free, open-source collection of 42 React components inspired by the iconic science fic",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/eatDLYo5Ulk",
+      "publishedAt": "2026-12-13T20:34:27.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=eatDLYo5Ulk"
         }
       ],
       "related": []
@@ -15169,6 +15215,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=5RHnrAVDUJM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Creates Storm Passage: An Immersive 3D Ocean Experience in Your Browser",
+      "summary": "Another impressive demonstration of what GPT-6.3 Astra can achieve through AI-assisted game development. Storm Passage is an immersive 3D browser game in which you navigate a small boat through a stormy ocean, dealing wi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/IKIReLIdDOE",
+      "publishedAt": "2026-12-13T20:28:48.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=IKIReLIdDOE"
         }
       ],
       "related": []
@@ -20838,6 +20907,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=2bf5fBEFtJY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Phosphene 5.2.9: Free Local AI Music and Video Generation on Apple Silicon Macs",
+      "summary": "Your Mac is gradually becoming a complete local AI production studio. Phosphene has released version 5.2.9, called Bizarro Unchained, introducing local ACE Music song generation and significantly reducing memory requirem",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/vkq-ZnwuqCk",
+      "publishedAt": "2026-12-13T20:22:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=vkq-ZnwuqCk"
         }
       ],
       "related": []

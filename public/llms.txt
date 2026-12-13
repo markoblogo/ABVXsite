@@ -889,6 +889,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ea3nMJWPqbo
   Summary: Two timelines open. Both play the same eight seconds. Every visible frame matches. Then we ask for a tiny change. Can the shot of a sensor start two frames earlier? This Framewright experiment uses a scene study for ZERO
 
+- Evangelion UI: Sci-Fi Interface Components Inspired by Neon Genesis Evangelion
+  URL: https://abvx.xyz/writing/videos/eatDLYo5Ulk
+  Summary: What if your next web application looked like a control terminal straight out of Neon Genesis Evangelion? Evangelion UI (EVA-UI) is a free, open-source collection of 42 React components inspired by the iconic science fic
+
 - This Liquid Robot Squeezes Through Bars
   URL: https://abvx.xyz/writing/videos/eB6HnfiTN8c
   Summary: A millimetre-scale liquid robot squeezes through an array of posts. Its secret is a flexible coat of tiny water-repelling PTFE particles. In this lab demonstration, ultrasound pushes the droplet forward. Contact with the
@@ -1121,6 +1125,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/GVrbTMZxbpg
   Summary: What can burgers, lipstick and underwear really tell us about the economy? Discover Burgers, Lipstick & Underwear: What Strange Indicators Really Tell Us About the Economy — a book about surprising economic indicators an
 
+- Baku: A Lightweight Headless Blender Alternative Designed for AI Coding Agents
+  URL: https://abvx.xyz/writing/videos/GWfFR_y6Oos
+  Summary: What happens when you redesign Blender specifically for AI coding agents rather than human 3D artists? Meet Baku, an independent, open-source project from Anomaly that provides a headless version of Blender with persiste
+
 - Night Shift on PlayMCP: All 5 Cases | Gameplay & Decision Walkthrough
   URL: https://abvx.xyz/writing/videos/Gxn_w0Bvdlk
   Summary: Play Night Shift: After the Final https://playmcp.io/s/s_xQLDl4YO/play Football celebrations turn into a long night at County General. This English walkthrough shows all five cases of our fictional hospital decision game
@@ -1288,6 +1296,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Nice Airport to Menton: Bus or Train? | French Riviera Guide
   URL: https://abvx.xyz/writing/videos/ih43aF1zeaM
   Summary: Landing at Nice Côte d’Azur Airport and heading to Menton? This 90-second guide compares the direct Line 80 coach with the train via Nice Saint-Augustin—and shows how to reach central Menton. Follow a stylised pixel-art
+
+- GPT-6.3 Astra Creates Storm Passage: An Immersive 3D Ocean Experience in Your Browser
+  URL: https://abvx.xyz/writing/videos/IKIReLIdDOE
+  Summary: Another impressive demonstration of what GPT-6.3 Astra can achieve through AI-assisted game development. Storm Passage is an immersive 3D browser game in which you navigate a small boat through a stormy ocean, dealing wi
 
 - How Watch Duty Turns Fire Radio Into Wildfire Alerts
   URL: https://abvx.xyz/writing/videos/IkZg6DYe-iQ
@@ -2696,6 +2708,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - World Labs Atlas Turns Images Into Explorable 3D Worlds (Blender Too)
   URL: https://abvx.xyz/writing/videos/vIiy-bfiGns
   Summary: World Labs just opened Atlas, its next-generation AI world model that transforms photographs and stylized images into explorable 3D environments. And the results are seriously impressive. The first demonstration shows a
+
+- Phosphene 5.2.9: Free Local AI Music and Video Generation on Apple Silicon Macs
+  URL: https://abvx.xyz/writing/videos/vkq-ZnwuqCk
+  Summary: Your Mac is gradually becoming a complete local AI production studio. Phosphene has released version 5.2.9, called Bizarro Unchained, introducing local ACE Music song generation and significantly reducing memory requirem
 
 - StableGen: Generate Rigged 3D Characters Locally with AI | Free Blender Add-on
   URL: https://abvx.xyz/writing/videos/VLObu0Pl9D0

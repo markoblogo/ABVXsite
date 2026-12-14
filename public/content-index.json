@@ -8638,6 +8638,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AIVA vs Adobe Firefly: Which AI Score Works Better Under Dialogue?",
+      "summary": "Which score would you keep under Jun’s last line? Listen to AIVA and Adobe Firefly over the same scene from ZERO CENSUS, then try four Firefly takes with the dialogue back in. There’s a fifth choice, too. Leave the room ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/eQeTtrnPpys",
+      "publishedAt": "2026-12-14T18:45:04.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=eQeTtrnPpys"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Alef Model A: The $300,000 Flying Car That Turns 90° in Midair | FAA Approved for Testing",
       "summary": "We've been promised flying cars for decades. And somehow, we've finally reached the point where someone is actually building one. Meet the Alef Model A, a $300,000 electric flying car designed to drive on ordinary roads,",
       "canonicalUrl": "https://abvx.xyz/writing/videos/sHj9J1fM_4Q",
@@ -12096,7 +12119,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T18:33:10.311Z",
+      "updatedAt": "2026-12-14T18:53:15.664Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16273,6 +16296,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=-Weu4Y730Hs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Home AIlone: All We Want for Christmas Is AGI | Hilarious AI Home Alone Parody",
+      "summary": "Now I'm finally feeling the Christmas spirit. The creative studio MOM has released Home AIlone, a hilarious AI-generated parody of the classic 1990 Christmas movie Home Alone, reimagined for the artificial intelligence i",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/y5zY8TIDaaQ",
+      "publishedAt": "2026-12-14T18:39:49.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=y5zY8TIDaaQ"
         }
       ],
       "related": []

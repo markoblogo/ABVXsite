@@ -2741,6 +2741,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/vMS6kFXSUU4
   Summary: Meta FAIR just introduced e-means, a new clustering algorithm that matches or beats traditional k-means quality in a fraction of the time. In the researchers' benchmarks, e-means delivers up to 45.5x faster GPU clusterin
 
+- 5 AI Music Generators, One Song | Suno vs Flow Music vs ElevenMusic vs MiniMax vs Udio
+  URL: https://abvx.xyz/writing/videos/VnUebQ0_19s
+  Summary: What happens when five AI music tools meet a woman who remembers a door but has no idea whose life she is remembering? We wrote “I Was Here Before” for Jun, a character in our science fiction series ZERO CENSUS. Then we
+
 - One Video Prompt, Six Outputs: The AO Motion Test
   URL: https://abvx.xyz/writing/videos/VPqHDX-Jtn8
   Summary: One brief called for a 15-second AO character reveal: thirteen cuts, readable kinetic type and a consistent blue-haired streetwear character. Watch six supplied clips on the same clock, then revisit three moments in slow

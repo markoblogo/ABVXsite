@@ -7447,6 +7447,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "5 AI Music Generators, One Song | Suno vs Flow Music vs ElevenMusic vs MiniMax vs Udio",
+      "summary": "What happens when five AI music tools meet a woman who remembers a door but has no idea whose life she is remembering? We wrote “I Was Here Before” for Jun, a character in our science fiction series ZERO CENSUS. Then we ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/VnUebQ0_19s",
+      "publishedAt": "2026-12-14T10:54:23.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=VnUebQ0_19s"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "writing",
       "section": "writing",
       "ecosystem": "Writing",
@@ -11981,7 +12004,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T09:10:25.685Z",
+      "updatedAt": "2026-12-14T11:15:19.634Z",
       "tags": [],
       "links": [],
       "related": []

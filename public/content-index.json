@@ -12050,7 +12050,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T15:40:27.366Z",
+      "updatedAt": "2026-12-14T16:30:28.001Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15248,6 +15248,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "GPT-6.3 Astra Automates VFX: Camera Tracking, 3D Animation and Compositing in Fusion",
+      "summary": "Well, here's to compositors. A CG artist with ten years of professional experience recorded a piece of live-action footage and delegated practically the entire visual effects pipeline to GPT-6.3 Astra. Modeling, animatio",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/k4vNavPxsbU",
+      "publishedAt": "2026-12-14T16:06:56.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=k4vNavPxsbU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "GPT-6.3 Astra Creates a Brostep Track and 4K Festival Laser Show with One Python Script",
       "summary": "No Suno. No Seedance. No stock footage. No prerecorded samples. Just GPT-6.3 Astra, Python, mathematics, and creative direction. FRACTURE is an experimental 30-second audiovisual performance combining an original hard-hi",
       "canonicalUrl": "https://abvx.xyz/writing/videos/mIex3fPqJ8Y",
@@ -17930,6 +17953,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=-lIITHpkr1w"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Kling 4.5 Preview Tested: Short vs Long Prompts, Finger Counting and AI Video Quality",
+      "summary": "I'm testing the new Kling 4.5 Preview, and the initial results suggest that this could be a genuine breakthrough in AI video quality. My preferred approach is to give ChatGPT the Kling prompting documentation and ask it ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/dD4bzOiqGM8",
+      "publishedAt": "2026-12-14T16:14:35.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=dD4bzOiqGM8"
         }
       ],
       "related": []

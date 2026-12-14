@@ -2377,6 +2377,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/RsxiDWDj2Rg
   Summary: ChatGPT can already design your logo. Now it can turn that logo into an editable vector file, right inside the chat. Meet Vectorize, a ChatGPT plugin that converts AI-generated logos and images into scalable SVG graphics.
 
+- Why a Fish Appears to Float Above a Screen
+  URL: https://abvx.xyz/writing/videos/rWfkM2CmZQQ
+  Summary: How can a goldfish swim above a screen with no water in sight? Watch the last few seconds of the optical model. The display stays on, we lift one clear panel, and the floating fish vanishes. The trick is called Pepper’s
+
 - Why Your Voice Disappears in Mono | Polarity vs 1 ms Delay
   URL: https://abvx.xyz/writing/videos/rZ2b1P4ricU
   Summary: You can hear the voice on the left. You can hear it on the right. Put both channels together in mono and the words disappear. Then a second test changes the timing by just one millisecond. This time the voice stays, but

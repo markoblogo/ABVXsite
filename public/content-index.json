@@ -11981,7 +11981,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-13T23:12:18.957Z",
+      "updatedAt": "2026-12-14T09:10:25.685Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21869,6 +21869,24 @@
       "ecosystem": "Writing",
       "group": null,
       "status": "live",
+      "title": "Psychology Notebook #109 — What Our Explanations Leave Out",
+      "summary": "Ten translated notebook fragments on what our explanations leave out.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-109-what-our-explanations-leave-out",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
       "title": "Psychology Notebook #11 — Selfhood, Inner Rooms & Being Seen",
       "summary": "Twenty translated notebook fragments on self-definition, being seen, inner conflict and meeting yourself.",
       "language": "en",
@@ -21880,6 +21898,24 @@
       "links": [],
       "publishedAt": "2026-10-25",
       "updatedAt": "2026-10-25",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #110 — The Stories Behind Our Conclusions",
+      "summary": "Ten translated notebook fragments on the stories behind our conclusions.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-110-the-stories-behind-our-conclusions",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-14",
+      "updatedAt": "2026-12-14",
       "related": []
     },
     {

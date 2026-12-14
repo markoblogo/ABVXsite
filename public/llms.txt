@@ -941,6 +941,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/EEWvJ3Ypl4w
   Summary: I have two computers: a powerful Windows PC for work and a MacBook for everything else. And I was tired of constantly switching keyboards, moving my mouse between devices, and sending screenshots and text to myself throu
 
+- Kling 4.5 Preview Fight Test: AI Combat Choreography, Improved Physics and Cinematic Action
+  URL: https://abvx.xyz/writing/videos/eILsZvCGwFA
+  Summary: How well can Kling 4.5 Preview handle complex fight choreography, fast character movements, physical interactions, and cinematic action sequences? I'm continuing my practical tests of the new Kling video generation model
+
 - PixelMatte: Single-Step AI Image Matting with Pixel-Space Diffusion Transformers
   URL: https://abvx.xyz/writing/videos/ekM6EQx6goM
   Summary: PixelMatte introduces a new approach to high-precision AI image matting using pretrained pixel-space Diffusion Transformers (DiT), eliminating the need for latent diffusion and VAE encoding or decoding. The result is a s
@@ -2204,6 +2208,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - What Informed Copilot’s Code Review?
   URL: https://abvx.xyz/writing/videos/pT83dCFVxLU
   Summary: GitHub Copilot code review can report the skills, MCP servers and custom instructions associated with a review comment. But seeing the source is only the start: the finding still needs to be checked and tested. This vide
+
+- Google Launches Gemini Agent and Gemini 4 Live: The Battle for Proactive AI Assistants
+  URL: https://abvx.xyz/writing/videos/pu7Oxw2vTZ8
+  Summary: Google is officially entering the battle for proactive AI assistants with the new Gemini Agent and a major upgrade to Gemini Live, powered by Gemini 4 Live. Until recently, most AI assistants waited for you to ask a ques
 
 - Spline + ChatGPT: Create Interactive 3D Scenes Just by Prompting | Codex Plugin
   URL: https://abvx.xyz/writing/videos/puzSHTiHyW8

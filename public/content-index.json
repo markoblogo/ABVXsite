@@ -12119,7 +12119,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T19:51:37.763Z",
+      "updatedAt": "2026-12-14T20:26:27.259Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14985,6 +14985,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=cTK_yuxDcKE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google Launches Gemini Agent and Gemini 4 Live: The Battle for Proactive AI Assistants",
+      "summary": "Google is officially entering the battle for proactive AI assistants with the new Gemini Agent and a major upgrade to Gemini Live, powered by Gemini 4 Live. Until recently, most AI assistants waited for you to ask a ques",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/pu7Oxw2vTZ8",
+      "publishedAt": "2026-12-14T20:08:03.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=pu7Oxw2vTZ8"
         }
       ],
       "related": []
@@ -18160,6 +18183,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=-lIITHpkr1w"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Kling 4.5 Preview Fight Test: AI Combat Choreography, Improved Physics and Cinematic Action",
+      "summary": "How well can Kling 4.5 Preview handle complex fight choreography, fast character movements, physical interactions, and cinematic action sequences? I'm continuing my practical tests of the new Kling video generation model",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/eILsZvCGwFA",
+      "publishedAt": "2026-12-14T20:19:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=eILsZvCGwFA"
         }
       ],
       "related": []

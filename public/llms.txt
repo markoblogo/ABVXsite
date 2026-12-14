@@ -1901,6 +1901,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/NeEnBM49c2A
   Summary: World Labs just opened access to Atlas and its developer API, allowing creators to generate and reconstruct explorable 3D environments, render cinematic camera movements, and export scenes as 3D Gaussian Splats. This is
 
+- GPT-6.3 Astra Builds Noctilux: A Custom C++ Game Engine for Real-Time VFX
+  URL: https://abvx.xyz/writing/videos/NEOE0FfqIUQ
+  Summary: What happens when an AI coding agent stops learning how to use existing creative software and starts building its own production tools instead? Over the past few days, I've been experimenting with creating photorealistic
+
 - Quiver AI: Turn Images Into Editable SVG Vector Graphics with Artificial Intelligence
   URL: https://abvx.xyz/writing/videos/NfinY2ne7o8
   Summary: I've been following QuiverAI for quite some time, and the progress the team has made in AI-powered image vectorization is genuinely impressive. The quality of its vector graphics is becoming increasingly convincing, maki
@@ -2644,6 +2648,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Opus 5.5 Turned a Physics Textbook Into an Interactive 3D World | Three.js
   URL: https://abvx.xyz/writing/videos/u1SKVK2L2bc
   Summary: What if physics textbooks weren't just pages of formulas and static diagrams? What if you could actually step inside the illustrations, experiment with physical forces, and discover how the world works? Meet Every Joule,
+
+- Irodori-CPU: Fast Local AI Voice Cloning and Text-to-Speech Without a GPU
+  URL: https://abvx.xyz/writing/videos/u5mvvP4Yfj0
+  Summary: What if you could generate realistic speech, clone your own voice, and design entirely new voices without a GPU or an expensive cloud-based text-to-speech API? Developer Nyosegawa has released irodori-cpu, an open-source
 
 - Google Stitch Loop: Autonomous AI Agent That Fixes Code and Reduces Technical Debt 24/7
   URL: https://abvx.xyz/writing/videos/U5W4ySVmvZQ

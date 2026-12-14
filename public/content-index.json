@@ -12050,7 +12050,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T15:29:13.360Z",
+      "updatedAt": "2026-12-14T15:40:27.366Z",
       "tags": [],
       "links": [],
       "related": []
@@ -25281,6 +25281,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Jrhm5lH7224"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Stanislavsky AI Review: Can an AI Film Crew Keep One Scene Consistent?",
+      "summary": "A woman picks up a glass ampoule with her right hand. There's a red stripe on the glass, a cut above her left eyebrow and a voice coming from a wall speaker. Can an AI film crew keep those details straight across three s",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ohA7MHKTknY",
+      "publishedAt": "2026-12-14T15:31:57.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ohA7MHKTknY"
         }
       ],
       "related": []

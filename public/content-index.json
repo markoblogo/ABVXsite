@@ -9886,6 +9886,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Can AI Write an Internet in 15 Days? What the Numbers Mean",
+      "summary": "Could AI write the equivalent of the searchable web in 15 days? SID Research estimates that it could, at the average rate projected for 2026. Change one assumption about the size of the web and the same calculation gives",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/GFRExPVctpU",
+      "publishedAt": "2026-12-14T14:19:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=GFRExPVctpU"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "writing",
       "section": "writing",
       "ecosystem": "Writing",
@@ -12027,7 +12050,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T14:17:09.445Z",
+      "updatedAt": "2026-12-14T14:32:24.802Z",
       "tags": [],
       "links": [],
       "related": []

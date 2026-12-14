@@ -313,6 +313,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/477USY-AjmY
   Summary: A closer look at Exsak Hemam’s packaging portfolio: expressive chocolate boxes, restrained skincare, silver fragrance presentations, candles, tea and a surprisingly considered baking soda box. This English art review exp
 
+- How Earth Knew BepiColombo Had Split in Two at Mercury
+  URL: https://abvx.xyz/writing/videos/47LszRzAgU8
+  Summary: How do you confirm that two spacecraft have separated at Mercury when neither can talk directly to Earth at the critical moment? For BepiColombo, the first clue was a small change in radio frequency. Then two ground stat
+
 - ComfyUI Cupid3D: Image-to-3D Reconstruction with Camera Matching for VFX
   URL: https://abvx.xyz/writing/videos/4aAWLMJzOxI
   Summary: ComfyUI-Cupid3D introduces a powerful approach to single-image 3D reconstruction by generating not only a 3D mesh from a photograph but also a reconstructed camera matching the original image perspective. Unlike conventi
@@ -2692,6 +2696,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Codync: Control Claude Code, Codex & 40+ AI Agents From Your Phone
   URL: https://abvx.xyz/writing/videos/uxDl4yGr-Ik
   Summary: What if you could turn Claude Code, OpenAI Codex, Gemini CLI, Cursor, and more than 40 other AI coding agents into personal chatbots you can control from your phone? Meet Codync, a free, open-source alternative to Grok B
+
+- Polza AI: Access 400+ AI Models Without Multiple Subscriptions | GPT, Claude, Gemini & More
+  URL: https://abvx.xyz/writing/videos/uXFeAcHWf1w
+  Summary: How much are you spending on AI subscriptions every month? You might need Claude for writing, Gemini for document analysis, GPT for coding, and several other AI models for image, video, and music generation. The problem
 
 - Deft: A Skill Library for AI Agents — Including Two of Mine
   URL: https://abvx.xyz/writing/videos/uXHUnbMXCkU

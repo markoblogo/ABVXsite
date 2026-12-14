@@ -12050,7 +12050,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T16:30:28.001Z",
+      "updatedAt": "2026-12-14T16:40:25.848Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16442,6 +16442,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=wHOpypqPyCs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How Earth Knew BepiColombo Had Split in Two at Mercury",
+      "summary": "How do you confirm that two spacecraft have separated at Mercury when neither can talk directly to Earth at the critical moment? For BepiColombo, the first clue was a small change in radio frequency. Then two ground stat",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/47LszRzAgU8",
+      "publishedAt": "2026-12-14T16:28:23.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=47LszRzAgU8"
         }
       ],
       "related": []
@@ -21471,6 +21494,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=QqJ2J9RGOfo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Polza AI: Access 400+ AI Models Without Multiple Subscriptions | GPT, Claude, Gemini & More",
+      "summary": "How much are you spending on AI subscriptions every month? You might need Claude for writing, Gemini for document analysis, GPT for coding, and several other AI models for image, video, and music generation. The problem ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/uXFeAcHWf1w",
+      "publishedAt": "2026-12-14T16:26:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=uXFeAcHWf1w"
         }
       ],
       "related": []

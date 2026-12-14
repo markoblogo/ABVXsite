@@ -773,6 +773,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/CeycVKY7GVM
   Summary: What should a browser AI agent be allowed to click? This 39-second explainer uses Copilot as a starting point for a practical approval rule: let the assistant prepare an action, ask a person to confirm the change, and ch
 
+- $15 E-Ink Price Tag Becomes a Grok AI Trading Desk with 34 Agents
+  URL: https://abvx.xyz/writing/videos/ChOGQjtbb9g
+  Summary: What happens when an engineering student looks at an electronic supermarket price tag and decides that it would make an excellent dashboard for an AI agent? This is exactly what happened with a $15 e-ink electronic shelf
+
 - Claude Fable 5.2 Built an Entire 3D Park. Every Flower Is Real Geometry.
   URL: https://abvx.xyz/writing/videos/CHu4gSUBoy0
   Summary: Claude Fable 5.2 is pushing AI-generated 3D worlds to another level. Just look at this park. Trees, a beautiful meadow full of flowers, a peaceful lake, and an entire environment filled with detailed geometry. But here's
@@ -1708,6 +1712,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Patch: Build, Mod & Publish Games With Claude Code, Codex and MCP
   URL: https://abvx.xyz/writing/videos/m0iXZ3eHSiQ
   Summary: Meet Patch, a new AI-powered game development platform that lets coding agents build, modify, remix, and publish playable games using a single CLI and MCP integration. And it comes with more than 50,000 open-source game
+
+- Claude AI Reconstructs London in 1900: Explore 76 Monet Paintings in an Interactive 3D World
+  URL: https://abvx.xyz/writing/videos/M1ZBVr4k0vI
+  Summary: What if you could stand where Claude Monet once stood, look across the River Thames, and compare the real London of 1900 with the world captured in his paintings? Alexander Bogachev has created a remarkable interactive p
 
 - Tulvo Review for Freelancers: From Client Inquiry to Project
   URL: https://abvx.xyz/writing/videos/m9lKpzSPnws

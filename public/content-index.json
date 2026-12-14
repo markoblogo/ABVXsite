@@ -7096,6 +7096,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "$15 E-Ink Price Tag Becomes a Grok AI Trading Desk with 34 Agents",
+      "summary": "What happens when an engineering student looks at an electronic supermarket price tag and decides that it would make an excellent dashboard for an AI agent? This is exactly what happened with a $15 e-ink electronic shelf",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ChOGQjtbb9g",
+      "publishedAt": "2026-12-14T17:24:47.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ChOGQjtbb9g"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "1,286 Website Design Systems You Can Copy for Free | Claude Code, Codex & Cursor",
       "summary": "Ever asked Claude Code or Codex to build a beautiful website? And somehow ended up with the same generic SaaS landing page? Purple gradients. Rounded cards. Predictable layouts. We've all been there. Well, someone just m",
       "canonicalUrl": "https://abvx.xyz/writing/videos/g4YEousQIag",
@@ -10529,6 +10552,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude AI Reconstructs London in 1900: Explore 76 Monet Paintings in an Interactive 3D World",
+      "summary": "What if you could stand where Claude Monet once stood, look across the River Thames, and compare the real London of 1900 with the world captured in his paintings? Alexander Bogachev has created a remarkable interactive p",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/M1ZBVr4k0vI",
+      "publishedAt": "2026-12-14T17:15:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=M1ZBVr4k0vI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude AI Turns P&ID Engineering Drawings Into Interactive 3D Models in Blender",
       "summary": "What if a complex industrial engineering diagram could be transformed into an interactive 3D environment that explains how an entire facility operates? A new open-source, two-stage AI workflow combines Claude, knowledge ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/mqmKmLvP7EU",
@@ -12050,7 +12096,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T17:13:38.436Z",
+      "updatedAt": "2026-12-14T17:25:23.773Z",
       "tags": [],
       "links": [],
       "related": []

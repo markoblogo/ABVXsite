@@ -113,6 +113,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/-MHxEB4KJrM
   Summary: AI can generate impressive 3D characters in seconds. But there's always been one annoying problem. Beautiful geometry doesn't automatically mean a production-ready character. Messy topology. Unpredictable edge loops. Dif
 
+- OpenAI Skydive in Action: Real-Time AI Computer Control Up to 26x Faster
+  URL: https://abvx.xyz/writing/videos/-o4L46K5Wgs
+  Summary: This is what the future of human-computer interaction could look like. On December 14, 2026, OpenAI officially introduced Skydive, a new interface that allows ChatGPT to operate your computer in real time through voice a
+
 - Hermes Agent v0.23: Images Now Render Directly in Your Terminal!
   URL: https://abvx.xyz/writing/videos/-VfmvCVWkSs
   Summary: Well, I guess it's time to uninstall Hermes Desktop and move back into the terminal. Hermes Agent v0.23.0 just added native inline image rendering. And honestly, this is exactly the kind of small improvement that makes t
@@ -837,6 +841,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/cXIt9LAb5vE
   Summary: What if you could take apart a V8 engine, explore an aircraft's landing gear, or see exactly how a walking robot works? Without touching a real machine. Meet Teardown, a free, open-source Claude Code skill that transform
 
+- OpenAI Skydive Speed Test: Standard Computer Use vs Default vs $500 Fastest Mode
+  URL: https://abvx.xyz/writing/videos/cyKJ2K2Ggsk
+  Summary: Just how fast is OpenAI's new Skydive computer-use technology? This side-by-side demonstration compares three different AI computer control experiences: LEFT: Traditional ChatGPT Computer Use. CENTER: Skydive running at
+
 - Grok City: 6 AI Agents Run an Entire Content Factory in a Virtual City
   URL: https://abvx.xyz/writing/videos/D1feZmJ9kh0
   Summary: What if your entire AI-powered content business operated from a tiny virtual city? With a newsroom, a video studio, a post office, a café, and even a bank? Meet Grok City, a fascinating experiment in multi-agent automati
@@ -1364,6 +1372,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Nantes Green Line Walk | From Pixels to City Landmarks - Nantes : suivez la ligne verte
   URL: https://abvx.xyz/writing/videos/IQ3CdzPzFHw
   Summary: Follow Nantes’ green line in a 1-minute-40-second illustrated walk: see the complete route on a map, then visit six selected stops from the railway station to the LU Tower. Pixel landscapes briefly reveal generated inter
+
+- OpenAI Skydive Explained: Real-Time Computer Control, Speed, Pricing and Usage Limits
+  URL: https://abvx.xyz/writing/videos/iqaiVUzNUkM
+  Summary: OpenAI has officially released Skydive. Instead of watching the launch livestream, I went straight to the official announcement to understand what has actually changed. Skydive is a completely redesigned computer-use exp
 
 - How an Elevator Sent a Word Through a Brick Wall
   URL: https://abvx.xyz/writing/videos/IQeH4VAVyZo

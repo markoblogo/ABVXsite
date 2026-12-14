@@ -12119,7 +12119,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T19:22:29.223Z",
+      "updatedAt": "2026-12-14T19:51:37.763Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20933,6 +20933,75 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=gYt51ZVaNeE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI Skydive Explained: Real-Time Computer Control, Speed, Pricing and Usage Limits",
+      "summary": "OpenAI has officially released Skydive. Instead of watching the launch livestream, I went straight to the official announcement to understand what has actually changed. Skydive is a completely redesigned computer-use exp",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/iqaiVUzNUkM",
+      "publishedAt": "2026-12-14T19:44:28.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=iqaiVUzNUkM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI Skydive in Action: Real-Time AI Computer Control Up to 26x Faster",
+      "summary": "This is what the future of human-computer interaction could look like. On December 14, 2026, OpenAI officially introduced Skydive, a new interface that allows ChatGPT to operate your computer in real time through voice a",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-o4L46K5Wgs",
+      "publishedAt": "2026-12-14T19:28:45.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-o4L46K5Wgs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI Skydive Speed Test: Standard Computer Use vs Default vs $500 Fastest Mode",
+      "summary": "Just how fast is OpenAI's new Skydive computer-use technology? This side-by-side demonstration compares three different AI computer control experiences: LEFT: Traditional ChatGPT Computer Use. CENTER: Skydive running at ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/cyKJ2K2Ggsk",
+      "publishedAt": "2026-12-14T19:36:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=cyKJ2K2Ggsk"
         }
       ],
       "related": []

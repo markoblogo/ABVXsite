@@ -12050,7 +12050,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T14:32:24.802Z",
+      "updatedAt": "2026-12-14T15:29:13.360Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18252,6 +18252,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=o2IQwGsWcNQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "llm.asm: Running Qwen3.5-9B from a USB Drive on RTX 3090 Without Linux or CUDA",
+      "summary": "Imagine plugging a 16 GB USB flash drive into a computer and booting directly into a fully functional large language model. No Windows. No Linux. No CUDA. No conventional NVIDIA driver. No virtual machine. Developer Alex",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/yVauRur5EJE",
+      "publishedAt": "2026-12-14T15:22:10.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=yVauRur5EJE"
         }
       ],
       "related": []

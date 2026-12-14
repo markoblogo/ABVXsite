@@ -3073,6 +3073,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/YTBUoLPNTlY
   Summary: OpenMotion is officially open source, and it wants to become a serious alternative to Claude Motion and CapCut for AI-assisted video production. Its pitch is simple: give an AI coding agent a reference video, your brand
 
+- llm.asm: Running Qwen3.5-9B from a USB Drive on RTX 3090 Without Linux or CUDA
+  URL: https://abvx.xyz/writing/videos/yVauRur5EJE
+  Summary: Imagine plugging a 16 GB USB flash drive into a computer and booting directly into a fully functional large language model. No Windows. No Linux. No CUDA. No conventional NVIDIA driver. No virtual machine. Developer Alex
+
 - This Developer Made a MacBook Talk Without Speakers. Just the Trackpad.
   URL: https://abvx.xyz/writing/videos/YvheuEyHFPo
   Summary: This developer made a MacBook TALK without using its speakers. Not with Bluetooth. Not with headphones. And definitely not with some hidden audio device. The sound comes straight from the TRACKPAD. Meet NO SPEAKER, an op

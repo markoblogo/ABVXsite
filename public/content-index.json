@@ -12119,7 +12119,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T20:26:27.259Z",
+      "updatedAt": "2026-12-14T22:13:27.773Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17686,6 +17686,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=_kzkJ6FKM28"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Was Here Before | ZERO CENSUS • Official Music Video",
+      "summary": "Jun knows which stair will give way. She knows which letter on the restaurant sign will stay lit. And when the phone rings, she knows the voice on the other end. If you could remember a life you never lived, what would g",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/33xlqfz0Rfc",
+      "publishedAt": "2026-12-14T21:53:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=33xlqfz0Rfc"
         }
       ],
       "related": []

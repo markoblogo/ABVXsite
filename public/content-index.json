@@ -12004,7 +12004,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T12:22:24.220Z",
+      "updatedAt": "2026-12-14T13:17:06.157Z",
       "tags": [],
       "links": [],
       "related": []
@@ -24844,6 +24844,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=hhtgIwh_QY4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Snow Moves When You Tilt a MacBook. How?",
+      "summary": "Why does snow slide off a MacBook window when you tilt the laptop? Watch the white cursor. It stays put while a little avalanche rolls off the title bar. Snowfall is a macOS app that gives falling snow somewhere to land.",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/uwNmFlA8MFI",
+      "publishedAt": "2026-12-14T12:56:25.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=uwNmFlA8MFI"
         }
       ],
       "related": []

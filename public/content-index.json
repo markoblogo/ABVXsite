@@ -10004,6 +10004,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can Tetris Distract an AI Hacker? What Tracebit Actually Found",
+      "summary": "Can a game of Tetris distract an AI agent during a cloud security test? In one Tracebit replay, a bot built by Kimi K3 rotated its first piece 4,003 times. It never dropped it. The stranger result came from a different g",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7sYCNyu1LBE",
+      "publishedAt": "2026-12-14T13:56:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7sYCNyu1LBE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can This AI-Built World Leave the Browser?",
       "summary": "A tram arrives at a tiny night stop. Its doors open. The scene looks alive in the browser—but can we turn it into a reusable 3D file? For this hands-on Three-Live test, we built an original miniature called Night Line 07",
       "canonicalUrl": "https://abvx.xyz/writing/videos/RGHZ8AY3Z2k",
@@ -12004,7 +12027,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T13:51:23.603Z",
+      "updatedAt": "2026-12-14T14:17:09.445Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16089,6 +16112,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=fOQCYKWW9AE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Hi3D V3.0 Flash: AI 3D Models in 18 Seconds for 3D Printing and Rapid Prototyping",
+      "summary": "What if generating a 3D model for your next printing project took just 18 seconds and cost less than one cent? Hi3D, the AI-powered 3D creation platform developed by Math Magic, has introduced Hi3D V3.0 Flash, its fastes",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-Weu4Y730Hs",
+      "publishedAt": "2026-12-14T14:06:56.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-Weu4Y730Hs"
         }
       ],
       "related": []

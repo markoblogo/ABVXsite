@@ -12119,7 +12119,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T18:53:15.664Z",
+      "updatedAt": "2026-12-14T19:22:29.223Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15330,6 +15330,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=k4vNavPxsbU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Builds a Custom 3D MMORPG Engine at 120 FPS Overnight: Is This AGI?",
+      "summary": "Is this AGI, or are we simply witnessing a fundamental transformation in software development? An experimental game development project powered by GPT-6.3 Astra has apparently gone far beyond its original ambitions. Usin",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/O6XqAsBHY9M",
+      "publishedAt": "2026-12-14T19:16:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=O6XqAsBHY9M"
         }
       ],
       "related": []

@@ -10165,6 +10165,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Freeze the Camera Without Freezing the Action? | World Labs Atlas",
+      "summary": "Watch the blue ring on the glass. The ampoule stops falling, but the lights behind it keep moving. Now try the opposite. Lock the camera in place and let the action carry on. Could you choose either shot after filming wi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/LWSyH8bp250",
+      "publishedAt": "2026-12-14T23:08:20.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=LWSyH8bp250"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Hear the Cut? How to Loop Room Tone Without a Click",
       "summary": "One room ticks. The other seems to go on forever. Both use the same four seconds of air. Put on headphones, set a comfortable volume and listen to A and B before checking the waveforms. Can you hear where the recording s",
       "canonicalUrl": "https://abvx.xyz/writing/videos/t32NzqnOzD4",
@@ -12119,7 +12142,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T22:13:27.773Z",
+      "updatedAt": "2026-12-14T23:24:48.506Z",
       "tags": [],
       "links": [],
       "related": []

@@ -12004,7 +12004,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-14T11:15:19.634Z",
+      "updatedAt": "2026-12-14T12:22:24.220Z",
       "tags": [],
       "links": [],
       "related": []
@@ -28922,6 +28922,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=7QGfC0fhTts"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why the Same Camera Move Can Shrink a Room",
+      "summary": "Three identical opening frames. One 30 cm camera slide. In one shot the orange chair races past the door. In another, it barely moves. Which room would you say you could walk into? Watch the top of the orange headrest ag",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ylHBRyoPuaY",
+      "publishedAt": "2026-12-14T11:47:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ylHBRyoPuaY"
         }
       ],
       "related": []

@@ -9960,6 +9960,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can a MacBook Read What You Type From Vibrations? The Keytremor Test",
+      "summary": "Can a MacBook Air M5 tell which keys you press from tiny vibrations in its aluminum body? In Kimi Kuc’s Keytremor experiment, one detail changed the answer from 87.9% of characters recovered to 39.1%. The software got to",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/oMt5sxB_htA",
+      "publishedAt": "2026-12-15T19:52:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=oMt5sxB_htA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can AI Build Your Database? Prisma Plugin Tested",
       "summary": "Can an AI assistant create a database—and can you verify what it saved? I tested the official Prisma Codex plugin on a separate Free Plan database in Paris. The test created a table, saved a fictional 20-minute run, chan",
       "canonicalUrl": "https://abvx.xyz/writing/videos/OknfCwdyXIc",
@@ -12234,7 +12257,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T19:11:46.564Z",
+      "updatedAt": "2026-12-15T20:14:16.972Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15202,6 +15225,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Google Lyria 4: AI Music Generation, Vocal Translation and Full Song Editing",
+      "summary": "Google DeepMind introduces Lyria 4, a new generation of its AI music model capable of turning a hummed melody into a complete five-minute song. Lyria 4 goes beyond conventional text-to-music generation, offering more cre",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/q180nUHOCz4",
+      "publishedAt": "2026-12-15T20:02:49.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=q180nUHOCz4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Google Meet Now Translates Speech in Real Time Across 63 Languages",
       "summary": "Google Meet can now translate conversations across 63 languages in near real time, letting people speak their native languages while everyone else hears AI-translated speech. And the translated voice can even sound like ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/rZNwwWLLY8Q",
@@ -15606,6 +15652,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=mIex3fPqJ8Y"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Creates a Game of Thrones-Style Intro in Blender Without AI Video Models",
+      "summary": "What happens when you ask GPT-6.3 Astra to create a Game of Thrones-inspired opening sequence, replacing Westeros with the Indian city of Hyderabad? The result is an impressive procedural 3D animation created almost enti",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/wthWf2G_-kg",
+      "publishedAt": "2026-12-15T20:07:55.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=wthWf2G_-kg"
         }
       ],
       "related": []

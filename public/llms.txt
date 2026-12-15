@@ -2081,6 +2081,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/OknfCwdyXIc
   Summary: Can an AI assistant create a database—and can you verify what it saved? I tested the official Prisma Codex plugin on a separate Free Plan database in Paris. The test created a table, saved a fictional 20-minute run, chan
 
+- Can a MacBook Read What You Type From Vibrations? The Keytremor Test
+  URL: https://abvx.xyz/writing/videos/oMt5sxB_htA
+  Summary: Can a MacBook Air M5 tell which keys you press from tiny vibrations in its aluminum body? In Kimi Kuc’s Keytremor experiment, one detail changed the answer from 87.9% of characters recovered to 39.1%. The software got to
+
 - This 3D City Runs on Open Data — I Tested Living Nicosia
   URL: https://abvx.xyz/writing/videos/ONLSEYOFfU8
   Summary: A miniature city with moving traffic, transit feeds and a historical layer — directly in your browser. I explored Living Nicosia in English and checked what is observed, estimated or simulated. The review combines the su
@@ -2264,6 +2268,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Even Begging Got Automated #Robots #AI #Automation
   URL: https://abvx.xyz/writing/videos/PZkZhRppxno
   Summary: If robots and AI take your job, begging might sound like a backup plan. Then you see this robot. Even Plan B has been automated. And it takes contactless. A quick robotics comedy edit built around an actual clip: a human
+
+- Google Lyria 4: AI Music Generation, Vocal Translation and Full Song Editing
+  URL: https://abvx.xyz/writing/videos/q180nUHOCz4
+  Summary: Google DeepMind introduces Lyria 4, a new generation of its AI music model capable of turning a hummed melody into a complete five-minute song. Lyria 4 goes beyond conventional text-to-music generation, offering more cre
 
 - Moss Walker Review: A Relaxing Browser Game That Grows With Every Step
   URL: https://abvx.xyz/writing/videos/q1eNTO8TWQE
@@ -3008,6 +3016,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Google Gemini Smart Glasses Launch at $395: Live Translation, AI Vision and Google Maps
   URL: https://abvx.xyz/writing/videos/wrzmwrKfCBk
   Summary: Google's Gemini-powered smart glasses are officially on sale, bringing artificial intelligence directly into your everyday field of vision. Released on December 10, 2026, Google Intelligent Eyewear combines Samsung's har
+
+- GPT-6.3 Astra Creates a Game of Thrones-Style Intro in Blender Without AI Video Models
+  URL: https://abvx.xyz/writing/videos/wthWf2G_-kg
+  Summary: What happens when you ask GPT-6.3 Astra to create a Game of Thrones-inspired opening sequence, replacing Westeros with the Indian city of Hyderabad? The result is an impressive procedural 3D animation created almost enti
 
 - Satyress: The Robot That Looks Like a Final Boss
   URL: https://abvx.xyz/writing/videos/WTLqGA_lPHU

@@ -12142,7 +12142,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T01:02:17.517Z",
+      "updatedAt": "2026-12-15T01:43:38.732Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13674,6 +13674,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=SET6nWjBNNE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "From AI Experiments to a Film Studio | Beyond the Render #3",
+      "summary": "Jun turns to tell someone something funny. The chair across the restaurant table is empty. How long do we need to see her smile to believe someone was sitting there? In episode three of Beyond the Render, Anton takes us ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/mexZt09kIFQ",
+      "publishedAt": "2026-12-15T01:37:57.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=mexZt09kIFQ"
         }
       ],
       "related": []

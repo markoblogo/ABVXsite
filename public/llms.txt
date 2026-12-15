@@ -1021,6 +1021,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/f4FOeK8bSvk
   Summary: Remember when GTA San Andreas missions were about stealing cars, escaping the police, and surviving Los Santos? Well, it's 2026. Now CJ has to build an AI startup using Claude Code. Someone created a custom GTA San Andre
 
+- Can $5 in AI Credits Make a Sci-Fi Scene? #AIAdapter #AIVideoGeneration #SciFi
+  URL: https://abvx.xyz/writing/videos/f6LuV896crQ
+  Summary: We spent $4.94 on AI video generation and code for one sci-fi scene. Watch the blue band on the glass. The band stays put, but the bottle changes between shots. AIAdapter supplied $5 in test credits. Framewright chose th
+
 - Panthalassa Raises $250M to Build Ocean-Powered Floating AI Data Centers
   URL: https://abvx.xyz/writing/videos/F7pUopa5plk
   Summary: Everyone is talking about building AI data centers in space. Meanwhile, Panthalassa wants to put them in the middle of the Pacific Ocean. The Portland-based startup has raised $250 million at a $1.95 billion valuation to
@@ -1864,6 +1868,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - The Golden Line: A Claude-Coded Train World You Can Explore
   URL: https://abvx.xyz/writing/videos/MTBlh8wIyoc
   Summary: An endless steam-train journey that you can explore inside a browser. The Golden Line is a real-time Three.js/WebGPU world, with public source code and several controllable cameras. This review combines the supplied cine
+
+- My Reflection Called Me | ZERO CENSUS #AlterEgo #SciFi #ShortFilm
+  URL: https://abvx.xyz/writing/videos/mTdpf9AlsNc
+  Summary: My reflection called me from the other side of the glass. She asked about a restaurant I’ve never visited. So why did I know which chair would be empty? A 41-second sci-fi short about Jun and her alter ego, set in the wo
 
 - Viggle Remake: Open-Weight AI Video Editing vs Higgsfield Miracle
   URL: https://abvx.xyz/writing/videos/Mw9YxTombVY
@@ -2856,6 +2864,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - World Labs Atlas Turns Images Into Explorable 3D Worlds (Blender Too)
   URL: https://abvx.xyz/writing/videos/vIiy-bfiGns
   Summary: World Labs just opened Atlas, its next-generation AI world model that transforms photographs and stylized images into explorable 3D environments. And the results are seriously impressive. The first demonstration shows a
+
+- 3D Animation Tricks: Why Does the Room Move? #DollyZoom #Parallax #3DAnimation
+  URL: https://abvx.xyz/writing/videos/VirZyH1XHjU
+  Summary: Three camera tricks make a 3D room shift around a blue sphere. Watch its outline during the dolly zoom. The sphere holds its size while the circle on the far wall grows behind it. Try watching twice. First, keep your eye
 
 - Phosphene 5.2.9: Free Local AI Music and Video Generation on Apple Silicon Macs
   URL: https://abvx.xyz/writing/videos/vkq-ZnwuqCk

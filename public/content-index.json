@@ -7395,6 +7395,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "3D Animation Tricks: Why Does the Room Move? #DollyZoom #Parallax #3DAnimation",
+      "summary": "Three camera tricks make a 3D room shift around a blue sphere. Watch its outline during the dolly zoom. The sphere holds its size while the circle on the far wall grows behind it. Try watching twice. First, keep your eye",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/VirZyH1XHjU",
+      "publishedAt": "2026-12-15T18:50:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=VirZyH1XHjU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "3D Gaussian Splatting Explained: Turning Drone Footage Into Real-Time 3D Environments",
       "summary": "What if you could turn ordinary drone footage into a photorealistic 3D environment and then fly through it freely in real time? This video demonstrates the capabilities of 3D Gaussian Splatting, a groundbreaking approach",
       "canonicalUrl": "https://abvx.xyz/writing/videos/EVjSCAt9AEo",
@@ -9868,6 +9891,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can $5 in AI Credits Make a Sci-Fi Scene? #AIAdapter #AIVideoGeneration #SciFi",
+      "summary": "We spent $4.94 on AI video generation and code for one sci-fi scene. Watch the blue band on the glass. The band stays put, but the bottle changes between shots. AIAdapter supplied $5 in test credits. Framewright chose th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/f6LuV896crQ",
+      "publishedAt": "2026-12-15T18:48:09.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=f6LuV896crQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can a Fly’s Brain Wiring Make It Walk?",
       "summary": "A fly’s wiring map, its body and its movement controller are different ingredients. A walking animation alone does not tell us how much each one contributes. This short overview looks at Mauricio Muñoz Arias’s November 2",
       "canonicalUrl": "https://abvx.xyz/writing/videos/XGivYH6Yzh4",
@@ -12188,7 +12234,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T17:50:52.334Z",
+      "updatedAt": "2026-12-15T19:11:46.564Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20062,6 +20108,29 @@
         }
       ],
       "collection": "kitchen-notes"
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "My Reflection Called Me | ZERO CENSUS #AlterEgo #SciFi #ShortFilm",
+      "summary": "My reflection called me from the other side of the glass. She asked about a restaurant I’ve never visited. So why did I know which chair would be empty? A 41-second sci-fi short about Jun and her alter ego, set in the wo",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/mTdpf9AlsNc",
+      "publishedAt": "2026-12-15T18:53:36.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=mTdpf9AlsNc"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",

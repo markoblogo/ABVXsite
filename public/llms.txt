@@ -85,6 +85,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/-Ar4A7CqDsM
   Summary: Rent is due. Messages go unanswered. Meanwhile, light from the Rosette Nebula keeps arriving after a journey of roughly 5,000 years. This short science film uses an astronomical photograph, NASA visualizations and animat
 
+- Hermes Agent 1.0: Nous Research Unifies Local and Cloud AI Agents
+  URL: https://abvx.xyz/writing/videos/-cvS-Jlemmc
+  Summary: Nous Research officially takes Hermes Agent out of beta with the release of version 1.0. The update transforms the open-source AI agent into a unified ecosystem connecting local computers, remote servers and Hermes Cloud
+
 - Midjourney V9 Released: Live Image Generation, Reasoning Mode and 4K Upscaling
   URL: https://abvx.xyz/writing/videos/-dS69uTjAbI
   Summary: Midjourney V9 is officially here, bringing real-time image previews, improved prompt understanding, advanced typography, a new editing model, and 4K upscaling. Released on December 9, 2026, V9 replaces V8.2 as the defaul
@@ -1224,6 +1228,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Cut a Cable, Watch the Internet Reroute: GOB
   URL: https://abvx.xyz/writing/videos/gzJKkAVAZsM
   Summary: What happens when an undersea cable is cut? Global Optical Backbone, by uixNinja, turns cable routes and landing stations into an interactive browser globe. This short review uses my original screen recording to explore
+
+- Dust: Local 3D Generation Models Rival Claude Opus 5.5 With Just 2B–9B Parameters
+  URL: https://abvx.xyz/writing/videos/GZY-fYgc65o
+  Summary: Can a small, locally running language model compete with frontier AI models in 3D generation? Dust is a family of three specialized AI models based on Qwen 3.5, ranging from 2 billion to 9 billion parameters and designed
 
 - Why Hotels Are Putting AI Under Your Mattress
   URL: https://abvx.xyz/writing/videos/h0T9PxMdvmg

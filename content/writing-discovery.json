@@ -3060,6 +3060,17 @@
     },
     {
       "source": "youtube",
+      "title": "Hermes Agent 1.0: Nous Research Unifies Local and Cloud AI Agents",
+      "url": "https://www.youtube.com/watch?v=-cvS-Jlemmc",
+      "publishedAt": "2026-12-15T20:42:45.000Z",
+      "excerpt": "Nous Research officially takes Hermes Agent out of beta with the release of version 1.0. The update transforms the open-source AI agent into a unified ecosystem connecting local computers, remote servers and Hermes Cloud",
+      "coverImage": "https://i.ytimg.com/vi/-cvS-Jlemmc/hqdefault.jpg",
+      "videoDescription": "Nous Research officially takes Hermes Agent out of beta with the release of version 1.0.\n\nThe update transforms the open-source AI agent into a unified ecosystem connecting local computers, remote servers and Hermes Cloud through a redesigned desktop and web interface.\n\nWhat's new in Hermes Agent 1.0:\n• Redesigned desktop and web interfaces.\n• Cross-machine group chats.\n• Improved prompt caching, reducing API costs by approximately 15%.\n• Permission-controlled desktop access for remote and cloud agents.\n• Agent migration from local machines to the cloud.\n• New installation packages with up to 50x faster updates.\n• Always-on cloud agents running 24/7.\n\nThe local version remains free, while paid plans allow users to deploy persistent cloud agents with a single click.\n\nHermes Agent is becoming an interesting alternative to OpenClaw and other AI agent platforms, particularly for users who want greater control over where their agents run.\n\nOfficial website:\nhttps://hermesagent.com/\n\n#HermesAgent #NousResearch #AIAgents #OpenSourceAI #LocalAI #AgenticAI #AIAutomation",
+      "addedAt": "2026-12-15T20:50:51.241Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Midjourney V9 Released: Live Image Generation, Reasoning Mode and 4K Upscaling",
       "url": "https://www.youtube.com/watch?v=-dS69uTjAbI",
       "publishedAt": "2026-12-10T18:56:39.000Z",
@@ -6202,6 +6213,17 @@
       "coverImage": "https://i.ytimg.com/vi/gzJKkAVAZsM/hqdefault.jpg",
       "videoDescription": "What happens when an undersea cable is cut? Global Optical Backbone, by uixNinja, turns cable routes and landing stations into an interactive browser globe. This short review uses my original screen recording to explore city pairs, route details, simulated cable cuts, regional outages and recovery.\n\nThe project currently displays 714 subsea cables alongside terrestrial links, landing stations and internet exchange points. These are counts shown by the interface at the time of this review, not an independently verified global inventory.\n\nImportant distinction: the route paths, hops and delays shown here belong to the simulation. This is not a live traceroute, captured packet traffic, a benchmark of your connection or evidence of real cable outages. Some interactions are shortened for the edit. The large moving millisecond readout follows the animation; the smaller RTT readout describes the modelled round-trip estimate.\n\nEXPLORE THE PROJECT\nGlobal Optical Backbone: https://gob.uixninja.com/\nCreator: uixNinja — https://x.com/uixninja/status/2126764139125121102\n\nPRODUCTION\nOriginal screencast supplied by ABVX. The project interface and data visualisations belong to their respective creators; this is an attributed commentary/review. No third-party footage or source recording audio was added.\nEnglish synthetic narration: local Kokoro af_heart. Original quiet instrumental score: ABVX / Framewright, composed locally without borrowed samples. Existing Framewright closing ident retains its original sound.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#InternetInfrastructure #SubmarineCables #DataVisualization",
       "addedAt": "2026-12-03T19:14:13.061Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Dust: Local 3D Generation Models Rival Claude Opus 5.5 With Just 2B–9B Parameters",
+      "url": "https://www.youtube.com/watch?v=GZY-fYgc65o",
+      "publishedAt": "2026-12-15T20:48:08.000Z",
+      "excerpt": "Can a small, locally running language model compete with frontier AI models in 3D generation? Dust is a family of three specialized AI models based on Qwen 3.5, ranging from 2 billion to 9 billion parameters and designed",
+      "coverImage": "https://i.ytimg.com/vi/GZY-fYgc65o/hqdefault.jpg",
+      "videoDescription": "Can a small, locally running language model compete with frontier AI models in 3D generation?\n\nDust is a family of three specialized AI models based on Qwen 3.5, ranging from 2 billion to 9 billion parameters and designed for code-driven 3D content creation.\n\nAccording to the developers, Dust achieves 3D generation quality approaching Claude Opus 5.5 while requiring significantly fewer computational resources.\n\nThe key innovation is a dedicated 3D generation library designed to simplify geometry creation for smaller language models and reduce token consumption by nearly three times.\n\nKey features:\n• Three local models ranging from 2B to 9B parameters.\n• Specialized training for 3D generation.\n• Nearly 3x lower token consumption through a custom 3D library.\n• Publicly available model weights and training datasets.\n• ComfyUI integration.\n\nThis project highlights an increasingly important approach to AI-powered 3D creation: instead of relying exclusively on larger language models, developers can build specialized tools that make smaller models more effective.\n\nModel weights:\nhttps://huggingface.co/collections/Sandflow/dust\n\nTraining datasets:\nhttps://huggingface.co/collections/Sandflow/sand3d-datasets\n\nResearch paper:\nhttps://arxiv.org/abs/2612.20963\n\nComfyUI integration:\nhttps://github.com/Sandflow-ai/comfyui-dust\n\n#DustAI #3DGeneration #LocalAI #Qwen #ComfyUI #OpenSourceAI #Generative3D #AI3D",
+      "addedAt": "2026-12-15T20:50:51.241Z",
       "addedAtBasis": "observed"
     },
     {

@@ -12257,7 +12257,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T20:39:39.690Z",
+      "updatedAt": "2026-12-15T20:50:51.241Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12972,6 +12972,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Y6H_NeIBgJI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Dust: Local 3D Generation Models Rival Claude Opus 5.5 With Just 2B–9B Parameters",
+      "summary": "Can a small, locally running language model compete with frontier AI models in 3D generation? Dust is a family of three specialized AI models based on Qwen 3.5, ranging from 2 billion to 9 billion parameters and designed",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/GZY-fYgc65o",
+      "publishedAt": "2026-12-15T20:48:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=GZY-fYgc65o"
         }
       ],
       "related": []
@@ -16457,6 +16480,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=g0BaVm892Vs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Hermes Agent 1.0: Nous Research Unifies Local and Cloud AI Agents",
+      "summary": "Nous Research officially takes Hermes Agent out of beta with the release of version 1.0. The update transforms the open-source AI agent into a unified ecosystem connecting local computers, remote servers and Hermes Cloud",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-cvS-Jlemmc",
+      "publishedAt": "2026-12-15T20:42:45.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-cvS-Jlemmc"
         }
       ],
       "related": []

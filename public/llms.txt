@@ -1553,6 +1553,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/k4vNavPxsbU
   Summary: Well, here's to compositors. A CG artist with ten years of professional experience recorded a piece of live-action footage and delegated practically the entire visual effects pipeline to GPT-6.3 Astra. Modeling, animatio
 
+- Grok Bot Can Now Build and Deploy Full-Stack Apps With Hosting, PostgreSQL and Auth
+  URL: https://abvx.xyz/writing/videos/K6v3FVu9H0U
+  Summary: Grok Bot can now build, host and deploy complete web applications directly through its cloud agents. Describe a dashboard, client portal, microsite or internal business tool, and the AI agent handles the development and
+
 - Contract Execution Officer Handbook | From Commodity Deal to Closeout
   URL: https://abvx.xyz/writing/videos/k7DYPrNV7ZY
   Summary: A signed commodity contract is only the beginning. The Contract Execution Officer Handbook explores the work that follows: documents, logistics, inspections, payment control, financial reconciliation and contract closeou

@@ -12257,7 +12257,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T21:25:36.527Z",
+      "updatedAt": "2026-12-15T21:50:43.073Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16043,6 +16043,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=gC49-zu_4_g"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Grok Bot Can Now Build and Deploy Full-Stack Apps With Hosting, PostgreSQL and Auth",
+      "summary": "Grok Bot can now build, host and deploy complete web applications directly through its cloud agents. Describe a dashboard, client portal, microsite or internal business tool, and the AI agent handles the development and ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/K6v3FVu9H0U",
+      "publishedAt": "2026-12-15T21:42:34.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=K6v3FVu9H0U"
         }
       ],
       "related": []

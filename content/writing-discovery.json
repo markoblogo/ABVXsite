@@ -7108,6 +7108,17 @@
     },
     {
       "source": "youtube",
+      "title": "Grok Bot Can Now Build and Deploy Full-Stack Apps With Hosting, PostgreSQL and Auth",
+      "url": "https://www.youtube.com/watch?v=K6v3FVu9H0U",
+      "publishedAt": "2026-12-15T21:42:34.000Z",
+      "excerpt": "Grok Bot can now build, host and deploy complete web applications directly through its cloud agents. Describe a dashboard, client portal, microsite or internal business tool, and the AI agent handles the development and ",
+      "coverImage": "https://i.ytimg.com/vi/K6v3FVu9H0U/hqdefault.jpg",
+      "videoDescription": "Grok Bot can now build, host and deploy complete web applications directly through its cloud agents.\n\nDescribe a dashboard, client portal, microsite or internal business tool, and the AI agent handles the development and deployment process.\n\nKey capabilities:\n• Automated web application development and deployment.\n• Built-in hosting with isolated hosting accounts.\n• Automatic PostgreSQL database provisioning.\n• Integrated user authentication.\n• Private and team-only applications.\n• Application previews before publication.\n• Custom address selection and security checks.\n• Controlled publishing, keeping applications private until approved.\n\nThe feature is available on paid plans that include Grok Bot cloud agents.\n\nThis is particularly useful for creating client portals, personalized dashboards, project presentations and internal business tools without manually configuring infrastructure.\n\nThe competition between Grok Bot, ChatGPT and Claude is increasingly moving beyond conversation and coding toward complete application development and deployment.\n\nOriginal announcement:\nhttps://x.com/bot/status/2132582066567123369\n\n#GrokBot #Grok #xAI #VibeCoding #AIAgents #WebDevelopment #AIAutomation #FullStack",
+      "addedAt": "2026-12-15T21:50:43.073Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Contract Execution Officer Handbook | From Commodity Deal to Closeout",
       "url": "https://www.youtube.com/watch?v=k7DYPrNV7ZY",
       "publishedAt": "2026-10-15T16:27:00.000Z",

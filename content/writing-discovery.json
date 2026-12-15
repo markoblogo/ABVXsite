@@ -4743,6 +4743,17 @@
     },
     {
       "source": "youtube",
+      "title": "ElevenLabs Dubbing v2.5: AI Translates Videos and Songs While Preserving Your Voice",
+      "url": "https://www.youtube.com/watch?v=bE_ev4eW7Gc",
+      "publishedAt": "2026-12-15T20:35:54.000Z",
+      "excerpt": "ElevenLabs introduces Eleven Dubbing v2.5, a new AI dubbing model capable of translating videos and songs into more than 90 languages while preserving the original voice, emotions and performance style. One of the most i",
+      "coverImage": "https://i.ytimg.com/vi/bE_ev4eW7Gc/hqdefault.jpg",
+      "videoDescription": "ElevenLabs introduces Eleven Dubbing v2.5, a new AI dubbing model capable of translating videos and songs into more than 90 languages while preserving the original voice, emotions and performance style.\n\nOne of the most interesting additions is multilingual song dubbing. The model translates and recreates vocal performances while maintaining the original melody, rhythm and instrumental soundtrack.\n\nWhat's new in Eleven Dubbing v2.5:\n• Support for 90+ languages, including Russian.\n• Multilingual song dubbing across different musical genres.\n• 60% reduction in word errors compared to v2.\n• 64% fewer untranslated segments.\n• 96% reduction in duplicated speech.\n• 51% reduction in source accent transfer.\n• Full audio and video mix processing without preliminary voice and music separation.\n\nThe results sound increasingly natural, although visual lip synchronization still appears to be a limitation in the demonstrated examples.\n\nEleven Dubbing v2.5 is available through ElevenCreative, ElevenMusic and the ElevenLabs API, with basic testing available on the free plan.\n\nOfficial website:\nhttps://elevenlabs.io\n\nOriginal announcement:\nhttps://x.com/ElevenLabs/status/2132868153466384695\n\n#ElevenLabs #AIDubbing #AITranslation #VoiceCloning #AIMusic #VideoLocalization #GenerativeAI",
+      "addedAt": "2026-12-15T20:39:39.690Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Google AI Studio Now Buys Domains & Installs AI-Built Android Apps",
       "url": "https://www.youtube.com/watch?v=bEHg3noIvFg",
       "publishedAt": "2026-11-18T13:20:58.000Z",

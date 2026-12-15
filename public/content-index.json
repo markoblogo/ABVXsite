@@ -12257,7 +12257,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T20:27:53.804Z",
+      "updatedAt": "2026-12-15T20:39:39.690Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13087,6 +13087,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=2J26ZobQXXw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "ElevenLabs Dubbing v2.5: AI Translates Videos and Songs While Preserving Your Voice",
+      "summary": "ElevenLabs introduces Eleven Dubbing v2.5, a new AI dubbing model capable of translating videos and songs into more than 90 languages while preserving the original voice, emotions and performance style. One of the most i",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/bE_ev4eW7Gc",
+      "publishedAt": "2026-12-15T20:35:54.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=bE_ev4eW7Gc"
         }
       ],
       "related": []

@@ -10006,6 +10006,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can AI Mesh Fixer Make a 3D Model Printable? Blender & PrusaSlicer Test",
+      "summary": "A watertight mechanical hand still has a piece floating above its fingers. We tested AI Mesh Fixer 1.3.1 in Blender 5.3 and sliced six STL files in PrusaSlicer 2.9.8 to find out what automatic mesh repair catches and wha",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/0kKTOuxO86U",
+      "publishedAt": "2026-12-15T22:12:37.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=0kKTOuxO86U"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can AI Predict a Falling Egg? PAN 2 Explained in ASCII",
       "summary": "Drop an egg. Change the surface. Should an AI's prediction change too? This short ASCII comic explains the idea behind PAN 2, a world model announced by the Institute of Foundation Models on November 10, 2026. A starting",
       "canonicalUrl": "https://abvx.xyz/writing/videos/sVa-etX-YxQ",
@@ -12257,7 +12280,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T21:50:43.073Z",
+      "updatedAt": "2026-12-15T22:14:24.419Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18574,6 +18597,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=-lIITHpkr1w"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Kling 4.5 Anime Test: Adventure Time Reimagined as an Epic 1980s Anime Battle",
+      "summary": "Just when I was considering canceling my Kling subscription, Kling 4.5 arrived and gave me a very good reason to reconsider. The new video generation model is particularly impressive when it comes to anime, traditional a",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/1EQ_HJJWwrk",
+      "publishedAt": "2026-12-15T22:05:58.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=1EQ_HJJWwrk"
         }
       ],
       "related": []

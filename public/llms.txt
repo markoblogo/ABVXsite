@@ -149,6 +149,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/0Hng8Jw5R2Q
   Summary: Google DeepMind just turned Google Sheets into an animated pixel art canvas using Gemini 4 Hydrogen and Google Antigravity. Yes. Google Sheets. The spreadsheet application. With thousands of tiny cells acting as pixels.
 
+- Can AI Mesh Fixer Make a 3D Model Printable? Blender & PrusaSlicer Test
+  URL: https://abvx.xyz/writing/videos/0kKTOuxO86U
+  Summary: A watertight mechanical hand still has a piece floating above its fingers. We tested AI Mesh Fixer 1.3.1 in Blender 5.3 and sliced six STL files in PrusaSlicer 2.9.8 to find out what automatic mesh repair catches and wha
+
 - AI Real2Sim: Turning Ordinary Video Into Editable 3D Scenes and Animations in Blender
   URL: https://abvx.xyz/writing/videos/0LC46BGnpOQ
   Summary: An MP4 video goes in. A fully editable, animated Blender scene comes out. Gracia, in collaboration with a researcher from Skild AI, has introduced Ego2Twin, a new Real2Sim benchmark designed to evaluate the ability of fr
@@ -180,6 +184,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - ZERO CENSUS — Whose Body Is This? | Episode I
   URL: https://abvx.xyz/writing/videos/1-qA1gc_ofk
   Summary: One registered identity. Two local voices. A routine body replacement becomes a question the registry cannot answer. Jun is asked to stop the deletion of an earlier session. The replacement is alive. The old shell is sil
+
+- Kling 4.5 Anime Test: Adventure Time Reimagined as an Epic 1980s Anime Battle
+  URL: https://abvx.xyz/writing/videos/1EQ_HJJWwrk
+  Summary: Just when I was considering canceling my Kling subscription, Kling 4.5 arrived and gave me a very good reason to reconsider. The new video generation model is particularly impressive when it comes to anime, traditional a
 
 - Research Sources: Open-Source AI Skill for Searching X, Reddit and Beyond
   URL: https://abvx.xyz/writing/videos/1fJxInrYbsU

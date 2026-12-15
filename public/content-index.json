@@ -12165,7 +12165,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T02:53:54.714Z",
+      "updatedAt": "2026-12-15T11:04:53.954Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22560,6 +22560,42 @@
       "links": [],
       "publishedAt": "2026-12-14",
       "updatedAt": "2026-12-14",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #111 — Expectations, Disappointment and Choice",
+      "summary": "Ten translated notebook fragments on expectations, disappointment and choice.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-111-expectations-disappointment-and-choice",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #112 — The Permission to Change",
+      "summary": "Ten translated notebook fragments on the permission to change.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-112-the-permission-to-change",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
       "related": []
     },
     {

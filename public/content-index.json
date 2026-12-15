@@ -12188,7 +12188,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T16:17:03.011Z",
+      "updatedAt": "2026-12-15T17:50:52.334Z",
       "tags": [],
       "links": [],
       "related": []
@@ -29243,6 +29243,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=opXEgVrGEn4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "What Can You Build with $5 on AIAdapter?",
+      "summary": "Can five dollars in API credits buy a scene for a sci-fi film? We gave DeepSeek V4.1 Flash a programming job and asked HappyWan to film the world around its code. Watch the finished ZERO CENSUS scene at 4:06, then see th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/RndRgdnwPJQ",
+      "publishedAt": "2026-12-15T17:44:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=RndRgdnwPJQ"
         }
       ],
       "related": []

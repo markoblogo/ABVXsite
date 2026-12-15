@@ -6800,6 +6800,17 @@
     },
     {
       "source": "youtube",
+      "title": "Open-SkyDive: Open-Source Alternative to OpenAI Skydive for macOS",
+      "url": "https://www.youtube.com/watch?v=j5KDWEbxHhY",
+      "publishedAt": "2026-12-15T21:15:51.000Z",
+      "excerpt": "Steelman Labs introduces Open-SkyDive, an open-source alternative to OpenAI Skydive that brings real-time, voice-controlled AI computer use to macOS without requiring a $200 ChatGPT subscription. The system combines thre",
+      "coverImage": "https://i.ytimg.com/vi/j5KDWEbxHhY/hqdefault.jpg",
+      "videoDescription": "Steelman Labs introduces Open-SkyDive, an open-source alternative to OpenAI Skydive that brings real-time, voice-controlled AI computer use to macOS without requiring a $200 ChatGPT subscription.\n\nThe system combines three components:\n• Parakeet for real-time speech recognition.\n• An LLM agent for reasoning, planning, clarification and confirmation before destructive actions.\n• Dexter-1 for executing computer actions through the graphical interface.\n\nUnlike conventional voice-controlled AI assistants, Open-SkyDive doesn't wait for you to finish speaking before starting a task. You can continue giving instructions, change your mind or provide additional context while the agent is already working.\n\nThe agent supports OpenAI-compatible APIs, allowing users to choose their preferred language model.\n\nWhat's particularly interesting is the modular architecture: speech recognition, reasoning and computer control are handled by separate specialized models rather than a single proprietary system.\n\nAnother example of how quickly open-source developers are responding to expensive proprietary AI products.\n\nGitHub:\nhttps://github.com/Steelman-Labs/open-skydive\n\n#OpenSkyDive #OpenAI #ComputerUse #Dexter1 #OpenSourceAI #AIAgents #macOS #VoiceControl",
+      "addedAt": "2026-12-15T21:25:36.527Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Explore Ancient Babylon in Your Browser",
       "url": "https://www.youtube.com/watch?v=J7Ve8RvOTYY",
       "publishedAt": "2026-11-13T21:48:16.000Z",

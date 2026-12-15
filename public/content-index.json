@@ -12257,7 +12257,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T21:13:36.180Z",
+      "updatedAt": "2026-12-15T21:25:36.527Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21255,6 +21255,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=VPqHDX-Jtn8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Open-SkyDive: Open-Source Alternative to OpenAI Skydive for macOS",
+      "summary": "Steelman Labs introduces Open-SkyDive, an open-source alternative to OpenAI Skydive that brings real-time, voice-controlled AI computer use to macOS without requiring a $200 ChatGPT subscription. The system combines thre",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/j5KDWEbxHhY",
+      "publishedAt": "2026-12-15T21:15:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=j5KDWEbxHhY"
         }
       ],
       "related": []

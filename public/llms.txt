@@ -1441,6 +1441,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/J4gJWt2FH4w
   Summary: Can you build a complex Unity 6 game with Claude Code, ChatGPT, and Gemini? Yes. But making it actually feel good to play is a completely different challenge. Meet The Roveheart, an ambitious mobile sailing combat game d
 
+- Open-SkyDive: Open-Source Alternative to OpenAI Skydive for macOS
+  URL: https://abvx.xyz/writing/videos/j5KDWEbxHhY
+  Summary: Steelman Labs introduces Open-SkyDive, an open-source alternative to OpenAI Skydive that brings real-time, voice-controlled AI computer use to macOS without requiring a $200 ChatGPT subscription. The system combines thre
+
 - Explore Ancient Babylon in Your Browser
   URL: https://abvx.xyz/writing/videos/J7Ve8RvOTYY
   Summary: Take a 44-second virtual tour of a digital Babylon: a blue gateway, city views, the riverside, a temple tower, rooftops and a night panorama. Explore the original interactive world: https://claude.ai/artifact/CTjrZXVdUgK

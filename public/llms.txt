@@ -2561,6 +2561,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/sL87UJN54t8
   Summary: What if you could shrink a 31-billion-parameter AI video model to just 14B, cut generation to six steps, and keep synchronized stereo audio? Well, VIDEO REBIRTH just did exactly that. Meet HyperFlow H3 Flash, a compresse
 
+- Can a MacBook Pick the Better Desk by the Window?
+  URL: https://abvx.xyz/writing/videos/sL89G1oBxaE
+  Summary: Where should you put your laptop to avoid window glare? At desk A the window is behind you. At desk B the light comes from the side. Pick a seat before the camera turns, then see what a MacBook can actually tell you abou
+
 - Forma: Blender Reimagined in Rust for AI Agents | 77x Faster 3D Modeling
   URL: https://abvx.xyz/writing/videos/snZ3qQmSjdo
   Summary: Does an AI agent really need an entire Blender installation to create a 3D model? Forma is an open-source, lightweight 3D modeling engine written entirely in Rust and designed specifically for AI agents. Instead of contr

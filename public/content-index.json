@@ -9891,6 +9891,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can a MacBook Pick the Better Desk by the Window?",
+      "summary": "Where should you put your laptop to avoid window glare? At desk A the window is behind you. At desk B the light comes from the side. Pick a seat before the camera turns, then see what a MacBook can actually tell you abou",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/sL89G1oBxaE",
+      "publishedAt": "2026-12-15T15:13:59.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=sL89G1oBxaE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can AI Build Your Database? Prisma Plugin Tested",
       "summary": "Can an AI assistant create a database—and can you verify what it saved? I tested the official Prisma Codex plugin on a separate Free Plan database in Paris. The test created a table, saved a fictional 20-minute run, chan",
       "canonicalUrl": "https://abvx.xyz/writing/videos/OknfCwdyXIc",
@@ -12165,7 +12188,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T11:04:53.954Z",
+      "updatedAt": "2026-12-15T15:27:47.111Z",
       "tags": [],
       "links": [],
       "related": []

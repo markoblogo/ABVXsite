@@ -613,6 +613,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/A6qioe2fJTA
   Summary: T3 Code has received a major update, bringing multi-repository projects, interactive remote infrastructure visualization, and hundreds of improvements to one of the most popular open-source AI coding harnesses. With appr
 
+- Claude Introduces Streamer Mode as Live Vibe Coding Becomes a New Content Genre
+  URL: https://abvx.xyz/writing/videos/aa9WfiucS9k
+  Summary: Anthropic introduces a dedicated Streamer Mode for Claude, designed to hide sensitive information such as API keys, email addresses, payment details and other private data during live broadcasts. The timing is particular
+
 - Spaghetti Splatting: 3D Gaussian Splatting Meets Physics Simulation
   URL: https://abvx.xyz/writing/videos/aaW8vE4AGDM
   Summary: Meet Spaghetti Splatting, a new 3D reconstruction and differentiable rendering technique that extends 3D Gaussian Splatting from individual points to continuous curves. And it could be particularly useful for rendering a
@@ -1392,6 +1396,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Nice Airport to Menton: Bus or Train? | French Riviera Guide
   URL: https://abvx.xyz/writing/videos/ih43aF1zeaM
   Summary: Landing at Nice Côte d’Azur Airport and heading to Menton? This 90-second guide compares the direct Line 80 coach with the train via Nice Saint-Augustin—and shows how to reach central Menton. Follow a stylised pixel-art
+
+- A Perfectly Normal Elasticity Test in MuJoCo #HandTracking #Physics #Simulation
+  URL: https://abvx.xyz/writing/videos/IJZbnKBiQKI
+  Summary: How does real-time hand tracking work in a soft-body simulation? Watch the fingertips in the lower window, then follow the virtual hands above. Agneya Tharun used NeDo with MuJoCo to interact with deformable objects. The
 
 - GPT-6.3 Astra Creates Storm Passage: An Immersive 3D Ocean Experience in Your Browser
   URL: https://abvx.xyz/writing/videos/IKIReLIdDOE
@@ -2904,6 +2912,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - One Claude Code Skill Turns Your GitHub Project Into a Launch Video
   URL: https://abvx.xyz/writing/videos/vD_pNbzvoiM
   Summary: You spent hours building your project. Now you need a video to show it off. What if Claude Code could handle that part too? Meet Brag, an open-source AI agent skill that turns your project into a polished promotional vid
+
+- DeepSeek V4.1 Flash: A Step Toward Recursive AI Self-Improvement
+  URL: https://abvx.xyz/writing/videos/ve6g_7ZP0Kw
+  Summary: DeepSeek has released V4.1-Flash-1214, an updated AI model designed to improve its ability to contribute to the development and optimization of AI systems. The Chinese AI company describes the release as a step toward re
 
 - Toy Town: A Tiny City to Get Lost In | Relaxing Walk
   URL: https://abvx.xyz/writing/videos/VfdXpggan5A

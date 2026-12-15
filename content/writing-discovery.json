@@ -4523,6 +4523,17 @@
     },
     {
       "source": "youtube",
+      "title": "Claude Introduces Streamer Mode as Live Vibe Coding Becomes a New Content Genre",
+      "url": "https://www.youtube.com/watch?v=aa9WfiucS9k",
+      "publishedAt": "2026-12-15T23:32:19.000Z",
+      "excerpt": "Anthropic introduces a dedicated Streamer Mode for Claude, designed to hide sensitive information such as API keys, email addresses, payment details and other private data during live broadcasts. The timing is particular",
+      "coverImage": "https://i.ytimg.com/vi/aa9WfiucS9k/hqdefault.jpg",
+      "videoDescription": "Anthropic introduces a dedicated Streamer Mode for Claude, designed to hide sensitive information such as API keys, email addresses, payment details and other private data during live broadcasts.\n\nThe timing is particularly interesting as live vibe coding is emerging as an entirely new content format.\n\nA recent four-hour livestream by Lauren Tan (@poteto), where she built a game using AI prompts, attracted approximately 350,000 views on X and another 33,000 on Twitch within 24 hours.\n\nWatching someone create a game, application or interactive experience in real time using AI agents is becoming entertainment in its own right.\n\nFor decades, people watched streamers play games. Now they're starting to watch streamers create them.\n\nClaude's Streamer Mode makes this process safer, although sensitive information should still be checked before broadcasting.\n\nOriginal livestream:\nhttps://x.com/poteto/status/2132614003549778325\n\n#Claude #Anthropic #VibeCoding #LiveCoding #StreamerMode #AIGameDevelopment #AIAgents #Streaming",
+      "addedAt": "2026-12-15T23:50:49.063Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Spaghetti Splatting: 3D Gaussian Splatting Meets Physics Simulation",
       "url": "https://www.youtube.com/watch?v=aaW8vE4AGDM",
       "publishedAt": "2026-11-11T11:53:19.000Z",
@@ -6664,6 +6675,17 @@
       "coverImage": "https://i.ytimg.com/vi/ih43aF1zeaM/hqdefault.jpg",
       "videoDescription": "Landing at Nice Côte d’Azur Airport and heading to Menton? This 90-second guide compares the direct Line 80 coach with the train via Nice Saint-Augustin—and shows how to reach central Menton.\n\nFollow a stylised pixel-art coach journey through Monaco and Roquebrune-Cap-Martin, then explore the coastal rail route. We explain the free airport tram connection, the separate train ticket and which Menton station to choose.\n\nFull guide:\nhttps://azurmenton.com/en/guide/how-to-get-to-menton-from-nice-airport\n\n00:00 Nice Airport and the direct Line 80 coach\n00:44 The train via Nice Saint-Augustin\n01:16 Arriving in Menton, taxi option and full guide\n\nCheck live departures and the actual destination before travelling: some Line 80 services finish in Monaco rather than continuing to Menton.\n\nEN FRANÇAIS\nDe l’aéroport de Nice à Menton : car direct de la ligne 80 via Monaco ou train depuis Nice Saint-Augustin. Le tram jusqu’à Grand Arénas est gratuit, mais le train nécessite un billet distinct. Pour le centre-ville, descendez à Menton, pas à Menton Garavan. Vérifiez les horaires et la destination du car : tous les départs ne vont pas jusqu’à Menton.\n\nAI-assisted illustrated guide with synthetic English narration. The pixel journey is stylised, not a street-by-street reconstruction or live transport footage.\nMap data © OpenStreetMap contributors (ODbL): https://www.openstreetmap.org/copyright\n\n#Menton #NiceAirport #CotedAzur",
       "addedAt": "2026-11-03T14:23:04.878Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "A Perfectly Normal Elasticity Test in MuJoCo #HandTracking #Physics #Simulation",
+      "url": "https://www.youtube.com/watch?v=IJZbnKBiQKI",
+      "publishedAt": "2026-12-15T23:35:17.000Z",
+      "excerpt": "How does real-time hand tracking work in a soft-body simulation? Watch the fingertips in the lower window, then follow the virtual hands above. Agneya Tharun used NeDo with MuJoCo to interact with deformable objects. The",
+      "coverImage": "https://i.ytimg.com/vi/IJZbnKBiQKI/hqdefault.jpg",
+      "videoDescription": "How does real-time hand tracking work in a soft-body simulation? Watch the fingertips in the lower window, then follow the virtual hands above.\n\nAgneya Tharun used NeDo with MuJoCo to interact with deformable objects. The clearest moment comes when a hand lifts the corner of the blue sheet. Only one corner follows the fingers. The rest of the sheet hangs, bends and folds as the grip changes.\n\nOriginal demo by Agneya Tharun (@AgneyaTharun)\nhttps://x.com/AgneyaTharun/status/2131797226582073510\n\nVertical edit with new English AI narration and commentary. The experiment labels are editorial. No material properties were measured in this video.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/",
+      "addedAt": "2026-12-15T23:50:49.063Z",
       "addedAtBasis": "observed"
     },
     {
@@ -10846,6 +10868,17 @@
       "coverImage": "https://i.ytimg.com/vi/vD_pNbzvoiM/hqdefault.jpg",
       "videoDescription": "You spent hours building your project. Now you need a video to show it off.\n\nWhat if Claude Code could handle that part too?\n\nMeet Brag, an open-source AI agent skill that turns your project into a polished promotional video with a single command.\n\nHere's what it does:\n\nAnalyzes your project to understand what you've built\n\nIdentifies the most interesting features and selling points\n\nCreates a visual concept and promotional storyline\n\nProduces animated motion graphics and transitions\n\nAdds background music and sound effects\n\nRenders a shareable MP4 video\n\nGenerates promotional copy for your product launch\n\nAll from one command: /brag\n\nThe standard workflow uses Hyperframes for video composition and rendering. There's also a lightweight /brag-slim version optimized for Claude Opus 5.5.\n\nAnd it isn't limited to Claude Code. The skill also supports Codex, Cursor, OpenCode, and other compatible coding agents.\n\nInstall it for Claude Code:\n\n/plugin marketplace add latent-spaces/brag\n/plugin install brag@brag\n\nThen open your project and run:\n\n/brag\n\nThat's it. Your AI agent takes care of the creative workflow, from understanding your product to producing a launch-ready video.\n\nOf course, you can still refine the result. But the fascinating part is how much of the production process can now be handled by the same AI agent that helped build the software.\n\nFirst, AI helped us write the code. Now it wants to handle the marketing too.\n\nAt this rate, the only thing left for developers to do is pretend they're running a company.\n\nBrag on GitHub:\nhttps://github.com/latent-spaces/brag\n\n#ClaudeCode #ClaudeCodeSkills #AIVideo #VibeCoding #AIAgents #MotionGraphics #Shorts",
       "addedAt": "2026-10-20T10:42:31.510Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "DeepSeek V4.1 Flash: A Step Toward Recursive AI Self-Improvement",
+      "url": "https://www.youtube.com/watch?v=ve6g_7ZP0Kw",
+      "publishedAt": "2026-12-15T23:48:51.000Z",
+      "excerpt": "DeepSeek has released V4.1-Flash-1214, an updated AI model designed to improve its ability to contribute to the development and optimization of AI systems. The Chinese AI company describes the release as a step toward re",
+      "coverImage": "https://i.ytimg.com/vi/ve6g_7ZP0Kw/hqdefault.jpg",
+      "videoDescription": "DeepSeek has released V4.1-Flash-1214, an updated AI model designed to improve its ability to contribute to the development and optimization of AI systems.\n\nThe Chinese AI company describes the release as a step toward recursive self-improvement, where artificial intelligence increasingly participates in improving the technology behind its own development.\n\nIn a benchmark focused on writing computational kernels for Huawei AI accelerators, the updated model achieved a 65.3% success rate, compared with 50% for its predecessor.\n\nThe video presents DeepSeek's benchmark comparison against leading GPT and Claude models.\n\nThese results have not yet been independently verified, and they do not demonstrate fully autonomous recursive self-improvement.\n\nNevertheless, AI models becoming increasingly capable of optimizing AI infrastructure is one of the most fascinating developments in artificial intelligence research.\n\nOfficial announcement and benchmark results:\nhttps://x.com/deepseek_ai/status/2132452701372125495\n\n#DeepSeek #DeepSeekV41 #ArtificialIntelligence #RecursiveSelfImprovement #AGI #AIResearch #MachineLearning",
+      "addedAt": "2026-12-15T23:50:49.063Z",
       "addedAtBasis": "observed"
     },
     {

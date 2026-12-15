@@ -7856,6 +7856,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "A Perfectly Normal Elasticity Test in MuJoCo #HandTracking #Physics #Simulation",
+      "summary": "How does real-time hand tracking work in a soft-body simulation? Watch the fingertips in the lower window, then follow the virtual hands above. Agneya Tharun used NeDo with MuJoCo to interact with deformable objects. The",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/IJZbnKBiQKI",
+      "publishedAt": "2026-12-15T23:35:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=IJZbnKBiQKI"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "writing",
       "section": "writing",
       "ecosystem": "Writing",
@@ -11656,6 +11679,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Introduces Streamer Mode as Live Vibe Coding Becomes a New Content Genre",
+      "summary": "Anthropic introduces a dedicated Streamer Mode for Claude, designed to hide sensitive information such as API keys, email addresses, payment details and other private data during live broadcasts. The timing is particular",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/aa9WfiucS9k",
+      "publishedAt": "2026-12-15T23:32:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=aa9WfiucS9k"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Meetings: AI Joins Google Meet and Builds Documents Live",
       "summary": "Anthropic just launched Claude Meetings, a new AI meeting assistant that joins Google Meet calls as an actual participant and starts doing the work while everyone is still talking. And it's much more than another AI meet",
       "canonicalUrl": "https://abvx.xyz/writing/videos/q7ihe1jmKiQ",
@@ -12280,7 +12326,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T23:24:37.646Z",
+      "updatedAt": "2026-12-15T23:50:49.063Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12557,6 +12603,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=uDYjI2-QvpQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "DeepSeek V4.1 Flash: A Step Toward Recursive AI Self-Improvement",
+      "summary": "DeepSeek has released V4.1-Flash-1214, an updated AI model designed to improve its ability to contribute to the development and optimization of AI systems. The Chinese AI company describes the release as a step toward re",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ve6g_7ZP0Kw",
+      "publishedAt": "2026-12-15T23:48:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ve6g_7ZP0Kw"
         }
       ],
       "related": []

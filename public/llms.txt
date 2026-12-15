@@ -1477,6 +1477,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/jKPTEICoFWw
   Summary: AI coding agents can now watch a real video and attempt to reconstruct the entire scene in Blender using Python. But which model actually understands the 3D world behind the pixels? Meet BVB, the Blender-VideoBench, a ne
 
+- How an 8.6 MB 3D Map Became a 1.1 MB Web Scene | Gaussian Splatting
+  URL: https://abvx.xyz/writing/videos/Jl4hwTrZNTE
+  Summary: How did a 3D map of a hallway shrink from 8.6 MB to 1.1 MB? The short answer is that you can keep every spot in a scene and still throw away a surprising amount of information about each one. Try the orange door test at
+
 - 6 Free Graphic Design Tools in Your Browser | KRIMNUZ FX Lab
   URL: https://abvx.xyz/writing/videos/jLUDjXmABnM
   Summary: Looking for free browser-based graphic design tools for posters, textures, pixel art and experimental typography? KRIMNUZ FX Lab is a collection of six creative generators on an independent designer’s website. In this ha

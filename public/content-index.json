@@ -12257,7 +12257,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T20:50:51.241Z",
+      "updatedAt": "2026-12-15T21:13:36.180Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16879,6 +16879,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=n1wuySSYQcQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How an 8.6 MB 3D Map Became a 1.1 MB Web Scene | Gaussian Splatting",
+      "summary": "How did a 3D map of a hallway shrink from 8.6 MB to 1.1 MB? The short answer is that you can keep every spot in a scene and still throw away a surprising amount of information about each one. Try the orange door test at ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Jl4hwTrZNTE",
+      "publishedAt": "2026-12-15T21:04:14.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Jl4hwTrZNTE"
         }
       ],
       "related": []

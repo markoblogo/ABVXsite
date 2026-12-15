@@ -12188,7 +12188,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T15:27:47.111Z",
+      "updatedAt": "2026-12-15T15:39:43.200Z",
       "tags": [],
       "links": [],
       "related": []
@@ -29220,6 +29220,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=2KowhiQXREo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "What AlphaFold Can Teach Mathematicians About AI",
+      "summary": "If an AI gives you a correct mathematical proof, what’s left to discover? Columbia University computational biologist Mohammed AlQuraishi has lived through a version of that question. In 2020, AlphaFold 2 transformed the",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/opXEgVrGEn4",
+      "publishedAt": "2026-12-15T15:38:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=opXEgVrGEn4"
         }
       ],
       "related": []

@@ -2093,6 +2093,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/oPvkNkSqqwk
   Summary: If you're creating 3D animations with AI agents, there's one file format you should seriously consider: GLB. And the interesting part is that your agent might not need Blender at all. Just a 3D model, some JavaScript, an
 
+- What AlphaFold Can Teach Mathematicians About AI
+  URL: https://abvx.xyz/writing/videos/opXEgVrGEn4
+  Summary: If an AI gives you a correct mathematical proof, what’s left to discover? Columbia University computational biologist Mohammed AlQuraishi has lived through a version of that question. In 2020, AlphaFold 2 transformed the
+
 - How to Reframe Horizontal Video for 9:16 in FFmpeg
   URL: https://abvx.xyz/writing/videos/OQm-MV2m0_8
   Summary: What disappears when you crop a horizontal video down the middle? In this 9:16 reframing test, the center crop shows trees at the moment a helicopter bucket releases water. The manually moving crop keeps the bucket and t

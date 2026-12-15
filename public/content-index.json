@@ -10119,6 +10119,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can Two Browsers Render the Same Frame Together?",
+      "summary": "Can two browsers render the same frame together? Watch the bright rim of the eclipse. We ran two copies of Chrome on one Mac and found a way to make both of them work without improving the picture by a single pixel. Chan",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ntIaUz0Jwks",
+      "publishedAt": "2026-12-15T02:40:23.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ntIaUz0Jwks"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can Ultrasound Work Without Gel?",
       "summary": "Why does an ultrasound probe need that cold gel? A thin air gap reflects the sound. Gel fills that gap, and an MIT-led team tested a soft, dry polymer pad that can do the same job. In the lab, the team imaged a tissue-mi",
       "canonicalUrl": "https://abvx.xyz/writing/videos/B7WQ0FScopw",
@@ -12142,7 +12165,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T01:43:38.732Z",
+      "updatedAt": "2026-12-15T02:53:54.714Z",
       "tags": [],
       "links": [],
       "related": []

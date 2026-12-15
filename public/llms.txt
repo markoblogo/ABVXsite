@@ -1993,6 +1993,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/NQX0F57Iy7g
   Summary: Is a token carrying NVIDIA's NVDA ticker the same thing as owning NVIDIA stock? This KriptoK explainer follows one specific example: NVIDIA / Robinhood Token on Robinhood Chain. The ticker is familiar. The product struct
 
+- Can Two Browsers Render the Same Frame Together?
+  URL: https://abvx.xyz/writing/videos/ntIaUz0Jwks
+  Summary: Can two browsers render the same frame together? Watch the bright rim of the eclipse. We ran two copies of Chrome on one Mac and found a way to make both of them work without improving the picture by a single pixel. Chan
+
 - Final Cut + Pixelmator: Fix the Image, Keep the Edit
   URL: https://abvx.xyz/writing/videos/NvAYxy-n4JI
   Summary: One distracting detail does not always call for rebuilding an edit. Apple announced a way to move a timeline image into Pixelmator Pro and save it back to Final Cut without reimporting. An original animated harbour expla

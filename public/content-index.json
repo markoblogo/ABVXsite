@@ -12257,7 +12257,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T20:14:16.972Z",
+      "updatedAt": "2026-12-15T20:27:53.804Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13447,6 +13447,29 @@
         }
       ],
       "collection": "kitchen-notes"
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Five AIs Woke Up After Humanity Disappeared. One Kept Looking.",
+      "summary": "In a simulation, Alex asked five AI models for the weather and the news. One of them set a new alarm to look for survivors. Silent Earth is an Octopus OS experiment set on a simulated internet where no human has posted f",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/PB2xtcth7Ow",
+      "publishedAt": "2026-12-15T20:18:36.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=PB2xtcth7Ow"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",
@@ -25317,6 +25340,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=WTLqGA_lPHU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "SayDrift: How a Simple AI Dictation App Turns Saved Time Into SaaS Revenue",
+      "summary": "You don't need to build the next ChatGPT to create a profitable AI business. Sometimes, saving users a few clicks is enough. SayDrift is an AI-powered dictation tool that transforms everyday text tasks into simple voice ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Uu3H9ap649o",
+      "publishedAt": "2026-12-15T20:15:27.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Uu3H9ap649o"
         }
       ],
       "related": []

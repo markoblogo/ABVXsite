@@ -2181,6 +2181,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/pAtg6lk5fcM
   Summary: Seedream 5.5 vs GPT Image 2.5. Two powerful AI image generation models from ByteDance and OpenAI. But which one produces better images? Let's compare the results and see how these models handle visual quality, realism, d
 
+- Five AIs Woke Up After Humanity Disappeared. One Kept Looking.
+  URL: https://abvx.xyz/writing/videos/PB2xtcth7Ow
+  Summary: In a simulation, Alex asked five AI models for the weather and the news. One of them set a new alarm to look for survivors. Silent Earth is an Octopus OS experiment set on a simulated internet where no human has posted f
+
 - GLM-5.4 Turns arXiv Research Papers Into Animated Explainer Videos | alphaXiv
   URL: https://abvx.xyz/writing/videos/pBFKtfp10U8
   Summary: What if you could understand the key ideas of a complex scientific paper in two minutes instead of spending hours reading academic jargon, mathematical formulas, and technical explanations? GLM-5.4 is being used to trans
@@ -2784,6 +2788,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - My Chair Has a Side Hustle #Robots #Robotics #FunnyTech
   URL: https://abvx.xyz/writing/videos/US3Ag41QE_0
   Summary: Finally: a bar stool that does the beer run. Then you get off... and the stool gets up. Great. Now I need a chair for my chair. A short comedy edit of a transforming rideable robot demonstration. English commentary and a
+
+- SayDrift: How a Simple AI Dictation App Turns Saved Time Into SaaS Revenue
+  URL: https://abvx.xyz/writing/videos/Uu3H9ap649o
+  Summary: You don't need to build the next ChatGPT to create a profitable AI business. Sometimes, saving users a few clicks is enough. SayDrift is an AI-powered dictation tool that transforms everyday text tasks into simple voice
 
 - MiniMax H3 + 360 Orbit LoRA Turns AI Video Into 3D Gaussian Splats | Houdini 22
   URL: https://abvx.xyz/writing/videos/uuvpa2r_fLQ

@@ -2365,7 +2365,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!0jng!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2dc60e1a-9617-42a3-a8fb-e2437930db48_1536x1024.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2845,7 +2845,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!0jng!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2dc60e1a-9617-42a3-a8fb-e2437930db48_1536x1024.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -4644,6 +4644,17 @@
     },
     {
       "source": "youtube",
+      "title": "Where New Year’s Herring Salad Is Mined #Shuba #FoodComedy #NewYearsEve",
+      "url": "https://www.youtube.com/watch?v=ARUHzlqvr6k",
+      "publishedAt": "2026-12-15T23:02:54.000Z",
+      "excerpt": "How do you make herring under a fur coat? First, rent an excavator. Shuba is a real New Year’s Eve tradition in many post-Soviet households. Pickled herring sits under layers of potatoes, carrots, beets and mayonnaise. T",
+      "coverImage": "https://i.ytimg.com/vi/ARUHzlqvr6k/hqdefault.jpg",
+      "videoDescription": "How do you make herring under a fur coat? First, rent an excavator.\n\nShuba is a real New Year’s Eve tradition in many post-Soviet households. Pickled herring sits under layers of potatoes, carrots, beets and mayonnaise. The name makes more sense once you see the coat. The Institute of Layered Salads, however, may be harder to find.\n\nAn English mockumentary adaptation of a Russian-language clip, with new AI narration, sound effects and on-screen graphics. Listen for the spoon.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/",
+      "addedAt": "2026-12-15T23:24:37.646Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "ZBrush 2027 Is Here! New UV Editor, Selection Sets & 3D Layers on iPad",
       "url": "https://www.youtube.com/watch?v=ARzcWP-T6RQ",
       "publishedAt": "2026-11-07T23:54:18.000Z",
@@ -5003,6 +5014,17 @@
       "coverImage": "https://i.ytimg.com/vi/cb8VIvOuVOU/hqdefault.jpg",
       "videoDescription": "What if the secret to making beautiful AI videos was to stop letting AI do all the creative work?\n\nNo glossy anime aesthetics. No plastic-looking characters. No generic cinematic lighting.\n\nJust old-school avant-garde art, hand-drawn frames, and AI animation.\n\nI came across a fascinating creative workflow inspired by the work of Kazimir Malevich and the Russian avant-garde.\n\nAnd the results are genuinely beautiful.\n\nThe idea is simple: instead of asking AI to generate an entire video from scratch, you create a distinctive visual style yourself and let AI bring it to life.\n\nHere's how the process works.\n\n1. Start with historical artwork\n\nThe visual inspiration comes from A Game in Hell (1914), an experimental illustrated book associated with Kazimir Malevich and Olga Rozanova, now represented in MoMA's collection.\n\nA century-old avant-garde aesthetic becomes the foundation for contemporary AI animation.\n\n2. Draw the frames manually in Photoshop\n\nInstead of using AI-generated images, create your own artwork using:\n\nKyle's Ultimate Pastel Palooza brushes\n\nVintage paper textures\n\nRough charcoal-style lines\n\nHigh-contrast monochrome silhouettes\n\nDeliberately imperfect, hand-drawn shapes\n\n3. Animate with Seedance 2.0\n\nUse an image-to-video generator to bring your illustrations to life.\n\nThe trick is preserving the original handmade aesthetic instead of letting the model turn everything into polished, generic AI imagery.\n\n4. Avoid the uncanny valley\n\nSimplified puppet-like characters, deliberately stylized faces, and imperfect frame-to-frame movement can make the animation feel more expressive.\n\nSometimes less realism produces better results.\n\n5. Use a precise visual prompt\n\nHere's the core style prompt:\n\n\"Avant-garde auteur animation, 2D hand-drawn aesthetic with line-boil effect. Charcoal pencil texture on vintage parchment paper, high-contrast monochrome silhouettes. Only black lines.\"\n\nThen add your scene description and the movement you want.\n\nAnd here's what I find particularly interesting.\n\nWe're so obsessed with making AI video look photorealistic that we sometimes forget how much character traditional animation can have.\n\nImperfect lines. Strange proportions. Rough textures.\n\nThings that most AI generators try desperately to smooth out.\n\nBut those imperfections are exactly what make the visuals interesting.\n\nAnd this is a great reminder that AI doesn't have to replace artistic direction.\n\nIt can support it.\n\nThe best AI video isn't necessarily the one that looks the most realistic.\n\nSometimes it's the one that looks the least like AI.\n\nOriginal creator and inspiration:\nhttps://www.instagram.com/sa1ntdenis/\n\nHistorical artwork at MoMA:\nhttps://www.moma.org/collection/works/10834\n\nDola:\nhttps://www.dola.com/\n\n#AIAnimation #Seedance2 #AvantGarde #Malevich #AIFilmmaking #CreativeCoding #ExperimentalAnimation",
       "addedAt": "2026-11-07T13:51:08.601Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "How OpenAI Skydive Really Works Under the Hood 😂 #Skydive #OpenAI #TechHumor",
+      "url": "https://www.youtube.com/watch?v=cdf073DHdrw",
+      "publishedAt": "2026-12-15T23:17:26.000Z",
+      "excerpt": "OpenAI’s Skydive turns spoken requests into actions on a Mac. But can it keep up with this man at a railway ticket machine? A parody about computer use, very fast fingers and the world’s most confusing train CAPTCHA. The",
+      "coverImage": "https://i.ytimg.com/vi/cdf073DHdrw/hqdefault.jpg",
+      "videoDescription": "OpenAI’s Skydive turns spoken requests into actions on a Mac. But can it keep up with this man at a railway ticket machine?\n\nA parody about computer use, very fast fingers and the world’s most confusing train CAPTCHA. The opening excerpt comes from OpenAI’s Skydive demo. The ticket counter footage is unrelated to OpenAI. The dialogue and CAPTCHA are fictional.\n\nWatch the original Skydive demo\nhttps://openai.com/index/meet-skydive/\n\nEnglish AI narration and custom sound effects.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/",
+      "addedAt": "2026-12-15T23:24:37.646Z",
       "addedAtBasis": "observed"
     },
     {

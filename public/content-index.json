@@ -12280,7 +12280,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T22:14:24.419Z",
+      "updatedAt": "2026-12-15T23:24:37.646Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17121,6 +17121,29 @@
         }
       ],
       "collection": "kitchen-notes"
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How OpenAI Skydive Really Works Under the Hood 😂 #Skydive #OpenAI #TechHumor",
+      "summary": "OpenAI’s Skydive turns spoken requests into actions on a Mac. But can it keep up with this man at a railway ticket machine? A parody about computer use, very fast fingers and the world’s most confusing train CAPTCHA. The",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/cdf073DHdrw",
+      "publishedAt": "2026-12-15T23:17:26.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=cdf073DHdrw"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",
@@ -29833,6 +29856,29 @@
       "links": [],
       "publishedAt": "2026-10-10",
       "updatedAt": "2026-10-10",
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Where New Year’s Herring Salad Is Mined #Shuba #FoodComedy #NewYearsEve",
+      "summary": "How do you make herring under a fur coat? First, rent an excavator. Shuba is a real New Year’s Eve tradition in many post-Soviet households. Pickled herring sits under layers of potatoes, carrots, beets and mayonnaise. T",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ARUHzlqvr6k",
+      "publishedAt": "2026-12-15T23:02:54.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ARUHzlqvr6k"
+        }
+      ],
       "related": []
     },
     {

@@ -12188,7 +12188,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-15T15:39:43.200Z",
+      "updatedAt": "2026-12-15T16:17:03.011Z",
       "tags": [],
       "links": [],
       "related": []
@@ -29243,6 +29243,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=opXEgVrGEn4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "What Happens Behind a Talking MacBook Notch?",
+      "summary": "What happens between pressing fn on a MacBook and hearing an AI assistant answer? Follow one question from the microphone to the words on screen and back to the speakers. Along the way, we found a tiny detail in the code",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/N_v7L7eZk60",
+      "publishedAt": "2026-12-15T16:04:54.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=N_v7L7eZk60"
         }
       ],
       "related": []

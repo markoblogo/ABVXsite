@@ -1873,6 +1873,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/MxkvE2KsRZY
   Summary: What happens when Alibaba combines the teams behind Wan and HappyHorse, two of its most advanced AI video generation technologies? The result is HappyWan, a new all-in-one AI video model capable of generating up to 45 se
 
+- What Happens Behind a Talking MacBook Notch?
+  URL: https://abvx.xyz/writing/videos/N_v7L7eZk60
+  Summary: What happens between pressing fn on a MacBook and hearing an AI assistant answer? Follow one question from the microphone to the words on screen and back to the speakers. Along the way, we found a tiny detail in the code
+
 - Chat on Steroids: Turn ChatGPT into a Codex-Style AI Coding Agent
   URL: https://abvx.xyz/writing/videos/n_xvDWrKHzc
   Summary: What if you could turn your regular ChatGPT conversation into a fully featured AI coding environment with access to local files, terminal commands, development tools, and multiple AI agents? Chat on Steroids is an indepe

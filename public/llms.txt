@@ -2353,6 +2353,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/QAdltEmNr_A
   Summary: The robot uprising has encountered a loading screen. A meme edit of Oleksandr Gorpynich’s Claude + Ryze Tello experiment: the real task was finding a picture on a wall. The author reports about 5.6 seconds of model think
 
+- GPT-6.3 Astra Builds a 300-Room Virtual World to Train Animals to Walk and Jump
+  URL: https://abvx.xyz/writing/videos/qAnKHgJCLOI
+  Summary: What if an AI agent could build its own simulation environment and train virtual creatures inside it? In a single night, GPT-6.3 Astra reportedly created a virtual world containing 300 rooms, where simulated animals lear
+
 - Why a Realistic Robot Simulation Can Still Be Wrong
   URL: https://abvx.xyz/writing/videos/qB9P3oFm6fg
   Summary: Two identical blocks. The same starting speed. Different stopping distances. A robot simulation can look convincing and still get the physics wrong. This short explainer examines the Real2Sim challenge through Google's A
@@ -3260,6 +3264,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Why the Same Camera Move Can Shrink a Room
   URL: https://abvx.xyz/writing/videos/ylHBRyoPuaY
   Summary: Three identical opening frames. One 30 cm camera slide. In one shot the orange chair races past the door. In another, it barely moves. Which room would you say you could walk into? Watch the top of the orange headrest ag
+
+- OpenAI Skydive Cloned Itself in 30 Minutes: Meet Freefall, an Open-Source Alternative
+  URL: https://abvx.xyz/writing/videos/YMA3aZrFtok
+  Summary: What happens when you ask OpenAI Skydive to reverse-engineer itself and build an open-source alternative? According to the developer, just 30 minutes later, with assistance from GPT-6.3 Astra and Claude Fable 5.2, the re
 
 - What Is Tulvo? A Tour of Its AI Workspace
   URL: https://abvx.xyz/writing/videos/YPYXpOpbCl4

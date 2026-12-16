@@ -12441,7 +12441,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T20:36:33.896Z",
+      "updatedAt": "2026-12-16T20:50:39.455Z",
       "tags": [],
       "links": [],
       "related": []
@@ -30383,6 +30383,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=SSURtXFwSec"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "What If the Terminator Used ChatGPT? 🤖 #Skydive #Terminator #AIHumor",
+      "summary": "OpenAI’s Skydive can respond to changes on your screen. Now picture a tiny AI at the controls inside the Terminator’s head. What could possibly go wrong? OpenAI compared click response time with its previous ChatGPT comp",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/v-1-ucM1vlo",
+      "publishedAt": "2026-12-16T20:43:35.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=v-1-ucM1vlo"
         }
       ],
       "related": []

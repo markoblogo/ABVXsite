@@ -2973,6 +2973,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/UZXeaZkSOsk
   Summary: What if you could record a video with a single camera and later change the camera angle, lighting, and movement without reshooting the original scene? Developer metamike has published two open-source projects exploring e
 
+- What If the Terminator Used ChatGPT? 🤖 #Skydive #Terminator #AIHumor
+  URL: https://abvx.xyz/writing/videos/v-1-ucM1vlo
+  Summary: OpenAI’s Skydive can respond to changes on your screen. Now picture a tiny AI at the controls inside the Terminator’s head. What could possibly go wrong? OpenAI compared click response time with its previous ChatGPT comp
+
 - P-H3-Image: Pruna Turned MiniMax H3 Into a 5× Faster AI Image Generator | ComfyUI
   URL: https://abvx.xyz/writing/videos/V-nCEmr9kZw
   Summary: What if one of the most powerful AI video models could become an incredibly fast image generator? Not by simply asking it to generate a single frame. By rebuilding its architecture specifically for image generation. Meet

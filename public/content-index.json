@@ -12441,7 +12441,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T19:08:50.666Z",
+      "updatedAt": "2026-12-16T19:37:53.103Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20141,6 +20141,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=3HsIMeHjtyc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Meta’s AI Reconstructs Movies From Brain Activity: How Close Are We to Mind Reading?",
+      "summary": "What if artificial intelligence could reconstruct a movie simply by analyzing the brain activity of someone watching it? Meta FAIR's Brain Perception Decoder reconstructs video, sound and the semantic content of conversa",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/gggCZrM4mpQ",
+      "publishedAt": "2026-12-16T19:24:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=gggCZrM4mpQ"
         }
       ],
       "related": []

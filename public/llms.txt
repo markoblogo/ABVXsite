@@ -909,6 +909,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/cyKJ2K2Ggsk
   Summary: Just how fast is OpenAI's new Skydive computer-use technology? This side-by-side demonstration compares three different AI computer control experiences: LEFT: Traditional ChatGPT Computer Use. CENTER: Skydive running at
 
+- How We Built a Cyberpunk City in Blender with 3 Open-Source Tools
+  URL: https://abvx.xyz/writing/videos/Cz0zQABRn5s
+  Summary: How do you make one window stand out in a city of skyscrapers? We tested three open-source Blender tools on a 10-second camera flythrough for ZERO CENSUS, our sci-fi series. The first flight started 107 meters above the
+
 - Grok City: 6 AI Agents Run an Entire Content Factory in a Virtual City
   URL: https://abvx.xyz/writing/videos/D1feZmJ9kh0
   Summary: What if your entire AI-powered content business operated from a tiny virtual city? With a newsroom, a video studio, a post office, a café, and even a bank? Meet Grok City, a fascinating experiment in multi-agent automati

@@ -12441,7 +12441,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T19:37:53.103Z",
+      "updatedAt": "2026-12-16T20:12:23.948Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17762,6 +17762,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=IkZg6DYe-iQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How We Built a Cyberpunk City in Blender with 3 Open-Source Tools",
+      "summary": "How do you make one window stand out in a city of skyscrapers? We tested three open-source Blender tools on a 10-second camera flythrough for ZERO CENSUS, our sci-fi series. The first flight started 107 meters above the ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Cz0zQABRn5s",
+      "publishedAt": "2026-12-16T19:53:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Cz0zQABRn5s"
         }
       ],
       "related": []

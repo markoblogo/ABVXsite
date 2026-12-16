@@ -4862,6 +4862,17 @@
     },
     {
       "source": "youtube",
+      "title": "PixVerse V7: 60-Second AI Videos, 40 Shots, Native Audio and 2K Resolution",
+      "url": "https://www.youtube.com/watch?v=bEN34jtrgFY",
+      "publishedAt": "2026-12-16T12:11:41.000Z",
+      "excerpt": "PixVerse V7 pushes AI video generation beyond the 45-second barrier established by HappyWan, Kling 4.5 and Seedance 2.6. The new model can generate an entire minute of video with synchronized audio, either as a continuou",
+      "coverImage": "https://i.ytimg.com/vi/bEN34jtrgFY/hqdefault.jpg",
+      "videoDescription": "PixVerse V7 pushes AI video generation beyond the 45-second barrier established by HappyWan, Kling 4.5 and Seedance 2.6.\n\nThe new model can generate an entire minute of video with synchronized audio, either as a continuous cinematic shot or a fully edited multi-shot sequence.\n\nWhat's new in PixVerse V7:\n• Video generation from 3 to 60 seconds, with one-minute generation currently in beta.\n• Native resolution up to 2K (1440p).\n• Up to 40 shots in a single generation.\n• Timeline-based control over action, camera movement and editing with 0.1-second precision.\n• Prompts up to 20,000 characters.\n• Multimodal references: up to 30 images, 5 videos and 5 audio files in the web interface.\n• Native dialogue, music, sound effects and lip synchronization.\n\nAPI pricing for a 60-second video:\n• 480p: $2.13\n• 720p: $4.27\n• 1080p: $8.53\n• 1440p: $16.00\n\nAudio is included in the generation price. Input video references incur additional charges.\n\nAt the time of the announcement, PixVerse V7 ranked first on the Artificial Analysis text-to-video leaderboard with audio.\n\nThe AI video race is becoming increasingly interesting. Generating an entire cinematic sequence in a single pass could fundamentally change the economics and workflow of AI filmmaking.\n\nTry PixVerse V7:\nhttps://app.pixverse.ai/model/pixverse-v7\n\nOfficial announcement:\nhttps://pixverse.ai/en/blog/pixverse-unveils-v7\n\nAPI pricing:\nhttps://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0\n\n#PixVerseV7 #PixVerse #AIVideo #AIFilmmaking #Seedance #KlingAI #HappyWan #GenerativeAI",
+      "addedAt": "2026-12-16T12:28:04.885Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "ACE Music V1 Flash: Open-Weight AI Music Generation on Your PC with Just 8GB VRAM",
       "url": "https://www.youtube.com/watch?v=bFwE1QRJ9rU",
       "publishedAt": "2026-12-12T08:52:13.000Z",

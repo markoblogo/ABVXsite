@@ -729,6 +729,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/bEHg3noIvFg
   Summary: Google AI Studio just got two major upgrades: you can now buy custom domains directly from Build mode and install AI-generated Android apps on your phone through Google Play. And this is exactly the direction I want to s
 
+- PixVerse V7: 60-Second AI Videos, 40 Shots, Native Audio and 2K Resolution
+  URL: https://abvx.xyz/writing/videos/bEN34jtrgFY
+  Summary: PixVerse V7 pushes AI video generation beyond the 45-second barrier established by HappyWan, Kling 4.5 and Seedance 2.6. The new model can generate an entire minute of video with synchronized audio, either as a continuou
+
 - ACE Music V1 Flash: Open-Weight AI Music Generation on Your PC with Just 8GB VRAM
   URL: https://abvx.xyz/writing/videos/bFwE1QRJ9rU
   Summary: Is it finally time to stop paying monthly subscriptions for AI music generation? The ACE Music team has released ACE Music V1 Flash, a powerful open-weight music generation model designed to create complete songs directl

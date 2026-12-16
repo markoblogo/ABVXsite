@@ -2385,7 +2385,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!5MNe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a3459ae-425b-4c28-889d-2fc61095d63c_1536x1024.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2865,7 +2865,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!5MNe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a3459ae-425b-4c28-889d-2fc61095d63c_1536x1024.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -4440,6 +4440,17 @@
       "coverImage": "https://i.ytimg.com/vi/95UQQ92HPcU/hqdefault.jpg",
       "videoDescription": "How can an AI agent find the right tool without loading every full tool schema? Gemini API Tool Retrieval can load full tool parameters on demand. We illustrate the idea with a video-editing task: remove background noise from spoken dialogue.\n\nIn our local EmbeddingGemma 2 test, we ranked 12 tool cards using two phrasings of the same request. Inworld Voice Isolator ranked first both times. MLX Whisper also made both shortlists. It can transcribe a recording, but this task needs cleaned audio. Check the required output before choosing a tool.\n\nIn the same fixture, all tool cards with parameters occupied 3,213 bytes of JSON. The short descriptions plus one selected parameter set occupied 1,823 bytes. These are local byte counts for our example.\n\nGoogle’s Tool Retrieval announcement: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/\nEmbeddingGemma 2 model card: https://huggingface.co/google/embeddinggemma-2\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#GeminiAPI #ToolRetrieval #AIAgents #EmbeddingGemma #SemanticSearch",
       "addedAt": "2026-11-24T15:12:43.042Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "ByteDance Seedance 2.6: 45-Second AI Videos, 70 References and Cinematic 4K Action",
+      "url": "https://www.youtube.com/watch?v=985RnOUhCq0",
+      "publishedAt": "2026-12-16T11:15:13.000Z",
+      "excerpt": "ByteDance has unveiled Seedance 2.6 at the FORCE 2026 conference, responding to increasing competition from HappyWan and Kling 4.5 Preview. The new generation of its AI video model introduces longer videos, significantly",
+      "coverImage": "https://i.ytimg.com/vi/985RnOUhCq0/hqdefault.jpg",
+      "videoDescription": "ByteDance has unveiled Seedance 2.6 at the FORCE 2026 conference, responding to increasing competition from HappyWan and Kling 4.5 Preview.\n\nThe new generation of its AI video model introduces longer videos, significantly expanded reference capabilities and improved cinematic storytelling.\n\nKey features announced for Seedance 2.6:\n• Video generation up to 45 seconds in a single pass.\n• Support for up to 70 input references.\n• Flash version with 720p and 1080p output for rapid prototyping.\n• Flagship version supporting 720p, 1080p and 4K.\n• Improved fight choreography and motion physics.\n• Recreation of complex martial arts sequences from reference footage.\n• Better facial expressions, character consistency and acting performance.\n• Improved spatial coherence, architectural consistency and color continuity across shots.\n• More accurate interpretation of complex cinematic prompts.\n\nThe announcement includes impressive demonstrations featuring martial arts choreography, multiple versions of Jet Li, dynamic cinematography and Chinese fantasy environments with dragons.\n\nPricing has not yet been announced, with the rollout expected within a week.\n\nByteDance also officially teased Seedance 3.0, tentatively scheduled for Q1 2027.\n\nThe competition between Seedance, Kling, HappyWan and FLUX Video is accelerating rapidly. The next generation of AI filmmaking is becoming less about generating individual clips and more about directing complete cinematic sequences.\n\nAnnouncement:\nhttps://x.com/xiaohu/status/2133054023091757178\n\nMore details:\nhttps://xiaohu.ai/article/seedance-2-6/#s26-sec-visual\n\n#Seedance26 #Seedance #ByteDance #AIVideo #AIFilmmaking #KlingAI #HappyWan #GenerativeAI",
+      "addedAt": "2026-12-16T11:21:00.916Z",
       "addedAtBasis": "observed"
     },
     {

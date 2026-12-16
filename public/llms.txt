@@ -577,6 +577,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/95UQQ92HPcU
   Summary: How can an AI agent find the right tool without loading every full tool schema? Gemini API Tool Retrieval can load full tool parameters on demand. We illustrate the idea with a video-editing task: remove background noise
 
+- ByteDance Seedance 2.6: 45-Second AI Videos, 70 References and Cinematic 4K Action
+  URL: https://abvx.xyz/writing/videos/985RnOUhCq0
+  Summary: ByteDance has unveiled Seedance 2.6 at the FORCE 2026 conference, responding to increasing competition from HappyWan and Kling 4.5 Preview. The new generation of its AI video model introduces longer videos, significantly
+
 - Claude Code / Codex Turns Real Roads Into Retro Pixel-Art Games | Pixel Path
   URL: https://abvx.xyz/writing/videos/9aEaGv0Wu4o
   Summary: Someone built a Claude Code skill that turns real-world roads into retro pixel-art adventures. And I have absolutely no idea why I love this so much. Meet Pixel Path, an open-source Claude Code skill that transforms any

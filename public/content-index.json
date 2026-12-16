@@ -9891,6 +9891,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "ByteDance Seedance 2.6: 45-Second AI Videos, 70 References and Cinematic 4K Action",
+      "summary": "ByteDance has unveiled Seedance 2.6 at the FORCE 2026 conference, responding to increasing competition from HappyWan and Kling 4.5 Preview. The new generation of its AI video model introduces longer videos, significantly",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/985RnOUhCq0",
+      "publishedAt": "2026-12-16T11:15:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=985RnOUhCq0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "ByteDance’s Seedance Space: Is This TikTok for VR?",
       "summary": "ByteDance wants to make VR videos as easy to create as TikToks. Seedance Space, built on Seedance 2.5, generates 180° stereoscopic video with a separate view for each eye. You can look around the scene and see depth, but",
       "canonicalUrl": "https://abvx.xyz/writing/videos/OSdUyqUevZ4",
@@ -12372,7 +12395,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T11:11:41.712Z",
+      "updatedAt": "2026-12-16T11:21:00.916Z",
       "tags": [],
       "links": [],
       "related": []

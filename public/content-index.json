@@ -12487,7 +12487,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T22:50:30.462Z",
+      "updatedAt": "2026-12-16T23:09:32.135Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13020,6 +13020,29 @@
       "links": [],
       "publishedAt": "2026-10-13",
       "updatedAt": "2026-10-13",
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Did the AI Bubble Burst? Why Polymarket Said Yes",
+      "summary": "Did the AI bubble burst on December 15, 2026? Polymarket settled its year-end contract YES. By the next close, NVIDIA and the SOXX semiconductor ETF were both back above the lines that helped trigger that result. So who ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Od2iwycc9TE",
+      "publishedAt": "2026-12-16T22:59:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Od2iwycc9TE"
+        }
+      ],
       "related": []
     },
     {

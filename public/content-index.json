@@ -10211,6 +10211,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can OpenAI Astra Turn One 3D Part into Three Technical Views?",
+      "summary": "Can Astra turn a 3D model into a technical drawing? OpenAI shows a bracket becoming a dimensioned drawing. We built a different part in Blender, removed one face and checked three views. The broken mesh and the intact on",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/i30i45K2buc",
+      "publishedAt": "2026-12-16T00:44:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=i30i45K2buc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can Tetris Distract an AI Hacker? What Tracebit Actually Found",
       "summary": "Can a game of Tetris distract an AI agent during a cloud security test? In one Tracebit replay, a bot built by Kimi K3 rotated its first piece 4,003 times. It never dropped it. The stranger result came from a different g",
       "canonicalUrl": "https://abvx.xyz/writing/videos/7sYCNyu1LBE",
@@ -12326,7 +12349,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T00:31:39.931Z",
+      "updatedAt": "2026-12-16T00:49:27.039Z",
       "tags": [],
       "links": [],
       "related": []

@@ -69,6 +69,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/_kzkJ6FKM28
   Summary: What if you could turn a random Instagram Reel into an entire ambient music track in just 12 minutes? Here's the experiment. I found a video of a musician creating strange, atmospheric sounds using everyday electrical de
 
+- Will Your Codex Limit Last Until Friday? A Switchyard Forecast Test
+  URL: https://abvx.xyz/writing/videos/_TVA9MXywFU
+  Summary: Will 40% of your Codex limit last until Friday? We ran Switchyard’s forecast code with two fictional projects. One gets to Friday with room to spare. The other runs out on Wednesday night. Both start with exactly the sam
+
 - Hyper3D Rodin Gets AI Retopology: Clean Low-Poly Meshes in 20 Seconds?
   URL: https://abvx.xyz/writing/videos/_V7WTXgW8gQ
   Summary: Deemos Tech just upgraded Hyper3D Rodin with a new Low-Poly mode designed to produce cleaner, more usable 3D meshes. And this is the part of AI-generated 3D that I've been waiting for. Beautiful geometry is one thing. A
@@ -1500,6 +1504,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - NVIDIA NeDO: Neural Cloth and Soft Body Simulation with Just 113K Parameters
   URL: https://abvx.xyz/writing/videos/iSiKmjbb2Kw
   Summary: What if a tiny neural network with just 113,574 parameters could outperform traditional physics solvers in complex cloth simulation? Researchers from NVIDIA and Dalian University of Technology have introduced Neural Defo
+
+- GPT-6.3 Astra Reconstructs the Lighthouse of Alexandria in Animated 3D
+  URL: https://abvx.xyz/writing/videos/ITwh3XYj7-8
+  Summary: While The Roveheart is in development, its creator decided to explore GPT-6.3 Astra as a tool for 3D modeling, character creation, animation, shading and cinematic production. The challenge was ambitious: reconstruct one
 
 - 12 Tools to Fix AI Design Slop: UI Components, Motion & DESIGN.md
   URL: https://abvx.xyz/writing/videos/ivSAJBjeOuA

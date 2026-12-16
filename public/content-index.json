@@ -12349,7 +12349,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T00:49:27.039Z",
+      "updatedAt": "2026-12-16T08:23:05.545Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23125,6 +23125,42 @@
       "links": [],
       "publishedAt": "2026-12-15",
       "updatedAt": "2026-12-15",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #113 — What We Keep Investing In",
+      "summary": "Ten translated notebook fragments on what we keep investing in.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-113-what-we-keep-investing-in",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "related": []
+    },
+    {
+      "type": "writing",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": null,
+      "status": "live",
+      "title": "Psychology Notebook #114 — Staying With the Life We Have",
+      "summary": "Ten translated notebook fragments on staying with the life we have.",
+      "language": "en",
+      "canonicalUrl": "https://abvx.xyz/writing/psychology-notebook-114-staying-with-the-life-we-have",
+      "tags": [
+        "psychology-notebook"
+      ],
+      "links": [],
+      "publishedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
       "related": []
     },
     {

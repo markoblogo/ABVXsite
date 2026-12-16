@@ -12372,7 +12372,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T10:36:37.988Z",
+      "updatedAt": "2026-12-16T11:11:41.712Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15754,6 +15754,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "GPT-6.3 Astra as an AI Lie Detector: Can Artificial Intelligence Tell When You’re Lying?",
+      "summary": "Apparently, GPT-6.3 Astra is now being tested as an AI-powered lie detector. With native audio and video understanding, multimodal AI can analyze facial expressions, body language, vocal intonation and subtle behavioral ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/FN0gunwz9jY",
+      "publishedAt": "2026-12-16T10:52:29.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=FN0gunwz9jY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "GPT-6.3 Astra Attempts to Recover a Smartphone Passcode From Video",
       "summary": "Another unsettling demonstration of GPT-6.3 Astra's video understanding capabilities. In this experiment, the AI model reportedly identifies a smartphone passcode by analyzing a video recording. Following recent experime",
       "canonicalUrl": "https://abvx.xyz/writing/videos/DGBBSd18ec0",
@@ -17282,6 +17305,29 @@
         }
       ],
       "collection": "kitchen-notes"
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How OpenAI Astra Tracked a Tennis Ball in 3D With One Camera",
+      "summary": "How can one camera tell you how high a tennis ball cleared the net? OpenAI gave GPT-6.3 Astra a single view of a synthetic rally. We built a 3D court to show why two very different shots can look identical from behind th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-1UOQQg06EQ",
+      "publishedAt": "2026-12-16T11:06:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-1UOQQg06EQ"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",

@@ -77,6 +77,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/_ziZIZ9nj0w
   Summary: I opened creative developer Bruno Simon’s portfolio and ended up driving across the sea. This interactive browser world has roads, obstacles, playful objects and plenty of places to explore. In my recording, the keyboard
 
+- How OpenAI Astra Tracked a Tennis Ball in 3D With One Camera
+  URL: https://abvx.xyz/writing/videos/-1UOQQg06EQ
+  Summary: How can one camera tell you how high a tennis ball cleared the net? OpenAI gave GPT-6.3 Astra a single view of a synthetic rally. We built a 3D court to show why two very different shots can look identical from behind th
+
 - Claude Code Can Recreate Any Website Animation Frame by Frame | /reanimate
   URL: https://abvx.xyz/writing/videos/-8oBX51Y-cY
   Summary: Ever found an amazing animation on a website and wished you could recreate it in your own project? Not just something similar. The actual movement, timing, transitions, and visual effects. Meet /reanimate, a new open-sou
@@ -1080,6 +1084,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Did AI Find the SS Vedamore? Testing a WWI Shipwreck Claim
   URL: https://abvx.xyz/writing/videos/fH_TRIImOAY
   Summary: Did AI locate the SS Vedamore, a British merchant steamer lost off Ireland in 1917? Rohan Philip reports that about two and a half hours with Astra 6.3 led him to an unidentified wreck. We went back to a wartime telegram
+
+- GPT-6.3 Astra as an AI Lie Detector: Can Artificial Intelligence Tell When You’re Lying?
+  URL: https://abvx.xyz/writing/videos/FN0gunwz9jY
+  Summary: Apparently, GPT-6.3 Astra is now being tested as an AI-powered lie detector. With native audio and video understanding, multimodal AI can analyze facial expressions, body language, vocal intonation and subtle behavioral
 
 - This Landing Page Turns Into the App When You Scroll to the End
   URL: https://abvx.xyz/writing/videos/FNEre5wzJz8

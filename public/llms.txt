@@ -3221,6 +3221,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/XGivYH6Yzh4
   Summary: A fly’s wiring map, its body and its movement controller are different ingredients. A walking animation alone does not tell us how much each one contributes. This short overview looks at Mauricio Muñoz Arias’s November 2
 
+- Can You Make a Film Without AI Video Generators? 6 Tools Tested
+  URL: https://abvx.xyz/writing/videos/XGNniZ-Glp8
+  Summary: We tested six tools for filmmaking with code on a scene from ZERO CENSUS. Can a paper city, a glowing fingerprint and 30 frames of editing change how you hear a line of dialogue? We started with existing footage of Jun,
+
 - Alibaba Qwen-SVG: Generate Editable Images, Videos, Text and Audio as SVG Code
   URL: https://abvx.xyz/writing/videos/xHeGMZ1EiOw
   Summary: What if images, videos, typography, animation, speech, sound effects, and music could all be represented using a single editable code format? Alibaba's Qwen team has introduced Qwen-SVG, a new approach to multimodal cont

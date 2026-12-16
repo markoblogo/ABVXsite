@@ -10464,6 +10464,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Make a Film Without AI Video Generators? 6 Tools Tested",
+      "summary": "We tested six tools for filmmaking with code on a scene from ZERO CENSUS. Can a paper city, a glowing fingerprint and 30 frames of editing change how you hear a line of dialogue? We started with existing footage of Jun, ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/XGNniZ-Glp8",
+      "publishedAt": "2026-12-16T18:58:53.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=XGNniZ-Glp8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Read This Screen Recording? 360p vs 720p in a 6-Label Test",
       "summary": "Can you read the last line on the moving screen? Try writing it down before the answer appears. Then watch the third row. A single character changes what our software thinks the operator should select. We exported the sa",
       "canonicalUrl": "https://abvx.xyz/writing/videos/Z33KcHqpHbg",
@@ -12418,7 +12441,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T16:11:10.332Z",
+      "updatedAt": "2026-12-16T19:08:50.666Z",
       "tags": [],
       "links": [],
       "related": []

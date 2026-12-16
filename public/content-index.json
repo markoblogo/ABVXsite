@@ -10165,6 +10165,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can GPT-6.3 Astra Read Passwords From Eye Reflections? A Disturbing AI Experiment",
+      "summary": "Remember those Hollywood spy movies where investigators recover confidential information from tiny reflections in someone's eyes? A recent experiment suggests that this science fiction scenario may be getting closer to r",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/IbnSdljcA-E",
+      "publishedAt": "2026-12-16T10:17:24.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=IbnSdljcA-E"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can Hair Dye Become a Brain Sensor? The eHair Experiment",
       "summary": "Researchers turned ordinary hair into part of an EEG electrode. Could a future brain sensor use your hairstyle instead of fighting it? Here is what the eHair study demonstrated—and what a human version would still need t",
       "canonicalUrl": "https://abvx.xyz/writing/videos/BRO2wVHQnjI",
@@ -12349,7 +12372,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T08:23:05.545Z",
+      "updatedAt": "2026-12-16T10:36:37.988Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15721,6 +15744,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=laqCGxM9_es"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Attempts to Recover a Smartphone Passcode From Video",
+      "summary": "Another unsettling demonstration of GPT-6.3 Astra's video understanding capabilities. In this experiment, the AI model reportedly identifies a smartphone passcode by analyzing a video recording. Following recent experime",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/DGBBSd18ec0",
+      "publishedAt": "2026-12-16T10:22:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=DGBBSd18ec0"
         }
       ],
       "related": []

@@ -893,6 +893,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/dD4bzOiqGM8
   Summary: I'm testing the new Kling 4.5 Preview, and the initial results suggest that this could be a genuine breakthrough in AI video quality. My preferred approach is to give ChatGPT the Kling prompting documentation and ask it
 
+- GPT-6.3 Astra Attempts to Recover a Smartphone Passcode From Video
+  URL: https://abvx.xyz/writing/videos/DGBBSd18ec0
+  Summary: Another unsettling demonstration of GPT-6.3 Astra's video understanding capabilities. In this experiment, the AI model reportedly identifies a smartphone passcode by analyzing a video recording. Following recent experime
+
 - Krea AI Reveals Its Agentic Video Workflow | Claude, Figma & After Effects Automation
   URL: https://abvx.xyz/writing/videos/dgLDRwH2g5E
   Summary: What if AI agents could handle an entire motion design project, from the first storyboard to the final After Effects render? Not just generate a few video clips. Actually work with professional creative software, build c
@@ -1396,6 +1400,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Google Search Console SEO Trick: Find Long-Tail Keywords with Regex and Improve Rankings
   URL: https://abvx.xyz/writing/videos/IAVe_P2QDVY
   Summary: Want to improve your website's SEO without paying for expensive keyword research tools? Google Search Console already contains valuable information about the questions your potential visitors are asking Google. With a si
+
+- Can GPT-6.3 Astra Read Passwords From Eye Reflections? A Disturbing AI Experiment
+  URL: https://abvx.xyz/writing/videos/IbnSdljcA-E
+  Summary: Remember those Hollywood spy movies where investigators recover confidential information from tiny reflections in someone's eyes? A recent experiment suggests that this science fiction scenario may be getting closer to r
 
 - Nice Airport to Menton: Bus or Train? | French Riviera Guide
   URL: https://abvx.xyz/writing/videos/ih43aF1zeaM

@@ -2385,7 +2385,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!5MNe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a3459ae-425b-4c28-889d-2fc61095d63c_1536x1024.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!0jng!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2dc60e1a-9617-42a3-a8fb-e2437930db48_1536x1024.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2865,7 +2865,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!5MNe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a3459ae-425b-4c28-889d-2fc61095d63c_1536x1024.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!0jng!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2dc60e1a-9617-42a3-a8fb-e2437930db48_1536x1024.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -12406,6 +12406,17 @@
       "coverImage": "https://i.ytimg.com/vi/ZQTORLBw9Zs/hqdefault.jpg",
       "videoDescription": "One seed. One last drop of water. A greenhouse running out of power.\n\nThe Last Seed is a 48-second animated short about fragile hope and a small chance to begin again. A seed takes root in dry soil, a failing roof mechanism struggles to move, and the weather outside becomes part of the story.\n\nNo dialogue: movement, light, rain, mechanical sounds and an original musical score carry the film from loneliness and tension toward renewal.\n\nCreated by Anton Biletskiy-Volokh with Blender and Framewright — my project for repeatable, agent-assisted video production.\nFramewright: https://github.com/markoblogo/framewright\nMore of my work: https://abvx.xyz/\n\nSound credits — CC0 recordings, edited and mixed for this film:\n“Metal Door Squeaking 8 (Medium)” by MathewHenry\nhttps://freesound.org/people/MathewHenry/sounds/700705/\n“creaky ratchet.aiff” by cartoonrob\nhttps://freesound.org/people/cartoonrob/sounds/588466/\nOriginal music and additional sound design were composed and assembled locally for this production.\n\n#AnimatedShortFilm #BlenderAnimation #TheLastSeed",
       "addedAt": "2026-10-30T12:43:05.877Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Black Swan: First Look at a Mysterious New AI Video Generation Model",
+      "url": "https://www.youtube.com/watch?v=zsIi-jjXDTQ",
+      "publishedAt": "2026-12-16T21:07:44.000Z",
+      "excerpt": "A mysterious new AI video generation model called Black Swan has surfaced online. This video brings together several of its early demonstration clips, offering a first look at its visual quality, motion, cinematic capabi",
+      "coverImage": "https://i.ytimg.com/vi/zsIi-jjXDTQ/hqdefault.jpg",
+      "videoDescription": "A mysterious new AI video generation model called Black Swan has surfaced online.\n\nThis video brings together several of its early demonstration clips, offering a first look at its visual quality, motion, cinematic capabilities and creative potential.\n\nWith Seedance 2.6, Kling 4.5, HappyWan and PixVerse V7 pushing the boundaries of generative video, another potential competitor is entering the picture.\n\nThe developer, technical specifications, pricing and public availability of Black Swan have yet to be confirmed.\n\nFor now, let's see what the model can do.\n\n#BlackSwan #AIVideo #AIFilmmaking #GenerativeAI #VideoGeneration #ArtificialIntelligence #AINews",
+      "addedAt": "2026-12-16T21:11:30.189Z",
       "addedAtBasis": "observed"
     },
     {

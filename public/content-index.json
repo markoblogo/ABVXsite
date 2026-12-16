@@ -9546,6 +9546,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Black Swan: First Look at a Mysterious New AI Video Generation Model",
+      "summary": "A mysterious new AI video generation model called Black Swan has surfaced online. This video brings together several of its early demonstration clips, offering a first look at its visual quality, motion, cinematic capabi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/zsIi-jjXDTQ",
+      "publishedAt": "2026-12-16T21:07:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=zsIi-jjXDTQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Blend Online: Real-Time Multiplayer Collaboration in Blender",
       "summary": "What if Blender worked like Google Docs, allowing multiple 3D artists to edit the same scene at the same time? Blend Online is a new Blender add-on developed by Pamir Bal that introduces real-time multiplayer collaborati",
       "canonicalUrl": "https://abvx.xyz/writing/videos/46Uv1zGXIUg",
@@ -12441,7 +12464,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T20:50:39.455Z",
+      "updatedAt": "2026-12-16T21:11:30.189Z",
       "tags": [],
       "links": [],
       "related": []

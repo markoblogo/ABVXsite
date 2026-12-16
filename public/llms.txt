@@ -2513,6 +2513,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/R5LPqd1CvyQ
   Summary: What can a computer built with living neurons recognize? This source-led explainer looks at Princeton’s 3D-MIND: a cultured neural network integrated with flexible electronics, electrical stimulation and a trained readou
 
+- How Does a MacBook Know Its Lid Is Moving? The Lid Angle Sensor
+  URL: https://abvx.xyz/writing/videos/R7EE8KczGHg
+  Summary: How does a MacBook know its lid is moving before it closes? We read the lid angle sensor on a MacBook Air and recorded two movements by hand. The same 50 degrees of travel took about 2.11 seconds on the first pass and 0.
+
 - Telegram Dictator Beta: New AI Agent Harness for macOS with Telegram Chat Integration
   URL: https://abvx.xyz/writing/videos/R7tLy8WPIyg
   Summary: Telegram has released the beta version of Dictator, its new AI agent harness for macOS. Following an earlier demonstration of the project, users can now install the application and explore its integration with Telegram c

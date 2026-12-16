@@ -12395,7 +12395,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T12:28:04.885Z",
+      "updatedAt": "2026-12-16T13:21:40.234Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17247,6 +17247,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=wHOpypqPyCs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How Does a MacBook Know Its Lid Is Moving? The Lid Angle Sensor",
+      "summary": "How does a MacBook know its lid is moving before it closes? We read the lid angle sensor on a MacBook Air and recorded two movements by hand. The same 50 degrees of travel took about 2.11 seconds on the first pass and 0.",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/R7EE8KczGHg",
+      "publishedAt": "2026-12-16T13:15:37.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=R7EE8KczGHg"
         }
       ],
       "related": []

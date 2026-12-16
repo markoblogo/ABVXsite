@@ -12487,7 +12487,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T23:09:32.135Z",
+      "updatedAt": "2026-12-16T23:35:54.118Z",
       "tags": [],
       "links": [],
       "related": []
@@ -26503,6 +26503,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=lqZj_A4WL-I"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Shopify Editions Fall 2026 | Why These Release Notes Feel Like a Galaxy",
+      "summary": "Shopify Editions Fall 2026 turns release notes into a galaxy you can explore. Pick a dot and the busy map clears, leaving one feature in the center and a handful of connections to follow. But what happens when you know e",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Da4Y-RfnbiM",
+      "publishedAt": "2026-12-16T23:30:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Da4Y-RfnbiM"
         }
       ],
       "related": []

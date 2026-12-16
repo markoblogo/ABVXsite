@@ -225,6 +225,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/20s-xWA4tag
   Summary: Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea
 
+- Hugging Face Diffusers.js: Run AI Image, Video and Music Models Locally With WebGPU
+  URL: https://abvx.xyz/writing/videos/22axMkoHr6c
+  Summary: Hugging Face introduces Diffusers.js, a JavaScript library that brings generative AI models directly into the browser using WebGPU. Generate images, videos and music on your own GPU without a backend server, Python envir
+
 - Perfect’s $70M Bet: An AI Video Feed Made Just for You
   URL: https://abvx.xyz/writing/videos/2bf5fBEFtJY
   Summary: Perfect wants to generate a personalized AI video feed instead of choosing from videos that already exist. Its $70M seed round starts with shopping—but would a video made just for you be more useful, or simply more persu
@@ -852,6 +856,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - She Made a Short Film to Get Hired. It Went Viral With 2.7M Views
   URL: https://abvx.xyz/writing/videos/CptYVxnfa0o
   Summary: Quick question: When did applying for a job start requiring an autobiographical short film? Because apparently, sending a résumé and a portfolio isn't enough anymore. Meet Darshita Patankar, a visual designer who decided
+
+- OpenAI Skydive Reverse-Engineers Software and Builds Alternatives in Minutes
+  URL: https://abvx.xyz/writing/videos/CPVw_GwOL4w
+  Summary: OpenAI Skydive is already demonstrating something potentially more disruptive than conventional desktop automation: autonomous software reverse engineering. Instead of relying on the traditional screenshot-and-click loop
 
 - Funeral Tech in China: An Animated Send-Off and a Live Band #FuneralTech #UnexpectedTech
   URL: https://abvx.xyz/writing/videos/cpyETjvPhR8

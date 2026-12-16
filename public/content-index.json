@@ -12395,7 +12395,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T14:12:43.588Z",
+      "updatedAt": "2026-12-16T14:22:04.392Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17680,6 +17680,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Hugging Face Diffusers.js: Run AI Image, Video and Music Models Locally With WebGPU",
+      "summary": "Hugging Face introduces Diffusers.js, a JavaScript library that brings generative AI models directly into the browser using WebGPU. Generate images, videos and music on your own GPU without a backend server, Python envir",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/22axMkoHr6c",
+      "publishedAt": "2026-12-16T14:10:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=22axMkoHr6c"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Hugging Face PyBot: 1,000 AI Agents Built a Chatbot Without an LLM",
       "summary": "Hugging Face just released PyBot, a chatbot built entirely from Python rules by a swarm of more than 1,000 AI agents. No neural networks. No model weights. No transformers. No training. Just 640,000 lines of Python. And ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/EW7VBWM4EPA",
@@ -21853,6 +21876,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=-o4L46K5Wgs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI Skydive Reverse-Engineers Software and Builds Alternatives in Minutes",
+      "summary": "OpenAI Skydive is already demonstrating something potentially more disruptive than conventional desktop automation: autonomous software reverse engineering. Instead of relying on the traditional screenshot-and-click loop",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/CPVw_GwOL4w",
+      "publishedAt": "2026-12-16T14:17:20.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=CPVw_GwOL4w"
         }
       ],
       "related": []

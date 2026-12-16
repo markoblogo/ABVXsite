@@ -12395,7 +12395,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T11:21:00.916Z",
+      "updatedAt": "2026-12-16T12:15:53.533Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12995,6 +12995,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=qggHinBTIC4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Do Heavy Metal Drummers Die More Often? The Spinal Tap Study",
+      "summary": "Are heavy metal drummers cursed? Two researchers put a running joke from This Is Spinal Tap to the test using records for 614,340 musicians. The surprise in The BMJ’s Christmas issue was who stood out when they compared ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/LpaBLiupQPg",
+      "publishedAt": "2026-12-16T11:40:35.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=LpaBLiupQPg"
         }
       ],
       "related": []

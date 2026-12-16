@@ -2385,7 +2385,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!0jng!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2dc60e1a-9617-42a3-a8fb-e2437930db48_1536x1024.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2865,7 +2865,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!0jng!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2dc60e1a-9617-42a3-a8fb-e2437930db48_1536x1024.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -11063,6 +11063,17 @@
       "coverImage": "https://i.ytimg.com/vi/v0mYGvMZ6I0/hqdefault.jpg",
       "videoDescription": "What if a car crash simulation that can take up to 24 hours could give engineers a first prediction in seconds? Mistral Crash Dynamics, aka Crashtral, is a physics foundation model that predicts how a whole vehicle deforms over the course of a frontal impact. It estimates displacement, stress, and permanent deformation, frame by frame.\n\nMistral’s largest Crashtral model has 1.5 billion parameters and was pretrained on 40,000 full-vehicle crash simulations across eight vehicles. The company reports millimeter-scale displacement accuracy on benchmark cases and support for production meshes with more than 20 million nodes. In one test on a finer mesh, the pretrained model needed 18 times fewer simulations than training from scratch to reach the same displacement accuracy.\n\nThe payoff is faster design iteration: engineers can screen more variants before running detailed finite element analysis (FEA) and physical crash tests. If you’re wondering about Blender, so am I. For now, what Mistral has shown is a browser demo, not a Blender plug-in. Open weights are planned for January 2027.\n\nMistral announcement and interactive demo:\nhttps://mistral.ai/news/mistral-crash-dynamics\n\nCrashtral research paper:\nhttps://arxiv.org/abs/2612.04257\n\n#MistralAI #Crashtral #CrashSimulation",
       "addedAt": "2026-12-03T16:54:07.352Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Dad Used a Drone to Hang Christmas Lights 🎄 #Drone #ChristmasLights #DadHumor",
+      "url": "https://www.youtube.com/watch?v=v1pT3ALkIJM",
+      "publishedAt": "2026-12-16T20:20:36.000Z",
+      "excerpt": "The ladder came up short. Dad called in air support. Watch the string of Christmas lights under the quadcopter. Follow it down to the tree, then keep an eye on the ladder. A comedy edit with fictional narration. The spli",
+      "coverImage": "https://i.ytimg.com/vi/v1pT3ALkIJM/hqdefault.jpg",
+      "videoDescription": "The ladder came up short. Dad called in air support.\n\nWatch the string of Christmas lights under the quadcopter. Follow it down to the tree, then keep an eye on the ladder.\n\nA comedy edit with fictional narration. The split screen pairs two moments from the same recording.\n\nMusic: AI Logic — FreeDJ Loop-Slip Edit 01\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/",
+      "addedAt": "2026-12-16T20:36:33.896Z",
       "addedAtBasis": "observed"
     },
     {

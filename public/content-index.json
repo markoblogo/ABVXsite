@@ -12441,7 +12441,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T20:12:23.948Z",
+      "updatedAt": "2026-12-16T20:36:33.896Z",
       "tags": [],
       "links": [],
       "related": []
@@ -12672,6 +12672,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=gzJKkAVAZsM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Dad Used a Drone to Hang Christmas Lights 🎄 #Drone #ChristmasLights #DadHumor",
+      "summary": "The ladder came up short. Dad called in air support. Watch the string of Christmas lights under the quadcopter. Follow it down to the tree, then keep an eye on the ladder. A comedy edit with fictional narration. The spli",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/v1pT3ALkIJM",
+      "publishedAt": "2026-12-16T20:20:36.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=v1pT3ALkIJM"
         }
       ],
       "related": []

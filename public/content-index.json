@@ -7994,6 +7994,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "ACE Music V1 Flash: Open-Source Suno Alternative Tested Locally in ComfyUI",
+      "summary": "ACE Music V1 Flash might be one of the most compelling open-source alternatives to Suno for local AI music generation. The developers behind ACE-Step have introduced a more advanced music generation family: the proprieta",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-nCANOKPlgM",
+      "publishedAt": "2026-12-16T22:44:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-nCANOKPlgM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "ACE Music V1 Flash: Open-Weight AI Music Generation on Your PC with Just 8GB VRAM",
       "summary": "Is it finally time to stop paying monthly subscriptions for AI music generation? The ACE Music team has released ACE Music V1 Flash, a powerful open-weight music generation model designed to create complete songs directl",
       "canonicalUrl": "https://abvx.xyz/writing/videos/bFwE1QRJ9rU",
@@ -12464,7 +12487,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T22:10:15.916Z",
+      "updatedAt": "2026-12-16T22:50:30.462Z",
       "tags": [],
       "links": [],
       "related": []

@@ -3190,6 +3190,17 @@
     },
     {
       "source": "youtube",
+      "title": "ACE Music V1 Flash: Open-Source Suno Alternative Tested Locally in ComfyUI",
+      "url": "https://www.youtube.com/watch?v=-nCANOKPlgM",
+      "publishedAt": "2026-12-16T22:44:21.000Z",
+      "excerpt": "ACE Music V1 Flash might be one of the most compelling open-source alternatives to Suno for local AI music generation. The developers behind ACE-Step have introduced a more advanced music generation family: the proprieta",
+      "coverImage": "https://i.ytimg.com/vi/-nCANOKPlgM/hqdefault.jpg",
+      "videoDescription": "ACE Music V1 Flash might be one of the most compelling open-source alternatives to Suno for local AI music generation.\n\nThe developers behind ACE-Step have introduced a more advanced music generation family: the proprietary cloud-based ACE Music V1 and the open-source ACE Music V1 Flash, optimized for GPUs with just 8 GB of VRAM.\n\nBoth models support:\n• Music generation up to 10 minutes.\n• Stereo audio at 48 kHz.\n• Vocals in 30 languages, including Russian.\n• Editable composition plans using YAML and ABC musical notation.\n• Detailed control over musical structure, instrumentation and lyrics.\n\nUnlike conventional audio generation approaches, ACE Music first creates a symbolic representation of the composition before rendering the final audio.\n\nFlash also uses a looped transformer architecture based on Qwen3.5-2B, with 24 physical and 32 effective layers.\n\nComfyUI performance test on NVIDIA RTX 4090:\n• INT8 checkpoint: 6.9 GB.\n• VRAM consumption: approximately 7.1 GB.\n• Track duration: 3 minutes 40 seconds.\n• Generation time: 42 to 48 seconds.\n• Sampling steps: 15.\n\nThe reported listening tests reveal clear vocals, including Russian-language singing, expressive instrumentation, diverse musical structures and impressive prompt adherence. Spatial depth, vocal diversity and occasional mixing artifacts still leave room for improvement.\n\nACE Music V1 leads Suno v6 in the reported Artificial Analysis blind evaluations, while Flash offers competitive quality among open-source models.\n\nThe growing ecosystem already includes desktop applications, web interfaces, CLI tools, HTTP APIs, agent skills, Pinokio installation and ComfyUI workflows with MIDI and LoRA support.\n\nGenerate music locally, experiment with composition and keep creative control without depending on subscription-based music generation platforms.\n\nOfficial website:\nhttps://acemusic.ai/\n\nOnline demo:\nhttps://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash\n\nGitHub:\nhttps://github.com/ACE-Music/ACE-Music-V1-Flash\n\nModel weights:\nhttps://huggingface.co/ACE-Music/ACE-Music-V1-Flash\n\nAdvanced ComfyUI integration:\nhttps://github.com/pytraveler/ACE-Music-V1-Flash-ComfyUI\n\nPinokio:\nhttps://pinokio.co/apps/github-com-cocktailpeanut-ace-v1-flash-pinokio\n\n#ACEMusic #ACEStep #ComfyUI #AIMusic #LocalAI #OpenSourceAI #SunoAlternative #MusicProduction",
+      "addedAt": "2026-12-16T22:50:30.462Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "OpenAI Skydive in Action: Real-Time AI Computer Control Up to 26x Faster",
       "url": "https://www.youtube.com/watch?v=-o4L46K5Wgs",
       "publishedAt": "2026-12-14T19:28:45.000Z",

@@ -2377,6 +2377,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/PoOxfMsBP9E
   Summary: What if an AI company's website didn't just tell you what its product does, but actually let you experience it? Meet Giga AI, a customer support automation platform with a seriously impressive interactive website. And th
 
+- Why a Token Counter Is Not a Codex Bill | $10 vs. $7.60
+  URL: https://abvx.xyz/writing/videos/PoZxjfMHEsQ
+  Summary: Why does one million Codex tokens look like $10 in one calculation and $7.60 in another? We ran the Codex parser from Mood Code on one fictional coding record. A single line about cached input changes the estimate by $2.
+
 - Three.js r187 Is INSANE! 2 Billion Triangles at 60 FPS in a Browser | Claude Opus 5.5
   URL: https://abvx.xyz/writing/videos/pp8lubdLfNM
   Summary: Remember when rendering millions of polygons required expensive workstations, specialized software, and a considerable amount of patience? RenderMan veterans, this one's for you. Someone just built a browser-based 3D sce

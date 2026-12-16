@@ -12464,7 +12464,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T21:36:31.622Z",
+      "updatedAt": "2026-12-16T22:10:15.916Z",
       "tags": [],
       "links": [],
       "related": []
@@ -30764,6 +30764,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=qB9P3oFm6fg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why a Token Counter Is Not a Codex Bill | $10 vs. $7.60",
+      "summary": "Why does one million Codex tokens look like $10 in one calculation and $7.60 in another? We ran the Codex parser from Mood Code on one fictional coding record. A single line about cached input changes the estimate by $2.",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/PoZxjfMHEsQ",
+      "publishedAt": "2026-12-16T21:57:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=PoZxjfMHEsQ"
         }
       ],
       "related": []

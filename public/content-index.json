@@ -12418,7 +12418,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T15:36:02.262Z",
+      "updatedAt": "2026-12-16T16:11:10.332Z",
       "tags": [],
       "links": [],
       "related": []
@@ -30087,6 +30087,29 @@
           "relation": "same-project"
         }
       ]
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "We Tested 8 GPT-6.3 Astra Demos for Filmmaking. Which Ones Worked?",
+      "summary": "We tested eight GPT-6.3 Astra demos on real filmmaking tasks. Four earned a place in our studio. The biggest surprise came from a shot of Jun at a restaurant. A 3D scan reported 55,496 points, yet we could barely see her",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/5y_ab0vxvkw",
+      "publishedAt": "2026-12-16T16:08:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=5y_ab0vxvkw"
+        }
+      ],
+      "related": []
     },
     {
       "type": "working-story",

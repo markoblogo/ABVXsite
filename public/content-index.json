@@ -9362,6 +9362,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Bare-Metal AI Swarm: Three AI Agents Running Without an Operating System or CUDA",
+      "summary": "Three AI agents running directly on computer hardware, without Windows, Linux, CUDA or a conventional operating system. Developer Alexey Fateev demonstrates another remarkable experiment with his llm.asm project: a distr",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/O_lmikOtliA",
+      "publishedAt": "2026-12-16T14:22:52.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=O_lmikOtliA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Before You Let AI Rewrite Your Code, Capture One Result",
       "summary": "Before you let an AI assistant rewrite a legacy tool, save one result you can run again. A cleaner implementation can still change the answer—even by one cent. We use an original calculator demonstration to show why the ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/n5zeTdTZA-s",
@@ -12395,7 +12418,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T14:22:04.392Z",
+      "updatedAt": "2026-12-16T14:37:15.942Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14811,6 +14834,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "GenOffice: Free Microsoft Office Alternative Built for Humans and AI Agents",
+      "summary": "Genspark introduces GenOffice, a free alternative to Microsoft Office designed for both traditional productivity workflows and AI-powered document creation. GenOffice combines multiple editors into a single desktop appli",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/hDvrBePzC8s",
+      "publishedAt": "2026-12-16T14:34:52.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=hDvrBePzC8s"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Giga AI: A Stunning Interactive Website for AI Agents | Web Design & Motion Graphics",
       "summary": "What if an AI company's website didn't just tell you what its product does, but actually let you experience it? Meet Giga AI, a customer support automation platform with a seriously impressive interactive website. And th",
       "canonicalUrl": "https://abvx.xyz/writing/videos/PoOxfMsBP9E",
@@ -16181,6 +16227,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Cx0i6g5gMwU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Reconstructs Shredded Documents: Is Physical Privacy at Risk?",
+      "summary": "Even a paper shredder may no longer be enough to protect sensitive information. New demonstrations circulating on X reportedly show GPT-6.3 Astra reconstructing documents after they have been shredded. This follows sever",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/n1R5xfsYDBw",
+      "publishedAt": "2026-12-16T14:28:46.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=n1R5xfsYDBw"
         }
       ],
       "related": []

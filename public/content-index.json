@@ -12418,7 +12418,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T15:20:57.598Z",
+      "updatedAt": "2026-12-16T15:36:02.262Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16204,6 +16204,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=SgVGq9FsA4Y"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Reads Lips in Archived Football Footage: The Future of AI Privacy",
+      "summary": "You don't necessarily need a microphone to understand what someone is saying anymore. In this experiment, GPT-6.3 Astra analyzes archived footage from a football match and reportedly reconstructs what a spectator is sayi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/m2BTAlRwK8k",
+      "publishedAt": "2026-12-16T15:29:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=m2BTAlRwK8k"
         }
       ],
       "related": []
@@ -21726,7 +21749,7 @@
       "group": "YouTube",
       "status": "live",
       "title": "One Punch Man Season 3 vs Kling 4.5: Can AI Animation Beat the Original?",
-      "summary": "One Punch Man Season 3 vs Kling 4.5: Can AI Animation Beat the Original?",
+      "summary": "When One Punch Man Season 3 received widespread criticism for its animation quality, disappointed fans began organizing petitions and discussing independent reanimation projects. With the release of Kling 4.5 Preview, AI",
       "canonicalUrl": "https://abvx.xyz/writing/videos/aop0MNm1mPE",
       "publishedAt": "2026-12-16T15:20:39.000Z",
       "tags": [

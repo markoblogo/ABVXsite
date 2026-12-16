@@ -12395,7 +12395,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T13:21:40.234Z",
+      "updatedAt": "2026-12-16T14:12:43.588Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17099,6 +17099,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=xC-3gGs4bTs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How a Robot Saved 215 ms by Skipping One Video Step #Robotics #LeRobot #AI",
+      "summary": "A robot saved 215 milliseconds by skipping the last step of a video prediction. In Hugging Face's LeRobot benchmark, the median time to refill a precomputed action plan fell from 575 ms to 360 ms. Watch the two grippers ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/PvLxtPOxU38",
+      "publishedAt": "2026-12-16T13:57:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=PvLxtPOxU38"
         }
       ],
       "related": []

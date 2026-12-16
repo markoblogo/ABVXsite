@@ -2345,6 +2345,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/puzSHTiHyW8
   Summary: What if you could create an entire interactive 3D scene without opening Blender, writing Three.js code, or manually building every object? And what if you could edit the result directly inside ChatGPT? Meet the new Splin
 
+- How a Robot Saved 215 ms by Skipping One Video Step #Robotics #LeRobot #AI
+  URL: https://abvx.xyz/writing/videos/PvLxtPOxU38
+  Summary: A robot saved 215 milliseconds by skipping the last step of a video prediction. In Hugging Face's LeRobot benchmark, the median time to refill a precomputed action plan fell from 575 ms to 360 ms. Watch the two grippers
+
 - MakeMyClip vs Auto-Editor: Silence Removal and Retake Test
   URL: https://abvx.xyz/writing/videos/pxvPatcIsg8
   Summary: Can automatic video editing remove the pauses without keeping the wrong take? We tested MakeMyClip 0.7.0 and auto-editor on one controlled English recording, then checked an editable graphics workflow in a retained local

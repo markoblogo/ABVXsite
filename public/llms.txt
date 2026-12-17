@@ -3361,6 +3361,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/YCjVZhjXxWY
   Summary: n8n just launched Nod, a free, open-source desktop AI agent that can browse websites, use your apps, and complete real-world tasks on your computer. Think Claude Cowork, OpenAI Codex, or other autonomous AI assistants, b
 
+- Inside TONFELD: How Framewright Reviews ZERO CENSUS Frame by Frame
+  URL: https://abvx.xyz/writing/videos/YEk6wQTMyag
+  Summary: Did you see Jun open her eyes, or were you looking at the door? That tiny shift of attention is what we wanted to test in ZERO CENSUS. Here’s how we use TONFELD, the private media center we’re building at Framewright, to
+
 - Fast Anything: Speed Up Python by 116x with Rust, Claude Code and Codex
   URL: https://abvx.xyz/writing/videos/yeVG1Dy4CiA
   Summary: What if you could dramatically improve your application's performance by rewriting only its slowest functions in Rust, without migrating the entire codebase or even knowing Rust yourself? Fast Anything is a free, open-so

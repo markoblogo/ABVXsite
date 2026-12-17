@@ -12510,7 +12510,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-17T01:20:54.297Z",
+      "updatedAt": "2026-12-17T23:35:46.957Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18905,6 +18905,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=3d7q1QZ616w"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Inside TONFELD: How Framewright Reviews ZERO CENSUS Frame by Frame",
+      "summary": "Did you see Jun open her eyes, or were you looking at the door? That tiny shift of attention is what we wanted to test in ZERO CENSUS. Here’s how we use TONFELD, the private media center we’re building at Framewright, to",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/YEk6wQTMyag",
+      "publishedAt": "2026-12-17T23:23:55.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=YEk6wQTMyag"
         }
       ],
       "related": []

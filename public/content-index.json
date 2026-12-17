@@ -10556,6 +10556,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Spot What Changed in Evidence Required? #IndieHorror #SpotTheDifference #HorrorGame",
+      "summary": "Can you spot what changed in the kitchen? Evidence Required is a free browser horror game where you’re on vacation, someone has been in your house, and the police want five pieces of evidence. All you have are six securi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/GHU1xfbbZh4",
+      "publishedAt": "2026-12-17T01:20:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=GHU1xfbbZh4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Trust a Software Roadmap? Inside 4ier Zoo",
       "summary": "Most software roadmaps promise the future. 4ier Zoo also explains what its developer deliberately will not build. We explore the public workshop behind Elephant Walk, Meerkat Watch and the in-development Otter Idle. This",
       "canonicalUrl": "https://abvx.xyz/writing/videos/oV0I1VCD1l4",
@@ -12487,7 +12510,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-17T00:45:06.630Z",
+      "updatedAt": "2026-12-17T01:20:54.297Z",
       "tags": [],
       "links": [],
       "related": []

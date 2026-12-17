@@ -2909,6 +2909,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/u7HuTkQFvo4
   Summary: What if you could create a fully rigged and animated 3D creature in less than an hour? Not just a pretty 3D model. An actual character with a skeleton, swimming animations, and a convincing bite. This entire shark was cr
 
+- Meta Muse Video 2 and Image 2: Affordable AI Video Generation and Agentic Filmmaking
+  URL: https://abvx.xyz/writing/videos/U8bPd0A6ft0
+  Summary: Meta enters the next round of the generative video race with Muse Video 2 and Muse Image 2, introducing affordable multimodal generation and dedicated tools for agentic filmmaking. Muse Video 2 features: • Video generati
+
 - Gemini 4 AI Agents Made Quantum Algorithms Up to 290x Cheaper. Lean Verified the Results.
   URL: https://abvx.xyz/writing/videos/uCWXkLF9nkU
   Summary: Google DeepMind just used swarms of Gemini 4 AI agents to discover cheaper quantum algorithms. The biggest reported improvement? 290 TIMES lower resource cost for a quantum arithmetic routine. And here's the interesting

@@ -12487,7 +12487,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-16T23:35:54.118Z",
+      "updatedAt": "2026-12-17T00:45:06.630Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20256,6 +20256,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=kJtUvQzZUVg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Meta Muse Video 2 and Image 2: Affordable AI Video Generation and Agentic Filmmaking",
+      "summary": "Meta enters the next round of the generative video race with Muse Video 2 and Muse Image 2, introducing affordable multimodal generation and dedicated tools for agentic filmmaking. Muse Video 2 features: • Video generati",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/U8bPd0A6ft0",
+      "publishedAt": "2026-12-17T00:39:52.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=U8bPd0A6ft0"
         }
       ],
       "related": []

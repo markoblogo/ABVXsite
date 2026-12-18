@@ -1945,6 +1945,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/MfaQeGwm0Lg
   Summary: Someone built a sailing simulator, put the world's leading AI models behind the wheel, and discovered something fascinating about how these models actually solve problems. Or, more accurately, behind the rudder. Develope
 
+- GPT-6.3 Astra: AI Lip-Reading Analysis of Trump's 1992 Conversation With Jeffrey Epstein
+  URL: https://abvx.xyz/writing/videos/mfSbXQLaJk4
+  Summary: More than three decades later, archival footage of Donald Trump and Jeffrey Epstein is attracting renewed attention thanks to artificial intelligence. A viral video uses GPT-6.3 Astra to visualize a lip-reading interpret
+
 - Meta's Universal Brain Model: What It Can Actually Decode
   URL: https://abvx.xyz/writing/videos/MfsXBn0Q-Og
   Summary: Meta FAIR's Universal Brain Model uses a shared encoder for EEG, MEG, intracranial EEG, fMRI and fNIRS. The paper describes roughly 113,000 hours from 526 public studies and more than 35,000 people. This science overview

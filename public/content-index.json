@@ -12556,7 +12556,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T13:36:52.405Z",
+      "updatedAt": "2026-12-18T13:50:09.832Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16595,6 +16595,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=jU8g0r5kBDo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra: AI Lip-Reading Analysis of Trump's 1992 Conversation With Jeffrey Epstein",
+      "summary": "More than three decades later, archival footage of Donald Trump and Jeffrey Epstein is attracting renewed attention thanks to artificial intelligence. A viral video uses GPT-6.3 Astra to visualize a lip-reading interpret",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/mfSbXQLaJk4",
+      "publishedAt": "2026-12-18T13:36:06.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=mfSbXQLaJk4"
         }
       ],
       "related": []

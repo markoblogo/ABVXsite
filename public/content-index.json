@@ -12579,7 +12579,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T16:12:13.800Z",
+      "updatedAt": "2026-12-18T16:36:44.353Z",
       "tags": [],
       "links": [],
       "related": []
@@ -31086,6 +31086,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=DmsXZ73w-Eg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Who Trapped Whom? Tesla Cybercab vs. Cyclists #Cybercab #Robotaxi #Cycling",
+      "summary": "A group of cyclists circles a Tesla Cybercab. At first glance, the robotaxi looks trapped. Watch the riders again after the blue car passes. The Cybercab gets to sit there. Everyone else is doing laps. Now imagine a few ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/A6iPUeoXWeQ",
+      "publishedAt": "2026-12-18T16:22:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=A6iPUeoXWeQ"
         }
       ],
       "related": []

@@ -12510,7 +12510,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-17T23:35:46.957Z",
+      "updatedAt": "2026-12-18T03:13:36.552Z",
       "tags": [],
       "links": [],
       "related": []
@@ -31806,6 +31806,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=tdlC5eSYSdE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "ZERO CENSUS — Recovery | Episode 3 · Sci-Fi Short Film",
+      "summary": "Jun wakes up in a room she doesn’t recognise. A voice tells her where to put her finger. Her hand is already on its way. She knows how to use the equipment. She knows her name, too, until she thinks about where she heard",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/i-kJyej6Izc",
+      "publishedAt": "2026-12-18T02:55:28.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=i-kJyej6Izc"
         }
       ],
       "related": []

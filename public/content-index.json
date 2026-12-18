@@ -9247,6 +9247,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Astra Rebuilt Titanic in 26 Hours. Do the Elevators Work?",
+      "summary": "Can you call an elevator on a virtual Titanic, step inside and ride it down three decks? We tried it in RMS Titanic — A Shipboard Walk, a 3D reconstruction you can explore in a web browser. Watch the brass gates open, pi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/4dyHGSs0PvQ",
+      "publishedAt": "2026-12-18T15:54:54.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=4dyHGSs0PvQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Audio Out of Sync After Joining Clips? Check the Cut",
       "summary": "Audio out of sync after joining clips? Check where the first clip’s audio ends. In this 37-second video editing test, you can hear a 320 ms delay after the cut, then compare the same two clips before and after the fix. W",
       "canonicalUrl": "https://abvx.xyz/writing/videos/nhOBQe4YgBU",
@@ -12556,7 +12579,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T15:11:05.745Z",
+      "updatedAt": "2026-12-18T16:12:13.800Z",
       "tags": [],
       "links": [],
       "related": []
@@ -31201,6 +31224,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=uvM-jWwibOQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why Do These Robot Dogs Look Like Toys? #RobotDogs #Robotics #Quadrupeds",
+      "summary": "The first thing I noticed was the guns. The second was the little wheels. For some reason, the wheels bothered me more. Watch the nearest robot dog as the camera moves down the line. Each leg ends in a wheel, and the sam",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ZjD-BNQQ2pI",
+      "publishedAt": "2026-12-18T16:11:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ZjD-BNQQ2pI"
         }
       ],
       "related": []

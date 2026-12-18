@@ -11886,6 +11886,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Generates Thousands of Scientific Hypotheses: Anthropic Commits $100M to Research",
+      "summary": "In just two months, teams of Claude AI agents working with Anthropic scientists generated tens of thousands of potential discoveries in biology. Anthropic has now launched Claude Conjectures, a public catalog of promisin",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Ml3_340LgwY",
+      "publishedAt": "2026-12-18T13:01:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Ml3_340LgwY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Introduces Streamer Mode as Live Vibe Coding Becomes a New Content Genre",
       "summary": "Anthropic introduces a dedicated Streamer Mode for Claude, designed to hide sensitive information such as API keys, email addresses, payment details and other private data during live broadcasts. The timing is particular",
       "canonicalUrl": "https://abvx.xyz/writing/videos/aa9WfiucS9k",
@@ -12533,7 +12556,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T12:50:18.084Z",
+      "updatedAt": "2026-12-18T13:10:38.947Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13501,6 +13524,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=bE_ev4eW7Gc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "ElevenLabs Releases Eleven Lipsync: AI Video Dubbing With Lip Synchronization",
+      "summary": "ElevenLabs introduces Eleven Lipsync, a dedicated AI model for synchronizing lip movements with audio. Following the recent release of Eleven Dubbing v2.5, which supports more than 90 languages, ElevenLabs now offers a m",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/LGpR7P0826Y",
+      "publishedAt": "2026-12-18T13:06:01.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=LGpR7P0826Y"
         }
       ],
       "related": []

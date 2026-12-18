@@ -1809,6 +1809,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/LEuUaNL1R4A
   Summary: Remember when upscaling a short AI video meant waiting several minutes, or sometimes even longer? Well, things are getting considerably faster. ComfyUI just added support for RelayVSR, an open-source AI video upscaler ca
 
+- ElevenLabs Releases Eleven Lipsync: AI Video Dubbing With Lip Synchronization
+  URL: https://abvx.xyz/writing/videos/LGpR7P0826Y
+  Summary: ElevenLabs introduces Eleven Lipsync, a dedicated AI model for synchronizing lip movements with audio. Following the recent release of Eleven Dubbing v2.5, which supports more than 90 languages, ElevenLabs now offers a m
+
 - Magnitude: Run Qwen4 35B on a 4GB GPU | Local AI with VRAM, RAM and SSD Offloading
   URL: https://abvx.xyz/writing/videos/LI8iMRVblQQ
   Summary: What if your SSD could become an extension of your GPU memory, allowing you to run powerful AI models on hardware you already own? Magnitude is a free, open-source AI inference engine that distributes language model weig
@@ -1968,6 +1972,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Fable 5.2 Rebuilt Ancient Babylon in 8 Hours | Interactive 3D
   URL: https://abvx.xyz/writing/videos/mkLiCHl5DL0
   Summary: Claude Fable 5.2 spent eight hours recreating ancient Babylon as it might have looked around 600 BC, turning historical research into an interactive 3D world you can explore yourself. And the most interesting part? The A
+
+- Claude Generates Thousands of Scientific Hypotheses: Anthropic Commits $100M to Research
+  URL: https://abvx.xyz/writing/videos/Ml3_340LgwY
+  Summary: In just two months, teams of Claude AI agents working with Anthropic scientists generated tens of thousands of potential discoveries in biology. Anthropic has now launched Claude Conjectures, a public catalog of promisin
 
 - GPT-6.3 Astra Reconstructs Typed Text from Video: A New AI Privacy Risk?
   URL: https://abvx.xyz/writing/videos/MLWesy_rC4s

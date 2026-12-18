@@ -7832,6 +7832,17 @@
     },
     {
       "source": "youtube",
+      "title": "ElevenLabs Releases Eleven Lipsync: AI Video Dubbing With Lip Synchronization",
+      "url": "https://www.youtube.com/watch?v=LGpR7P0826Y",
+      "publishedAt": "2026-12-18T13:06:01.000Z",
+      "excerpt": "ElevenLabs introduces Eleven Lipsync, a dedicated AI model for synchronizing lip movements with audio. Following the recent release of Eleven Dubbing v2.5, which supports more than 90 languages, ElevenLabs now offers a m",
+      "coverImage": "https://i.ytimg.com/vi/LGpR7P0826Y/hqdefault.jpg",
+      "videoDescription": "ElevenLabs introduces Eleven Lipsync, a dedicated AI model for synchronizing lip movements with audio.\n\nFollowing the recent release of Eleven Dubbing v2.5, which supports more than 90 languages, ElevenLabs now offers a more complete workflow for audiovisual localization.\n\nCreators can combine multilingual dubbing, voice preservation and lip synchronization within the same ecosystem.\n\nEleven Lipsync positions itself alongside leading lip synchronization models such as Sync 3.\n\nThe model is already available through:\n• ElevenAPI.\n• ElevenCreative.\n• ElevenLabs MCP for integration with AI agents.\n\nThis is particularly interesting for filmmakers, content creators, virtual characters, multilingual advertising and automated video localization workflows.\n\nOfficial announcement and demonstrations:\nhttps://x.com/ElevenLabs/status/2133598182601072837\n\nOfficial website:\nhttps://elevenlabs.io/\n\n#ElevenLabs #ElevenLipsync #AILipSync #AIDubbing #AIFilmmaking #VideoLocalization #GenerativeAI",
+      "addedAt": "2026-12-18T13:10:38.947Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Magnitude: Run Qwen4 35B on a 4GB GPU | Local AI with VRAM, RAM and SSD Offloading",
       "url": "https://www.youtube.com/watch?v=LI8iMRVblQQ",
       "publishedAt": "2026-12-06T16:18:44.000Z",
@@ -8268,6 +8279,17 @@
       "coverImage": "https://i.ytimg.com/vi/mkLiCHl5DL0/hqdefault.jpg",
       "videoDescription": "Claude Fable 5.2 spent eight hours recreating ancient Babylon as it might have looked around 600 BC, turning historical research into an interactive 3D world you can explore yourself.\n\nAnd the most interesting part? The AI did much more than simply generate a beautiful scene.\n\nI asked Claude Fable 5.2 to reconstruct ancient Babylon, and it worked through an extended process of research, visual analysis, and 3D development.\n\nHere's what made this experiment interesting:\n\n• Eight hours of AI work: an extended development session focused on building a historical environment.\n\n• Autonomous research: Claude searched for historical documents, architectural references, and engineering drawings.\n\n• Historical reconstruction: the project attempts to recreate Babylon around 600 BC, during the Neo-Babylonian period.\n\n• Visual verification: the model compared rendered results against reference material, including pixel-level checks.\n\n• Interactive 3D environment: the result isn't just a static AI-generated image or a prerecorded video. You can explore the reconstruction yourself.\n\n• Long-running AI development: Fable 5.2 combined research, implementation, and iterative visual refinement within one extended task.\n\nThe bigger story isn't whether every building looks historically perfect.\n\nIt's that AI coding agents are becoming capable of constructing entire explorable environments while researching and checking their own work.\n\nImagine applying this approach to historical cities, archaeological reconstructions, virtual museums, educational simulations, or game-world prototyping.\n\nOf course, this is an AI-generated interpretation of ancient Babylon, not an academically verified reconstruction. Historical accuracy depends on the quality of the sources and the assumptions made during development.\n\nBut as an experiment in autonomous world building, it's a fascinating demonstration of what long-running AI agents can already accomplish.\n\nEXPLORE ANCIENT BABYLON YOURSELF:\nhttps://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28\n\nWould you like to explore ancient Rome, medieval Constantinople, or another lost city recreated by AI?\n\n#ClaudeFable52 #AncientBabylon #AIWorldBuilding",
       "addedAt": "2026-11-12T15:37:40.739Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Claude Generates Thousands of Scientific Hypotheses: Anthropic Commits $100M to Research",
+      "url": "https://www.youtube.com/watch?v=Ml3_340LgwY",
+      "publishedAt": "2026-12-18T13:01:21.000Z",
+      "excerpt": "In just two months, teams of Claude AI agents working with Anthropic scientists generated tens of thousands of potential discoveries in biology. Anthropic has now launched Claude Conjectures, a public catalog of promisin",
+      "coverImage": "https://i.ytimg.com/vi/Ml3_340LgwY/hqdefault.jpg",
+      "videoDescription": "In just two months, teams of Claude AI agents working with Anthropic scientists generated tens of thousands of potential discoveries in biology.\n\nAnthropic has now launched Claude Conjectures, a public catalog of promising scientific ideas, alongside a research funding program worth up to $100 million.\n\nAmong the most fascinating hypotheses:\n\n• A potential 23rd amino acid used in protein synthesis.\n• Previously unknown genetic codes that may challenge fundamental assumptions in biology.\n• An overlooked family of genes that could explain the extraordinary sense of smell in sharks.\n• Potential natural genome-editing mechanisms.\n• A previously overlooked gene expressed in the human brain.\n• Possible self-splicing proteins in animals.\n\nAnthropic's laboratory has already obtained preliminary experimental evidence supporting four of its conjectures.\n\nSelected research projects can receive $120,000 in funding and an additional $100,000 in Claude credits.\n\nThese are not confirmed scientific discoveries. Each conjecture requires independent experimental validation.\n\nBut the implications are remarkable. AI agents may fundamentally accelerate scientific discovery by identifying promising research directions across enormous existing datasets.\n\nThe bottleneck could increasingly shift from generating scientific ideas to experimentally testing them.\n\nAnd it's still 2026.\n\nOfficial announcement:\nhttps://www.anthropic.com/conjectures\n\nPublic catalog of potential discoveries:\nhttps://conjectures.claude.com/\n\n#Claude #Anthropic #ClaudeConjectures #AIForScience #ScientificDiscovery #Biotechnology #Genomics #ArtificialIntelligence",
+      "addedAt": "2026-12-18T13:10:38.947Z",
       "addedAtBasis": "observed"
     },
     {

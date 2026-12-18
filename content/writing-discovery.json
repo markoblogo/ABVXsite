@@ -4620,6 +4620,17 @@
     },
     {
       "source": "youtube",
+      "title": "TITS: An AI Model for Realistic Breast Physics and Soft Tissue Simulation",
+      "url": "https://www.youtube.com/watch?v=A7y9TwbhgZ4",
+      "publishedAt": "2026-12-18T14:23:37.000Z",
+      "excerpt": "Artificial intelligence is finally addressing humanity's most important problems. Meet TITS (Temporally Informed Tissue Simulation), a neural network designed to predict realistic soft tissue deformation and secondary bo",
+      "coverImage": "https://i.ytimg.com/vi/A7y9TwbhgZ4/hqdefault.jpg",
+      "videoDescription": "Artificial intelligence is finally addressing humanity's most important problems.\n\nMeet TITS (Temporally Informed Tissue Simulation), a neural network designed to predict realistic soft tissue deformation and secondary body motion in real time.\n\nDespite its deliberately amusing acronym, the project addresses a genuine challenge in computer graphics.\n\nTwo animated characters can have identical poses but completely different physical behavior depending on their previous movements. A person slowly crouching will exhibit different tissue dynamics from someone landing after a jump.\n\nBy accounting for motion history, inertia, oscillation and damping, neural simulation can produce more natural secondary motion than purely pose-based animation systems.\n\nPotential applications include:\n• Realistic character animation.\n• Soft body physics.\n• Digital humans and virtual characters.\n• Real-time game animation.\n• Computer graphics and VFX.\n\nWhether the author invented the acronym before or after developing the technology remains perhaps the most important unanswered scientific question.\n\nOriginal demonstration:\nhttps://x.com/Ubaste_the_cat/status/2133129936957481287\n\n#NeuralPhysics #SoftBodyPhysics #ComputerGraphics #CharacterAnimation #GameDevelopment #AIAnimation #VFX",
+      "addedAt": "2026-12-18T14:50:23.008Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Claude Introduces Streamer Mode as Live Vibe Coding Becomes a New Content Genre",
       "url": "https://www.youtube.com/watch?v=aa9WfiucS9k",
       "publishedAt": "2026-12-15T23:32:19.000Z",

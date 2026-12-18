@@ -641,6 +641,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/A6qioe2fJTA
   Summary: T3 Code has received a major update, bringing multi-repository projects, interactive remote infrastructure visualization, and hundreds of improvements to one of the most popular open-source AI coding harnesses. With appr
 
+- TITS: An AI Model for Realistic Breast Physics and Soft Tissue Simulation
+  URL: https://abvx.xyz/writing/videos/A7y9TwbhgZ4
+  Summary: Artificial intelligence is finally addressing humanity's most important problems. Meet TITS (Temporally Informed Tissue Simulation), a neural network designed to predict realistic soft tissue deformation and secondary bo
+
 - Claude Introduces Streamer Mode as Live Vibe Coding Becomes a New Content Genre
   URL: https://abvx.xyz/writing/videos/aa9WfiucS9k
   Summary: Anthropic introduces a dedicated Streamer Mode for Claude, designed to hide sensitive information such as API keys, email addresses, payment details and other private data during live broadcasts. The timing is particular

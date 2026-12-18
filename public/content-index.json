@@ -12556,7 +12556,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T14:11:31.149Z",
+      "updatedAt": "2026-12-18T14:50:23.008Z",
       "tags": [],
       "links": [],
       "related": []
@@ -29272,6 +29272,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=uyzSYiktQb0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "TITS: An AI Model for Realistic Breast Physics and Soft Tissue Simulation",
+      "summary": "Artificial intelligence is finally addressing humanity's most important problems. Meet TITS (Temporally Informed Tissue Simulation), a neural network designed to predict realistic soft tissue deformation and secondary bo",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/A7y9TwbhgZ4",
+      "publishedAt": "2026-12-18T14:23:37.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=A7y9TwbhgZ4"
         }
       ],
       "related": []

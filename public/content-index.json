@@ -12602,7 +12602,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T19:36:20.814Z",
+      "updatedAt": "2026-12-18T19:50:31.978Z",
       "tags": [],
       "links": [],
       "related": []
@@ -31293,6 +31293,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=PoZxjfMHEsQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why Did This 3D Print Need 12.4 g More PLA? | Blender Print Fix & Prep",
+      "summary": "How does a 3D figure gain 12.4 grams without changing shape? We sliced Jun from our series Zero Census twice. Turning on organic supports took the estimate from 32.23 g to 44.63 g and added about 82 minutes of machine ti",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/YlwkXJ5Db2Y",
+      "publishedAt": "2026-12-18T19:41:33.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=YlwkXJ5Db2Y"
         }
       ],
       "related": []

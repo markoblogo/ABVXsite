@@ -3461,6 +3461,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ylHBRyoPuaY
   Summary: Three identical opening frames. One 30 cm camera slide. In one shot the orange chair races past the door. In another, it barely moves. Which room would you say you could walk into? Watch the top of the orange headrest ag
 
+- Why Did This 3D Print Need 12.4 g More PLA? | Blender Print Fix & Prep
+  URL: https://abvx.xyz/writing/videos/YlwkXJ5Db2Y
+  Summary: How does a 3D figure gain 12.4 grams without changing shape? We sliced Jun from our series Zero Census twice. Turning on organic supports took the estimate from 32.23 g to 44.63 g and added about 82 minutes of machine ti
+
 - OpenAI Skydive Cloned Itself in 30 Minutes: Meet Freefall, an Open-Source Alternative
   URL: https://abvx.xyz/writing/videos/YMA3aZrFtok
   Summary: What happens when you ask OpenAI Skydive to reverse-engineer itself and build an open-source alternative? According to the developer, just 30 minutes later, with assistance from GPT-6.3 Astra and Claude Fable 5.2, the re

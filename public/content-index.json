@@ -12556,7 +12556,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T13:10:38.947Z",
+      "updatedAt": "2026-12-18T13:21:20.642Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22862,6 +22862,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=vAPgNupIp2s"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Physika: Open-Source Physics Engine for Blender and AI Agents Up to 22x Faster",
+      "summary": "Physika is a free, open-source physics engine designed for realistic simulations, Blender workflows and AI-driven 3D content creation. The project was inspired by problems encountered when AI agents generated complex Ble",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/YXDQQW8TncU",
+      "publishedAt": "2026-12-18T13:15:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=YXDQQW8TncU"
         }
       ],
       "related": []

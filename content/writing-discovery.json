@@ -12366,6 +12366,17 @@
     },
     {
       "source": "youtube",
+      "title": "Physika: Open-Source Physics Engine for Blender and AI Agents Up to 22x Faster",
+      "url": "https://www.youtube.com/watch?v=YXDQQW8TncU",
+      "publishedAt": "2026-12-18T13:15:21.000Z",
+      "excerpt": "Physika is a free, open-source physics engine designed for realistic simulations, Blender workflows and AI-driven 3D content creation. The project was inspired by problems encountered when AI agents generated complex Ble",
+      "coverImage": "https://i.ytimg.com/vi/YXDQQW8TncU/hqdefault.jpg",
+      "videoDescription": "Physika is a free, open-source physics engine designed for realistic simulations, Blender workflows and AI-driven 3D content creation.\n\nThe project was inspired by problems encountered when AI agents generated complex Blender scenes: unreliable collisions, overlapping objects and extremely long simulation times.\n\nBuilt on top of Jolt, a high-performance C++ physics engine, Physika introduces improved simulation capabilities for rigid bodies, material deformation and destruction.\n\nAccording to the developer, Physika can outperform Blender's Bullet physics engine by up to 22 times.\n\nPerformance benchmark: 145,000 falling dominoes.\n• Blender Bullet: 49 minutes.\n• Physika: 2 minutes 14 seconds.\n\nKey features:\n• High-performance rigid body simulations.\n• Material-specific destruction and deformation.\n• Realistic concrete fragmentation, glass shattering and wood splintering.\n• Friction and stress propagation.\n• Dedicated Blender plugin.\n• Python-based scene creation for AI agents.\n• USD animation export for Houdini, Unreal Engine, Maya and NVIDIA Omniverse.\n• Synthetic data generation for computer vision training.\n\nFuture development plans include smoke, fire, cloth and fluid simulations.\n\nPhysika is particularly interesting in the context of AI-generated animation, procedural filmmaking and agent-driven game development, where reliable physics remains one of the biggest challenges.\n\nFree and open source.\n\nGitHub:\nhttps://github.com/voyager-so/physika\n\n#Physika #Blender #PhysicsSimulation #JoltPhysics #OpenSource #AIAgents #UnrealEngine #ComputerGraphics",
+      "addedAt": "2026-12-18T13:21:20.642Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "xQc Builds a Roblox Game with AI: Is Creative Taste More Important Than Coding?",
       "url": "https://www.youtube.com/watch?v=yYEv0vRNTM4",
       "publishedAt": "2026-12-10T23:28:31.000Z",

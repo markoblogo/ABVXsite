@@ -10464,6 +10464,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can We 3D Print Jun in Just 4 Colors? | Blender Filament Test",
+      "summary": "A blue stripe disappears from Jun’s mechanical hand. The green ring goes with it. Both come back when we change the palette, using exactly the same number of filament colors. That tiny detail changed how we approached th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/GbgwOqnNJvE",
+      "publishedAt": "2026-12-18T19:22:29.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=GbgwOqnNJvE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Buy a French Vineyard With No Money?",
       "summary": "Could you buy a French vineyard without putting your own money down? We take the idea from an Instagram reel about business acquisitions and put it next to a real Safer listing near Duras. The asking price was €2.6 milli",
       "canonicalUrl": "https://abvx.xyz/writing/videos/Woi6ZaNdiMs",
@@ -12579,7 +12602,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T19:09:45.469Z",
+      "updatedAt": "2026-12-18T19:36:20.814Z",
       "tags": [],
       "links": [],
       "related": []

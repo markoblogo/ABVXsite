@@ -1229,6 +1229,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/g8YS4IsjCgY
   Summary: What if your entire family could have access to a private AI medical assistant running directly on your own computer, without sending sensitive health information to cloud-based services? A developer has created a local
 
+- Can We 3D Print Jun in Just 4 Colors? | Blender Filament Test
+  URL: https://abvx.xyz/writing/videos/GbgwOqnNJvE
+  Summary: A blue stripe disappears from Jun’s mechanical hand. The green ring goes with it. Both come back when we change the palette, using exactly the same number of filament colors. That tiny detail changed how we approached th
+
 - GPT-6.3 Astra: C++ vs Three.js for AI Video Rendering and Token Efficiency
   URL: https://abvx.xyz/writing/videos/gC49-zu_4_g
   Summary: Which technology should you choose when asking GPT-6.3 Astra to create a cinematic video entirely through code: Three.js or C++? A developer has conducted an interesting side-by-side comparison using the same AI model to

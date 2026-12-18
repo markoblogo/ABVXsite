@@ -12556,7 +12556,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T14:50:23.008Z",
+      "updatedAt": "2026-12-18T15:11:05.745Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18140,6 +18140,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Humanoit: Open-Source MetaHuman Alternative With Cloth Physics, Hair Grooming and MCP",
+      "summary": "One independent developer has created an impressive alternative to several professional 3D character creation tools. Humanoit, developed by Avetis Zakharyan, is an open-source character editor that combines features asso",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/9A4FRSf6X54",
+      "publishedAt": "2026-12-18T15:06:53.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=9A4FRSf6X54"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Humans Found a New Way to Argue With Self-Driving Cars #robotaxi #selfdriving",
       "summary": "When a robotaxi parks in the wrong place, there's no driver to yell at. So these guys found another solution: show the AI a STOP sign directly in front of its cameras. And the car appears to back away like it's seen a gh",
       "canonicalUrl": "https://abvx.xyz/writing/videos/UDa-NTgEB7M",
@@ -20827,6 +20850,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Monody AI DAW: Transform Songs Into Editable MIDI and Audio Stems",
+      "summary": "Monody, an AI-powered digital audio workstation for Windows and macOS, introduces a new feature for reconstructing existing songs as editable multitrack projects. Instead of simply separating audio into stems, Monody con",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/1uhFkuWgwsU",
+      "publishedAt": "2026-12-18T14:50:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=1uhFkuWgwsU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Moss Walker Review: A Relaxing Browser Game That Grows With Every Step",
       "summary": "Every step leaves a little more green behind. Moss Walker turns a quiet walk into a trail of grass, flowers and colour. This review follows our own recorded wander through its misty landscape: flower-covered hills, glowi",
       "canonicalUrl": "https://abvx.xyz/writing/videos/q1eNTO8TWQE",
@@ -21968,6 +22014,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=1Y0feA5hb1k"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "O_Viewport: Real-Time GPU Ray Tracing Inside the 3ds Max Viewport",
+      "summary": "Omar Leyva introduces O_Viewport, a new plugin from the O_3DTools collection that brings GPU-accelerated ray tracing directly into the Autodesk 3ds Max viewport. Activated with a single press of F8, the plugin allows 3D ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/oh41R25P2bY",
+      "publishedAt": "2026-12-18T14:56:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=oh41R25P2bY"
         }
       ],
       "related": []

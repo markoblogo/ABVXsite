@@ -221,6 +221,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/1LOHq6YevHU
   Summary: Mon téléphone sait déjà enregistrer et utiliser l’IA. Plaud facilite la capture quand le téléphone n’est pas pratique : portefeuille, casquette et installation dans la voiture à l’arrêt. Puis je rassemble les fichiers av
 
+- Monody AI DAW: Transform Songs Into Editable MIDI and Audio Stems
+  URL: https://abvx.xyz/writing/videos/1uhFkuWgwsU
+  Summary: Monody, an AI-powered digital audio workstation for Windows and macOS, introduces a new feature for reconstructing existing songs as editable multitrack projects. Instead of simply separating audio into stems, Monody con
+
 - NVIDIA VFlash: 5× Faster AI Robot Planning with Better Accuracy | Physical AI
   URL: https://abvx.xyz/writing/videos/1Y0feA5hb1k
   Summary: What if robots could think and react five times faster without upgrading their hardware? And what if they became more accurate at the same time? Meet NVIDIA VFlash, a new visual planning framework designed to make AI-pow
@@ -600,6 +604,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - ByteDance Seedance 2.6: 45-Second AI Videos, 70 References and Cinematic 4K Action
   URL: https://abvx.xyz/writing/videos/985RnOUhCq0
   Summary: ByteDance has unveiled Seedance 2.6 at the FORCE 2026 conference, responding to increasing competition from HappyWan and Kling 4.5 Preview. The new generation of its AI video model introduces longer videos, significantly
+
+- Humanoit: Open-Source MetaHuman Alternative With Cloth Physics, Hair Grooming and MCP
+  URL: https://abvx.xyz/writing/videos/9A4FRSf6X54
+  Summary: One independent developer has created an impressive alternative to several professional 3D character creation tools. Humanoit, developed by Avetis Zakharyan, is an open-source character editor that combines features asso
 
 - Claude Code / Codex Turns Real Roads Into Retro Pixel-Art Games | Pixel Path
   URL: https://abvx.xyz/writing/videos/9aEaGv0Wu4o
@@ -2244,6 +2252,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Taan AI vs Suno, Lyria & ElevenLabs: AI Music Generation with Precise Timing Control
   URL: https://abvx.xyz/writing/videos/OGuKygT51PM
   Summary: Another AI music generator? Yes, but this one focuses on something many existing music generation models struggle with: precise creative control. Taan AI, a Y Combinator F26 startup, has introduced its controllable AI mu
+
+- O_Viewport: Real-Time GPU Ray Tracing Inside the 3ds Max Viewport
+  URL: https://abvx.xyz/writing/videos/oh41R25P2bY
+  Summary: Omar Leyva introduces O_Viewport, a new plugin from the O_3DTools collection that brings GPU-accelerated ray tracing directly into the Autodesk 3ds Max viewport. Activated with a single press of F8, the plugin allows 3D
 
 - Stanislavsky AI Review: Can an AI Film Crew Keep One Scene Consistent?
   URL: https://abvx.xyz/writing/videos/ohA7MHKTknY

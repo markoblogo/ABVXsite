@@ -1097,6 +1097,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/f_qFpZGfFq8
   Summary: Can Klap find a moment that works as a short on its own? I tested the AI clipping tool on two Framewright productions: an AllWeb3 explainer and the fictional BuyMore shopping film. See how Klap suggested a standalone ide
 
+- Provod AI Launcher: Managed Access to Claude Code, Codex and 25+ AI Services
+  URL: https://abvx.xyz/writing/videos/F0W-_b2vg98
+  Summary: Account restrictions, subscription problems and regional availability are becoming increasingly frustrating for users of AI coding agents. Provod AI Launcher is a third-party application for macOS and Windows that aims t
+
 - GTA SAN ANDREAS. BUT CJ IS A VIBE CODER NOW.
   URL: https://abvx.xyz/writing/videos/f4FOeK8bSvk
   Summary: Remember when GTA San Andreas missions were about stealing cars, escaping the police, and surviving Los Santos? Well, it's 2026. Now CJ has to build an AI startup using Claude Code. Someone created a custom GTA San Andre

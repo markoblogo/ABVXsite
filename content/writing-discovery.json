@@ -5632,6 +5632,17 @@
     },
     {
       "source": "youtube",
+      "title": "GPT-6.3 Astra Becomes a DJ: Mixing Strauss, Daft Punk and Tears for Fears",
+      "url": "https://www.youtube.com/watch?v=E8sxLKCNG94",
+      "publishedAt": "2026-12-18T13:51:56.000Z",
+      "excerpt": "Can an AI DJ seamlessly combine a classical waltz, synth-pop and French house? Cocktail Peanut demonstrates GPT-6.3 Astra mixing three completely different musical compositions simultaneously: • Johann Strauss II: The Bl",
+      "coverImage": "https://i.ytimg.com/vi/E8sxLKCNG94/hqdefault.jpg",
+      "videoDescription": "Can an AI DJ seamlessly combine a classical waltz, synth-pop and French house?\n\nCocktail Peanut demonstrates GPT-6.3 Astra mixing three completely different musical compositions simultaneously:\n\n• Johann Strauss II: The Blue Danube.\n• Tears for Fears: Everybody Wants to Rule the World.\n• Daft Punk: One More Time.\n\nThe fascinating part is the mathematics behind the mix.\n\nThe waltz plays in 3/4 time at 96 BPM, while the synth-pop and French house tracks play in 4/4 time at 128 BPM. Despite their different time signatures and tempos, each musical bar lasts exactly 1.875 seconds, allowing their downbeats to align.\n\nThe two-and-a-half-minute demonstration visualizes the contribution of each track as the arrangement evolves.\n\nRather than simply matching beats, this experiment explores the creative possibilities of AI-powered DJing, musical structure analysis and unconventional cross-genre mixing.\n\nWith native audio understanding and advanced mathematical reasoning, AI agents are opening up new possibilities for music production, live performance and experimental sound design.\n\nOriginal demonstration by Cocktail Peanut:\nhttps://x.com/cocktailpeanut/status/2132945797742264390\n\n#GPT63 #Astra #AIDJ #AIMusic #DaftPunk #MusicProduction #Mashup #CreativeCoding",
+      "addedAt": "2026-12-18T14:11:31.149Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Your Timeline Opens, but Can You Still Edit It? The 2-Frame Test",
       "url": "https://www.youtube.com/watch?v=ea3nMJWPqbo",
       "publishedAt": "2026-12-13T00:48:11.000Z",

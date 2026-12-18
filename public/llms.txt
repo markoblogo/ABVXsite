@@ -1009,6 +1009,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/e7OuakMC4cA
   Summary: What if you could create hundreds of beautiful pixel art animations without drawing a single sprite? No Photoshop. No Aseprite. No pre-made image assets. Just Claude Code, JavaScript, and a surprisingly effective creativ
 
+- GPT-6.3 Astra Becomes a DJ: Mixing Strauss, Daft Punk and Tears for Fears
+  URL: https://abvx.xyz/writing/videos/E8sxLKCNG94
+  Summary: Can an AI DJ seamlessly combine a classical waltz, synth-pop and French house? Cocktail Peanut demonstrates GPT-6.3 Astra mixing three completely different musical compositions simultaneously: • Johann Strauss II: The Bl
+
 - Your Timeline Opens, but Can You Still Edit It? The 2-Frame Test
   URL: https://abvx.xyz/writing/videos/ea3nMJWPqbo
   Summary: Two timelines open. Both play the same eight seconds. Every visible frame matches. Then we ask for a tiny change. Can the shot of a sensor start two frames earlier? This Framewright experiment uses a scene study for ZERO

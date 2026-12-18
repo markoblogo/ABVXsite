@@ -12556,7 +12556,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T13:50:09.832Z",
+      "updatedAt": "2026-12-18T14:11:31.149Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16112,6 +16112,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=k4vNavPxsbU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Becomes a DJ: Mixing Strauss, Daft Punk and Tears for Fears",
+      "summary": "Can an AI DJ seamlessly combine a classical waltz, synth-pop and French house? Cocktail Peanut demonstrates GPT-6.3 Astra mixing three completely different musical compositions simultaneously: • Johann Strauss II: The Bl",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/E8sxLKCNG94",
+      "publishedAt": "2026-12-18T13:51:56.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=E8sxLKCNG94"
         }
       ],
       "related": []

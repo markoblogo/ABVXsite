@@ -12579,7 +12579,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T16:36:44.353Z",
+      "updatedAt": "2026-12-18T17:50:25.354Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17615,6 +17615,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Jl4hwTrZNTE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How an AI Sold Two Tons of Diamonds From a Vending Machine",
+      "summary": "A vending machine sold two metric tons of diamonds overnight. The AI running it took one look at the sales figures, decided something was wrong and cut the price to $15.5 trillion a ton. Who paid? Nobody. The customers, ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/xNWitkAjiLw",
+      "publishedAt": "2026-12-18T17:46:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=xNWitkAjiLw"
         }
       ],
       "related": []

@@ -10897,6 +10897,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Cinetic v3: AI Motion Design and Video Production With Claude Code and Codex",
+      "summary": "Cinetic v3 is an open-source agent skill that turns Claude Code and Codex into a complete motion design studio. Describe your idea or provide a visual reference, and the AI agent handles the entire production workflow: •",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/1zELnKWt7lE",
+      "publishedAt": "2026-12-18T12:42:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=1zELnKWt7lE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude AI Animation Showdown: Python vs Remotion vs Three.js vs Blender | Same Prompt",
       "summary": "Why do some animations created with Claude look like animated films, while others look like PowerPoint presentations? The difference is not necessarily the AI model or the prompt. It is often the choice of tools availabl",
       "canonicalUrl": "https://abvx.xyz/writing/videos/tmnlZ0lrjrI",
@@ -12510,7 +12533,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T03:13:36.552Z",
+      "updatedAt": "2026-12-18T12:50:18.084Z",
       "tags": [],
       "links": [],
       "related": []

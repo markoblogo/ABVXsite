@@ -225,6 +225,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/1Y0feA5hb1k
   Summary: What if robots could think and react five times faster without upgrading their hardware? And what if they became more accurate at the same time? Meet NVIDIA VFlash, a new visual planning framework designed to make AI-pow
 
+- Cinetic v3: AI Motion Design and Video Production With Claude Code and Codex
+  URL: https://abvx.xyz/writing/videos/1zELnKWt7lE
+  Summary: Cinetic v3 is an open-source agent skill that turns Claude Code and Codex into a complete motion design studio. Describe your idea or provide a visual reference, and the AI agent handles the entire production workflow: •
+
 - Claude Code Dynamic Workflows: Multi-Agent Orchestration Without Context Window Overload
   URL: https://abvx.xyz/writing/videos/20KRl-gLzgA
   Summary: What happens when an AI coding agent analyzes 50 files, launches ten subagents, and sends every intermediate result back into the main conversation? The context window fills up, prompt caching can become less efficient,

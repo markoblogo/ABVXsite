@@ -3465,6 +3465,17 @@
     },
     {
       "source": "youtube",
+      "title": "Cinetic v3: AI Motion Design and Video Production With Claude Code and Codex",
+      "url": "https://www.youtube.com/watch?v=1zELnKWt7lE",
+      "publishedAt": "2026-12-18T12:42:15.000Z",
+      "excerpt": "Cinetic v3 is an open-source agent skill that turns Claude Code and Codex into a complete motion design studio. Describe your idea or provide a visual reference, and the AI agent handles the entire production workflow: •",
+      "coverImage": "https://i.ytimg.com/vi/1zELnKWt7lE/hqdefault.jpg",
+      "videoDescription": "Cinetic v3 is an open-source agent skill that turns Claude Code and Codex into a complete motion design studio.\n\nDescribe your idea or provide a visual reference, and the AI agent handles the entire production workflow:\n\n• Scriptwriting and visual storytelling.\n• Motion graphics and interface animations.\n• Product presentations and promotional videos.\n• Animated transitions and visual effects.\n• Music synchronization and editing rhythm.\n• Pacing and quality checks.\n• Local rendering in 1080p at 60 FPS.\n• Editable project source files.\n\nUnlike conventional AI video generators, Cinetic focuses on code-driven video production, giving creators greater control over the final result and subsequent revisions.\n\nThis makes it particularly interesting for product launches, SaaS demos, startup presentations, interface showcases and commercial motion design.\n\nAnother example of how AI coding agents are becoming specialized creative production tools.\n\nGitHub:\nhttps://github.com/Leonxlnx/cinetic\n\n#Cinetic #ClaudeCode #Codex #MotionDesign #AIFilmmaking #AIAgents #CreativeCoding #OpenSourceAI",
+      "addedAt": "2026-12-18T12:50:18.084Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Claude Code Dynamic Workflows: Multi-Agent Orchestration Without Context Window Overload",
       "url": "https://www.youtube.com/watch?v=20KRl-gLzgA",
       "publishedAt": "2026-12-02T18:39:05.000Z",

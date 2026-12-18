@@ -11133,6 +11133,17 @@
     },
     {
       "source": "youtube",
+      "title": "MOSS TTS 2.0 Pro: Leading AI Voice Cloning at Just $2.99 per Million Characters",
+      "url": "https://www.youtube.com/watch?v=UrnJ5s_MeI4",
+      "publishedAt": "2026-12-18T19:01:14.000Z",
+      "excerpt": "MOSS AI introduces MOSS-TTS-2.0-Pro-Preview, a new speech synthesis and voice cloning model combining competitive audio quality with remarkably low API pricing. The model shares first place with QwenAudio4-TTS-Preview on",
+      "coverImage": "https://i.ytimg.com/vi/UrnJ5s_MeI4/hqdefault.jpg",
+      "videoDescription": "MOSS AI introduces MOSS-TTS-2.0-Pro-Preview, a new speech synthesis and voice cloning model combining competitive audio quality with remarkably low API pricing.\n\nThe model shares first place with QwenAudio4-TTS-Preview on the Artificial Analysis Controlled Voice leaderboard at the time of this announcement.\n\nBenchmark results:\n• Controlled Voice: 1249 Elo.\n• Provider Voice: 1310 Elo, ranking among the top 10 models.\n• Abbreviation expansion accuracy: 96.2%.\n• Contextual pronunciation accuracy: 94.5%.\n• Exact sequence accuracy: 91.3%.\n\nAPI pricing per million characters:\n• MOSS TTS 2.0 Pro: $2.99.\n• QwenAudio4-TTS-Preview: $19.31.\n• Seed TTS 3.0: $20.\n• Eleven v4: $80.\n\nBased on these prices, MOSS is approximately 6.5 times cheaper than QwenAudio4-TTS and nearly 27 times cheaper than Eleven v4.\n\nThe combination of competitive voice cloning quality and dramatically lower inference costs makes MOSS particularly interesting for AI filmmaking, audiobooks, podcasts, voice assistants and large-scale content localization.\n\nArtificial Analysis benchmarks:\n\nhttps://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice\n\nhttps://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice\n\nModel evaluation:\nhttps://artificialanalysis.ai/text-to-speech/models/moss-tts-2-0-pro-preview\n\n#MOSSTTS #MOSSAI #VoiceCloning #TextToSpeech #ElevenLabs #ArtificialAnalysis #AIVoice #GenerativeAI",
+      "addedAt": "2026-12-18T19:09:45.469Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "My Chair Has a Side Hustle #Robots #Robotics #FunnyTech",
       "url": "https://www.youtube.com/watch?v=US3Ag41QE_0",
       "publishedAt": "2026-12-11T21:33:23.000Z",

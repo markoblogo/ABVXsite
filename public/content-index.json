@@ -12579,7 +12579,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T17:50:25.354Z",
+      "updatedAt": "2026-12-18T19:09:45.469Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20909,6 +20909,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=1uhFkuWgwsU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "MOSS TTS 2.0 Pro: Leading AI Voice Cloning at Just $2.99 per Million Characters",
+      "summary": "MOSS AI introduces MOSS-TTS-2.0-Pro-Preview, a new speech synthesis and voice cloning model combining competitive audio quality with remarkably low API pricing. The model shares first place with QwenAudio4-TTS-Preview on",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/UrnJ5s_MeI4",
+      "publishedAt": "2026-12-18T19:01:14.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=UrnJ5s_MeI4"
         }
       ],
       "related": []

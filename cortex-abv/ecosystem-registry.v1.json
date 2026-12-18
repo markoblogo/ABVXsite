@@ -4,9 +4,9 @@
   "version": "v1",
   "authority": "read",
   "externalSideEffects": false,
-  "generatedAt": "2026-12-17T22:24:56.119Z",
+  "generatedAt": "2026-12-18T15:24:41.601Z",
   "source": "cortex-abv/ecosystem-graph.v1.json",
-  "sourceDigest": "9cc88c6c9518a59560908b018c68db543f90eb70a025d8e1eff6010e2dce9e7d",
+  "sourceDigest": "cd2957cac08abd0e631b4f505bc4f24b8d1e0778d66dc7ccc6e9a30278d60b2a",
   "coverage": {
     "nodes": 24,
     "publicNodes": 20,
@@ -493,7 +493,7 @@
       "repository": "markoblogo/TONFELD",
       "visibility": "public",
       "lifecycle": "active",
-      "summary": "Compact retro music player for local collections, online radio and YouTube Music. Local FM tuning, saved stations and WAV recording.",
+      "summary": "A retro-inspired media suite for Apple Silicon Macs. Audio and video playback, internet radio, YouTube Music, an integrated studio, a reader, and a standalone media browser with screen recording and AI agent support via MCP.",
       "canonicalUrl": "https://github.com/markoblogo/TONFELD/releases/latest",
       "propagation": {
         "website": true,
@@ -501,7 +501,7 @@
         "releaseSocial": true,
         "shortLinks": "campaigns_only"
       },
-      "observedHomepageUrl": "https://github.com/markoblogo/TONFELD/releases/latest",
+      "observedHomepageUrl": "https://youtu.be/YEk6wQTMyag",
       "release": {
         "tag": "v0.41.7",
         "url": "https://github.com/markoblogo/TONFELD/releases/tag/v0.41.7",

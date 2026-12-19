@@ -12625,7 +12625,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T17:08:29.567Z",
+      "updatedAt": "2026-12-19T17:20:33.252Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23207,6 +23207,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=2bf5fBEFtJY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Perplexity Hydra 1 Flash: Open-Weight AI That Learns to Coordinate Teams of Agents",
+      "summary": "Perplexity introduces Hydra 1 Flash, an open-weight AI model trained through asynchronous multi-agent reinforcement learning. Instead of focusing exclusively on individual model performance, Hydra learns how to collabora",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/uMbO61RUCcI",
+      "publishedAt": "2026-12-19T17:09:42.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=uMbO61RUCcI"
         }
       ],
       "related": []

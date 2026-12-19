@@ -3037,6 +3037,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/uIwNWK4BL_Y
   Summary: What if, instead of asking AI to explain a complex topic through several pages of text, you could ask it to create a short educational video with animations, illustrations, narration, and subtitles? Peter Yang has open-s
 
+- Perplexity Hydra 1 Flash: Open-Weight AI That Learns to Coordinate Teams of Agents
+  URL: https://abvx.xyz/writing/videos/uMbO61RUCcI
+  Summary: Perplexity introduces Hydra 1 Flash, an open-weight AI model trained through asynchronous multi-agent reinforcement learning. Instead of focusing exclusively on individual model performance, Hydra learns how to collabora
+
 - Afterimage | Venice Biennale 2019 — Light, Memory & Machines
   URL: https://abvx.xyz/writing/videos/umOUUPFrG4c
   Summary: Light becomes a body. A letter dissolves into fog. A robot repeats a task that never stays finished. AFTERIMAGE is an original short art film connecting four encounters with media and installation art from the Venice Bie

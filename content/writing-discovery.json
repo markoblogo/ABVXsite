@@ -11221,6 +11221,17 @@
     },
     {
       "source": "youtube",
+      "title": "Perplexity Hydra 1 Flash: Open-Weight AI That Learns to Coordinate Teams of Agents",
+      "url": "https://www.youtube.com/watch?v=uMbO61RUCcI",
+      "publishedAt": "2026-12-19T17:09:42.000Z",
+      "excerpt": "Perplexity introduces Hydra 1 Flash, an open-weight AI model trained through asynchronous multi-agent reinforcement learning. Instead of focusing exclusively on individual model performance, Hydra learns how to collabora",
+      "coverImage": "https://i.ytimg.com/vi/uMbO61RUCcI/hqdefault.jpg",
+      "videoDescription": "Perplexity introduces Hydra 1 Flash, an open-weight AI model trained through asynchronous multi-agent reinforcement learning.\n\nInstead of focusing exclusively on individual model performance, Hydra learns how to collaborate, distribute work and coordinate teams of AI agents.\n\nKey benchmark results reported by Perplexity:\n• Legal Research Bench v2: 55.8%, leading among open-weight models without additional legal training.\n• Held-out task performance improved from 29.8% to 63.6% during training.\n• Four-agent teams outperform GPT-6.2 Sol on WANDR at a lower cost.\n• A single agent achieves performance comparable to Claude Opus 5.5 on WANDR at less than 20% of the cost.\n• Performance continues improving with teams of 8 and 16 agents, despite training with a maximum of four.\n\nTraining infrastructure:\n• Up to 2,000 GPUs.\n• More than 40 trillion tokens across preliminary experiments.\n• 200 billion tokens during final training.\n• 12,000 isolated execution environments.\n\nThe most fascinating result is emergent coordination. As teams grow, the lead agent begins delegating tasks and managing other agents, despite not receiving explicit training examples of inter-agent communication.\n\nInstead of manually designing every orchestration workflow, researchers may increasingly train AI models to discover effective collaboration strategies themselves.\n\nModel weights:\nhttps://huggingface.co/perplexity-ai/hydra-1-flash\n\nGitHub:\nhttps://github.com/perplexityai/hydra\n\nResearch paper:\nhttps://r2cdn.perplexity.ai/research/perplexity-hydra-1-flash.pdf\n\nOfficial announcement:\nhttps://perplexity.ai/hub/blog/hydra-1-flash\n\n#Perplexity #Hydra1Flash #AIAgents #MultiAgentAI #ReinforcementLearning #OpenWeightAI #AgenticAI #ArtificialIntelligence",
+      "addedAt": "2026-12-19T17:20:33.252Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Afterimage | Venice Biennale 2019 — Light, Memory & Machines",
       "url": "https://www.youtube.com/watch?v=umOUUPFrG4c",
       "publishedAt": "2026-10-30T19:53:52.000Z",

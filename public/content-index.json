@@ -9707,6 +9707,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Blender-Anything: Claude Code Reconstructs Real Rooms From Smartphone Videos",
+      "summary": "Record a room with your smartphone, give the footage to an AI agent, and get an editable Blender scene with real-world dimensions, matching camera movement and lighting. Blender-Anything is an open-source plugin for Clau",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ykdhuC4ipo8",
+      "publishedAt": "2026-12-19T19:28:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ykdhuC4ipo8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Blue Lagoon IPO: Iceland’s Geothermal Spa Lists on Nasdaq Iceland",
       "summary": "A day after Anthropic’s Nasdaq debut in the United States, Iceland’s Blue Lagoon began trading on Nasdaq Iceland under BLUE. CNBC put the geothermal spa operator’s IPO valuation at about $787 million. The last frame is m",
       "canonicalUrl": "https://abvx.xyz/writing/videos/7dVALyWwIyY",
@@ -12461,6 +12484,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Comfy Tatami: Open-Source AI PBR Material Generation for Blender and Unreal Engine",
+      "summary": "Comfy introduces Tatami, an open-weight AI model for generating seamless, production-ready PBR materials from images or text prompts through ComfyUI workflows. Unlike API-only alternatives such as Patina or commercially ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/JWl1C4mUtqM",
+      "publishedAt": "2026-12-19T19:07:48.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=JWl1C4mUtqM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "ComfyUI Cloud Now Supports Custom Builds: Your Nodes, LoRAs & GPUs via API",
       "summary": "ComfyUI just made one of its biggest cloud workflow upgrades. You can now package your own custom ComfyUI environment, including custom nodes, models, LoRAs, and Python dependencies, and deploy it to Comfy Cloud. The res",
       "canonicalUrl": "https://abvx.xyz/writing/videos/SK3B0WyrE8Y",
@@ -12625,7 +12671,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T18:21:58.009Z",
+      "updatedAt": "2026-12-19T19:35:59.196Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17515,6 +17561,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=CSt1BDtCgwM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Hermes Mobile: Control Local and Cloud AI Agents From Your iPhone or Android",
+      "summary": "Nous Research introduces Hermes Mobile, the official iOS and Android application for its open-source Hermes Agent ecosystem. Whether your AI agents run on a home server, a workstation or in the cloud, you can now manage ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/dSgSe2Y5HrA",
+      "publishedAt": "2026-12-19T19:13:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=dSgSe2Y5HrA"
         }
       ],
       "related": []
@@ -27285,6 +27354,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=7xuceczDNNc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Sign In With Claude: Anthropic Challenges Google and Apple With AI-Powered Account Integration",
+      "summary": "Anthropic introduces Sign in with Claude, a new authentication system that allows users to connect third-party applications using their existing Claude account. Similar to Sign in with Google or Apple, the feature simpli",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/OFJ7Du8P82M",
+      "publishedAt": "2026-12-19T19:17:54.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=OFJ7Du8P82M"
         }
       ],
       "related": []

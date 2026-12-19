@@ -1013,6 +1013,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/dSBsgH4bpNY
   Summary: What if you could browse hundreds of impressive AI-generated animations and get the prompts behind them? Not just watch the results. Copy the prompts, study how they work, and create your own versions. Someone has put to
 
+- Hermes Mobile: Control Local and Cloud AI Agents From Your iPhone or Android
+  URL: https://abvx.xyz/writing/videos/dSgSe2Y5HrA
+  Summary: Nous Research introduces Hermes Mobile, the official iOS and Android application for its open-source Hermes Agent ecosystem. Whether your AI agents run on a home server, a workstation or in the cloud, you can now manage
+
 - GPT-6.3 Astra Nearly Beats GeoGuessr With a Stunning 24,993/25,000 Score
   URL: https://abvx.xyz/writing/videos/dsjSce9vvrM
   Summary: Rainbolt might finally have some serious competition. GPT-6.3 Astra reportedly achieved an almost perfect GeoGuessr score of 24,993 out of 25,000 points in an autonomous gameplay experiment. The AI independently operates
@@ -1693,6 +1697,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/jWFZUAXVbCA
   Summary: What if AI could do more than generate a 3D model? What if it could actually figure out how to build one? Meet SKY-001 by Skyfall AI, a new engineering world model designed to turn text prompts and reference images into
 
+- Comfy Tatami: Open-Source AI PBR Material Generation for Blender and Unreal Engine
+  URL: https://abvx.xyz/writing/videos/JWl1C4mUtqM
+  Summary: Comfy introduces Tatami, an open-weight AI model for generating seamless, production-ready PBR materials from images or text prompts through ComfyUI workflows. Unlike API-only alternatives such as Patina or commercially
+
 - Zopia AI Review: Vidu & MiniMax Tests, Models and Real Costs
   URL: https://abvx.xyz/writing/videos/JWr9MsPSLVQ
   Summary: What do Zopia AI video generations actually cost? We test one original robot scene across Vidu Q3 Turbo, Vidu Q4 Preview and MiniMax H3 Turbo, compare the results and check the real credit charges. This practical Zopia r
@@ -2288,6 +2296,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Did the AI Bubble Burst? Why Polymarket Said Yes
   URL: https://abvx.xyz/writing/videos/Od2iwycc9TE
   Summary: Did the AI bubble burst on December 15, 2026? Polymarket settled its year-end contract YES. By the next close, NVIDIA and the SOXX semiconductor ETF were both back above the lines that helped trigger that result. So who
+
+- Sign In With Claude: Anthropic Challenges Google and Apple With AI-Powered Account Integration
+  URL: https://abvx.xyz/writing/videos/OFJ7Du8P82M
+  Summary: Anthropic introduces Sign in with Claude, a new authentication system that allows users to connect third-party applications using their existing Claude account. Similar to Sign in with Google or Apple, the feature simpli
 
 - GTA 5 Gets Spider-Man 2 Web-Swinging! AI-Assisted Game Mod
   URL: https://abvx.xyz/writing/videos/ogc-oZoebH0
@@ -3516,6 +3528,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - ego lite: A Browser Where Claude Code, Codex & You Work at the Same Time
   URL: https://abvx.xyz/writing/videos/yjS8_hed-IA
   Summary: Another AI browser? Apparently we needed one more. Meet ego lite, a free browser from Citro Labs designed so you and your AI coding agents can work in the same browser at the same time. Most AI browser setups follow one
+
+- Blender-Anything: Claude Code Reconstructs Real Rooms From Smartphone Videos
+  URL: https://abvx.xyz/writing/videos/ykdhuC4ipo8
+  Summary: Record a room with your smartphone, give the footage to an AI agent, and get an editable Blender scene with real-world dimensions, matching camera movement and lighting. Blender-Anything is an open-source plugin for Clau
 
 - Boris FX Silhouette 2027: AI Rotoscoping, Matte ML & Video Object Removal
   URL: https://abvx.xyz/writing/videos/ykfmqaB6rco

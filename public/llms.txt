@@ -221,6 +221,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/1LOHq6YevHU
   Summary: Mon téléphone sait déjà enregistrer et utiliser l’IA. Plaud facilite la capture quand le téléphone n’est pas pratique : portefeuille, casquette et installation dans la voiture à l’arrêt. Puis je rassemble les fichiers av
 
+- GPT-Live-1.2 vs Gemini Live Duplex 1: Who Spotted the Blender Mistake?
+  URL: https://abvx.xyz/writing/videos/1nAnYsZumic
+  Summary: A character floats off a platform in Blender. About a second later, GPT-Live calls out the movement. In another run, Gemini Live Duplex talks about Blender keyboard shortcuts. How much of that difference comes from the a
+
 - Seedance 2.6 vs Meta Muse Video 2: Same Prompt, Two AI Video Generators
   URL: https://abvx.xyz/writing/videos/1Pm76_Cmkdw
   Summary: ByteDance Seedance 2.6 versus Meta Muse Video 2. Two advanced AI video generation models, tested using exactly the same prompt. This side-by-side comparison allows you to evaluate how differently each model interprets th
@@ -2188,6 +2192,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - RoverKit: Learn Robotics for Free with Arduino, ESP32 and an Interactive Robot Simulator
   URL: https://abvx.xyz/writing/videos/nCi3q6RBRWQ
   Summary: Want to build your first robot but don't know where to start? RoverKit is a free, browser-based interactive robotics learning platform that combines step-by-step assembly instructions, programming explanations, and a vir
+
+- Humanoit and GPT-6.3 Astra: Create Fully Rigged 3D Characters With AI Agents
+  URL: https://abvx.xyz/writing/videos/Nd46NzBS5PU
+  Summary: Humanoit is one of the most interesting open-source projects for creating detailed digital humans, combining professional character modeling tools with AI agent integration. Its extensive documentation and integrated MCP
 
 - YouTube to TikTok: One Master or Two Layouts? We Tested Both
   URL: https://abvx.xyz/writing/videos/Ndl2VnGJb6o

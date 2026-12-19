@@ -12717,7 +12717,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T23:08:33.610Z",
+      "updatedAt": "2026-12-19T23:20:46.455Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17111,6 +17111,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "GPT-Live-1.2 vs Gemini Live Duplex 1: Who Spotted the Blender Mistake?",
+      "summary": "A character floats off a platform in Blender. About a second later, GPT-Live calls out the movement. In another run, Gemini Live Duplex talks about Blender keyboard shortcuts. How much of that difference comes from the a",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/1nAnYsZumic",
+      "publishedAt": "2026-12-19T23:12:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=1nAnYsZumic"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Grok Bot Can Now Build and Deploy Full-Stack Apps With Hosting, PostgreSQL and Auth",
       "summary": "Grok Bot can now build, host and deploy complete web applications directly through its cloud agents. Describe a dashboard, client portal, microsite or internal business tool, and the AI agent handles the development and ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/K6v3FVu9H0U",
@@ -18613,6 +18636,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=EW7VBWM4EPA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Humanoit and GPT-6.3 Astra: Create Fully Rigged 3D Characters With AI Agents",
+      "summary": "Humanoit is one of the most interesting open-source projects for creating detailed digital humans, combining professional character modeling tools with AI agent integration. Its extensive documentation and integrated MCP",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Nd46NzBS5PU",
+      "publishedAt": "2026-12-19T23:03:12.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Nd46NzBS5PU"
         }
       ],
       "related": []

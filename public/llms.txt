@@ -221,6 +221,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/1LOHq6YevHU
   Summary: Mon téléphone sait déjà enregistrer et utiliser l’IA. Plaud facilite la capture quand le téléphone n’est pas pratique : portefeuille, casquette et installation dans la voiture à l’arrêt. Puis je rassemble les fichiers av
 
+- Seedance 2.6 vs Meta Muse Video 2: Same Prompt, Two AI Video Generators
+  URL: https://abvx.xyz/writing/videos/1Pm76_Cmkdw
+  Summary: ByteDance Seedance 2.6 versus Meta Muse Video 2. Two advanced AI video generation models, tested using exactly the same prompt. This side-by-side comparison allows you to evaluate how differently each model interprets th
+
 - Monody AI DAW: Transform Songs Into Editable MIDI and Audio Stems
   URL: https://abvx.xyz/writing/videos/1uhFkuWgwsU
   Summary: Monody, an AI-powered digital audio workstation for Windows and macOS, introduces a new feature for reconstructing existing songs as editable multitrack projects. Instead of simply separating audio into stems, Monody con

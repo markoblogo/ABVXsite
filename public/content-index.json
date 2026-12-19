@@ -12602,7 +12602,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-18T19:50:31.978Z",
+      "updatedAt": "2026-12-19T15:35:34.881Z",
       "tags": [],
       "links": [],
       "related": []
@@ -26779,6 +26779,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=nBzbwlcAElY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Seedance 2.6 vs Meta Muse Video 2: Same Prompt, Two AI Video Generators",
+      "summary": "ByteDance Seedance 2.6 versus Meta Muse Video 2. Two advanced AI video generation models, tested using exactly the same prompt. This side-by-side comparison allows you to evaluate how differently each model interprets th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/1Pm76_Cmkdw",
+      "publishedAt": "2026-12-19T15:30:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=1Pm76_Cmkdw"
         }
       ],
       "related": []

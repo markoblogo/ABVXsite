@@ -3817,6 +3817,17 @@
     },
     {
       "source": "youtube",
+      "title": "UI Research by Emil Kowalski: Teach AI Agents to Research Before They Design",
+      "url": "https://www.youtube.com/watch?v=40-j5UmXFZk",
+      "publishedAt": "2026-12-19T16:12:31.000Z",
+      "excerpt": "Emil Kowalski introduces /ui-research, an open-source skill that helps AI agents make better interface design decisions through actual research rather than relying solely on their training data. When given a UI or UX pro",
+      "coverImage": "https://i.ytimg.com/vi/40-j5UmXFZk/hqdefault.jpg",
+      "videoDescription": "Emil Kowalski introduces /ui-research, an open-source skill that helps AI agents make better interface design decisions through actual research rather than relying solely on their training data.\n\nWhen given a UI or UX problem, the agent investigates four to six relevant sources:\n\n• Applications with particularly effective implementations.\n• Products from other categories solving similar problems.\n• Open-source implementations and their source code.\n• Accessibility guidelines and documented design practices.\n\nEvery finding is classified according to its supporting evidence, whether measured, inspected in source code, documented or observed in a screenshot.\n\nInstead of overwhelming users with a long list of possibilities, /ui-research delivers a concrete design recommendation or an actionable prompt for another AI agent.\n\nThe underlying philosophy is simple: existing knowledge helps identify where to look, but it should not replace direct observation.\n\nThis is particularly useful for UI/UX designers, frontend developers and anyone building applications with AI coding agents.\n\nPerhaps the best way to eliminate generic AI-generated interfaces is to teach agents how professional designers actually research and evaluate their decisions.\n\nFree and open source under the MIT license.\n\nInstallation:\nnpx skills@latest add emilkowalski/skills --skill ui-research\n\nProject:\nhttps://aiforui.dev/skills/ui-research\n\n#UIResearch #EmilKowalski #UIDesign #UXDesign #ClaudeCode #AIAgents #VibeCoding #Frontend",
+      "addedAt": "2026-12-19T16:21:21.423Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Blend Online: Real-Time Multiplayer Collaboration in Blender",
       "url": "https://www.youtube.com/watch?v=46Uv1zGXIUg",
       "publishedAt": "2026-11-24T11:59:15.000Z",

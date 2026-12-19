@@ -12602,7 +12602,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T16:11:13.398Z",
+      "updatedAt": "2026-12-19T16:21:21.423Z",
       "tags": [],
       "links": [],
       "related": []
@@ -29914,6 +29914,29 @@
       "links": [],
       "publishedAt": "2026-08-14",
       "updatedAt": "2026-08-14",
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "UI Research by Emil Kowalski: Teach AI Agents to Research Before They Design",
+      "summary": "Emil Kowalski introduces /ui-research, an open-source skill that helps AI agents make better interface design decisions through actual research rather than relying solely on their training data. When given a UI or UX pro",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/40-j5UmXFZk",
+      "publishedAt": "2026-12-19T16:12:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=40-j5UmXFZk"
+        }
+      ],
       "related": []
     },
     {

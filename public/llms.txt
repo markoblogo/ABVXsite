@@ -353,6 +353,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/4-gp1T8iLjI
   Summary: What if the biggest limitation of traditional RAG systems is that they extract text from web pages instead of looking at them? PixelRAG is an open-source research project from a team of Berkeley researchers, including Ap
 
+- UI Research by Emil Kowalski: Teach AI Agents to Research Before They Design
+  URL: https://abvx.xyz/writing/videos/40-j5UmXFZk
+  Summary: Emil Kowalski introduces /ui-research, an open-source skill that helps AI agents make better interface design decisions through actual research rather than relying solely on their training data. When given a UI or UX pro
+
 - Blend Online: Real-Time Multiplayer Collaboration in Blender
   URL: https://abvx.xyz/writing/videos/46Uv1zGXIUg
   Summary: What if Blender worked like Google Docs, allowing multiple 3D artists to edit the same scene at the same time? Blend Online is a new Blender add-on developed by Pamir Bal that introduces real-time multiplayer collaborati

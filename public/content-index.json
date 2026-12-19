@@ -12694,7 +12694,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T21:20:33.758Z",
+      "updatedAt": "2026-12-19T21:50:22.713Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16973,6 +16973,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "GPT-6.3 Astra Runs 888 Physics Simulations to Design the Perfect Anti-Splash Toilet",
+      "summary": "Artificial intelligence is finally tackling one of humanity's most uncomfortable engineering challenges: Poseidon's Kiss. You know, that unexpected splash of toilet water that reaches places it absolutely shouldn't. A de",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/relaPkTlVnY",
+      "publishedAt": "2026-12-19T21:36:37.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=relaPkTlVnY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "GPT-6.3 Astra Translates Cats: What Are They Arguing About?",
       "summary": "After experimenting with GPT-6.3 Astra's ability to read human lips, someone decided to test it on a considerably more mysterious species: cats. By analyzing meows, mouth movements, body language and posture, the AI gene",
       "canonicalUrl": "https://abvx.xyz/writing/videos/T7KG9BQjQu4",
@@ -19885,6 +19908,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=1EQ_HJJWwrk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Kling 4.5 Creates a 45-Second Anime Short in One Generation | Mech Dog vs Pigeon",
+      "summary": "A giant armored robot with the head of a golden retriever, a terrifying orange cat and an absurdly epic aerial battle against a pigeon. This entire 45-second anime short was created using Kling 4.5 in a single generation",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/JN7RpyvvR_o",
+      "publishedAt": "2026-12-19T21:45:35.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=JN7RpyvvR_o"
         }
       ],
       "related": []

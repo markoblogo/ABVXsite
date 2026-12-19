@@ -12694,7 +12694,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T20:10:11.762Z",
+      "updatedAt": "2026-12-19T20:35:58.632Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16894,6 +16894,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=MLWesy_rC4s"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Recreates Interstellar’s Black Hole Scene With Code | Original vs AI",
+      "summary": "What would it look like to fall into Gargantua through Cooper's eyes? Developer Paul Wei (@coolish) used GPT-6.3 Astra to recreate the iconic black hole sequence from Christopher Nolan's Interstellar using code. Accordin",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/yEu4FSzrz24",
+      "publishedAt": "2026-12-19T20:23:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=yEu4FSzrz24"
         }
       ],
       "related": []

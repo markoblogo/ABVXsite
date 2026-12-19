@@ -10087,6 +10087,17 @@
     },
     {
       "source": "youtube",
+      "title": "Are You Making Your AI Agents Worse? Anthropic Tests Prompts, Skills and Multi-Agent Systems",
+      "url": "https://www.youtube.com/watch?v=QhLZTmYnyEA",
+      "publishedAt": "2026-12-19T22:44:54.000Z",
+      "excerpt": "What if your carefully engineered prompts, elaborate agent workflows and mandatory verification steps are actually making your AI less effective and more expensive? Anthropic's research into agent harnesses suggests that",
+      "coverImage": "https://i.ytimg.com/vi/QhLZTmYnyEA/hqdefault.jpg",
+      "videoDescription": "What if your carefully engineered prompts, elaborate agent workflows and mandatory verification steps are actually making your AI less effective and more expensive?\n\nAnthropic's research into agent harnesses suggests that modern AI models may have outgrown many of the techniques originally designed to compensate for their predecessors' limitations.\n\nFor newer models, Anthropic removed more than 80% of Claude Code's system prompt without measurable performance loss on coding evaluations.\n\nResults from Anthropic's customer support benchmark:\n\n• Mandatory verification after every refund increased costs by 23%.\n• Reviewing every tool call increased costs by 89% without improving accuracy.\n• Mandatory subagent delegation increased costs by 55%.\n• Additional instructions to be especially careful increased costs by 11%.\n\nAfter removing eight deliberately introduced workflow anti-patterns, the cost per ticket dropped by 23%, while accuracy improved from 99.1% to 99.9%.\n\nIndependent testing by Randal Olson revealed a similar pattern when evaluating the popular Superpowers coding plugin across 42 programming tasks.\n\nTask completion rates without and with Superpowers:\n\n• Sol: 65.5% → 54.8%\n• Terra: 56.0% → 53.6%\n• Luna: 27.4% → 34.5%\n\nFor Sol, the median estimated cost per task increased from $0.75 to $2.19.\n\nThe strongest model performed worse, while the weakest model benefited from additional structure.\n\nThe practical takeaway:\n\nDefine the objective. Explain why it matters. Establish clear completion criteria. Give the agent room to choose its approach.\n\nThen reevaluate your prompts, skills, CLAUDE.md, AGENTS.md and orchestration workflows after every major model upgrade.\n\nComplexity should earn its place through measurable improvements in quality, reliability or cost.\n\nAnthropic research:\nhttps://claude.dev/blog/unhobbling-agent-harnesses\n\nIndependent Superpowers benchmark:\nhttps://randalolson.com/2026/12/12/superpowers-plugin-coding-agent\n\n#ClaudeCode #Codex #AIAgents #PromptEngineering #Anthropic #AgenticAI #VibeCoding #ContextEngineering",
+      "addedAt": "2026-12-19T23:08:33.610Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Free Figma MCP Without the 20-Call Limit! | Claude Code, Codex & Cursor",
       "url": "https://www.youtube.com/watch?v=QKzhj3Fl9bE",
       "publishedAt": "2026-11-06T00:35:03.000Z",

@@ -9178,6 +9178,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Are You Making Your AI Agents Worse? Anthropic Tests Prompts, Skills and Multi-Agent Systems",
+      "summary": "What if your carefully engineered prompts, elaborate agent workflows and mandatory verification steps are actually making your AI less effective and more expensive? Anthropic's research into agent harnesses suggests that",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/QhLZTmYnyEA",
+      "publishedAt": "2026-12-19T22:44:54.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=QhLZTmYnyEA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Arkivism: Free AI Search Engine for 4 Million Public Domain Images and 27,000 Videos",
       "summary": "Imagine searching millions of historical photographs, paintings, scientific illustrations, and archival videos using natural language instead of complicated archive catalogs and exact keywords. Arkivism is a free semanti",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ttrLcrjjAns",
@@ -12694,7 +12717,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T22:35:35.460Z",
+      "updatedAt": "2026-12-19T23:08:33.610Z",
       "tags": [],
       "links": [],
       "related": []

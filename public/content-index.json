@@ -8477,6 +8477,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AI Salmon 2022 vs 2026: From a Hilarious AI Mistake to a Playable Game",
+      "summary": "Remember 2022, when asking AI to generate a picture of salmon swimming upstream resulted in pieces of salmon sashimi floating down a river? One of the most memorable examples of early generative AI struggling to understa",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/CzaDN2s_7G8",
+      "publishedAt": "2026-12-19T19:47:59.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=CzaDN2s_7G8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AI Slop So Bad It Becomes Art #AISlop #CursedAI #AIHorror #Shorts",
       "summary": "A cosmic wizard, orange nightmare people, and a prompt that should probably have stayed in drafts. This cursed AI video is so bad that I can't stop watching. A 59-second reaction edit with original English viewer comment",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ZjvYtyhGg1k",
@@ -12671,7 +12694,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T19:35:59.196Z",
+      "updatedAt": "2026-12-19T19:50:28.026Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16158,6 +16181,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=rLh2N5wgV4I"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google Upgrades NotebookLM With Immersive AI Podcasts, Music and 10 Speakers",
+      "summary": "Google introduces Immersive Audio Overviews, a new beta feature in Gemini Notebook, formerly known as NotebookLM. You can now transform your documents, research papers and personal notes into customized audio shows with ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/qtrHlD5xFiU",
+      "publishedAt": "2026-12-19T19:36:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=qtrHlD5xFiU"
         }
       ],
       "related": []

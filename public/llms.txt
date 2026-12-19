@@ -3321,6 +3321,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/x8DT9-2Zcas
   Summary: Remember playing Super Mario 64 on the Nintendo 64? Now imagine pulling Mario out of the game and watching him run around on your actual desk. Well, someone just made that happen. Developer and XR specialist Lucas Martin
 
+- Google EmbeddingGemma Biomed: Multimodal AI for Medical Images, Text and Cellular Data
+  URL: https://abvx.xyz/writing/videos/XA4z86aofNE
+  Summary: Google introduces EmbeddingGemma for Biomedicine, a compact, open-weight multimodal embedding model based on Gemma 4. The model maps medical images, clinical text and single-cell biological data into a shared vector spac
+
 - The AI Paid. Where's the Answer? An x402 Reality Check
   URL: https://abvx.xyz/writing/videos/xaGggJR8RrM
   Summary: An AI agent pays an API. The receipt turns green. But did the task actually get a useful answer? This short visual investigation separates two things that automated systems can easily confuse: a settled payment and a ver
@@ -3360,6 +3364,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Alibaba Qwen-SVG: Generate Editable Images, Videos, Text and Audio as SVG Code
   URL: https://abvx.xyz/writing/videos/xHeGMZ1EiOw
   Summary: What if images, videos, typography, animation, speech, sound effects, and music could all be represented using a single editable code format? Alibaba's Qwen team has introduced Qwen-SVG, a new approach to multimodal cont
+
+- GPT-6.3 Astra Reconstructs a Physical Key From a Photo: A New Security Concern
+  URL: https://abvx.xyz/writing/videos/xi9ulSzP8K0
+  Summary: Another remarkable demonstration of GPT-6.3 Astra's visual reasoning and 3D modeling capabilities has gone viral. A developer provided the AI with a photograph of his own physical key. Astra generated a corresponding 3D
 
 - Find Video Clips Without Filenames — EmbeddingGemma 2
   URL: https://abvx.xyz/writing/videos/xiUkE1jhTw8

@@ -12602,7 +12602,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T16:21:21.423Z",
+      "updatedAt": "2026-12-19T16:36:27.695Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15593,6 +15593,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Google EmbeddingGemma Biomed: Multimodal AI for Medical Images, Text and Cellular Data",
+      "summary": "Google introduces EmbeddingGemma for Biomedicine, a compact, open-weight multimodal embedding model based on Gemma 4. The model maps medical images, clinical text and single-cell biological data into a shared vector spac",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/XA4z86aofNE",
+      "publishedAt": "2026-12-19T16:27:04.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=XA4z86aofNE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Google Gemini Hidden Easter Egg: How to Unlock the Secret Periodic Table",
       "summary": "Google Gemini has a hidden Easter egg, and unlocking it takes just five clicks! If you open Google Gemini on your desktop and click the model selector five times, a secret interactive interface resembling the periodic ta",
       "canonicalUrl": "https://abvx.xyz/writing/videos/77pSgAMICoo",
@@ -16549,6 +16572,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=m2BTAlRwK8k"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Reconstructs a Physical Key From a Photo: A New Security Concern",
+      "summary": "Another remarkable demonstration of GPT-6.3 Astra's visual reasoning and 3D modeling capabilities has gone viral. A developer provided the AI with a photograph of his own physical key. Astra generated a corresponding 3D ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/xi9ulSzP8K0",
+      "publishedAt": "2026-12-19T16:32:57.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=xi9ulSzP8K0"
         }
       ],
       "related": []

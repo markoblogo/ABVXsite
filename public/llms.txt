@@ -2429,6 +2429,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/pkS33ojatpE
   Summary: Forget about generating music with artificial intelligence for a moment. What if you simply listened to music together with an AI model? Following all the recent experiments with Suno, ACE Music, and local music generati
 
+- GPT-6.3 Astra and MiniMax H3: High-Detail 3D Reconstruction Without Dedicated 3D Generators
+  URL: https://abvx.xyz/writing/videos/pLnm6rnr3lc
+  Summary: Do we still need specialized AI 3D generators when intelligent agents can build their own reconstruction pipelines? This experiment combines MiniMax H3, GPT-6.3 Astra and several computer vision tools to transform a sing
+
 - Better Than Apple Liquid Glass? Free and Open-Source Liquid Glass for the Web
   URL: https://abvx.xyz/writing/videos/pLoQfl1c2gw
   Summary: What if Apple's Liquid Glass design language could be brought to the web, with even more creative freedom, completely free and open source? Liquid Glass UI is an impressive React component library that recreates dynamic

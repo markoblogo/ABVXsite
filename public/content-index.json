@@ -12602,7 +12602,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T15:35:34.881Z",
+      "updatedAt": "2026-12-19T15:50:22.632Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16089,6 +16089,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=laqCGxM9_es"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra and MiniMax H3: High-Detail 3D Reconstruction Without Dedicated 3D Generators",
+      "summary": "Do we still need specialized AI 3D generators when intelligent agents can build their own reconstruction pipelines? This experiment combines MiniMax H3, GPT-6.3 Astra and several computer vision tools to transform a sing",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/pLnm6rnr3lc",
+      "publishedAt": "2026-12-19T15:38:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=pLnm6rnr3lc"
         }
       ],
       "related": []

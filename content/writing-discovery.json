@@ -9537,6 +9537,17 @@
     },
     {
       "source": "youtube",
+      "title": "GPT-6.3 Astra and MiniMax H3: High-Detail 3D Reconstruction Without Dedicated 3D Generators",
+      "url": "https://www.youtube.com/watch?v=pLnm6rnr3lc",
+      "publishedAt": "2026-12-19T15:38:30.000Z",
+      "excerpt": "Do we still need specialized AI 3D generators when intelligent agents can build their own reconstruction pipelines? This experiment combines MiniMax H3, GPT-6.3 Astra and several computer vision tools to transform a sing",
+      "coverImage": "https://i.ytimg.com/vi/pLnm6rnr3lc/hqdefault.jpg",
+      "videoDescription": "Do we still need specialized AI 3D generators when intelligent agents can build their own reconstruction pipelines?\n\nThis experiment combines MiniMax H3, GPT-6.3 Astra and several computer vision tools to transform a single image into a detailed, textured 3D model.\n\nThe workflow:\n\n• MiniMax H3 with Orbit 360 LoRA generates a video showing the subject from multiple angles.\n• Codex with GPT-6.3 Astra prepares an isolated reconstruction environment.\n• Up to 36 views are extracted from the video.\n• VGGT and VGGSfM reconstruct camera positions.\n• NormalCrafter generates surface normal maps.\n• nvdiffrast reconstructs the base mesh.\n• UV textures are baked at 3072 × 3072 resolution or higher.\n• Additional facial and hair details are transferred directly into the polygonal geometry.\n\nThe most impressive part is the geometric reconstruction of fine details. Eyelids, lips, ears and individual hair strands remain visible even when textures are disabled.\n\nInstead of relying on dedicated 3D generation services such as Meshy, Tripo or Hunyuan3D, this approach uses an AI coding agent to orchestrate an entire reconstruction pipeline from existing tools.\n\nThe result is an editable 3D asset rather than a generated video or a collection of images.\n\nCould specialized 3D generators eventually become optional components of more general AI-driven production systems?\n\nOriginal demonstration:\nhttps://x.com/alexfredo87/status/2133458006109040979\n\nEngineering prompt:\nhttps://pastebin.com/LkfckCFN\n\nMiniMax H3 Orbit LoRA:\nhttps://huggingface.co/pablodawson/MiniMax-H3-360-Orbit-LoRA\n\nHumanOrbit:\nhttps://github.com/otiek/HumanOrbit\n\n#GPT63 #Astra #MiniMaxH3 #ImageTo3D #3DReconstruction #Codex #Blender #ComputerVision #AIAgents",
+      "addedAt": "2026-12-19T15:50:22.632Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Better Than Apple Liquid Glass? Free and Open-Source Liquid Glass for the Web",
       "url": "https://www.youtube.com/watch?v=pLoQfl1c2gw",
       "publishedAt": "2026-12-11T17:22:44.000Z",

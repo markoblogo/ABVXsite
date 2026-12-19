@@ -12694,7 +12694,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T21:50:22.713Z",
+      "updatedAt": "2026-12-19T22:35:35.460Z",
       "tags": [],
       "links": [],
       "related": []
@@ -27331,6 +27331,52 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=nBzbwlcAElY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Seedance 2.6 API Pricing: fal.ai vs BytePlus vs Higgsfield | Is 4K Worth It?",
+      "summary": "Seedance 2.6 is now available through the API, but the cost of generating cinematic AI video varies dramatically between platforms. The current fal.ai release supports up to 30 seconds per generation, despite the previou",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/q76aEEY-Bxg",
+      "publishedAt": "2026-12-19T22:25:36.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=q76aEEY-Bxg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Seedance 2.6 Prompting Guide: 8 Tips for Better Motion, Camera Control and Cinematic Videos",
+      "summary": "How do you get better results from Seedance 2.6 without wasting generation credits on endless retries? This practical prompting guide covers eight techniques for improving motion, camera direction, scene consistency, aud",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NFuNujkcqs4",
+      "publishedAt": "2026-12-19T22:34:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NFuNujkcqs4"
         }
       ],
       "related": []

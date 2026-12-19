@@ -12231,6 +12231,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Quick Write: System-Wide AI Dictation and Voice-Powered Text Editing",
+      "summary": "Anthropic introduces Quick Write, a new beta feature for Claude Desktop that brings AI-powered voice dictation to macOS, Windows and Linux. Simply hold a keyboard shortcut, speak naturally, and Claude inserts the text di",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/LAMdBX9X9q8",
+      "publishedAt": "2026-12-19T17:04:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=LAMdBX9X9q8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude, Stop Time. What Could Go Wrong? #Claude #AI #Animation",
       "summary": "A fictional AI cartoon: a man asks Claude Fable 9 to stop time. After twenty minutes of thinking, it asks for an Arduino, two wires and a glass of tap water. Then the time-control dial appears. The original animated stor",
       "canonicalUrl": "https://abvx.xyz/writing/videos/vFnOpvYp00o",
@@ -12602,7 +12625,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T16:36:27.695Z",
+      "updatedAt": "2026-12-19T17:08:29.567Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16503,6 +16526,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=mirfEhr2rIg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Nearly Beats GeoGuessr With a Stunning 24,993/25,000 Score",
+      "summary": "Rainbolt might finally have some serious competition. GPT-6.3 Astra reportedly achieved an almost perfect GeoGuessr score of 24,993 out of 25,000 points in an autonomous gameplay experiment. The AI independently operates",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/dsjSce9vvrM",
+      "publishedAt": "2026-12-19T16:59:32.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=dsjSce9vvrM"
         }
       ],
       "related": []
@@ -22589,6 +22635,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=gYt51ZVaNeE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI GPT-Live-1.2: ChatGPT Can See Your World and Proactively Help in Real Time",
+      "summary": "OpenAI introduces GPT-Live-1.2, a new multimodal model that allows ChatGPT to simultaneously see the world through your smartphone camera, listen to your voice and communicate in real time. The most interesting improveme",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/FZoKf8L97Oo",
+      "publishedAt": "2026-12-19T16:53:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=FZoKf8L97Oo"
         }
       ],
       "related": []

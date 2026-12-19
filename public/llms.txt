@@ -2149,6 +2149,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/N9PI0gL_rWI
   Summary: Financial Times has a provocative question about Anthropic: how much revenue would the company need to justify its enormous AI computing commitments? The headline number is roughly $600 BILLION a year. Not because Anthro
 
+- Google Gemini Live Duplex 1: Full-Duplex AI That Sees, Listens and Speaks Simultaneously
+  URL: https://abvx.xyz/writing/videos/NAmExqPErio
+  Summary: Google introduces two new real-time multimodal AI models: Gemini Live 1 and Gemini Live Duplex 1. The experimental Duplex model represents a significant departure from traditional voice assistants. Instead of taking turn
+
 - Mago Studio Is Now Open Source! A Complete Local AI Filmmaking Studio with MiniMax H3
   URL: https://abvx.xyz/writing/videos/nBXKHFRsCCY
   Summary: What if you could run an entire AI filmmaking studio on your own computer? Not just another text-to-video generator. A complete production environment with scripts, storyboards, characters, video editing, version history

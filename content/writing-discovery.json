@@ -8767,6 +8767,17 @@
     },
     {
       "source": "youtube",
+      "title": "Google Gemini Live Duplex 1: Full-Duplex AI That Sees, Listens and Speaks Simultaneously",
+      "url": "https://www.youtube.com/watch?v=NAmExqPErio",
+      "publishedAt": "2026-12-19T17:51:14.000Z",
+      "excerpt": "Google introduces two new real-time multimodal AI models: Gemini Live 1 and Gemini Live Duplex 1. The experimental Duplex model represents a significant departure from traditional voice assistants. Instead of taking turn",
+      "coverImage": "https://i.ytimg.com/vi/NAmExqPErio/hqdefault.jpg",
+      "videoDescription": "Google introduces two new real-time multimodal AI models: Gemini Live 1 and Gemini Live Duplex 1.\n\nThe experimental Duplex model represents a significant departure from traditional voice assistants. Instead of taking turns speaking and listening, it processes incoming audio, live video and its own speech simultaneously.\n\nNo more walkie-talkie conversations.\n\nGemini Live Duplex 1:\n• Full-duplex, real-time conversation.\n• Continuous camera and screen understanding at 1 FPS.\n• Natural conversational reactions, including laughter and brief acknowledgments.\n• Intelligent interruptions and dynamic turn-taking.\n• WebRTC and WebSocket support.\n• 88.4% on Full-Duplex-Bench v1.5.\n• Reported first place in the Artificial Analysis Speech-to-Speech ranking.\n\nGemini Live 1:\n• Stable model designed for production voice agents.\n• Support for more than 70 languages and 2,000 expressive voices.\n• Improved multi-step tool calling.\n• 88% task completion on Sierra Tau-Bench 3.0 Voice, compared with 79.2% previously.\n\nGoogle has also introduced LiveAV-Bench, an open benchmark evaluating simultaneous audiovisual understanding and conversational accuracy.\n\nBoth models are available through Google AI Studio and the Live API. Gemini Live 1 is also rolling out in the Gemini mobile application.\n\nFollowing OpenAI's GPT-Live-1.2, the competition is shifting toward AI assistants that continuously perceive their surroundings and participate naturally in conversations.\n\nWe are moving beyond chatbots toward genuinely interactive AI companions.\n\nOfficial announcement:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\n\nLive API documentation:\nhttps://aistudio.google.com/docs/live-api\n\nTry Gemini Live Duplex 1:\nhttps://aistudio.google.com/live?model=gemini-live-duplex-1\n\n#GoogleAI #GeminiLive #GeminiLiveDuplex #VoiceAI #MultimodalAI #RealTimeAI #AIAgents #ArtificialIntelligence",
+      "addedAt": "2026-12-19T18:12:05.356Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Mago Studio Is Now Open Source! A Complete Local AI Filmmaking Studio with MiniMax H3",
       "url": "https://www.youtube.com/watch?v=nBXKHFRsCCY",
       "publishedAt": "2026-11-04T12:32:12.000Z",

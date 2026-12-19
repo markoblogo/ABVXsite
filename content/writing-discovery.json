@@ -7117,6 +7117,17 @@
     },
     {
       "source": "youtube",
+      "title": "OpenDesign TV: Open-Source Alternative to Higgsfield for AI Filmmaking and Series Production",
+      "url": "https://www.youtube.com/watch?v=iMY-T4BHvqo",
+      "publishedAt": "2026-12-19T17:15:52.000Z",
+      "excerpt": "The developers behind OpenDesign and OpenMotion introduce OpenDesign TV, an open-source production studio where AI agents create complete short-form series directly on an interactive canvas. Positioned as an alternative ",
+      "coverImage": "https://i.ytimg.com/vi/iMY-T4BHvqo/hqdefault.jpg",
+      "videoDescription": "The developers behind OpenDesign and OpenMotion introduce OpenDesign TV, an open-source production studio where AI agents create complete short-form series directly on an interactive canvas.\n\nPositioned as an alternative to Higgsfield and LibTV, the platform combines script development, visual generation, voice production, video generation and editing into a unified agent-driven workflow.\n\nKey features:\n• 41 MCP tools for controlling the production canvas.\n• Support for 22 local AI agents, including Claude Code and Codex.\n• More than 210 series templates.\n• Automated screenplay analysis and shot generation.\n• AI-powered voice and video production.\n• Final video assembly through FFmpeg.\n• Local project folders and editable production assets.\n• Desktop applications for macOS and Windows.\n\nOpenDesign TV does not require a software subscription. Users connect AI models through their own API keys or the OpenDesign Go service.\n\nAccording to the developers' estimates, producing one minute of video costs approximately $1.50–3.50, compared with $15–25 on proprietary platforms. Actual costs depend on the selected models and production workflow.\n\nThe software is released under the Apache 2.0 license.\n\nFor independent filmmakers and studios producing recurring characters, episodes and cinematic stories, this could become a particularly interesting alternative to closed AI filmmaking platforms.\n\nGitHub:\nhttps://github.com/nexu-io/opendesign-tv\n\nRelated projects:\nhttps://github.com/nexu-io/open-design\nhttps://github.com/nexu-io/openmotion\n\n#OpenDesignTV #AIFilmmaking #OpenSourceAI #Higgsfield #AIAgents #MCP #AgenticFilmmaking #VideoProduction",
+      "addedAt": "2026-12-19T17:36:24.496Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Why Equal Peaks Can Still Sound Uneven",
       "url": "https://www.youtube.com/watch?v=ioWw9lj-PW4",
       "publishedAt": "2026-12-11T04:10:18.000Z",

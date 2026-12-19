@@ -12625,7 +12625,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T17:20:33.252Z",
+      "updatedAt": "2026-12-19T17:36:24.496Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22888,6 +22888,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=w4o8vT89npc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenDesign TV: Open-Source Alternative to Higgsfield for AI Filmmaking and Series Production",
+      "summary": "The developers behind OpenDesign and OpenMotion introduce OpenDesign TV, an open-source production studio where AI agents create complete short-form series directly on an interactive canvas. Positioned as an alternative ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/iMY-T4BHvqo",
+      "publishedAt": "2026-12-19T17:15:52.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=iMY-T4BHvqo"
         }
       ],
       "related": []

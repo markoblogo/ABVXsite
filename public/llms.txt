@@ -1549,6 +1549,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ILpl3o1-aeU
   Summary: Could a bedside sensor infer antidepressant exposure from breathing during sleep? MIT researchers report a promising AI biomarker—but “84% accurate” is not what the main result means. We explain the contactless radio sen
 
+- OpenDesign TV: Open-Source Alternative to Higgsfield for AI Filmmaking and Series Production
+  URL: https://abvx.xyz/writing/videos/iMY-T4BHvqo
+  Summary: The developers behind OpenDesign and OpenMotion introduce OpenDesign TV, an open-source production studio where AI agents create complete short-form series directly on an interactive canvas. Positioned as an alternative
+
 - Why Equal Peaks Can Still Sound Uneven
   URL: https://abvx.xyz/writing/videos/ioWw9lj-PW4
   Summary: Two audio files reach the same peak level. One still sounds much louder. Hear the difference, then see what changes when we match loudness instead. Our controlled example uses the same synthetic English phrase twice. A h

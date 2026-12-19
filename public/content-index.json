@@ -12694,7 +12694,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T19:50:28.026Z",
+      "updatedAt": "2026-12-19T20:10:11.762Z",
       "tags": [],
       "links": [],
       "related": []
@@ -30842,6 +30842,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=5qqTq-xj1Ic"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Walking Across Old London Bridge in 1600: An Interactive 3D Reconstruction by GPT-6.3 Astra",
+      "summary": "What was it like to walk across London Bridge more than 400 years ago? For centuries, Old London Bridge was a remarkable urban settlement suspended above the River Thames, complete with multistory houses, shops and even ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MlR1xlPX3S4",
+      "publishedAt": "2026-12-19T19:55:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MlR1xlPX3S4"
         }
       ],
       "related": []

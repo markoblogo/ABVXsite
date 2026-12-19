@@ -2057,6 +2057,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Ml3_340LgwY
   Summary: In just two months, teams of Claude AI agents working with Anthropic scientists generated tens of thousands of potential discoveries in biology. Anthropic has now launched Claude Conjectures, a public catalog of promisin
 
+- Walking Across Old London Bridge in 1600: An Interactive 3D Reconstruction by GPT-6.3 Astra
+  URL: https://abvx.xyz/writing/videos/MlR1xlPX3S4
+  Summary: What was it like to walk across London Bridge more than 400 years ago? For centuries, Old London Bridge was a remarkable urban settlement suspended above the River Thames, complete with multistory houses, shops and even
+
 - GPT-6.3 Astra Reconstructs Typed Text from Video: A New AI Privacy Risk?
   URL: https://abvx.xyz/writing/videos/MLWesy_rC4s
   Summary: You might want to think twice before typing a password while someone nearby is recording a video. A Reddit user conducted a rather unsettling experiment with OpenAI's GPT-6.3 Astra in Codex. He recorded himself typing on

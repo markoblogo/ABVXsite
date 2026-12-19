@@ -12602,7 +12602,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T15:50:22.632Z",
+      "updatedAt": "2026-12-19T16:11:13.398Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16513,6 +16513,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "GPT-6.3 Astra Predicts Roulette, Dice and Poker Outcomes: Can AI Beat the Casino?",
+      "summary": "What happens when GPT-6.3 Astra combines video understanding, mathematical reasoning and physical analysis with casino games? In this experiment, the AI attempts to predict three seemingly random outcomes: • The winning ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/cYnrQDKcqxs",
+      "publishedAt": "2026-12-19T15:53:41.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=cYnrQDKcqxs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "GPT-6.3 Astra Reads Lips in Archived Football Footage: The Future of AI Privacy",
       "summary": "You don't necessarily need a microphone to understand what someone is saying anymore. In this experiment, GPT-6.3 Astra analyzes archived footage from a football match and reportedly reconstructs what a spectator is sayi",
       "canonicalUrl": "https://abvx.xyz/writing/videos/m2BTAlRwK8k",
@@ -16664,6 +16687,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=8kBIHc2tf6I"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Translates Cats: What Are They Arguing About?",
+      "summary": "After experimenting with GPT-6.3 Astra's ability to read human lips, someone decided to test it on a considerably more mysterious species: cats. By analyzing meows, mouth movements, body language and posture, the AI gene",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/T7KG9BQjQu4",
+      "publishedAt": "2026-12-19T16:03:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=T7KG9BQjQu4"
         }
       ],
       "related": []
@@ -26112,6 +26158,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=CTu1UebyfY4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "REA-Web: AI Agents Reconstruct Websites From a URL With Animations and Responsive Layouts",
+      "summary": "REA-Web is an agent skill designed to automate website reverse engineering using AI coding agents. Provide a website URL, and the agent analyzes its design, structure, animations and interactive behavior before generatin",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/k5bt9Smi4kc",
+      "publishedAt": "2026-12-19T15:59:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=k5bt9Smi4kc"
         }
       ],
       "related": []

@@ -945,6 +945,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/cyKJ2K2Ggsk
   Summary: Just how fast is OpenAI's new Skydive computer-use technology? This side-by-side demonstration compares three different AI computer control experiences: LEFT: Traditional ChatGPT Computer Use. CENTER: Skydive running at
 
+- GPT-6.3 Astra Predicts Roulette, Dice and Poker Outcomes: Can AI Beat the Casino?
+  URL: https://abvx.xyz/writing/videos/cYnrQDKcqxs
+  Summary: What happens when GPT-6.3 Astra combines video understanding, mathematical reasoning and physical analysis with casino games? In this experiment, the AI attempts to predict three seemingly random outcomes: • The winning
+
 - How We Built a Cyberpunk City in Blender with 3 Open-Source Tools
   URL: https://abvx.xyz/writing/videos/Cz0zQABRn5s
   Summary: How do you make one window stand out in a city of skyscrapers? We tested three open-source Blender tools on a 10-second camera flythrough for ZERO CENSUS, our sci-fi series. The first flight started 107 meters above the
@@ -1696,6 +1700,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - GPT-6.3 Astra Automates VFX: Camera Tracking, 3D Animation and Compositing in Fusion
   URL: https://abvx.xyz/writing/videos/k4vNavPxsbU
   Summary: Well, here's to compositors. A CG artist with ten years of professional experience recorded a piece of live-action footage and delegated practically the entire visual effects pipeline to GPT-6.3 Astra. Modeling, animatio
+
+- REA-Web: AI Agents Reconstruct Websites From a URL With Animations and Responsive Layouts
+  URL: https://abvx.xyz/writing/videos/k5bt9Smi4kc
+  Summary: REA-Web is an agent skill designed to automate website reverse engineering using AI coding agents. Provide a website URL, and the agent analyzes its design, structure, animations and interactive behavior before generatin
 
 - Grok Bot Can Now Build and Deploy Full-Stack Apps With Hosting, PostgreSQL and Auth
   URL: https://abvx.xyz/writing/videos/K6v3FVu9H0U
@@ -2892,6 +2900,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - World Labs: Fei-Fei Li’s AI Creates Persistent 3D Worlds from a Single Image
   URL: https://abvx.xyz/writing/videos/t4swh8Xgpo4
   Summary: What if a single image could become an entire three-dimensional world that you can freely explore without the AI forgetting what was behind you? Fei-Fei Li's World Labs demonstrates a fundamentally different approach to
+
+- GPT-6.3 Astra Translates Cats: What Are They Arguing About?
+  URL: https://abvx.xyz/writing/videos/T7KG9BQjQu4
+  Summary: After experimenting with GPT-6.3 Astra's ability to read human lips, someone decided to test it on a considerably more mysterious species: cats. By analyzing meows, mouth movements, body language and posture, the AI gene
 
 - Unrender: AI Turns Any Video Into a Fake 3D Playblast (No Blender)
   URL: https://abvx.xyz/writing/videos/t9_E9crjcw4

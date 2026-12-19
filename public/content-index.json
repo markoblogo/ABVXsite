@@ -12625,7 +12625,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T18:12:05.356Z",
+      "updatedAt": "2026-12-19T18:21:58.009Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13040,6 +13040,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=uiH_-woOeZk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "DeskDive: Lightweight Open-Source Alternative to OpenAI Skydive Built in Rust",
+      "summary": "Just days after OpenAI introduced Skydive, independent developers are already building open-source alternatives. DeskDive is a lightweight desktop application weighing just 16.3 MB that enables AI agents to see your comp",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/vkDdFwz9Nms",
+      "publishedAt": "2026-12-19T18:18:29.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=vkDdFwz9Nms"
         }
       ],
       "related": []
@@ -15629,6 +15652,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=XA4z86aofNE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google Gemini for Mac Gets Free Computer Use: A Direct Challenge to OpenAI Skydive",
+      "summary": "Google responds to OpenAI Skydive with three major free updates to its native Gemini application for macOS: Computer Use, Apple app integration and an integrated document workspace. Free Computer Use: • Autonomous intera",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/VoNsfMMy44w",
+      "publishedAt": "2026-12-19T18:13:58.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=VoNsfMMy44w"
         }
       ],
       "related": []

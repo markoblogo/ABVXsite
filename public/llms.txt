@@ -3173,6 +3173,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/VirZyH1XHjU
   Summary: Three camera tricks make a 3D room shift around a blue sphere. Watch its outline during the dolly zoom. The sphere holds its size while the circle on the far wall grows behind it. Try watching twice. First, keep your eye
 
+- DeskDive: Lightweight Open-Source Alternative to OpenAI Skydive Built in Rust
+  URL: https://abvx.xyz/writing/videos/vkDdFwz9Nms
+  Summary: Just days after OpenAI introduced Skydive, independent developers are already building open-source alternatives. DeskDive is a lightweight desktop application weighing just 16.3 MB that enables AI agents to see your comp
+
 - Phosphene 5.2.9: Free Local AI Music and Video Generation on Apple Silicon Macs
   URL: https://abvx.xyz/writing/videos/vkq-ZnwuqCk
   Summary: Your Mac is gradually becoming a complete local AI production studio. Phosphene has released version 5.2.9, called Bizarro Unchained, introducing local ACE Music song generation and significantly reducing memory requirem
@@ -3192,6 +3196,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - 5 AI Music Generators, One Song | Suno vs Flow Music vs ElevenMusic vs MiniMax vs Udio
   URL: https://abvx.xyz/writing/videos/VnUebQ0_19s
   Summary: What happens when five AI music tools meet a woman who remembers a door but has no idea whose life she is remembering? We wrote “I Was Here Before” for Jun, a character in our science fiction series ZERO CENSUS. Then we
+
+- Google Gemini for Mac Gets Free Computer Use: A Direct Challenge to OpenAI Skydive
+  URL: https://abvx.xyz/writing/videos/VoNsfMMy44w
+  Summary: Google responds to OpenAI Skydive with three major free updates to its native Gemini application for macOS: Computer Use, Apple app integration and an integrated document workspace. Free Computer Use: • Autonomous intera
 
 - One Video Prompt, Six Outputs: The AO Motion Test
   URL: https://abvx.xyz/writing/videos/VPqHDX-Jtn8

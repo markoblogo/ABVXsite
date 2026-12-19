@@ -789,6 +789,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/bFwE1QRJ9rU
   Summary: Is it finally time to stop paying monthly subscriptions for AI music generation? The ACE Music team has released ACE Music V1 Flash, a powerful open-weight music generation model designed to create complete songs directl
 
+- Kling 4.5 Anime Generation: 6 Stunning Tests From a Single Image and Prompt
+  URL: https://abvx.xyz/writing/videos/bk4ZYPNnDvc
+  Summary: How close is AI-generated anime to traditional Japanese animation? This compilation features six anime-style video generation tests using Kling 4.5, exploring character animation, cinematic storytelling, dynamic action a
+
 - How We Made ZERO CENSUS with Zopia | AI Trailer Models, Costs & Mistakes
   URL: https://abvx.xyz/writing/videos/bL1nmnVPh4A
   Summary: How we made ZERO CENSUS, a 2:30 science-fiction concept trailer, using Framewright and Zopia. This practical making-of follows the references, character design, keyframes, video models, editing, sound and real generation

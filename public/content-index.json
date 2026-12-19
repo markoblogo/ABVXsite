@@ -12694,7 +12694,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T21:08:59.828Z",
+      "updatedAt": "2026-12-19T21:20:33.758Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19839,6 +19839,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=-lIITHpkr1w"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Kling 4.5 Anime Generation: 6 Stunning Tests From a Single Image and Prompt",
+      "summary": "How close is AI-generated anime to traditional Japanese animation? This compilation features six anime-style video generation tests using Kling 4.5, exploring character animation, cinematic storytelling, dynamic action a",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/bk4ZYPNnDvc",
+      "publishedAt": "2026-12-19T21:12:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=bk4ZYPNnDvc"
         }
       ],
       "related": []

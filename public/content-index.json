@@ -9040,6 +9040,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Android vs Mac Music Production: Can You Tell Which Is Which?",
+      "summary": "Can you tell which sound came from an Android phone and which came from a Mac? Listen to A and B in the first eight seconds. Make your pick before we show the apps. We took 7.5 seconds of our track AI-logic into KORG Kao",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/c8pE39uTBtE",
+      "publishedAt": "2026-12-20T19:11:03.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=c8pE39uTBtE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Ant Group Duo: An AI Avatar That Sees, Listens & Interrupts in Real Time",
       "summary": "What if your next AI assistant wasn't just a voice, but an actual face on a video call? Meet Duo v1, a new open-weight audiovisual world model from Ant Group's AI research team. Unlike traditional AI avatars that wait fo",
       "canonicalUrl": "https://abvx.xyz/writing/videos/H9tjpxLVZYo",
@@ -12763,7 +12786,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-20T16:28:46.833Z",
+      "updatedAt": "2026-12-20T19:21:47.312Z",
       "tags": [],
       "links": [],
       "related": []

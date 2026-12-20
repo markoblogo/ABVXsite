@@ -12786,7 +12786,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-20T20:14:35.055Z",
+      "updatedAt": "2026-12-20T21:51:31.292Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19917,6 +19917,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=k90cphDAGbU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Jun DJ — Zero Protocol | ZERO CENSUS Official Music Video",
+      "summary": "Jun hears a voice through her headphones. “Do you remember your name?” At 150 BPM, she has just a few beats to answer. ZERO PROTOCOL is a three-minute electronic music video set in the world of ZERO CENSUS. Watch us buil",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/6hy6iEQSEkg",
+      "publishedAt": "2026-12-20T21:48:25.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=6hy6iEQSEkg"
         }
       ],
       "related": []

@@ -12786,7 +12786,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-20T19:21:47.312Z",
+      "updatedAt": "2026-12-20T20:14:35.055Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20736,6 +20736,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=pxvPatcIsg8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Making a Techno Track from Scratch on Android and Mac | Zero Protocol",
+      "summary": "What would a DJ set sound like if the DJ could hear her own memories? We built Zero Protocol, a 150 BPM electronic track for Jun from our series ZERO CENSUS, starting with an empty timeline. In this episode of Framewrigh",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/wdaR3tQD5Ng",
+      "publishedAt": "2026-12-20T20:07:45.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=wdaR3tQD5Ng"
         }
       ],
       "related": []

@@ -8063,6 +8063,17 @@
     },
     {
       "source": "youtube",
+      "title": "NVIDIA NOCA: Open-Source Alternative to OpenAI Skydive Runs 8 AI Tasks in Parallel",
+      "url": "https://www.youtube.com/watch?v=lAwBQLznKIM",
+      "publishedAt": "2026-12-20T11:15:00.000Z",
+      "excerpt": "NVIDIA has open-sourced NOCA, an experimental computer-use toolkit that allows AI agents to interact with desktop applications, web browsers and terminals inside isolated environments. NOCA represents an interesting rese",
+      "coverImage": "https://i.ytimg.com/vi/lAwBQLznKIM/hqdefault.jpg",
+      "videoDescription": "NVIDIA has open-sourced NOCA, an experimental computer-use toolkit that allows AI agents to interact with desktop applications, web browsers and terminals inside isolated environments.\n\nNOCA represents an interesting research-oriented alternative to OpenAI Skydive, with a particular focus on automation, parallel execution and controlled experimentation.\n\nNVIDIA's demonstrations include:\n\n• Identifying geographical locations from photographs using Google Street View.\n• Reconstructing 3D mechanical parts from CAD reference videos.\n• Adding missing electronic components in KiCad.\n• Connecting electronic schematics and routing printed circuit boards.\n• Running eight independent tasks across eight virtual machines and eight sandboxes simultaneously.\n\nAll these tasks can be managed from a single terminal, with recorded execution logs, configurable approval requirements and human intervention when necessary.\n\nDevelopers can also assign different AI models to planning and execution through OpenAI-compatible endpoints.\n\nThe ability to operate multiple isolated computers simultaneously is particularly interesting for engineering, software testing, research and large-scale desktop automation.\n\nImagine managing an entire virtual workstation fleet through a single AI-powered terminal.\n\nNVIDIA's project code is available under the Apache 2.0 license. Model weights are not included.\n\nGitHub:\nhttps://github.com/NVIDIA/NOCA\n\n#NVIDIA #NOCA #ComputerUse #AIAgents #OpenSourceAI #Skydive #AgenticAI #Automation",
+      "addedAt": "2026-12-20T11:21:16.289Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "ChatGPT Now Lets Businesses Create Profiles and Their Own AI Agents",
       "url": "https://www.youtube.com/watch?v=lb-8Pn9K_bs",
       "publishedAt": "2026-11-11T10:34:28.000Z",

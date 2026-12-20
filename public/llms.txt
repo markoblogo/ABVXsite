@@ -1893,6 +1893,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/laqCGxM9_es
   Summary: OpenAI just launched GPT-6.2 Astra and Sol, and I decided to test the new Astra with a deceptively simple 3D challenge. Build a realistic glass light bulb hanging from a twisted cable, entirely in WebGL, with realistic m
 
+- NVIDIA NOCA: Open-Source Alternative to OpenAI Skydive Runs 8 AI Tasks in Parallel
+  URL: https://abvx.xyz/writing/videos/lAwBQLznKIM
+  Summary: NVIDIA has open-sourced NOCA, an experimental computer-use toolkit that allows AI agents to interact with desktop applications, web browsers and terminals inside isolated environments. NOCA represents an interesting rese
+
 - ChatGPT Now Lets Businesses Create Profiles and Their Own AI Agents
   URL: https://abvx.xyz/writing/videos/lb-8Pn9K_bs
   Summary: OpenAI just launched Businesses in ChatGPT, allowing companies to claim their business profiles, manage product information, and even create their own AI agents directly inside ChatGPT. This could fundamentally change ho

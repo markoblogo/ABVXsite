@@ -12740,7 +12740,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-20T10:21:08.336Z",
+      "updatedAt": "2026-12-20T11:21:16.289Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22635,6 +22635,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Z6k0B_8FqKA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "NVIDIA NOCA: Open-Source Alternative to OpenAI Skydive Runs 8 AI Tasks in Parallel",
+      "summary": "NVIDIA has open-sourced NOCA, an experimental computer-use toolkit that allows AI agents to interact with desktop applications, web browsers and terminals inside isolated environments. NOCA represents an interesting rese",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/lAwBQLznKIM",
+      "publishedAt": "2026-12-20T11:15:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=lAwBQLznKIM"
         }
       ],
       "related": []

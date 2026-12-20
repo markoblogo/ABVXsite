@@ -12740,7 +12740,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-20T00:45:03.685Z",
+      "updatedAt": "2026-12-20T10:21:08.336Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17973,6 +17973,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=MdKhuVPx4t4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How 668 Nobel Laureates Trace Back to One Professor in Basel",
+      "summary": "How can 668 Nobel laureates trace a line back to one professor who taught medicine in seventeenth-century Basel? His name was Emmanuel Stupanus. You can still see it on the title page of a medical disputation dated April",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/P5wakfODBHc",
+      "publishedAt": "2026-12-20T10:04:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=P5wakfODBHc"
         }
       ],
       "related": []

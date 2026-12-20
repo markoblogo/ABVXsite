@@ -12763,7 +12763,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-20T16:16:59.701Z",
+      "updatedAt": "2026-12-20T16:28:46.833Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14030,6 +14030,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=bW1WikPj3KI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "FILTR: Free Browser-Based Photo and Video Effects Editor With Real-Time Shaders",
+      "summary": "FILTR is a free browser-based creative tool for applying visual effects to images and videos using GPU-accelerated shaders. Built with p5.js and WebGL, the editor lets you combine multiple effects into a customizable pro",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/VNEKc06OtNw",
+      "publishedAt": "2026-12-20T16:22:53.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=VNEKc06OtNw"
         }
       ],
       "related": []
@@ -26509,6 +26532,29 @@
       "links": [],
       "publishedAt": "2026-12-09",
       "updatedAt": "2026-12-09",
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "QuadLab Walkthrough: All 5 Islands, 15 Stars and Blender OBJ Export",
+      "summary": "Play QuadLab for free → https://markoblogo.github.io/framewright/quadlab/ Can you turn ten dots into four quads with just three cuts? The first island has 55 solutions. The last one has exactly one. This walkthrough earn",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/LZKcmRCQ7EI",
+      "publishedAt": "2026-12-20T16:26:09.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=LZKcmRCQ7EI"
+        }
+      ],
       "related": []
     },
     {

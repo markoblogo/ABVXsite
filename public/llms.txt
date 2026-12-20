@@ -2001,6 +2001,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/LzgnvledcWY
   Summary: What happens when brutal sci-fi meets psychedelic motion design? You get You Are Dead, a stunning cinematic edit created by Antibody for Bungie's video game Marathon. And the visual direction is absolutely insane. The fi
 
+- QuadLab Walkthrough: All 5 Islands, 15 Stars and Blender OBJ Export
+  URL: https://abvx.xyz/writing/videos/LZKcmRCQ7EI
+  Summary: Play QuadLab for free → https://markoblogo.github.io/framewright/quadlab/ Can you turn ten dots into four quads with just three cuts? The first island has 55 solutions. The last one has exactly one. This walkthrough earn
+
 - How Cargo Kept Moving After Baltimore’s Key Bridge Collapse
   URL: https://abvx.xyz/writing/videos/lZm5E5-xhLQ
   Summary: When the Francis Scott Key Bridge collapsed in March 2024, Baltimore’s main shipping channel was blocked. The Port of Virginia handled some of the diverted cargo, and carriers could still serve the Baltimore area by road
@@ -3292,6 +3296,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Meta e-means: Up to 45x Faster Than k-means for AI Clustering
   URL: https://abvx.xyz/writing/videos/vMS6kFXSUU4
   Summary: Meta FAIR just introduced e-means, a new clustering algorithm that matches or beats traditional k-means quality in a fraction of the time. In the researchers' benchmarks, e-means delivers up to 45.5x faster GPU clusterin
+
+- FILTR: Free Browser-Based Photo and Video Effects Editor With Real-Time Shaders
+  URL: https://abvx.xyz/writing/videos/VNEKc06OtNw
+  Summary: FILTR is a free browser-based creative tool for applying visual effects to images and videos using GPU-accelerated shaders. Built with p5.js and WebGL, the editor lets you combine multiple effects into a customizable pro
 
 - 5 AI Music Generators, One Song | Suno vs Flow Music vs ElevenMusic vs MiniMax vs Udio
   URL: https://abvx.xyz/writing/videos/VnUebQ0_19s

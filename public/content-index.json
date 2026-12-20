@@ -12763,7 +12763,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-20T11:50:28.355Z",
+      "updatedAt": "2026-12-20T16:16:59.701Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17883,6 +17883,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=-Weu4Y730Hs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Higgsfield Anime Studio: Create 45-Second Anime Scenes With AI and Character Control",
+      "summary": "Higgsfield introduces Anime Studio, a dedicated AI filmmaking tool for creating anime scenes from scripts, manga illustrations and visual references. The platform combines character design, storytelling, scene direction ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7iJ8WwkgLzE",
+      "publishedAt": "2026-12-20T16:04:24.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7iJ8WwkgLzE"
         }
       ],
       "related": []
@@ -27722,6 +27745,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=lqZj_A4WL-I"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "She Used GPT-6.3 Astra to Track Where Her Boyfriend Looks at Sydney Sweeney",
+      "summary": "Artificial intelligence has officially betrayed us. A woman reportedly used GPT-6.3 Astra to build an eye-tracking application that reveals exactly where her boyfriend is looking. And then she introduced Sydney Sweeney i",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/YIGrVXJKT_0",
+      "publishedAt": "2026-12-20T15:55:43.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=YIGrVXJKT_0"
         }
       ],
       "related": []

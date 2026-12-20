@@ -4345,6 +4345,17 @@
     },
     {
       "source": "youtube",
+      "title": "Higgsfield Anime Studio: Create 45-Second Anime Scenes With AI and Character Control",
+      "url": "https://www.youtube.com/watch?v=7iJ8WwkgLzE",
+      "publishedAt": "2026-12-20T16:04:24.000Z",
+      "excerpt": "Higgsfield introduces Anime Studio, a dedicated AI filmmaking tool for creating anime scenes from scripts, manga illustrations and visual references. The platform combines character design, storytelling, scene direction ",
+      "coverImage": "https://i.ytimg.com/vi/7iJ8WwkgLzE/hqdefault.jpg",
+      "videoDescription": "Higgsfield introduces Anime Studio, a dedicated AI filmmaking tool for creating anime scenes from scripts, manga illustrations and visual references.\n\nThe platform combines character design, storytelling, scene direction and animation generation within a single production environment.\n\nKey features:\n\n• Anime sequences up to 45 seconds in 1080p.\n• Support for up to 10 visual references.\n• More than 30 original anime styles.\n• Detailed character and cast customization.\n• Script breakdown into episodes and individual scenes.\n• Control over pacing, frame rate and visual direction.\n• Tools designed to reduce common AI animation artifacts.\n• Integration with Claude and ChatGPT through Higgsfield MCP.\n\nCreators can design recurring characters, establish locations, develop storylines and direct individual scenes while maintaining a consistent visual identity.\n\nFor independent animators and filmmakers, the ability to manage an entire cast and production assets within one environment could be particularly useful for creating episodic anime and animated short films.\n\nTry Anime Studio:\nhttps://higgsfield.ai/anime-studio\n\nOfficial guide:\nhttps://higgsfield.ai/blog/meet-higgsfield-anime-studio\n\nOriginal announcement:\nhttps://x.com/higgsfield/status/2134288526623588441\n\n#Higgsfield #AnimeStudio #AIAnime #AIAnimation #AIFilmmaking #AnimeGenerator #ClaudeAI #GenerativeAI",
+      "addedAt": "2026-12-20T16:16:59.701Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "He Built a 3D Little Prince Game in 16 Days Using Claude Opus 5.5",
       "url": "https://www.youtube.com/watch?v=7JJ47rmMU7w",
       "publishedAt": "2026-10-14T14:16:40.000Z",
@@ -12813,6 +12824,17 @@
       "coverImage": "https://i.ytimg.com/vi/yHcec4hrNQQ/hqdefault.jpg",
       "videoDescription": "What if you could generate a 3D character, give it a skeleton, and make it walk, run, or jump using nothing but text prompts?\n\nTripo just upgraded its Rigging & Animation tools in Tripo Studio.\n\nAnd it's another step toward turning AI-generated 3D models into actual animated game assets.\n\nHere's what's new:\n\nFull-body auto-rigging: Automatically creates skeletons, including hand and finger bones.\n\n5 skeleton presets: UE5 Mannequin, Mixamo, VRM 1.0, Unity Humanoid, and ActorCore.\n\nText to Motion: Describe an action and generate a 1–10 second animation.\n\nMulti-stage Motion: Combine up to five actions into one sequence.\n\nAnimated export: Export rigged characters with skeletal animations for use in external software.\n\nWant your character to walk, turn around, sprint, jump, and land?\n\nJust describe the sequence.\n\nAnd the interesting part is that you can choose the target skeleton before generating the animation.\n\nThat could save developers a considerable amount of manual bone mapping when moving characters into Unreal Engine, Unity, Blender, or other 3D software.\n\nBut there's a catch.\n\nAI-generated doesn't automatically mean production-ready.\n\nTripo itself acknowledges that automatic skinning can produce deformation problems, particularly around shoulders, hips, and fingers.\n\nAnd you can't manually fix the skeleton or skin weights inside Tripo Studio.\n\nFor that, you'll still need Blender, Maya, or another professional 3D application.\n\nA few technical details:\n\nHumanoid rigging supports up to 100,000 triangles.\n\nCharacters should start in T-pose or A-pose.\n\nAuto-rigging costs 20 credits.\n\nText-to-Motion generation costs another 20 credits.\n\nPreset animations from the library are free.\n\nAnd yes, A-pose is officially supported.\n\nSome traditional riggers are probably already preparing their angry comments.\n\nBut here's my bigger question.\n\nWhy are so many AI startups trying to reinvent entire creative software packages?\n\nWe've already got Blender, Maya, Cinema 4D, Unreal Engine, Premiere Pro, After Effects, DaVinci Resolve, and Nuke.\n\nMature tools with enormous communities and decades of development behind them.\n\nDo we really need another miniature animation studio inside every AI startup?\n\nI'd much rather see brilliant AI plugins and integrations for the software professionals already use.\n\nLet AI handle the repetitive work.\n\nLet experienced artists keep their familiar tools, workflows, and creative control.\n\nTripo already offers DCC integrations, and that's precisely the direction I'd love to see expanded.\n\nBecause the future of AI-assisted 3D production shouldn't require rebuilding the entire creative industry from scratch.\n\nBetter AI tools. Inside better existing software.\n\nThat sounds like a much more useful revolution.\n\nTry Tripo Studio:\nhttps://studio.tripo3d.ai/\n\nOfficial announcement:\nhttps://www.tripo3d.ai/blog/rigging-animation\n\nRigging & Animation documentation:\nhttps://www.tripo3d.ai/product-doc/module-post-processing/rigging-animation\n\n#TripoAI #AI3D #Blender3D #CharacterRigging #AIAnimation #GameDevelopment",
       "addedAt": "2026-11-01T21:10:38.145Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "She Used GPT-6.3 Astra to Track Where Her Boyfriend Looks at Sydney Sweeney",
+      "url": "https://www.youtube.com/watch?v=YIGrVXJKT_0",
+      "publishedAt": "2026-12-20T15:55:43.000Z",
+      "excerpt": "Artificial intelligence has officially betrayed us. A woman reportedly used GPT-6.3 Astra to build an eye-tracking application that reveals exactly where her boyfriend is looking. And then she introduced Sydney Sweeney i",
+      "coverImage": "https://i.ytimg.com/vi/YIGrVXJKT_0/hqdefault.jpg",
+      "videoDescription": "Artificial intelligence has officially betrayed us.\n\nA woman reportedly used GPT-6.3 Astra to build an eye-tracking application that reveals exactly where her boyfriend is looking.\n\nAnd then she introduced Sydney Sweeney into the experiment.\n\nWhat could possibly go wrong?\n\nWe've seen AI reconstruct historical cities, simulate complex physics, analyze human behavior and solve advanced engineering problems.\n\nApparently, this is where all that technological progress was leading.\n\nIn his defense, it's Sydney Sweeney.\n\nOriginal video:\nhttps://x.com/ektelligence/status/2134406108261605439\n\n#GPT63 #Astra #SydneySweeney #EyeTracking #FunnyAI #VibeCoding #AIExperiments #ComputerVision",
+      "addedAt": "2026-12-20T16:16:59.701Z",
       "addedAtBasis": "observed"
     },
     {

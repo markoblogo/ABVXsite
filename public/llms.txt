@@ -541,6 +541,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/7hkMaEjINZA
   Summary: A quote is only the beginning. Explore how grain, logistics, delivery terms and liquidity connect in physical commodity markets. Read Spot-Market Handbook — free English edition, available as PDF and EPUB: https://abvx.x
 
+- Higgsfield Anime Studio: Create 45-Second Anime Scenes With AI and Character Control
+  URL: https://abvx.xyz/writing/videos/7iJ8WwkgLzE
+  Summary: Higgsfield introduces Anime Studio, a dedicated AI filmmaking tool for creating anime scenes from scripts, manga illustrations and visual references. The platform combines character design, storytelling, scene direction
+
 - He Built a 3D Little Prince Game in 16 Days Using Claude Opus 5.5
   URL: https://abvx.xyz/writing/videos/7JJ47rmMU7w
   Summary: What if one developer could turn a classic novel into a playable 3D game in just 16 days? Apparently, that's exactly what happened. Developer Sac (@Saccc_c) used Claude Opus 5.5, Tripo AI, and Blender to create The Littl
@@ -3612,6 +3616,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Tripo AI Can Now Rig & Animate 3D Characters From Text | Blender, Unreal & Unity
   URL: https://abvx.xyz/writing/videos/yHcec4hrNQQ
   Summary: What if you could generate a 3D character, give it a skeleton, and make it walk, run, or jump using nothing but text prompts? Tripo just upgraded its Rigging & Animation tools in Tripo Studio. And it's another step towar
+
+- She Used GPT-6.3 Astra to Track Where Her Boyfriend Looks at Sydney Sweeney
+  URL: https://abvx.xyz/writing/videos/YIGrVXJKT_0
+  Summary: Artificial intelligence has officially betrayed us. A woman reportedly used GPT-6.3 Astra to build an eye-tracking application that reveals exactly where her boyfriend is looking. And then she introduced Sydney Sweeney i
 
 - ego lite: A Browser Where Claude Code, Codex & You Work at the Same Time
   URL: https://abvx.xyz/writing/videos/yjS8_hed-IA

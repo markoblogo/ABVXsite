@@ -12717,7 +12717,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-19T23:20:46.455Z",
+      "updatedAt": "2026-12-20T00:29:01.788Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23769,6 +23769,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Planopolis: AI Turns Simple 2D Maps Into Realistic 3D Cities",
+      "summary": "What if creating an entire 3D city was as simple as drawing a map? Researchers at KAIST have introduced Planopolis, an AI framework that transforms top-down urban layouts and building height maps into detailed three-dime",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Hp2Z5_-X1ro",
+      "publishedAt": "2026-12-19T23:41:55.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Hp2Z5_-X1ro"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Plasticity 2026.2 Is Here! Asset Libraries, Curvature Analysis & New NURBS Modeling Tools",
       "summary": "Plastic Software just released Plasticity 2026.2, bringing some very welcome improvements to one of the most interesting hard-surface modeling tools around. New asset libraries, better surface analysis, improved snapping",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ywZeKg8rwe0",
@@ -30064,6 +30087,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Three Robots. One Charger. Guess Who Got It. #Robots #Backflip #RobotHumor",
+      "summary": "Our roommate asked to borrow the charger for five minutes. That was Tuesday. Watch the two robots sitting against the wall while their roommate keeps flipping. Between them, they’ve got just enough battery left to check ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/0Ifd34vlI5E",
+      "publishedAt": "2026-12-19T23:51:33.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=0Ifd34vlI5E"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Three.js Cinematic Skill: AI Agents Turn Reference Images Into Interactive 3D Films",
       "summary": "What if you could give an AI coding agent a single cinematic reference image and ask it to build an entire interactive 3D environment that looks like a frame from a movie? Michael Heina has released Three.js Cinematic Sk",
       "canonicalUrl": "https://abvx.xyz/writing/videos/cMaG5m4keR8",
@@ -31072,6 +31118,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=5qqTq-xj1Ic"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Voice vs Music: Can You Hear Every Word? 3 A/B Mixing Tests on Mac",
+      "summary": "Can you make a voice easier to hear while keeping the energy of the music? Put on headphones and try three short A/B listening tests. Each pair uses the same voice recording and the same passage of music. Listen for the ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/8wHxkjndRR4",
+      "publishedAt": "2026-12-19T23:44:28.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=8wHxkjndRR4"
         }
       ],
       "related": []

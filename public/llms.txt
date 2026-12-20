@@ -161,6 +161,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/0Hng8Jw5R2Q
   Summary: Google DeepMind just turned Google Sheets into an animated pixel art canvas using Gemini 4 Hydrogen and Google Antigravity. Yes. Google Sheets. The spreadsheet application. With thousands of tiny cells acting as pixels.
 
+- Three Robots. One Charger. Guess Who Got It. #Robots #Backflip #RobotHumor
+  URL: https://abvx.xyz/writing/videos/0Ifd34vlI5E
+  Summary: Our roommate asked to borrow the charger for five minutes. That was Tuesday. Watch the two robots sitting against the wall while their roommate keeps flipping. Between them, they’ve got just enough battery left to check
+
 - Can AI Mesh Fixer Make a 3D Model Printable? Blender & PrusaSlicer Test
   URL: https://abvx.xyz/writing/videos/0kKTOuxO86U
   Summary: A watertight mechanical hand still has a piece floating above its fingers. We tested AI Mesh Fixer 1.3.1 in Blender 5.3 and sliced six STL files in PrusaSlicer 2.9.8 to find out what automatic mesh repair catches and wha
@@ -604,6 +608,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Gemini 4 Hydrogen Built a Robocode Champion in Just 15 Minutes
   URL: https://abvx.xyz/writing/videos/8uzK5wmKdYQ
   Summary: The Gemini 4 Hydrogen experiments continue. This time, I gave Google's AI coding agent a classic programming game from 2001: Robocode. 15 minutes later, I had a champion tank bot. If you remember Robocode, you know the c
+
+- Voice vs Music: Can You Hear Every Word? 3 A/B Mixing Tests on Mac
+  URL: https://abvx.xyz/writing/videos/8wHxkjndRR4
+  Summary: Can you make a voice easier to hear while keeping the energy of the music? Put on headphones and try three short A/B listening tests. Each pair uses the same voice recording and the same passage of music. Listen for the
 
 - This AI Skill Makes Your UI Gestures Feel Like Native Apps
   URL: https://abvx.xyz/writing/videos/8yIr6zNuJPA
@@ -1480,6 +1488,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - This Free Claude Code Skill Makes Better Landing Pages | AI Design Skills for Codex
   URL: https://abvx.xyz/writing/videos/hoUnFjAysfQ
   Summary: Hero first. Then benefits. Then the product explanation, social proof, FAQs, and final CTA. Want to try it? The easiest installation method is the Skills CLI: npx skills add elayadesign/ai-design-skills --skill landing-p
+
+- Planopolis: AI Turns Simple 2D Maps Into Realistic 3D Cities
+  URL: https://abvx.xyz/writing/videos/Hp2Z5_-X1ro
+  Summary: What if creating an entire 3D city was as simple as drawing a map? Researchers at KAIST have introduced Planopolis, an AI framework that transforms top-down urban layouts and building height maps into detailed three-dime
 
 - 1,342 Free 3D Models for Blender, Games & AI Projects | Download on Hugging Face
   URL: https://abvx.xyz/writing/videos/ht5q8eM93K4

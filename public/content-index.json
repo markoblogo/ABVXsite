@@ -9799,6 +9799,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Bob: A 1 MB 3D Engine for AI Agents Built With Anthropic’s Rattle",
+      "summary": "Shortly after Anthropic introduced Rattle, developers used the new programming language to build Bob, an exceptionally lightweight 3D engine designed for AI agents. Bob combines procedural 3D modeling, lighting controls ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/k9svyySnOac",
+      "publishedAt": "2026-12-20T11:19:55.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=k9svyySnOac"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Borderlands Science: How Gamers Helped Train AI to Study Gut Bacteria",
       "summary": "Borderlands 3 players helped scientists study the human gut microbiome by solving colourful puzzles. Their solutions later helped train specialised AI agents. This is the story behind Borderlands Science—and what the new",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ArfmxCNCaRU",
@@ -12740,7 +12763,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-20T11:21:16.289Z",
+      "updatedAt": "2026-12-20T11:36:06.531Z",
       "tags": [],
       "links": [],
       "related": []
@@ -32352,6 +32375,29 @@
           "type": "section",
           "label": "Back to Writing",
           "url": "https://abvx.xyz/writing"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why Is Medieval Armor So Small? #RobotKnight #MedievalArmor #Comedy",
+      "summary": "I always wondered how anyone fit into that little suit of armor at the museum. Then I saw who came to pick it up. Watch the visor when the helmet goes on. Somewhere, a museum curator is quietly rewriting the label. A tin",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/EwWDrLhDjww",
+      "publishedAt": "2026-12-20T11:24:20.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=EwWDrLhDjww"
         }
       ],
       "related": []

@@ -1145,6 +1145,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/eWheRM41ZaU
   Summary: An endless pop-up book you can walk through. Welcome to Papertrails. Join a tiny yellow-hatted traveller on a quiet journey through paper forests, little cottages, rivers and snowy villages. Trees and scenery rise from t
 
+- Why Is Medieval Armor So Small? #RobotKnight #MedievalArmor #Comedy
+  URL: https://abvx.xyz/writing/videos/EwWDrLhDjww
+  Summary: I always wondered how anyone fit into that little suit of armor at the museum. Then I saw who came to pick it up. Watch the visor when the helmet goes on. Somewhere, a museum curator is quietly rewriting the label. A tin
+
 - Gemini 4 Live Proactive Video: An AI That Watches You Code
   URL: https://abvx.xyz/writing/videos/Ex167LViE4U
   Summary: Share your screen while you code. If something changes that’s worth flagging, Gemini can speak up. Otherwise, it stays quiet. That’s the idea behind Proactive Video in Google’s new Gemini 4 Live: you don’t have to interr
@@ -1776,6 +1780,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Gemini 4 Hydrogen: Can It Spot the Wrong Subtitles?
   URL: https://abvx.xyz/writing/videos/k9s_jHPZ5pI
   Summary: Can Gemini 4 Hydrogen spot outdated subtitles in a video handoff? In this 43-second test, I gave Hydrogen the accepted cut’s filename, the attached SRT filename and the two conflicting lines in Google AI Studio. It ident
+
+- Bob: A 1 MB 3D Engine for AI Agents Built With Anthropic’s Rattle
+  URL: https://abvx.xyz/writing/videos/k9svyySnOac
+  Summary: Shortly after Anthropic introduced Rattle, developers used the new programming language to build Bob, an exceptionally lightweight 3D engine designed for AI agents. Bob combines procedural 3D modeling, lighting controls
 
 - Claude Fable 5.2 Visualizes the Entire History of Humanity, from the Beginning to the End
   URL: https://abvx.xyz/writing/videos/kaudN5x1orQ

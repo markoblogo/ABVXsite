@@ -6006,6 +6006,17 @@
     },
     {
       "source": "youtube",
+      "title": "Why Is Medieval Armor So Small? #RobotKnight #MedievalArmor #Comedy",
+      "url": "https://www.youtube.com/watch?v=EwWDrLhDjww",
+      "publishedAt": "2026-12-20T11:24:20.000Z",
+      "excerpt": "I always wondered how anyone fit into that little suit of armor at the museum. Then I saw who came to pick it up. Watch the visor when the helmet goes on. Somewhere, a museum curator is quietly rewriting the label. A tin",
+      "coverImage": "https://i.ytimg.com/vi/EwWDrLhDjww/hqdefault.jpg",
+      "videoDescription": "I always wondered how anyone fit into that little suit of armor at the museum. Then I saw who came to pick it up.\n\nWatch the visor when the helmet goes on. Somewhere, a museum curator is quietly rewriting the label.\n\nA tiny sci-fi comedy from Framewright. Historical accuracy may vary with the firmware.\n\n#Shorts #Robot #MedievalArmor",
+      "addedAt": "2026-12-20T11:36:06.531Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Gemini 4 Live Proactive Video: An AI That Watches You Code",
       "url": "https://www.youtube.com/watch?v=Ex167LViE4U",
       "publishedAt": "2026-12-03T17:10:10.000Z",
@@ -7740,6 +7751,17 @@
       "coverImage": "https://i.ytimg.com/vi/k9s_jHPZ5pI/hqdefault.jpg",
       "videoDescription": "Can Gemini 4 Hydrogen spot outdated subtitles in a video handoff? In this 43-second test, I gave Hydrogen the accepted cut’s filename, the attached SRT filename and the two conflicting lines in Google AI Studio. It identified the old subtitle file and named the replacement.\n\nThe accepted cut says “Platform four.” The attached SRT still says “Platform two.” A local screencast shows the fictional handoff before and after the replacement. The model worked from the text I supplied.\n\nBefore handing off an edit, open the master and subtitles as the recipient and check that the cue matches the accepted cut.\n\nFootage by Ludovic Delot and ArtHouse Studio via Pexels.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#Gemini4Hydrogen #GoogleAIStudio #VideoEditing #Subtitles #PostProduction",
       "addedAt": "2026-11-24T21:37:38.881Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Bob: A 1 MB 3D Engine for AI Agents Built With Anthropic’s Rattle",
+      "url": "https://www.youtube.com/watch?v=k9svyySnOac",
+      "publishedAt": "2026-12-20T11:19:55.000Z",
+      "excerpt": "Shortly after Anthropic introduced Rattle, developers used the new programming language to build Bob, an exceptionally lightweight 3D engine designed for AI agents. Bob combines procedural 3D modeling, lighting controls ",
+      "coverImage": "https://i.ytimg.com/vi/k9svyySnOac/hqdefault.jpg",
+      "videoDescription": "Shortly after Anthropic introduced Rattle, developers used the new programming language to build Bob, an exceptionally lightweight 3D engine designed for AI agents.\n\nBob combines procedural 3D modeling, lighting controls and path tracing in a single executable barely exceeding 1 MB.\n\nAccording to the latest benchmarks published by the developer, Bob delivers impressive performance across 31 test models.\n\nBob vs Blender:\n• 192x faster complete execution on average.\n• 26x faster modeling operations.\n• 115x lower peak memory consumption.\n• 1.08 MB executable compared with Blender's 149 MB.\n\nBob vs Sculta (formerly Forma):\n• 1.9x faster complete execution.\n• 3.3x lower peak memory consumption.\n• Approximately 3.8x smaller executable.\n• Built-in lighting and path tracing capabilities.\n\nThe benchmark measures startup, geometry generation and GLB export. Blender's startup overhead significantly affects these results, so the figures should not be interpreted as rendering performance comparisons.\n\nWhat makes Bob particularly interesting is its design philosophy. AI agents can generate geometry, configure lighting and render scenes through compact scripts without navigating a traditional graphical interface.\n\nAs AI agents become increasingly capable of creating 3D assets through code, specialized lightweight engines could become an important part of automated game development and filmmaking pipelines.\n\nGitHub:\nhttps://github.com/Bndrwe/bob\n\n#Bob3D #Anthropic #Rattle #Blender #3DModeling #AIAgents #PathTracing #ProceduralGeneration",
+      "addedAt": "2026-12-20T11:36:06.531Z",
       "addedAtBasis": "observed"
     },
     {

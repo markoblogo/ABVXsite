@@ -10694,6 +10694,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Transfer an AI Skill in 172 KB? The CORTEX Experiment",
+      "summary": "Can you teach one AI a trick, freeze the part that learned it, and plug it into two other language models? In CORTEX v47, a core with just 43,031 parameters traveled from Qwen2.5-7B to SmolLM2 and OLMo-2. Both recipients",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/uC_ivKcmAtA",
+      "publishedAt": "2026-12-20T00:28:25.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=uC_ivKcmAtA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Trust a Software Roadmap? Inside 4ier Zoo",
       "summary": "Most software roadmaps promise the future. 4ier Zoo also explains what its developer deliberately will not build. We explore the public workshop behind Elephant Walk, Meerkat Watch and the in-development Otter Idle. This",
       "canonicalUrl": "https://abvx.xyz/writing/videos/oV0I1VCD1l4",
@@ -12717,7 +12740,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-20T00:29:01.788Z",
+      "updatedAt": "2026-12-20T00:45:03.685Z",
       "tags": [],
       "links": [],
       "related": []

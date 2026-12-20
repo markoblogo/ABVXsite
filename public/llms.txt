@@ -1649,6 +1649,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/j9kQb-2zDJY
   Summary: Perhaps the most unexpected application of Google's Nano Banana 3 is using an image generation model to generate sound. Not by connecting it to a separate audio generation model, but by asking it to draw the sound itself
 
+- Grok Build (Cursor) Now Offers Cloud Macs With Xcode and iOS Simulator
+  URL: https://abvx.xyz/writing/videos/jaZMoTYiS94
+  Summary: Grok Build, formerly Cursor, has introduced macOS Cloud Agents, allowing developers to build and test macOS and iOS applications on remote Apple hardware. The demonstrated virtual machine features an Apple M4 Pro process
+
 - H3 Motion: Control AI Video With Motion Paths | MiniMax H3 + ComfyUI
   URL: https://abvx.xyz/writing/videos/jBbTc6RvAJE
   Summary: What if you could animate any object in a photo simply by drawing where you want it to move? No complicated keyframes. No manual masking across hundreds of frames. Just select an object, draw its trajectory, and let AI h

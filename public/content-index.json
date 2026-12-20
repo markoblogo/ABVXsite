@@ -12763,7 +12763,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-20T11:36:06.531Z",
+      "updatedAt": "2026-12-20T11:50:28.355Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17216,6 +17216,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=1HrxIAKfml4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Grok Build (Cursor) Now Offers Cloud Macs With Xcode and iOS Simulator",
+      "summary": "Grok Build, formerly Cursor, has introduced macOS Cloud Agents, allowing developers to build and test macOS and iOS applications on remote Apple hardware. The demonstrated virtual machine features an Apple M4 Pro process",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/jaZMoTYiS94",
+      "publishedAt": "2026-12-20T11:38:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=jaZMoTYiS94"
         }
       ],
       "related": []

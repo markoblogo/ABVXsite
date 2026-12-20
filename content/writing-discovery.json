@@ -7392,6 +7392,17 @@
     },
     {
       "source": "youtube",
+      "title": "Grok Build (Cursor) Now Offers Cloud Macs With Xcode and iOS Simulator",
+      "url": "https://www.youtube.com/watch?v=jaZMoTYiS94",
+      "publishedAt": "2026-12-20T11:38:07.000Z",
+      "excerpt": "Grok Build, formerly Cursor, has introduced macOS Cloud Agents, allowing developers to build and test macOS and iOS applications on remote Apple hardware. The demonstrated virtual machine features an Apple M4 Pro process",
+      "coverImage": "https://i.ytimg.com/vi/jaZMoTYiS94/hqdefault.jpg",
+      "videoDescription": "Grok Build, formerly Cursor, has introduced macOS Cloud Agents, allowing developers to build and test macOS and iOS applications on remote Apple hardware.\n\nThe demonstrated virtual machine features an Apple M4 Pro processor, 20 GB of RAM, Xcode and the iOS Simulator.\n\nThis opens up particularly interesting possibilities for developers who want to build Apple applications without maintaining a dedicated local Mac development environment.\n\nHow to launch a cloud Mac:\n\n1. Open https://cursor.com/agents\n2. Create a new agent and select Start from scratch.\n3. Select Cloud as the execution environment.\n4. Click the operating system selector next to Cloud and switch from Ubuntu to macOS.\n5. Submit your task to the agent.\n\nTry this prompt to inspect your virtual machine:\n\n“Check the macOS version, processor model, available RAM, free disk space and installed Xcode versions on this machine.”\n\nThe feature is currently in beta and requires a subscription that includes Cloud Agents. Available hardware configurations, pricing and usage limits may change.\n\nFor AI-assisted iOS development, automated testing and remote application builds, this is a particularly useful addition to the Grok Build ecosystem.\n\nLaunch Cloud Agents:\nhttps://cursor.com/agents\n\nOfficial documentation:\nhttps://docs.grok.com/build/agents-window/cloud-agent/macos\n\n#GrokBuild #Cursor #CloudMac #macOS #Xcode #iOSDevelopment #AIAgents #VibeCoding",
+      "addedAt": "2026-12-20T11:50:28.355Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "H3 Motion: Control AI Video With Motion Paths | MiniMax H3 + ComfyUI",
       "url": "https://www.youtube.com/watch?v=jBbTc6RvAJE",
       "publishedAt": "2026-11-04T17:43:11.000Z",

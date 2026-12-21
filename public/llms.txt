@@ -2405,6 +2405,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/oj9jj1KGnUs
   Summary: Anthropic just added custom themes to Claude Code Desktop, letting you redesign your coding interface using AI-powered mods. And you don't even need to write the theme yourself. Just describe how you want Claude Code to
 
+- NVIDIA CEO Jensen Huang Defends Open-Source AI. A Message to Anthropic?
+  URL: https://abvx.xyz/writing/videos/ojZUWO3s3vs
+  Summary: “Trying to restrict research confuses us.” NVIDIA CEO Jensen Huang explains why open source is fundamentally necessary for the future of artificial intelligence. NVIDIA doesn't explicitly name any company or specific res
+
 - Can AI Build Your Database? Prisma Plugin Tested
   URL: https://abvx.xyz/writing/videos/OknfCwdyXIc
   Summary: Can an AI assistant create a database—and can you verify what it saved? I tested the official Prisma Codex plugin on a separate Free Plan database in Paris. The test created a table, saved a fictional 20-minute run, chan
@@ -2884,6 +2888,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Why a Fish Appears to Float Above a Screen
   URL: https://abvx.xyz/writing/videos/rWfkM2CmZQQ
   Summary: How can a goldfish swim above a screen with no water in sight? Watch the last few seconds of the optical model. The display stays on, we lift one clear panel, and the floating fish vanishes. The trick is called Pepper’s
+
+- Marvelous Designer 2026.2 Is Here! Realistic Knots, Fabric Fraying & MetaHuman Animation
+  URL: https://abvx.xyz/writing/videos/rxmWtHFG1CI
+  Summary: Marvelous Designer 2026.2 introduces new tools for realistic clothing simulation, digital fashion and character animation. The latest update brings an impressive level of detail to virtual garments, from physically simul
 
 - Why Your Voice Disappears in Mono | Polarity vs 1 ms Delay
   URL: https://abvx.xyz/writing/videos/rZ2b1P4ricU

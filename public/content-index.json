@@ -12786,7 +12786,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T14:12:26.360Z",
+      "updatedAt": "2026-12-21T14:50:30.414Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20933,6 +20933,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Marvelous Designer 2026.2 Is Here! Realistic Knots, Fabric Fraying & MetaHuman Animation",
+      "summary": "Marvelous Designer 2026.2 introduces new tools for realistic clothing simulation, digital fashion and character animation. The latest update brings an impressive level of detail to virtual garments, from physically simul",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/rxmWtHFG1CI",
+      "publishedAt": "2026-12-21T14:39:53.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=rxmWtHFG1CI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Mathematics in the Age of Singularity: AI, Mathematical Breakthroughs and Scientific Discovery",
       "summary": "What happens when mathematical problems that have challenged human researchers for decades can potentially be solved by artificial intelligence in a matter of hours? The technological singularity has long been discussed ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/DLbfF770fGw",
@@ -22727,6 +22750,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=7Tr0AM3Wwgs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "NVIDIA CEO Jensen Huang Defends Open-Source AI. A Message to Anthropic?",
+      "summary": "“Trying to restrict research confuses us.” NVIDIA CEO Jensen Huang explains why open source is fundamentally necessary for the future of artificial intelligence. NVIDIA doesn't explicitly name any company or specific res",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ojZUWO3s3vs",
+      "publishedAt": "2026-12-21T14:25:43.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ojZUWO3s3vs"
         }
       ],
       "related": []

@@ -1889,6 +1889,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/kL2OU0fTR6U
   Summary: AI Commander 0.1.0 is here, bringing multiple AI coding agent backends, a Kanban task board, Git worktree isolation, and permission controls into one retro-style terminal interface. Think Norton Commander aesthetics meet
 
+- Google Model Specializer Can Fine-Tune AI Models Without Machine Learning Experience
+  URL: https://abvx.xyz/writing/videos/klbgzX-eP4Q
+  Summary: Google Research has introduced Model Specializer, an AI agent that automates the process of fine-tuning machine learning models for specific tasks. Upload your dataset, describe your objective and let the agent handle th
+
 - How Thirsty Is ChatGPT? Follow the Water Bill
   URL: https://abvx.xyz/writing/videos/kmetMMc52LM
   Summary: How thirsty is ChatGPT? A dinner suggestion and a long agent job live in the same statistics. We unpack OpenAI’s July 2026 measurements with a lamp, a spoon, a bottle and one rather oversized parcel. Electricity per quer

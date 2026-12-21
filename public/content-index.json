@@ -12855,7 +12855,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T18:24:05.824Z",
+      "updatedAt": "2026-12-21T19:09:45.833Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16227,6 +16227,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=rZNwwWLLY8Q"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google Model Specializer Can Fine-Tune AI Models Without Machine Learning Experience",
+      "summary": "Google Research has introduced Model Specializer, an AI agent that automates the process of fine-tuning machine learning models for specific tasks. Upload your dataset, describe your objective and let the agent handle th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/klbgzX-eP4Q",
+      "publishedAt": "2026-12-21T19:03:47.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=klbgzX-eP4Q"
         }
       ],
       "related": []

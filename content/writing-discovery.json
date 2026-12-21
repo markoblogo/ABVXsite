@@ -8052,6 +8052,17 @@
     },
     {
       "source": "youtube",
+      "title": "Google Model Specializer Can Fine-Tune AI Models Without Machine Learning Experience",
+      "url": "https://www.youtube.com/watch?v=klbgzX-eP4Q",
+      "publishedAt": "2026-12-21T19:03:47.000Z",
+      "excerpt": "Google Research has introduced Model Specializer, an AI agent that automates the process of fine-tuning machine learning models for specific tasks. Upload your dataset, describe your objective and let the agent handle th",
+      "coverImage": "https://i.ytimg.com/vi/klbgzX-eP4Q/hqdefault.jpg",
+      "videoDescription": "Google Research has introduced Model Specializer, an AI agent that automates the process of fine-tuning machine learning models for specific tasks.\n\nUpload your dataset, describe your objective and let the agent handle the technical work.\n\nModel Specializer automatically prepares data, selects models, chooses evaluation metrics, configures training parameters, runs fine-tuning and evaluates the results.\n\nGoogle's research reported some impressive results:\n\n• Under 90 minutes per workflow on average\n• Approximately five conversational exchanges with the user\n• Improved model performance in 76% of runs\n• Average gains of 11.7 percentage points for open-weight models\n• Average gains of 7.5 percentage points for API-based models\n• Failure rates reduced from 14.7% to 5.3% with additional safeguards and an independent AI auditor\n• Hyperparameter selection results within 5% of human ML experts on average\n\nThese results come from controlled research evaluations.\n\nModel Specializer is currently available through an experimental early access program.\n\nResearch and early access registration:\nhttps://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/\n\n#GoogleAI #ModelSpecializer #MachineLearning #FineTuning #AIAgents #AutoML #GoogleResearch",
+      "addedAt": "2026-12-21T19:09:45.833Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "How Thirsty Is ChatGPT? Follow the Water Bill",
       "url": "https://www.youtube.com/watch?v=kmetMMc52LM",
       "publishedAt": "2026-12-10T13:00:08.000Z",

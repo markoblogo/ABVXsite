@@ -12855,7 +12855,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T19:09:45.833Z",
+      "updatedAt": "2026-12-21T19:21:10.088Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19881,6 +19881,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "If Anthropic Made a Calculator",
+      "summary": "Imagine if Anthropic made the classic Windows Calculator. Enter a simple equation. Upgrade to the $200 plan. Complete your payment. Get your account suspended. The future of mathematics is subscription-based. A little sa",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/vIkACqVzYVw",
+      "publishedAt": "2026-12-21T19:15:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=vIkACqVzYVw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "InfraShield: UCLA’s AI Intersection Safety Prototype",
       "summary": "Can a roadside system notice a cyclist hidden from a driver? UCLA’s InfraShield proposes combining several sensors to anticipate intersection conflicts. This review separates the proposal from the evidence. The three-yea",
       "canonicalUrl": "https://abvx.xyz/writing/videos/71ffaVEMzzY",
@@ -22612,6 +22635,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=kh-MTl8K5pE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Naruto & Jesus Walking on Water | Kling 4.5 AI Anime Battle",
+      "summary": "You skipped the Naruto filler episodes. Meanwhile, Jesus was walking on water and challenging Naruto to a fight. The crossover nobody asked for, generated with Kling 4.5. Turns out Naruto wasn't the first person to maste",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/oW-Kr9uFGFE",
+      "publishedAt": "2026-12-21T19:09:45.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=oW-Kr9uFGFE"
         }
       ],
       "related": []

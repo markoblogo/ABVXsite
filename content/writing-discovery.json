@@ -9790,6 +9790,17 @@
     },
     {
       "source": "youtube",
+      "title": "Naruto & Jesus Walking on Water | Kling 4.5 AI Anime Battle",
+      "url": "https://www.youtube.com/watch?v=oW-Kr9uFGFE",
+      "publishedAt": "2026-12-21T19:09:45.000Z",
+      "excerpt": "You skipped the Naruto filler episodes. Meanwhile, Jesus was walking on water and challenging Naruto to a fight. The crossover nobody asked for, generated with Kling 4.5. Turns out Naruto wasn't the first person to maste",
+      "coverImage": "https://i.ytimg.com/vi/oW-Kr9uFGFE/hqdefault.jpg",
+      "videoDescription": "You skipped the Naruto filler episodes.\n\nMeanwhile, Jesus was walking on water and challenging Naruto to a fight.\n\nThe crossover nobody asked for, generated with Kling 4.5.\n\nTurns out Naruto wasn't the first person to master the Water Walking Technique.\n\n#Naruto #Jesus #KlingAI #Kling45 #AIAnime #AnimeMemes #AIVideo #Shorts",
+      "addedAt": "2026-12-21T19:21:10.088Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "The Pope vs Anthropic: Should AI Help Humanity Defeat Death?",
       "url": "https://www.youtube.com/watch?v=OW1weOBWRVA",
       "publishedAt": "2026-11-15T22:40:45.000Z",
@@ -12087,6 +12098,17 @@
       "coverImage": "https://i.ytimg.com/vi/vIiy-bfiGns/hqdefault.jpg",
       "videoDescription": "World Labs just opened Atlas, its next-generation AI world model that transforms photographs and stylized images into explorable 3D environments.\n\nAnd the results are seriously impressive.\n\nThe first demonstration shows a 3D reconstruction from ordinary photographs.\n\nBut the second is even more interesting: a non-photorealistic scene transformed into a spatially consistent world that can be brought into Blender.\n\nThis isn't just another AI image generator.\n\nAtlas is designed to understand spatial relationships, reconstruct scenes, generate new camera views, and produce 3D representations that can be used in creative workflows.\n\nWHAT CAN WORLD LABS ATLAS DO?\n\n• Image to 3D: turn a single photograph or multiple reference images into an explorable environment.\n\n• Stylized world generation: reconstruct and expand scenes from illustrations and other non-photorealistic references.\n\n• Camera control: explore new viewpoints and create cinematic camera paths through generated environments.\n\n• 3D Gaussian Splatting: export spatially consistent scenes as Gaussian splats.\n\n• Blender integration: import splat files into Blender 5.3 and continue working with the scene.\n\n• Splats to Mesh: convert Gaussian splats into polygonal geometry for game development, simulation, and 3D workflows.\n\n• Viewfinder: reconstruct scenes from photos or generated images.\n\n• Chisel: build and control scene layouts using 3D blockouts.\n\n• Relight: experiment with lighting changes in reconstructed environments.\n\n• Developer API: integrate Atlas into creative tools and AI agent workflows.\n\nTHE MOST INTERESTING PART?\n\nIt's not just photorealistic reconstruction.\n\nAtlas can also interpret stylized environments and generate coherent new views while preserving much of their original visual language.\n\nFor anyone interested in non-photorealistic rendering, procedural environments, Blender, VFX, or game development, this opens up some fascinating possibilities.\n\nOf course, generated geometry isn't automatically production-ready. Gaussian splats and converted meshes may still require cleanup, optimization, and manual artistic refinement.\n\nAnd Atlas is a hosted, proprietary model, not an open-weight local release.\n\nBut the transition from a single image to a navigable 3D world is becoming increasingly accessible.\n\nTry World Labs Atlas:\nhttps://atlas.worldlabs.ai/\n\nOfficial project and tools:\nhttps://worldlabs.ai/atlas\n\nBlender integration:\nhttps://docs.atlas.worldlabs.ai/blender\n\nAtlas research:\nhttps://worldlabs.ai/blog/atlas\n\nWhich is more impressive: reconstructing real locations from photos, or turning stylized illustrations into explorable worlds?\n\n#WorldLabs #AtlasAI #3DReconstruction",
       "addedAt": "2026-11-13T12:18:16.577Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "If Anthropic Made a Calculator",
+      "url": "https://www.youtube.com/watch?v=vIkACqVzYVw",
+      "publishedAt": "2026-12-21T19:15:51.000Z",
+      "excerpt": "Imagine if Anthropic made the classic Windows Calculator. Enter a simple equation. Upgrade to the $200 plan. Complete your payment. Get your account suspended. The future of mathematics is subscription-based. A little sa",
+      "coverImage": "https://i.ytimg.com/vi/vIkACqVzYVw/hqdefault.jpg",
+      "videoDescription": "Imagine if Anthropic made the classic Windows Calculator.\n\nEnter a simple equation.\nUpgrade to the $200 plan.\nComplete your payment.\nGet your account suspended.\n\nThe future of mathematics is subscription-based.\n\nA little satire about AI subscriptions, usage limits and mysterious account bans.\n\n#Anthropic #Claude #AIMemes #TechHumor #ClaudeCode #ProgrammingMemes #Shorts",
+      "addedAt": "2026-12-21T19:21:10.088Z",
       "addedAtBasis": "observed"
     },
     {

@@ -4862,6 +4862,17 @@
     },
     {
       "source": "youtube",
+      "title": "tyFlow 2.500 Introduces IMPACT: Massive GPU Physics Simulations in 3ds Max",
+      "url": "https://www.youtube.com/watch?v=AoRML2qt6yo",
+      "publishedAt": "2026-12-21T14:52:39.000Z",
+      "excerpt": "tyFlow 2.500 brings a brand-new CUDA-accelerated physics engine called IMPACT to 3ds Max, capable of simulating millions of rigid bodies. According to the developer, IMPACT significantly outperforms PhysX and can replace",
+      "coverImage": "https://i.ytimg.com/vi/AoRML2qt6yo/hqdefault.jpg",
+      "videoDescription": "tyFlow 2.500 brings a brand-new CUDA-accelerated physics engine called IMPACT to 3ds Max, capable of simulating millions of rigid bodies.\n\nAccording to the developer, IMPACT significantly outperforms PhysX and can replace it in many existing simulation setups.\n\nWhat's new in tyFlow 2.500?\n\n• New IMPACT GPU physics engine\n• Massive rigid body simulations\n• V-Ray 7.5 support\n• Real-time viewport playback for complex destruction scenes\n• Faster Voronoi and Brick Fracture operations\n• Improved GPU mesh display\n• Numerous performance improvements and bug fixes\n\nThe developer calls this a little holiday treat and promises much bigger updates in 2027.\n\nReleased December 20, 2026.\n\nOfficial release notes:\nhttps://docs.tyflow.com/download/version/\n\n#tyFlow #3dsMax #VFX #PhysicsSimulation #Destruction #CGI #CUDA #3DAnimation",
+      "addedAt": "2026-12-21T15:11:07.835Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Claude Code Gets Its Own Mac! Meet terminal-mac | AI Computer Use in Your Terminal",
       "url": "https://www.youtube.com/watch?v=aPUm9hNAkmQ",
       "publishedAt": "2026-11-04T11:12:10.000Z",

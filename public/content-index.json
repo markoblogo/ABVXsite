@@ -12786,7 +12786,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T14:50:30.414Z",
+      "updatedAt": "2026-12-21T15:11:07.835Z",
       "tags": [],
       "links": [],
       "related": []
@@ -30926,6 +30926,29 @@
       "links": [],
       "publishedAt": "2026-08-14",
       "updatedAt": "2026-08-14",
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "tyFlow 2.500 Introduces IMPACT: Massive GPU Physics Simulations in 3ds Max",
+      "summary": "tyFlow 2.500 brings a brand-new CUDA-accelerated physics engine called IMPACT to 3ds Max, capable of simulating millions of rigid bodies. According to the developer, IMPACT significantly outperforms PhysX and can replace",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/AoRML2qt6yo",
+      "publishedAt": "2026-12-21T14:52:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=AoRML2qt6yo"
+        }
+      ],
       "related": []
     },
     {

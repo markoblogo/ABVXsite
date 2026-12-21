@@ -729,6 +729,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/aop0MNm1mPE
   Summary: When One Punch Man Season 3 received widespread criticism for its animation quality, disappointed fans began organizing petitions and discussing independent reanimation projects. With the release of Kling 4.5 Preview, AI
 
+- tyFlow 2.500 Introduces IMPACT: Massive GPU Physics Simulations in 3ds Max
+  URL: https://abvx.xyz/writing/videos/AoRML2qt6yo
+  Summary: tyFlow 2.500 brings a brand-new CUDA-accelerated physics engine called IMPACT to 3ds Max, capable of simulating millions of rigid bodies. According to the developer, IMPACT significantly outperforms PhysX and can replace
+
 - Claude Code Gets Its Own Mac! Meet terminal-mac | AI Computer Use in Your Terminal
   URL: https://abvx.xyz/writing/videos/aPUm9hNAkmQ
   Summary: What if you could give Claude Code an entire Mac of its own? Not just terminal access. Not a browser sandbox. An actual macOS desktop, running inside your terminal. Meet terminal-mac, a free, open-source project that let

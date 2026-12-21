@@ -1269,6 +1269,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Fw1uRxuENx4
   Summary: What if you could reconstruct an entire 3D environment from a handful of ordinary photographs, including parts of the scene that were never visible to the original cameras? Meta has introduced Grog3D, an open-weight rese
 
+- OpenAI Reveals GPT-Ada: An AI That Designs CPUs, Builds Games and Teaches Robots
+  URL: https://abvx.xyz/writing/videos/fXdkp8TxEJQ
+  Summary: OpenAI has unveiled GPT-Ada, a new frontier AI model available through its invitation-only Voyager program. Designed to tackle complex engineering, scientific and creative challenges, GPT-Ada has already demonstrated som
+
 - Codex Brought My Childhood PS1 Game Back to Life on Mac in 90 Minutes | Sheep, Dog 'n' Wolf
   URL: https://abvx.xyz/writing/videos/FywKwcaiEUE
   Summary: Sometimes AI feels less like technology and more like a magician that can take you straight back to childhood. Let me tell you a story. I was eight years old when I got my first PlayStation. It was New Year's Eve. I open
@@ -2336,6 +2340,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - KriptoK Explained: Is an NVDA Token the Same as a Share?
   URL: https://abvx.xyz/writing/videos/NQX0F57Iy7g
   Summary: Is a token carrying NVIDIA's NVDA ticker the same thing as owning NVIDIA stock? This KriptoK explainer follows one specific example: NVIDIA / Robinhood Token on Robinhood Chain. The ticker is familiar. The product struct
+
+- Blender vs Physika: Which Engine Throws a Block Farther?
+  URL: https://abvx.xyz/writing/videos/Ns_p8FI8r5s
+  Summary: A 65 kg ball drops onto a wall of 90 loose blocks. In Blender, the ball bounces higher. In Physika, one block ends up more than nine meters from where it started. But the first difference between the two simulations show
 
 - Can Two Browsers Render the Same Frame Together?
   URL: https://abvx.xyz/writing/videos/ntIaUz0Jwks

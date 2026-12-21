@@ -9776,6 +9776,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Blender vs Physika: Which Engine Throws a Block Farther?",
+      "summary": "A 65 kg ball drops onto a wall of 90 loose blocks. In Blender, the ball bounces higher. In Physika, one block ends up more than nine meters from where it started. But the first difference between the two simulations show",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Ns_p8FI8r5s",
+      "publishedAt": "2026-12-21T16:36:24.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Ns_p8FI8r5s"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Blender-Anything: Claude Code Reconstructs Real Rooms From Smartphone Videos",
       "summary": "Record a room with your smartphone, give the footage to an AI agent, and get an editable Blender scene with real-world dimensions, matching camera movement and lighting. Blender-Anything is an open-source plugin for Clau",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ykdhuC4ipo8",
@@ -12809,7 +12832,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T16:12:38.201Z",
+      "updatedAt": "2026-12-21T16:37:46.031Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23394,6 +23417,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=FZoKf8L97Oo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI Reveals GPT-Ada: An AI That Designs CPUs, Builds Games and Teaches Robots",
+      "summary": "OpenAI has unveiled GPT-Ada, a new frontier AI model available through its invitation-only Voyager program. Designed to tackle complex engineering, scientific and creative challenges, GPT-Ada has already demonstrated som",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/fXdkp8TxEJQ",
+      "publishedAt": "2026-12-21T16:25:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=fXdkp8TxEJQ"
         }
       ],
       "related": []

@@ -10602,6 +10602,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can We Recreate Jun in 3D? Humanoit to Blender Likeness Test",
+      "summary": "Can you recognize the same character after a trip from a live-action-style shot to a 3D editor? We tried to recreate Jun from ZERO CENSUS in Humanoit, exported a rigged GLB to Blender and put the result next to the origi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/_wdtdleWiBI",
+      "publishedAt": "2026-12-21T15:55:16.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=_wdtdleWiBI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Buy a French Vineyard With No Money?",
       "summary": "Could you buy a French vineyard without putting your own money down? We take the idea from an Instagram reel about business acquisitions and put it next to a real Safer listing near Duras. The asking price was €2.6 milli",
       "canonicalUrl": "https://abvx.xyz/writing/videos/Woi6ZaNdiMs",
@@ -12786,7 +12809,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T15:21:51.335Z",
+      "updatedAt": "2026-12-21T16:12:38.201Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21222,6 +21245,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ilAv4VVCR50"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Meta ActionMeshV2 Turns Ordinary Videos Into Editable 3D Animations",
+      "summary": "Meta's ActionMeshV2 turns ordinary video footage into animated 3D geometry that you can import into Blender and edit. The workflow is surprisingly simple. Remove the background from your video, upload it to ActionMeshV2 ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/4E__XlzSJtg",
+      "publishedAt": "2026-12-21T16:10:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=4E__XlzSJtg"
         }
       ],
       "related": []

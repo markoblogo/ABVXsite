@@ -77,6 +77,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/_V7WTXgW8gQ
   Summary: Deemos Tech just upgraded Hyper3D Rodin with a new Low-Poly mode designed to produce cleaner, more usable 3D meshes. And this is the part of AI-generated 3D that I've been waiting for. Beautiful geometry is one thing. A
 
+- Can We Recreate Jun in 3D? Humanoit to Blender Likeness Test
+  URL: https://abvx.xyz/writing/videos/_wdtdleWiBI
+  Summary: Can you recognize the same character after a trip from a live-action-style shot to a 3D editor? We tried to recreate Jun from ZERO CENSUS in Humanoit, exported a rigged GLB to Blender and put the result next to the origi
+
 - Bruno Simon’s Portfolio Let Me Drive Across the Sea
   URL: https://abvx.xyz/writing/videos/_ziZIZ9nj0w
   Summary: I opened creative developer Bruno Simon’s portfolio and ended up driving across the sea. This interactive browser world has roads, obstacles, playful objects and plenty of places to explore. In my recording, the keyboard
@@ -392,6 +396,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Astra Rebuilt Titanic in 26 Hours. Do the Elevators Work?
   URL: https://abvx.xyz/writing/videos/4dyHGSs0PvQ
   Summary: Can you call an elevator on a virtual Titanic, step inside and ride it down three decks? We tried it in RMS Titanic — A Shipboard Walk, a 3D reconstruction you can explore in a web browser. Watch the brass gates open, pi
+
+- Meta ActionMeshV2 Turns Ordinary Videos Into Editable 3D Animations
+  URL: https://abvx.xyz/writing/videos/4E__XlzSJtg
+  Summary: Meta's ActionMeshV2 turns ordinary video footage into animated 3D geometry that you can import into Blender and edit. The workflow is surprisingly simple. Remove the background from your video, upload it to ActionMeshV2
 
 - Formalizing Tax Laws in Lean: How Lexifina Found 179 Errors Across 38 Countries
   URL: https://abvx.xyz/writing/videos/4fgnh9yWt18

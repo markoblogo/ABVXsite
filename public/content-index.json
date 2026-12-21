@@ -11127,6 +11127,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Cinetic Studio vs OpenMotion: How Two Letters Cost Us 5 Frames",
+      "summary": "Change SIGNAL to PROTOCOL. Keep the font, the music and the deadline. How did two extra letters cost us five frames? We put Cinetic Studio and OpenMotion through three motion design jobs, then went back to the edit to tr",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/UEegFGJbiRE",
+      "publishedAt": "2026-12-21T18:12:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=UEegFGJbiRE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Cinetic v3: AI Motion Design and Video Production With Claude Code and Codex",
       "summary": "Cinetic v3 is an open-source agent skill that turns Claude Code and Codex into a complete motion design studio. Describe your idea or provide a visual reference, and the AI agent handles the entire production workflow: •",
       "canonicalUrl": "https://abvx.xyz/writing/videos/1zELnKWt7lE",
@@ -12832,7 +12855,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T17:21:16.994Z",
+      "updatedAt": "2026-12-21T18:24:05.824Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15813,6 +15836,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=5lTjnUg3i_Q"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google Antigravity Is Now Available on iOS and Android!",
+      "summary": "Google Antigravity Is Now Available on iOS and Android!",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NNNb5ygoO6g",
+      "publishedAt": "2026-12-21T18:20:42.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NNNb5ygoO6g"
         }
       ],
       "related": []

@@ -12878,7 +12878,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T22:21:34.451Z",
+      "updatedAt": "2026-12-21T23:36:34.769Z",
       "tags": [],
       "links": [],
       "related": []
@@ -32430,6 +32430,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=RndRgdnwPJQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "What Goes Into a 12-Second Ad? The Last Three Seconds | Beyond the Render #4",
+      "summary": "Listen at 00:30 and again at 00:34. Same sound, same picture, same cut. We moved one sound effect by 209 milliseconds. Can you tell which version feels more convincing? In episode four of Beyond the Render, Anton takes a",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/WCnlzTk1sr8",
+      "publishedAt": "2026-12-21T23:25:55.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=WCnlzTk1sr8"
         }
       ],
       "related": []

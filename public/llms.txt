@@ -2373,6 +2373,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/NVeMJLidncU
   Summary: What is PlayMCP, and how do you turn an idea and a music track into a playable game? This hands-on review covers the agent workflow, creative tools, testing, hosting, community challenges and my three published experimen
 
+- Home Alone as an Anime | Ember’s Full Film with a New Soundtrack
+  URL: https://abvx.xyz/writing/videos/NxtUsSNvHHA
+  Summary: Home Alone reimagined as an anime by Ember, presented here with a new music edit by Framewright. The picture comes from Ember’s full-length version. We kept the Japanese voices from that video and built a different music
+
 - iDroid: Running iOS 27.2 on Android Without Root at Up to 120 FPS?
   URL: https://abvx.xyz/writing/videos/NyCCQNZ8UZQ
   Summary: What happens when an Android smartphone suddenly decides it wants to be an iPhone? Developer weishu has released iDroid, an open-source experimental project that runs the iOS 27.2.1 user space directly inside an ordinary

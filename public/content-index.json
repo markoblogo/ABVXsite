@@ -12855,7 +12855,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T19:21:10.088Z",
+      "updatedAt": "2026-12-21T19:37:13.970Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18159,6 +18159,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=y5zY8TIDaaQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Home Alone as an Anime | Ember’s Full Film with a New Soundtrack",
+      "summary": "Home Alone reimagined as an anime by Ember, presented here with a new music edit by Framewright. The picture comes from Ember’s full-length version. We kept the Japanese voices from that video and built a different music",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NxtUsSNvHHA",
+      "publishedAt": "2026-12-21T19:35:36.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NxtUsSNvHHA"
         }
       ],
       "related": []

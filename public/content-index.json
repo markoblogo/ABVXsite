@@ -12832,7 +12832,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T16:37:46.031Z",
+      "updatedAt": "2026-12-21T17:10:02.414Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17272,6 +17272,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "GPT-Ada Designed a Laptop, Built a CPU and Made AI Inference Cheaper",
+      "summary": "GPT-Ada is OpenAI's new frontier AI model, currently available to selected companies and researchers through the exclusive Voyager early access program. Some of its engineering achievements are particularly impressive. •",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/EehB21lR5Xg",
+      "publishedAt": "2026-12-21T16:55:45.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=EehB21lR5Xg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "GPT-Live-1.2 vs Gemini Live Duplex 1: Who Spotted the Blender Mistake?",
       "summary": "A character floats off a platform in Blender. About a second later, GPT-Live calls out the movement. In another run, Gemini Live Duplex talks about Blender keyboard shortcuts. How much of that difference comes from the a",
       "canonicalUrl": "https://abvx.xyz/writing/videos/1nAnYsZumic",
@@ -17814,6 +17837,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=-cvS-Jlemmc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Hermes Agent Is Getting Its Own OpenAI Skydive Alternative",
+      "summary": "The next release of Hermes Agent is expected to introduce a faster, built-in Computer Use system inspired by OpenAI Skydive, with lower token consumption. But the most interesting part is how it was developed. Hermes rep",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/2I1BKX2wyJY",
+      "publishedAt": "2026-12-21T16:47:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=2I1BKX2wyJY"
         }
       ],
       "related": []

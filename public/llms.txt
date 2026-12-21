@@ -285,6 +285,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/2Eo7TqHaF50
   Summary: What would it feel like to step inside Vincent van Gogh’s painted world? Brushveil is a free, relaxing browser game that turns artwork into a place to explore. Our short gameplay review takes you through Starry Town, a g
 
+- Hermes Agent Is Getting Its Own OpenAI Skydive Alternative
+  URL: https://abvx.xyz/writing/videos/2I1BKX2wyJY
+  Summary: The next release of Hermes Agent is expected to introduce a faster, built-in Computer Use system inspired by OpenAI Skydive, with lower token consumption. But the most interesting part is how it was developed. Hermes rep
+
 - Electron Tesla Valve Explained: Over 10× Directional Resistance
   URL: https://abvx.xyz/writing/videos/2J26ZobQXXw
   Summary: Can a Tesla valve work for electrons? Researchers report more than a tenfold difference between reverse and forward resistance in a patterned two-dimensional electron channel at high currents. Here is what that means — a
@@ -1116,6 +1120,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Nano Banana 3: Build an AI Sprite Sheet and Character Animation Generator with Gemini
   URL: https://abvx.xyz/writing/videos/eBLSpIrTfe0
   Summary: Stop thinking about AI as a tool for generating individual images. Start thinking about it as a framework for building complete creative solutions. Google's Nano Banana 3 introduces native RGBA transparency and improved
+
+- GPT-Ada Designed a Laptop, Built a CPU and Made AI Inference Cheaper
+  URL: https://abvx.xyz/writing/videos/EehB21lR5Xg
+  Summary: GPT-Ada is OpenAI's new frontier AI model, currently available to selected companies and researchers through the exclusive Voyager early access program. Some of its engineering achievements are particularly impressive. •
 
 - I Made Windows and Mac Work Like One Computer (Deskflow + Syncthing)
   URL: https://abvx.xyz/writing/videos/EEWvJ3Ypl4w

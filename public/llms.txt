@@ -1885,6 +1885,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/kuz2n0DrXYE
   Summary: Remember MOSS-Image, the impressive open-source 5-billion-parameter image generator released by OpenMOSS in October? Well, apparently, generating images was just the beginning. The Chinese AI team is back with MOSS-Live,
 
+- Dead Internet Theory in Action? These Instagram Girls Have Identical Movements
+  URL: https://abvx.xyz/writing/videos/kvgIB_DtZnU
+  Summary: Someone noticed that Instagram kept recommending suspiciously similar hair tutorials featuring different women telling different personal stories. Then he overlaid the videos. The movements were almost identical, suggest
+
 - Як працює спотовий ринок зерна? Безкоштовний практичний гайд українською
   URL: https://abvx.xyz/writing/videos/Kx1ftrOWQm8
   Summary: Чому ціна на зерно може відрізнятися навіть в один день? Базис поставки, якість, місце й логістика допомагають зрозуміти ціну фізичного аграрного ринку. 📘 «Практичний гайд по спотовому ринку» — безкоштовна українська кн
@@ -3788,6 +3792,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Matrix-Game 4.0: Real-Time AI Game Rendering at 67 FPS on RTX 5080!
   URL: https://abvx.xyz/writing/videos/ztviGVU6hAU
   Summary: What if your GPU could turn a simple low-poly game into a photorealistic world in real time? Not by replacing the game engine with a hallucinating AI model. By letting the game engine handle the actual game while AI hand
+
+- Kling 4.5 in 1080p: AI Game Trailer With PlayStation 3 and Xbox 360 Nostalgia
+  URL: https://abvx.xyz/writing/videos/zwTFk_sVE9c
+  Summary: This could easily have been a cinematic game commercial from the PlayStation 3 and Xbox 360 era. Kling 4.5 delivers an interesting combination of stylized visuals, cinematic action and nostalgic video game aesthetics. Ho
 
 - Gemini Task: Google's AI Agent with Cloud Computer and Google Workspace Integration
   URL: https://abvx.xyz/writing/videos/ZxnsW2CoFgQ

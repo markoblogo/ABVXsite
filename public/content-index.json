@@ -12786,7 +12786,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T00:35:00.110Z",
+      "updatedAt": "2026-12-21T14:12:26.360Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13063,6 +13063,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=iaJy1CPLfXw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Dead Internet Theory in Action? These Instagram Girls Have Identical Movements",
+      "summary": "Someone noticed that Instagram kept recommending suspiciously similar hair tutorials featuring different women telling different personal stories. Then he overlaid the videos. The movements were almost identical, suggest",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/kvgIB_DtZnU",
+      "publishedAt": "2026-12-21T13:53:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=kvgIB_DtZnU"
         }
       ],
       "related": []
@@ -20184,6 +20207,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=JN7RpyvvR_o"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Kling 4.5 in 1080p: AI Game Trailer With PlayStation 3 and Xbox 360 Nostalgia",
+      "summary": "This could easily have been a cinematic game commercial from the PlayStation 3 and Xbox 360 era. Kling 4.5 delivers an interesting combination of stylized visuals, cinematic action and nostalgic video game aesthetics. Ho",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/zwTFk_sVE9c",
+      "publishedAt": "2026-12-21T13:43:43.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=zwTFk_sVE9c"
         }
       ],
       "related": []

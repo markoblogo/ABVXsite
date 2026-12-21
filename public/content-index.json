@@ -12832,7 +12832,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T17:10:02.414Z",
+      "updatedAt": "2026-12-21T17:21:16.994Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22796,6 +22796,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=miuJodOpbVw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Notion Is Getting Grok Bot, Claude, ChatGPT and More AI Agents",
+      "summary": "Notion is preparing to bring third-party AI agents directly into its sidebar, with Grok Bot and Claude reportedly arriving first in January. A short interface preview shared by Matt Bond shows a dedicated Agents section ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/UzUZIqtSALY",
+      "publishedAt": "2026-12-21T17:17:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=UzUZIqtSALY"
         }
       ],
       "related": []

@@ -3273,6 +3273,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/uyzSYiktQb0
   Summary: Pokras Lampas turns a brick facade into a message for future generations. TIME _ CAPSULE explores his calligrafuturist mural at Lennauchfilm in St Petersburg through moving photographs, original footage and an instrument
 
+- Notion Is Getting Grok Bot, Claude, ChatGPT and More AI Agents
+  URL: https://abvx.xyz/writing/videos/UzUZIqtSALY
+  Summary: Notion is preparing to bring third-party AI agents directly into its sidebar, with Grok Bot and Claude reportedly arriving first in January. A short interface preview shared by Matt Bond shows a dedicated Agents section
+
 - Turn Video into 4D Gaussian Splats: Free Camera Movement, Relighting & AI Reshooting
   URL: https://abvx.xyz/writing/videos/UZXeaZkSOsk
   Summary: What if you could record a video with a single camera and later change the camera angle, lighting, and movement without reshooting the original scene? Developer metamike has published two open-source projects exploring e

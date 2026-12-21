@@ -10786,6 +10786,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Tell the AI Game From the Movie? | What People Made",
+      "summary": "Two cars, two cities. You can steer one of them in a browser. The other belongs to a film. Can you tell which is which before the reveal? Pick A or B in the first few seconds. Then watch what happens when the driver slow",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/iTfPF0DKdv4",
+      "publishedAt": "2026-12-21T21:42:27.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=iTfPF0DKdv4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Transfer an AI Skill in 172 KB? The CORTEX Experiment",
       "summary": "Can you teach one AI a trick, freeze the part that learned it, and plug it into two other language models? In CORTEX v47, a core with just 43,031 parameters traveled from Qwen2.5-7B to SmolLM2 and OLMo-2. Both recipients",
       "canonicalUrl": "https://abvx.xyz/writing/videos/uC_ivKcmAtA",
@@ -12855,7 +12878,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T19:37:13.970Z",
+      "updatedAt": "2026-12-21T21:50:00.719Z",
       "tags": [],
       "links": [],
       "related": []

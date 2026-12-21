@@ -1657,6 +1657,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/iSiKmjbb2Kw
   Summary: What if a tiny neural network with just 113,574 parameters could outperform traditional physics solvers in complex cloth simulation? Researchers from NVIDIA and Dalian University of Technology have introduced Neural Defo
 
+- Can You Tell the AI Game From the Movie? | What People Made
+  URL: https://abvx.xyz/writing/videos/iTfPF0DKdv4
+  Summary: Two cars, two cities. You can steer one of them in a browser. The other belongs to a film. Can you tell which is which before the reveal? Pick A or B in the first few seconds. Then watch what happens when the driver slow
+
 - GPT-6.3 Astra Reconstructs the Lighthouse of Alexandria in Animated 3D
   URL: https://abvx.xyz/writing/videos/ITwh3XYj7-8
   Summary: While The Roveheart is in development, its creator decided to explore GPT-6.3 Astra as a tool for 3D modeling, character creation, animation, shading and cinematic production. The challenge was ambitious: reconstruct one

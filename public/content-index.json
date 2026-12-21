@@ -12786,7 +12786,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T15:11:07.835Z",
+      "updatedAt": "2026-12-21T15:21:51.335Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23675,6 +23675,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenRouter Adds MCP Async Tasks: AI Agents Can Now Work in the Background",
+      "summary": "OpenRouter has added asynchronous task support to its MCP server, allowing AI agents to start long-running generation jobs and continue working while the results are being processed. Instead of keeping a connection open ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/0YR5pD-xPJM",
+      "publishedAt": "2026-12-21T15:03:14.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=0YR5pD-xPJM"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "working-story",
       "section": "writing",
       "ecosystem": "Writing",
@@ -32627,6 +32650,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=oPvkNkSqqwk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why Google Ventures Is Betting on a Viral Video Factory",
+      "summary": "What if you paid for 100 videos and a single post delivered almost nine out of every ten views? Could you spot the winner before anyone hit record? Launchpoint says the top 1% of posts in its internal network data accoun",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/HnDgc_Of_S8",
+      "publishedAt": "2026-12-21T15:06:41.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=HnDgc_Of_S8"
         }
       ],
       "related": []

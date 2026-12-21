@@ -189,6 +189,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/0wvAwUAZEFo
   Summary: An AI agent choosing a treatment and controlling a surgical robot sounds like science fiction. Exin Therapeutics says it tested that idea in a mouse model of epilepsy — with a human surgeon, a supervising veterinarian an
 
+- OpenRouter Adds MCP Async Tasks: AI Agents Can Now Work in the Background
+  URL: https://abvx.xyz/writing/videos/0YR5pD-xPJM
+  Summary: OpenRouter has added asynchronous task support to its MCP server, allowing AI agents to start long-running generation jobs and continue working while the results are being processed. Instead of keeping a connection open
+
 - Nano Banana 3 + Claude Code: Build Realistic Hardware-Inspired Web Interfaces
   URL: https://abvx.xyz/writing/videos/0zCigSEKAo4
   Summary: Why do so many AI-generated applications look exactly the same? Flat interfaces, predictable layouts, generic buttons, and the same uninspiring visual aesthetics. Perhaps it's time to bring some personality back into sof
@@ -1504,6 +1508,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - FLUX 3.1 Video: Great for Animation, but Can It Compete with Seedance, Kling and HappyWan?
   URL: https://abvx.xyz/writing/videos/hnBOZYz-VGU
   Summary: Black Forest Labs has released FLUX 3.1 Video, its latest multimodal AI video generation model. But in an increasingly competitive market dominated by Seedance, Kling, HappyWan, and Google Gemini Omni, is it enough? FLUX
+
+- Why Google Ventures Is Betting on a Viral Video Factory
+  URL: https://abvx.xyz/writing/videos/HnDgc_Of_S8
+  Summary: What if you paid for 100 videos and a single post delivered almost nine out of every ten views? Could you spot the winner before anyone hit record? Launchpoint says the top 1% of posts in its internal network data accoun
 
 - This Free Claude Code Skill Makes Better Landing Pages | AI Design Skills for Codex
   URL: https://abvx.xyz/writing/videos/hoUnFjAysfQ

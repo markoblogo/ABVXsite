@@ -12878,7 +12878,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-21T23:36:34.769Z",
+      "updatedAt": "2026-12-22T00:45:55.192Z",
       "tags": [],
       "links": [],
       "related": []
@@ -29687,6 +29687,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ZQTORLBw9Zs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "The Open House: I Missed the Scariest Part of This $385,000 House Tour",
+      "summary": "The Open House looks like an ordinary virtual property tour until you spot the blood in the sink. I caught that on my first visit. What I missed was someone watching me from the laundry room. Play The Open House for free",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/_GDIkdSKTMM",
+      "publishedAt": "2026-12-22T00:31:03.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=_GDIkdSKTMM"
         }
       ],
       "related": []

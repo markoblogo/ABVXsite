@@ -57,6 +57,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/_fkugk-1FbA
   Summary: What if a robot’s most useful upgrade was a different body? TeCoBot explores that idea with flexible modules that can bend, grip objects and connect to one another. This short laboratory documentary follows real research
 
+- The Open House: I Missed the Scariest Part of This $385,000 House Tour
+  URL: https://abvx.xyz/writing/videos/_GDIkdSKTMM
+  Summary: The Open House looks like an ordinary virtual property tour until you spot the blood in the sink. I caught that on my first visit. What I missed was someone watching me from the laundry room. Play The Open House for free
+
 - Claude Code Auto Mode Setup: Customize AI Agent Permissions with /auto-mode-setup
   URL: https://abvx.xyz/writing/videos/_gVZolniEU4
   Summary: If you're using Auto Mode in Claude Code, there is one command worth running before delegating complex development tasks to your AI agent. The /auto-mode-setup command analyzes your development environment and prepares c

@@ -413,9 +413,9 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/4fgnh9yWt18
   Summary: What happens when you take the tax laws of 38 countries and translate them into a formally verifiable programming language? Lexifina conducted an ambitious experiment, formalizing personal income tax legislation using Le
 
-- 22 грудня 2026 р.
+- Open UI Is a Free Mobbin Alternative With 2,000+ Real App Interactions
   URL: https://abvx.xyz/writing/videos/4PNmHL8PGKo
-  Summary: 22 грудня 2026 р.
+  Summary: I used to pay for Mobbin to explore interfaces, animations and design patterns from popular apps and startups. It was also a great source of references for AI coding agents. Now I've found Open UI, a massive free collect
 
 - This AI Drone Can Chase You Through a Forest Without GPS or Internet
   URL: https://abvx.xyz/writing/videos/4u78DC8S864
@@ -2428,6 +2428,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Fable 5.2 Made a 4K CGI Film With Blender & Python for $5.75
   URL: https://abvx.xyz/writing/videos/NZBLlMLytSs
   Summary: Claude Fable 5.2 just created an entire 4K CGI short using Python, Blender, RunPod, and ElevenLabs, starting from a single prompt. The reported GPU rendering cost? Just $5.75. In an experiment by Riley Brown, Claude was
+
+- Whop Turns ChatGPT Into a Business Agent With 190+ Business Operations
+  URL: https://abvx.xyz/writing/videos/NZwlCfNKa-k
+  Summary: Whop has introduced a new ChatGPT plugin that allows AI agents to help you launch and manage an online business directly from a conversation. The integration brings more than 190 business operations into ChatGPT, coverin
 
 - Dubai’s Robot Camel Jockeys: The Unexpected Side of Robotics and Automation
   URL: https://abvx.xyz/writing/videos/nzyYx86CveU

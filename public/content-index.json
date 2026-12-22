@@ -7349,29 +7349,6 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
-      "title": "22 грудня 2026 р.",
-      "summary": "22 грудня 2026 р.",
-      "canonicalUrl": "https://abvx.xyz/writing/videos/4PNmHL8PGKo",
-      "publishedAt": "2026-12-22T19:49:11.000Z",
-      "tags": [
-        "youtube",
-        "video"
-      ],
-      "links": [
-        {
-          "type": "youtube",
-          "label": "Watch on YouTube",
-          "url": "https://www.youtube.com/watch?v=4PNmHL8PGKo"
-        }
-      ],
-      "related": []
-    },
-    {
-      "type": "video",
-      "section": "writing",
-      "ecosystem": "Writing",
-      "group": "YouTube",
-      "status": "live",
       "title": "244 Pixel Art Animations Made with Claude Code | Free VFX Library + AI Skill",
       "summary": "What if you could create hundreds of beautiful pixel art animations without drawing a single sprite? No Photoshop. No Aseprite. No pre-made image assets. Just Claude Code, JavaScript, and a surprisingly effective creativ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/e7OuakMC4cA",
@@ -12993,7 +12970,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-22T19:50:15.481Z",
+      "updatedAt": "2026-12-22T20:11:20.742Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23726,6 +23703,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Open UI Is a Free Mobbin Alternative With 2,000+ Real App Interactions",
+      "summary": "I used to pay for Mobbin to explore interfaces, animations and design patterns from popular apps and startups. It was also a great source of references for AI coding agents. Now I've found Open UI, a massive free collect",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/4PNmHL8PGKo",
+      "publishedAt": "2026-12-22T19:49:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=4PNmHL8PGKo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Open-SkyDive: Open-Source Alternative to OpenAI Skydive for macOS",
       "summary": "Steelman Labs introduces Open-SkyDive, an open-source alternative to OpenAI Skydive that brings real-time, voice-controlled AI computer use to macOS without requiring a $200 ChatGPT subscription. The system combines thre",
       "canonicalUrl": "https://abvx.xyz/writing/videos/j5KDWEbxHhY",
@@ -33064,6 +33064,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=A6iPUeoXWeQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Whop Turns ChatGPT Into a Business Agent With 190+ Business Operations",
+      "summary": "Whop has introduced a new ChatGPT plugin that allows AI agents to help you launch and manage an online business directly from a conversation. The integration brings more than 190 business operations into ChatGPT, coverin",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NZwlCfNKa-k",
+      "publishedAt": "2026-12-22T20:05:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NZwlCfNKa-k"
         }
       ],
       "related": []

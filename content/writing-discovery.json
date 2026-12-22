@@ -5455,6 +5455,17 @@
     },
     {
       "source": "youtube",
+      "title": "Figure Put 400 Humanoid Robots in One Building to Learn From Each Other",
+      "url": "https://www.youtube.com/watch?v=CH2bUe2zAYA",
+      "publishedAt": "2026-12-22T18:42:15.000Z",
+      "excerpt": "Figure has assembled 400 humanoid robots under one roof for a massive real-world reinforcement learning experiment called The Loop. Their mission? Washing dishes and loading dishwashers. Every five minutes, all 400 robot",
+      "coverImage": "https://i.ytimg.com/vi/CH2bUe2zAYA/hqdefault.jpg",
+      "videoDescription": "Figure has assembled 400 humanoid robots under one roof for a massive real-world reinforcement learning experiment called The Loop.\n\nTheir mission? Washing dishes and loading dishwashers.\n\nEvery five minutes, all 400 robots upload data from their successful and failed attempts to a shared system. Figure uses this experience to fine-tune its AI models and distribute updated policies across the entire fleet.\n\nIf one robot discovers a better way to pick up a slippery plate, the other 399 can benefit from that experience without repeating every mistake themselves.\n\nNow imagine millions of humanoid robots performing different tasks in different environments, continuously contributing to a shared learning system.\n\nThat's where Figure wants to take this technology.\n\nOfficial research and demonstrations:\nhttps://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\n\n#FigureAI #HumanoidRobots #Robotics #Helix #ReinforcementLearning #EmbodiedAI #ArtificialIntelligence",
+      "addedAt": "2026-12-22T18:50:57.031Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "$15 E-Ink Price Tag Becomes a Grok AI Trading Desk with 34 Agents",
       "url": "https://www.youtube.com/watch?v=ChOGQjtbb9g",
       "publishedAt": "2026-12-14T17:24:47.000Z",

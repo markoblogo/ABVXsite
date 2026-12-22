@@ -941,6 +941,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/CeycVKY7GVM
   Summary: What should a browser AI agent be allowed to click? This 39-second explainer uses Copilot as a starting point for a practical approval rule: let the assistant prepare an action, ask a person to confirm the change, and ch
 
+- Figure Put 400 Humanoid Robots in One Building to Learn From Each Other
+  URL: https://abvx.xyz/writing/videos/CH2bUe2zAYA
+  Summary: Figure has assembled 400 humanoid robots under one roof for a massive real-world reinforcement learning experiment called The Loop. Their mission? Washing dishes and loading dishwashers. Every five minutes, all 400 robot
+
 - $15 E-Ink Price Tag Becomes a Grok AI Trading Desk with 34 Agents
   URL: https://abvx.xyz/writing/videos/ChOGQjtbb9g
   Summary: What happens when an engineering student looks at an electronic supermarket price tag and decides that it would make an excellent dashboard for an AI agent? This is exactly what happened with a $15 e-ink electronic shelf

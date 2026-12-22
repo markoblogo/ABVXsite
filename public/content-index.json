@@ -12947,7 +12947,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-22T14:12:25.989Z",
+      "updatedAt": "2026-12-22T18:50:57.031Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14237,6 +14237,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=bW1WikPj3KI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Figure Put 400 Humanoid Robots in One Building to Learn From Each Other",
+      "summary": "Figure has assembled 400 humanoid robots under one roof for a massive real-world reinforcement learning experiment called The Loop. Their mission? Washing dishes and loading dishwashers. Every five minutes, all 400 robot",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/CH2bUe2zAYA",
+      "publishedAt": "2026-12-22T18:42:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=CH2bUe2zAYA"
         }
       ],
       "related": []

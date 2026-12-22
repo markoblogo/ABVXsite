@@ -1745,6 +1745,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/jEIPftaweBM
   Summary: Remember when phones had buttons, batteries lasted forever, and Snake was peak entertainment? Well, someone just brought Claude AI to a Nokia from 2007. Developer Emir Karşıyakalı created an open-source AI chat client fo
 
+- Grok Bot Can Transfer Live Voice Calls Between AI Agents Without Losing Context
+  URL: https://abvx.xyz/writing/videos/jhiqUbykqww
+  Summary: Grok Bot is testing a new feature that lets you transfer an ongoing voice conversation between different AI agents. Simply ask to speak to another bot by name. The current agent prepares a brief summary of your task, pro
+
 - TenPix Cloth: New GPU Cloth Simulator for 3ds Max | Tearing, Soft Bodies & Realistic Fabric
   URL: https://abvx.xyz/writing/videos/JkmkICJoNwY
   Summary: What if you could simulate complex clothing, realistic fabric collisions, tearing, and even soft-body muscles directly inside 3ds Max? Without constantly switching between different simulation applications? Meet TenPix C
@@ -3452,6 +3456,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Sacrament: The Room Was Empty a Second Ago | Free Browser Horror Game
   URL: https://abvx.xyz/writing/videos/vvA2fKr4340
   Summary: I walked through an empty room in Sacrament, turned around, and found something waiting for me. Watch the left edge of the screen on the first trip. On the way back from the bedroom, watch the right. Play Sacrament by Sn
+
+- Claude 3D Builds Turns Your Ideas Into Real 3D-Printable Objects
+  URL: https://abvx.xyz/writing/videos/vVW3MLWdvgw
+  Summary: Anthropic has introduced Claude 3D Builds, a built-in 3D design tool that turns text descriptions, photographs, sketches and CAD files into physical objects you can manufacture and assemble. Everything happens directly i
 
 - Clipstral Video Search: We Tested Mistral’s Model on Our Clips
   URL: https://abvx.xyz/writing/videos/vYGGJdo4w1g

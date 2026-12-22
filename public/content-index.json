@@ -11219,6 +11219,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude 3D Builds Turns Your Ideas Into Real 3D-Printable Objects",
+      "summary": "Anthropic has introduced Claude 3D Builds, a built-in 3D design tool that turns text descriptions, photographs, sketches and CAD files into physical objects you can manufacture and assemble. Everything happens directly i",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/vVW3MLWdvgw",
+      "publishedAt": "2026-12-22T19:01:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=vVW3MLWdvgw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude AI Animation Showdown: Python vs Remotion vs Three.js vs Blender | Same Prompt",
       "summary": "Why do some animations created with Claude look like animated films, while others look like PowerPoint presentations? The difference is not necessarily the AI model or the prompt. It is often the choice of tools availabl",
       "canonicalUrl": "https://abvx.xyz/writing/videos/tmnlZ0lrjrI",
@@ -12947,7 +12970,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-22T18:50:57.031Z",
+      "updatedAt": "2026-12-22T19:09:52.402Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17584,6 +17607,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=K6v3FVu9H0U"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Grok Bot Can Transfer Live Voice Calls Between AI Agents Without Losing Context",
+      "summary": "Grok Bot is testing a new feature that lets you transfer an ongoing voice conversation between different AI agents. Simply ask to speak to another bot by name. The current agent prepares a brief summary of your task, pro",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/jhiqUbykqww",
+      "publishedAt": "2026-12-22T18:54:01.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=jhiqUbykqww"
         }
       ],
       "related": []

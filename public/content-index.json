@@ -10694,6 +10694,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Hear the Cut? A Sound Design Blind Test & Music Video Edit",
+      "summary": "Can you tell a sound effect from a library apart from one we built out of noise? Put on headphones, listen to A and B at 00:08 and pick one before the reveal. Then try the opposite experiment with Jun DJ. We keep the mus",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ZQU316EukGs",
+      "publishedAt": "2026-12-22T03:37:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ZQU316EukGs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Hear the Cut? How to Loop Room Tone Without a Click",
       "summary": "One room ticks. The other seems to go on forever. Both use the same four seconds of air. Put on headphones, set a comfortable volume and listen to A and B before checking the waveforms. Can you hear where the recording s",
       "canonicalUrl": "https://abvx.xyz/writing/videos/t32NzqnOzD4",
@@ -12878,7 +12901,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-22T00:54:20.720Z",
+      "updatedAt": "2026-12-22T04:24:45.934Z",
       "tags": [],
       "links": [],
       "related": []

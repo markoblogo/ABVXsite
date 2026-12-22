@@ -12947,7 +12947,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-22T13:50:02.672Z",
+      "updatedAt": "2026-12-22T14:12:25.989Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16687,6 +16687,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=pLnm6rnr3lc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra and Three.js Created a 3D Nightclub With 160 Animated Characters",
+      "summary": "Digital artist Jav created The Rave, an immersive 3D nightclub featuring 160 animated characters and a bodycam-style first-person perspective. The entire scene was built using GPT-6.3 Astra and Three.js, with zero extern",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/fwXkKwqmT-0",
+      "publishedAt": "2026-12-22T13:52:40.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=fwXkKwqmT-0"
         }
       ],
       "related": []

@@ -1293,6 +1293,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Fw1uRxuENx4
   Summary: What if you could reconstruct an entire 3D environment from a handful of ordinary photographs, including parts of the scene that were never visible to the original cameras? Meta has introduced Grog3D, an open-weight rese
 
+- GPT-6.3 Astra and Three.js Created a 3D Nightclub With 160 Animated Characters
+  URL: https://abvx.xyz/writing/videos/fwXkKwqmT-0
+  Summary: Digital artist Jav created The Rave, an immersive 3D nightclub featuring 160 animated characters and a bodycam-style first-person perspective. The entire scene was built using GPT-6.3 Astra and Three.js, with zero extern
+
 - OpenAI Reveals GPT-Ada: An AI That Designs CPUs, Builds Games and Teaches Robots
   URL: https://abvx.xyz/writing/videos/fXdkp8TxEJQ
   Summary: OpenAI has unveiled GPT-Ada, a new frontier AI model available through its invitation-only Voyager program. Designed to tackle complex engineering, scientific and creative challenges, GPT-Ada has already demonstrated som

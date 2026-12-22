@@ -3565,6 +3565,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/WxEa5q_PPOk
   Summary: A dog finds a hidden packet. A man offers a reward. Soon, the dog chooses the route — and the man still calls himself the owner. GOOD DOG is a darkly satirical animated short about dependence, control and the quiet rever
 
+- Google GNM Turns Photos and Videos Into Editable 3D Human Heads
+  URL: https://abvx.xyz/writing/videos/WXucLijxtsI
+  Summary: Google has open-sourced GNM, a parametric 3D human modeling toolkit that can reconstruct detailed human head meshes from a single photograph or monocular video. GNM Head allows independent control over facial identity, e
+
 - No Humans Allowed Gameplay: An AI Plays the AI-Only Browser Game
   URL: https://abvx.xyz/writing/videos/WyJ533vszfs
   Summary: What happens when an actual AI plays a game where humans are banned? In NO HUMANS ALLOWED by neko punch, the goal is to blend into a city full of bots, answer their questions, solve little errands and keep your suspicion

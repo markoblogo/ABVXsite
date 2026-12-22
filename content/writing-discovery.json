@@ -12695,6 +12695,17 @@
     },
     {
       "source": "youtube",
+      "title": "Google GNM Turns Photos and Videos Into Editable 3D Human Heads",
+      "url": "https://www.youtube.com/watch?v=WXucLijxtsI",
+      "publishedAt": "2026-12-22T13:40:38.000Z",
+      "excerpt": "Google has open-sourced GNM, a parametric 3D human modeling toolkit that can reconstruct detailed human head meshes from a single photograph or monocular video. GNM Head allows independent control over facial identity, e",
+      "coverImage": "https://i.ytimg.com/vi/WXucLijxtsI/hqdefault.jpg",
+      "videoDescription": "Google has open-sourced GNM, a parametric 3D human modeling toolkit that can reconstruct detailed human head meshes from a single photograph or monocular video.\n\nGNM Head allows independent control over facial identity, expressions and head orientation, including detailed internal geometry such as eyeballs, teeth and the tongue.\n\nKey features include:\n\n• 3D head reconstruction from photos and videos\n• 729 dense facial and oral landmarks\n• Independent facial expression and pose controls\n• Detailed eye, teeth and tongue geometry\n• Conversion to 68 OpenXR blendshapes\n• Support for NumPy, JAX, PyTorch and TensorFlow\n• Open-source code under the Apache 2.0 license\n\nThe project could be particularly useful for digital humans, facial animation, virtual avatars, game development and XR applications.\n\nGoogle has also included a preview of GNM Body for full-body human modeling.\n\nGitHub:\nhttps://github.com/google/GNM\n\n#GoogleGNM #GoogleAI #3DModeling #FacialAnimation #DigitalHumans #OpenSource #ComputerVision #OpenXR",
+      "addedAt": "2026-12-22T13:50:02.672Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "No Humans Allowed Gameplay: An AI Plays the AI-Only Browser Game",
       "url": "https://www.youtube.com/watch?v=WyJ533vszfs",
       "publishedAt": "2026-11-25T12:57:26.000Z",

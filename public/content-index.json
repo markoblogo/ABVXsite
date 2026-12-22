@@ -12947,7 +12947,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-22T13:36:34.351Z",
+      "updatedAt": "2026-12-22T13:50:02.672Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16227,6 +16227,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=cTK_yuxDcKE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google GNM Turns Photos and Videos Into Editable 3D Human Heads",
+      "summary": "Google has open-sourced GNM, a parametric 3D human modeling toolkit that can reconstruct detailed human head meshes from a single photograph or monocular video. GNM Head allows independent control over facial identity, e",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/WXucLijxtsI",
+      "publishedAt": "2026-12-22T13:40:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=WXucLijxtsI"
         }
       ],
       "related": []

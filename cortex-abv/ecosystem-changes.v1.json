@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
   "kind": "ABVXEcosystemChangeSet",
-  "observedAt": "2026-12-18T15:24:41.601Z",
+  "observedAt": "2026-12-22T14:25:25.286Z",
   "changes": [
     {
       "nodeId": "ytmamp",
       "changedFields": [
-        "summary",
-        "canonicalUrl"
+        "release"
       ]
     }
   ]

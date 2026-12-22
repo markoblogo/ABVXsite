@@ -12438,6 +12438,52 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Opus 5.6 Made a Movie About Its Own Evolution",
+      "summary": "What if Claude could tell the story of its own evolution? This little film follows the Claude mascot as it grows throughout 2026, revisiting the models, milestones and capabilities that impressed us along the way. The ti",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Kf0M-fmdlME",
+      "publishedAt": "2026-12-22T13:29:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Kf0M-fmdlME"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Claude Opus 5.6 Recreated Manhattan With Over 100 AI Agents",
+      "summary": "One of the most impressive Claude Opus 5.6 demos so far is a playable 3D recreation of Manhattan that you can explore by bicycle directly in your browser. More than 100 AI agents reportedly worked together to reconstruct",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/aQgim6aqJkc",
+      "publishedAt": "2026-12-22T13:22:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=aQgim6aqJkc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Opus 5.6: 4 Incredible AI 3D Animations | Creative Coding Showcase",
       "summary": "Claude Opus 5.6 is taking over X (Twitter), with developers sharing remarkable 3D animations created during early access to Anthropic's new AI model. This video brings together four particularly impressive examples, each",
       "canonicalUrl": "https://abvx.xyz/writing/videos/RdGQIupIeS4",
@@ -12901,7 +12947,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-22T04:24:45.934Z",
+      "updatedAt": "2026-12-22T13:36:34.351Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17193,6 +17239,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=MLWesy_rC4s"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Recovered Music From a Vinyl Record Using Only Video",
+      "summary": "Can you play a vinyl record using nothing but a smartphone camera and artificial intelligence? Matt Beton demonstrated how GPT-6.3 Astra can reconstruct audio from footage of a spinning vinyl record. According to the cre",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/9uPr9cefcck",
+      "publishedAt": "2026-12-22T13:33:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=9uPr9cefcck"
         }
       ],
       "related": []

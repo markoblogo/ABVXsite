@@ -12878,7 +12878,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-22T00:45:55.192Z",
+      "updatedAt": "2026-12-22T00:54:20.720Z",
       "tags": [],
       "links": [],
       "related": []
@@ -27906,6 +27906,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=lZP_0q7V810"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Sacrament: The Room Was Empty a Second Ago | Free Browser Horror Game",
+      "summary": "I walked through an empty room in Sacrament, turned around, and found something waiting for me. Watch the left edge of the screen on the first trip. On the way back from the bedroom, watch the right. Play Sacrament by Sn",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/vvA2fKr4340",
+      "publishedAt": "2026-12-22T00:51:06.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=vvA2fKr4340"
         }
       ],
       "related": []

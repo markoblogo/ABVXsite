@@ -3429,6 +3429,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/VUY6y3JeXak
   Summary: What if you could take a picture of an everyday object and instantly see what's inside? Not with an X-ray. Not by physically taking it apart. Just one photo and generative AI. Meet Liquid Photos, an experimental AI-power
 
+- Sacrament: The Room Was Empty a Second Ago | Free Browser Horror Game
+  URL: https://abvx.xyz/writing/videos/vvA2fKr4340
+  Summary: I walked through an empty room in Sacrament, turned around, and found something waiting for me. Watch the left edge of the screen on the first trip. On the way back from the bedroom, watch the right. Play Sacrament by Sn
+
 - Clipstral Video Search: We Tested Mistral’s Model on Our Clips
   URL: https://abvx.xyz/writing/videos/vYGGJdo4w1g
   Summary: Can a sentence find the right video when the filename tells you nothing? We tested Mistral’s Clipstral on twelve short clips, then turned the actual results into a moving search demonstration. Four basic queries put an e

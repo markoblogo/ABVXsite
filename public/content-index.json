@@ -11150,6 +11150,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "ChatGPT Skydive Creates Live Music Visuals With Voice Commands",
+      "summary": "One song. One video. One take. OpenAI demonstrated how ChatGPT Skydive can turn a music visualizer into a live, voice-controlled creative tool. While performing at his studio desk, the musician asks Skydive to change the",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NqSNjsIaUBE",
+      "publishedAt": "2026-12-23T11:04:36.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NqSNjsIaUBE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "China's Very Friendly Delivery Assistants #Robots #AI #Humor",
       "summary": "China keeps training its army of very friendly delivery assistants. Tight spaces? No problem. Contactless delivery? Very contactless. Please leave five stars. The courier is still outside. A satirical recut of military-r",
       "canonicalUrl": "https://abvx.xyz/writing/videos/v6SWTJ0tqaw",
@@ -12993,7 +13016,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T10:22:58.059Z",
+      "updatedAt": "2026-12-23T11:10:58.291Z",
       "tags": [],
       "links": [],
       "related": []
@@ -24656,6 +24679,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=YXDQQW8TncU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Pigeon Agents: A Free Steam Game Where Your Friends Are Undercover Pigeons",
+      "summary": "Imagine Hitman meets Among Us, but everyone is a pigeon. Pigeon Agents is a free multiplayer stealth game where you play as a secret agent disguised as an ordinary pigeon. Your mission is simple. Blend in with the flock,",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/CZFC00exM8Y",
+      "publishedAt": "2026-12-23T10:53:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=CZFC00exM8Y"
         }
       ],
       "related": []

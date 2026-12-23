@@ -13108,7 +13108,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T19:10:08.144Z",
+      "updatedAt": "2026-12-23T19:21:18.903Z",
       "tags": [],
       "links": [],
       "related": []
@@ -33501,6 +33501,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=SxfQcGaOZMY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "WHO AM I? | An AI Short Film That Begins With a Lump of Clay",
+      "summary": "WHO AM I? The creative challenge was beautifully simple. Every film had to begin with a lump of clay. Everything that happened afterward was entirely up to the filmmaker's imagination. I decided to enter the competition ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Bjjsf7azXQY",
+      "publishedAt": "2026-12-23T19:08:50.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Bjjsf7azXQY"
         }
       ],
       "related": []

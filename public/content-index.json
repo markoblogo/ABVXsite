@@ -13108,7 +13108,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T12:50:40.642Z",
+      "updatedAt": "2026-12-23T14:22:27.531Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20147,6 +20147,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=aV7EmKaxFB0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Tried Burger King’s €9.90 Fries and Caviar in France",
+      "summary": "Burger King France’s official Christmas caviar offer, including restaurant exclusions: https://www.burgerking.fr/page/caviar I just got back from Burger King in France with a little gold tin of real black caviar, a tiny ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MbtmIkoL1Yo",
+      "publishedAt": "2026-12-23T14:12:42.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MbtmIkoL1Yo"
         }
       ],
       "related": []

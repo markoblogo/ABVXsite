@@ -5356,6 +5356,17 @@
     },
     {
       "source": "youtube",
+      "title": "9 Incredible Things People Built With Claude Opus 5.6 in Just 24 Hours",
+      "url": "https://www.youtube.com/watch?v=BNRARNe4ewc",
+      "publishedAt": "2026-12-23T22:18:19.000Z",
+      "excerpt": "What did people manage to build within the first 24 hours of Claude Opus 5.6? I've collected nine impressive experiments showcasing 3D environments, physics simulations, interactive games, procedural animation and motion",
+      "coverImage": "https://i.ytimg.com/vi/BNRARNe4ewc/hqdefault.jpg",
+      "videoDescription": "What did people manage to build within the first 24 hours of Claude Opus 5.6?\n\nI've collected nine impressive experiments showcasing 3D environments, physics simulations, interactive games, procedural animation and motion design.\n\nAlmost everything you see was created through code, often using Blender and Python, without traditional AI video generators.\n\nFeatured projects and original creators:\n\n1. A Forest Through a Squirrel's Eyes\nOne prompt and 2,479 lines of Python.\nhttps://x.com/DanielZambrini/status/2135352552531108343\n\n2. A Playable Manhattan\nMore than 100 AI agents recreated Manhattan for an interactive cycling experience.\nhttps://x.com/anmoltukrel/status/2135147978532737435\n\n3. Life Inside an Anthill\nA first-person journey through an ant colony, created in just a few hours.\nhttps://x.com/BenBetzalel/status/2135447310670995590\n\n4. Physics-Based Motion Design\nAnimated typography replicating the movement of a real ball and sponge.\nhttps://x.com/AmirMushich/status/2135153900714160129\n\n5. A Creepy Night Forest\nAn atmospheric Blender environment with sound from ElevenLabs.\nhttps://x.com/Avenoxai/status/2135226062032498837\n\n6. An Interactive Raincoat Store\nA virtual storefront featuring jackets swinging on their hangers.\nhttps://x.com/viktoroddy/status/2135194131123323180\n\n7. Racing in the Rain\nA single-prompt experiment from Anthropic.\nhttps://x.com/ClaudeCode_UT/status/2135194575501402422\n\n8. A House That Doesn't Exist\nA virtual walkthrough of a fictional house and its surroundings.\nhttps://x.com/b1rkh0ff/status/2135413652853325923\n\n9. Chocolate-Covered Ice Cream\nA delicious example of procedural rendering in Blender.\nhttps://x.com/DhruvvSaroha/status/2135275965295308849\n\nThe most exciting part for me is that coding models are becoming increasingly capable of generating entire editable 3D environments, complete with lighting, materials, animation and physics.\n\nAnd these are just the first 24 hours.\n\nWhich of the nine experiments impressed you the most?\n\n#ClaudeOpus56 #ClaudeAI #Anthropic #VibeCoding #Blender #AIAnimation #CreativeCoding #3DGraphics",
+      "addedAt": "2026-12-23T22:21:42.325Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Wan 4.0 (Black Falcon): 6 Stunning 45-Second AI Video Tests in 1080p",
       "url": "https://www.youtube.com/watch?v=bPCDvrejxQI",
       "publishedAt": "2026-12-05T15:56:02.000Z",

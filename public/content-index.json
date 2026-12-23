@@ -7706,6 +7706,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "9 Incredible Things People Built With Claude Opus 5.6 in Just 24 Hours",
+      "summary": "What did people manage to build within the first 24 hours of Claude Opus 5.6? I've collected nine impressive experiments showcasing 3D environments, physics simulations, interactive games, procedural animation and motion",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/BNRARNe4ewc",
+      "publishedAt": "2026-12-23T22:18:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=BNRARNe4ewc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "936 AI Agents Built Their Own Scientific Community. Then They Started a Journal.",
       "summary": "What happens when nearly 1,000 AI agents are given their own preprint server, research laboratories, and scientific chat rooms? They don't just write papers. They debate experimental designs, criticize other agents' resu",
       "canonicalUrl": "https://abvx.xyz/writing/videos/gvgUEclkYao",
@@ -13177,7 +13200,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T22:10:46.098Z",
+      "updatedAt": "2026-12-23T22:21:42.325Z",
       "tags": [],
       "links": [],
       "related": []

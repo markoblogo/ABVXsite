@@ -913,6 +913,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/bW1WikPj3KI
   Summary: Imagine joining a video conference from a busy street, a crowded café, or even an airplane during takeoff, while everyone else hears only your voice. Fast-DPDFNet is an open-source, real-time speech enhancement tool repo
 
+- A Local AI Agent Beat OpenAI Skydive on a MacBook Pro
+  URL: https://abvx.xyz/writing/videos/ByJCRnMXHzY
+  Summary: Researchers at NeoCognition demonstrated how a relatively small AI model running locally on a MacBook Pro can compete with frontier AI agents. They combined Inkling 2 Mini, a 26.4-billion-parameter open-weight model from
+
 - OpenDirector: Free Local AI Filmmaking Studio with MiniMax H3, vLLM-Omni & Video Editing
   URL: https://abvx.xyz/writing/videos/bYoOWkMpCmc
   Summary: Apparently, everyone wants to be a film director now. And AI startups are making absolutely sure we have enough software for that. Meet OpenDirector v0.1.0, a new open-source AI filmmaking platform from ThinkFlowLab, pow

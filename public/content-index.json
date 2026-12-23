@@ -7815,6 +7815,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "A Local AI Agent Beat OpenAI Skydive on a MacBook Pro",
+      "summary": "Researchers at NeoCognition demonstrated how a relatively small AI model running locally on a MacBook Pro can compete with frontier AI agents. They combined Inkling 2 Mini, a 26.4-billion-parameter open-weight model from",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ByJCRnMXHzY",
+      "publishedAt": "2026-12-23T12:32:50.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ByJCRnMXHzY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "A Motion Graphic That Waits for You",
       "summary": "When an explanation moves too fast, pressing Play again is not always enough. I tested an interactive lamp graphic you can stop, reverse and inspect — using Motion Canvas and Canvas UI. This review follows one original d",
       "canonicalUrl": "https://abvx.xyz/writing/videos/rkbz1mXtwdQ",
@@ -13085,7 +13108,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T12:16:02.915Z",
+      "updatedAt": "2026-12-23T12:39:55.765Z",
       "tags": [],
       "links": [],
       "related": []

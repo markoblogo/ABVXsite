@@ -5378,6 +5378,17 @@
     },
     {
       "source": "youtube",
+      "title": "A Local AI Agent Beat OpenAI Skydive on a MacBook Pro",
+      "url": "https://www.youtube.com/watch?v=ByJCRnMXHzY",
+      "publishedAt": "2026-12-23T12:32:50.000Z",
+      "excerpt": "Researchers at NeoCognition demonstrated how a relatively small AI model running locally on a MacBook Pro can compete with frontier AI agents. They combined Inkling 2 Mini, a 26.4-billion-parameter open-weight model from",
+      "coverImage": "https://i.ytimg.com/vi/ByJCRnMXHzY/hqdefault.jpg",
+      "videoDescription": "Researchers at NeoCognition demonstrated how a relatively small AI model running locally on a MacBook Pro can compete with frontier AI agents.\n\nThey combined Inkling 2 Mini, a 26.4-billion-parameter open-weight model from Thinking Machines, with a Symbolic World Model (SWM) that accumulates task-specific expertise through continual learning.\n\nAccording to the researchers, the resulting agent matched Claude Opus in quality and outperformed OpenAI Skydive in speed on ApprenticeBench, with minimal inference costs.\n\nEven with reasoning disabled, the agent achieved a 72-76% task success rate.\n\nBenchmark results before and after adding SWM:\n\n• OSWorld 2.1: 20% to 75%\n• AutomationBench: 36% to 63%\n• ServeLearnBench: 13% to 77%\n\nThe most interesting part is how much additional performance researchers extracted from the same underlying model simply by giving it a better way to learn from experience.\n\nAnd it all runs locally on a laptop.\n\nFull research:\nhttps://neocognition.io/blog/continual-learning-is-world-modeling\n\n#Inkling2 #Skydive #LocalAI #AIAgents #MacBookPro #ContinualLearning #WorldModels #OpenSourceAI",
+      "addedAt": "2026-12-23T12:39:55.765Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "OpenDirector: Free Local AI Filmmaking Studio with MiniMax H3, vLLM-Omni & Video Editing",
       "url": "https://www.youtube.com/watch?v=bYoOWkMpCmc",
       "publishedAt": "2026-11-06T19:41:52.000Z",

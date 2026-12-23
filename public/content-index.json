@@ -12576,6 +12576,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Opus 5.5 vs Opus 5.6 | Side-by-Side Comparison",
+      "summary": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6. But how much better is the new generation? This video compares Claude Opus 5.5 and Opus 5.6 side by side, letting you judge the differences for yourself. The new rel",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7-o-kzsM3PU",
+      "publishedAt": "2026-12-23T20:25:53.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7-o-kzsM3PU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Opus 5.6 Built a Playable 3D Tropical Island From Just 3 Images",
       "summary": "I tested Claude Opus 5.6 by giving it three AI-generated reference images and a single short prompt. Here's the English translation of the original prompt: “Create a real-time Three.js WebGL2 game about walking a dog alo",
       "canonicalUrl": "https://abvx.xyz/writing/videos/hWVqki3MoTk",
@@ -13154,7 +13177,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T20:21:37.688Z",
+      "updatedAt": "2026-12-23T20:37:04.888Z",
       "tags": [],
       "links": [],
       "related": []

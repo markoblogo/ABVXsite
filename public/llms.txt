@@ -537,6 +537,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/6w6J5mSIuoo
   Summary: Tripo AI just launched Agentic Canvas, a visual AI agent that builds and executes entire 3D production workflows from a text prompt. Instead of manually switching between 3D generation, retopology, UV mapping, texturing,
 
+- Claude Opus 5.5 vs Opus 5.6 | Side-by-Side Comparison
+  URL: https://abvx.xyz/writing/videos/7-o-kzsM3PU
+  Summary: Anthropic has released Claude Opus 5.6 and Sonnet 5.6. But how much better is the new generation? This video compares Claude Opus 5.5 and Opus 5.6 side by side, letting you judge the differences for yourself. The new rel
+
 - InfraShield: UCLA’s AI Intersection Safety Prototype
   URL: https://abvx.xyz/writing/videos/71ffaVEMzzY
   Summary: Can a roadside system notice a cyclist hidden from a driver? UCLA’s InfraShield proposes combining several sensors to anticipate intersection conflicts. This review separates the proposal from the evidence. The three-yea

@@ -4344,6 +4344,17 @@
     },
     {
       "source": "youtube",
+      "title": "Claude Opus 5.5 vs Opus 5.6 | Side-by-Side Comparison",
+      "url": "https://www.youtube.com/watch?v=7-o-kzsM3PU",
+      "publishedAt": "2026-12-23T20:25:53.000Z",
+      "excerpt": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6. But how much better is the new generation? This video compares Claude Opus 5.5 and Opus 5.6 side by side, letting you judge the differences for yourself. The new rel",
+      "coverImage": "https://i.ytimg.com/vi/7-o-kzsM3PU/hqdefault.jpg",
+      "videoDescription": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6. But how much better is the new generation?\n\nThis video compares Claude Opus 5.5 and Opus 5.6 side by side, letting you judge the differences for yourself.\n\nThe new release also introduces stricter safeguards across several research areas:\n\n• LLM pretraining and advanced AI research\n• Computational biology\n• Cybersecurity\n• Cryptography and certain areas of mathematics\n\nSome requests are automatically redirected to earlier Claude models.\n\nAPI pricing remains unchanged per million tokens:\n\n• Opus 5.6: $4 input / $20 output\n• Sonnet 5.6: $2 input / $10 output\n\nSonnet 5.6 also becomes the default model for free users, while paid subscribers receive temporarily increased usage limits for the holiday season.\n\nAnthropic has acknowledged criticism of its new restrictions but is keeping the safeguards in place.\n\nWhich model delivers the better result? Opus 5.5 or Opus 5.6?\n\nOfficial announcement:\nhttps://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\n\n#ClaudeOpus56 #ClaudeOpus55 #ClaudeAI #Anthropic #Sonnet56 #AIComparison #ClaudeCode #AI",
+      "addedAt": "2026-12-23T20:37:04.888Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "InfraShield: UCLA’s AI Intersection Safety Prototype",
       "url": "https://www.youtube.com/watch?v=71ffaVEMzzY",
       "publishedAt": "2026-12-02T23:05:18.000Z",

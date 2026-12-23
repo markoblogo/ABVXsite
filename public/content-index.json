@@ -10418,6 +10418,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can Google GNM Recreate Our AI Actress in 3D? Humanoit vs GNM",
+      "summary": "Could you pick Jun out of a lineup of 3D faces? We tried to recreate our ZERO CENSUS actress with Google GNM Head, then put the result beside our earlier Humanoit character in Blender. Watch the turn before you decide. W",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/4mCTIuA2Uio",
+      "publishedAt": "2026-12-23T10:11:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=4mCTIuA2Uio"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can GPT-6.3 Astra Read Passwords From Eye Reflections? A Disturbing AI Experiment",
       "summary": "Remember those Hollywood spy movies where investigators recover confidential information from tiny reflections in someone's eyes? A recent experiment suggests that this science fiction scenario may be getting closer to r",
       "canonicalUrl": "https://abvx.xyz/writing/videos/IbnSdljcA-E",
@@ -12970,7 +12993,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T02:16:01.191Z",
+      "updatedAt": "2026-12-23T10:22:58.059Z",
       "tags": [],
       "links": [],
       "related": []

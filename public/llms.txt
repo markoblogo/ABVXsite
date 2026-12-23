@@ -4049,6 +4049,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ztviGVU6hAU
   Summary: What if your GPU could turn a simple low-poly game into a photorealistic world in real time? Not by replacing the game engine with a hallucinating AI model. By letting the game engine handle the actual game while AI hand
 
+- OpenAI GPT-Ada Creates Stunning 3D Animations Entirely With Code
+  URL: https://abvx.xyz/writing/videos/zVvqipTHM-g
+  Summary: OpenAI has revealed more examples of GPT-Ada creating cinematic 3D animations through code, mathematical modeling and physics simulations. GPT-Ada programmatically constructs entire 3D environments, defining geometry, ma
+
 - Kling 4.5 in 1080p: AI Game Trailer With PlayStation 3 and Xbox 360 Nostalgia
   URL: https://abvx.xyz/writing/videos/zwTFk_sVE9c
   Summary: This could easily have been a cinematic game commercial from the PlayStation 3 and Xbox 360 era. Kling 4.5 delivers an interesting combination of stylized visuals, cinematic action and nostalgic video game aesthetics. Ho

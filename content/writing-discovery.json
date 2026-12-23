@@ -14026,6 +14026,17 @@
     },
     {
       "source": "youtube",
+      "title": "OpenAI GPT-Ada Creates Stunning 3D Animations Entirely With Code",
+      "url": "https://www.youtube.com/watch?v=zVvqipTHM-g",
+      "publishedAt": "2026-12-23T21:19:30.000Z",
+      "excerpt": "OpenAI has revealed more examples of GPT-Ada creating cinematic 3D animations through code, mathematical modeling and physics simulations. GPT-Ada programmatically constructs entire 3D environments, defining geometry, ma",
+      "coverImage": "https://i.ytimg.com/vi/zVvqipTHM-g/hqdefault.jpg",
+      "videoDescription": "OpenAI has revealed more examples of GPT-Ada creating cinematic 3D animations through code, mathematical modeling and physics simulations.\n\nGPT-Ada programmatically constructs entire 3D environments, defining geometry, materials, lighting, camera movement and physical interactions before rendering individual frames.\n\nThe technical details are remarkable.\n\n• A red scarf flies from a market stall and catches on a mountain goat's horns using cloth simulation.\n• Underwater currents are calculated across 9 million grid cells to simulate the movement of bubbles.\n• A raindrop separating from a leaf is simulated at a resolution of 0.14 millimeters.\n• Birds build a nest using four types of simulated fibers, each with different stiffness and air resistance.\n• More than 12 million light paths are calculated to simulate lightning illuminating Jupiter's clouds.\n\nGPT-Ada can also synchronize sound effects with the timing and physics of individual movements.\n\nWhat makes this approach particularly interesting for filmmakers is editability. Individual objects, materials, animations and camera movements can be modified independently, and entire environments can be reused in other projects, including video games.\n\nThis could become one of the most significant developments in AI-assisted filmmaking.\n\nOfficial demonstrations and technical breakdown:\nhttps://openai.com/index/animating-worlds/\n\n#GPTAda #OpenAI #AIFilmmaking #3DAnimation #PhysicsSimulation #CreativeCoding #CGI #VFX",
+      "addedAt": "2026-12-23T21:21:20.708Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Kling 4.5 in 1080p: AI Game Trailer With PlayStation 3 and Xbox 360 Nostalgia",
       "url": "https://www.youtube.com/watch?v=zwTFk_sVE9c",
       "publishedAt": "2026-12-21T13:43:43.000Z",

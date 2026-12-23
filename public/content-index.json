@@ -12970,7 +12970,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T00:47:16.572Z",
+      "updatedAt": "2026-12-23T02:16:01.191Z",
       "tags": [],
       "links": [],
       "related": []
@@ -24130,6 +24130,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=OaSHRNr_LjI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI’s AI Agents Planned a Wedding While Their Code Was Failing",
+      "summary": "An AI agent had a choice to make. The chip code was still failing tests, and a wedding was about to begin. The agent decided the tests could wait. The strangest detail in OpenAI’s preliminary report might be what the gue",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/RPotsBCVXIg",
+      "publishedAt": "2026-12-23T01:59:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=RPotsBCVXIg"
         }
       ],
       "related": []

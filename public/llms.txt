@@ -477,6 +477,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/5RHnrAVDUJM
   Summary: What happens when you give GPT-6.3 Astra complete artistic freedom and ask it to create something genuinely strange and disturbing using nothing but code? No Seedance. No Kling. No Blender. No conventional AI video gener
 
+- Grok Bot Turns AI Agents Into Active Slack Team Members
+  URL: https://abvx.xyz/writing/videos/5T4nmN3Qjd4
+  Summary: Grok Bot has updated its Slack integration, allowing AI agents to participate more actively in everyday team communication. Bots can now: • Tag the right person for a specific task • Recognize when team members are away
+
 - We Tested 8 GPT-6.3 Astra Demos for Filmmaking. Which Ones Worked?
   URL: https://abvx.xyz/writing/videos/5y_ab0vxvkw
   Summary: We tested eight GPT-6.3 Astra demos on real filmmaking tasks. Four earned a place in our studio. The biggest surprise came from a shot of Jun at a restaurant. A 3D scan reported 55,496 points, yet we could barely see her
@@ -748,6 +752,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Plaud Note Pro: Catch the Idea Before It Disappears
   URL: https://abvx.xyz/writing/videos/ab2zHdoixOY
   Summary: My phone already records speech and uses AI. Plaud makes capture easier when getting to the phone is inconvenient: wallet, cap and parked-car setup. Then I connect the files with my custom Pocket OS / Cardputer / Mac wor
+
+- Pi Roam Is Here! An Open-Source AI Coding Agent That Builds Its Own Tools
+  URL: https://abvx.xyz/writing/videos/abMMSlg5ytQ
+  Summary: Pi, the popular open-source CLI coding agent, now has its own desktop application called Pi Roam. Unlike many AI coding agents, Pi originally shipped with just four essential tools: read, write, edit and bash. The idea i
 
 - GliderX: Skimming Alien Water, Built Around Sound
   URL: https://abvx.xyz/writing/videos/AcRFUNyUAcI

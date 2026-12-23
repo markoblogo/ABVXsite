@@ -4168,6 +4168,17 @@
     },
     {
       "source": "youtube",
+      "title": "Grok Bot Turns AI Agents Into Active Slack Team Members",
+      "url": "https://www.youtube.com/watch?v=5T4nmN3Qjd4",
+      "publishedAt": "2026-12-23T19:26:04.000Z",
+      "excerpt": "Grok Bot has updated its Slack integration, allowing AI agents to participate more actively in everyday team communication. Bots can now: • Tag the right person for a specific task • Recognize when team members are away ",
+      "coverImage": "https://i.ytimg.com/vi/5T4nmN3Qjd4/hqdefault.jpg",
+      "videoDescription": "Grok Bot has updated its Slack integration, allowing AI agents to participate more actively in everyday team communication.\n\nBots can now:\n\n• Tag the right person for a specific task\n• Recognize when team members are away\n• Follow up when a conversation goes quiet\n• Route tasks to specialized AI agents\n• Work alongside multiple users in the same Slack thread\n\nThe most interesting feature is the shared @Bot mention. Every participant can interact with their own AI assistant and delegate work to specialized bots without leaving the conversation.\n\nImagine an entire team of humans and AI agents collaborating in the same workspace.\n\nAnd now even your AI coworkers can chase you for updates.\n\nOfficial announcement:\nhttps://x.com/bot/status/2135075913108783477\n\n#GrokBot #Slack #xAI #AIAgents #Automation #AIProductivity #FutureOfWork",
+      "addedAt": "2026-12-23T19:36:34.708Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "We Tested 8 GPT-6.3 Astra Demos for Filmmaking. Which Ones Worked?",
       "url": "https://www.youtube.com/watch?v=5y_ab0vxvkw",
       "publishedAt": "2026-12-16T16:08:07.000Z",
@@ -4923,6 +4934,17 @@
       "coverImage": "https://i.ytimg.com/vi/ab2zHdoixOY/hqdefault.jpg",
       "videoDescription": "My phone already records speech and uses AI. Plaud makes capture easier when getting to the phone is inconvenient: wallet, cap and parked-car setup. Then I connect the files with my custom Pocket OS / Cardputer / Mac workflow.\n\nProduct provided for review: Plaud supplied the recorder and one month of premium access for this video.\n\n00:00 One idea. One gesture.\n00:19 Fits what I already carry\n00:41 The cap trick\n01:05 Catch it, then keep moving\n01:16 A place in the car\n01:44 My pocket ecosystem\n02:18 From recording to usable notes\n02:45 Keep the thought\n\nThe silver 3D sequence illustrates the file route: Plaud recording, the phone app, exported transcript, and manual import into the Mac Companion. Cardputer notes arrive separately. It does not show direct wireless recorder control. Close-ups of the real Companion use my actual Plaud transcript exports. The spoken idea uses a separate synthetic voice and is recreated for this film, not a microphone/wind-noise test. Lapel/badge use is my reported experience, not filmed here.\n\nPocket OS / Cardputer — source and documentation:\nhttps://github.com/markoblogo/Pocket-OS-Cardputer-ABV\n\nOfficial button gestures:\nhttps://support.plaud.ai/hc/en-us/articles/50947244050201-Start-recording\n\nOriginal footage and editing: ABV / Framewright. Local first-person synthetic narration, original studio music, illustrative 3D. Original camera sound removed.\n\n#Plaud #PlaudNotePro #Productivity",
       "addedAt": "2026-12-07T20:12:40.387Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Pi Roam Is Here! An Open-Source AI Coding Agent That Builds Its Own Tools",
+      "url": "https://www.youtube.com/watch?v=abMMSlg5ytQ",
+      "publishedAt": "2026-12-23T19:33:06.000Z",
+      "excerpt": "Pi, the popular open-source CLI coding agent, now has its own desktop application called Pi Roam. Unlike many AI coding agents, Pi originally shipped with just four essential tools: read, write, edit and bash. The idea i",
+      "coverImage": "https://i.ytimg.com/vi/abMMSlg5ytQ/hqdefault.jpg",
+      "videoDescription": "Pi, the popular open-source CLI coding agent, now has its own desktop application called Pi Roam.\n\nUnlike many AI coding agents, Pi originally shipped with just four essential tools: read, write, edit and bash.\n\nThe idea is surprisingly simple. Describe how you want your coding environment to work, and Pi can build its own extensions to make it happen.\n\nFor example, you can ask it to:\n\n• Create a custom command for reviewing your latest Git commit\n• Display modified files above the chat input\n• Build specialized development tools\n• Customize its own user interface\n• Add new functionality through plugins\n\nPi Roam brings this philosophy to the desktop and browser. Almost everything in the application, including the interface itself, can be customized through extensions.\n\nEssentially, you can vibe-code your own vibe-coding environment.\n\nPi Roam is currently in alpha, with a native macOS client available.\n\nPi Roam:\nhttps://pi.dev/roam\n\nThe philosophy behind Pi:\nhttps://mariozechner.at/posts/2025-11-30-pi-coding-agent/\n\n#PiRoam #PiAgent #ClaudeCode #VibeCoding #AICoding #OpenSource #DeveloperTools #AIAgents",
+      "addedAt": "2026-12-23T19:36:34.708Z",
       "addedAtBasis": "observed"
     },
     {

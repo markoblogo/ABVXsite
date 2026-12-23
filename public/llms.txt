@@ -413,6 +413,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/4fgnh9yWt18
   Summary: What happens when you take the tax laws of 38 countries and translate them into a formally verifiable programming language? Lexifina conducted an ambitious experiment, formalizing personal income tax legislation using Le
 
+- HeyGen Computer Brings Seedance 2.6, Kling 4.5 and 7 More AI Tools to One Workspace
+  URL: https://abvx.xyz/writing/videos/4fLMFL_Vqpw
+  Summary: HeyGen has launched HeyGen Computer, a unified video production environment designed for AI agents. The platform brings together nine video generation and production tools in a single workspace: • Seedance 2.6 • Kling 4.
+
 - Can Google GNM Recreate Our AI Actress in 3D? Humanoit vs GNM
   URL: https://abvx.xyz/writing/videos/4mCTIuA2Uio
   Summary: Could you pick Jun out of a lineup of 3D faces? We tried to recreate our ZERO CENSUS actress with Google GNM Head, then put the result beside our earlier Humanoit character in Blender. Watch the turn before you decide. W

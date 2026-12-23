@@ -12970,7 +12970,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-22T20:11:20.742Z",
+      "updatedAt": "2026-12-23T00:28:58.793Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18858,6 +18858,29 @@
       "links": [],
       "publishedAt": "2026-10-10",
       "updatedAt": "2026-10-10",
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How Many Ways Can You Connect 11 LEGO Bricks?",
+      "summary": "How many ways can you connect 11 identical LEGO bricks? With the classic 2 × 4 brick, the answer is 8,364,925,094,730,088,313. The tricky part starts with just two pieces. Try counting those before you watch the first mi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/YXu9wUbmAZ4",
+      "publishedAt": "2026-12-23T00:10:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=YXu9wUbmAZ4"
+        }
+      ],
       "related": []
     },
     {

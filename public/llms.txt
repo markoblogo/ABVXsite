@@ -2225,6 +2225,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/mexZt09kIFQ
   Summary: Jun turns to tell someone something funny. The chair across the restaurant table is empty. How long do we need to see her smile to believe someone was sitting there? In episode three of Beyond the Render, Anton takes us
 
+- Luma Build Lets You Create Custom AI Tools With Just a Prompt
+  URL: https://abvx.xyz/writing/videos/MeZClW1b__E
+  Summary: Luma Labs has launched Luma Build, a new platform for creating custom creative AI applications directly inside the Luma workspace. Simply describe the tool you need in natural language, and Luma's AI agents will build it
+
 - Claude Opus 5.5 Destroyed GPT-6 & Gemini in an AI Sailing Race | The Autopilot Experiment
   URL: https://abvx.xyz/writing/videos/MfaQeGwm0Lg
   Summary: Someone built a sailing simulator, put the world's leading AI models behind the wheel, and discovered something fascinating about how these models actually solve problems. Or, more accurately, behind the rudder. Develope

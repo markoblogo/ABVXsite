@@ -13177,7 +13177,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T21:21:20.708Z",
+      "updatedAt": "2026-12-23T21:50:13.755Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21587,6 +21587,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Kt7Qf4dy_fg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Luma Build Lets You Create Custom AI Tools With Just a Prompt",
+      "summary": "Luma Labs has launched Luma Build, a new platform for creating custom creative AI applications directly inside the Luma workspace. Simply describe the tool you need in natural language, and Luma's AI agents will build it",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MeZClW1b__E",
+      "publishedAt": "2026-12-23T21:45:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MeZClW1b__E"
         }
       ],
       "related": []

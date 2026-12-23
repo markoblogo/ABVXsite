@@ -9339,6 +9339,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Attack on Mosquitoes | AI Turns a Sleepless Night Into an Epic Anime Battle",
+      "summary": "Just an ordinary summer night at Grandma's house in the countryside. One bedroom. An army of mosquitoes. Humanity's last line of defense. An AI creator reimagined the universal struggle against annoying mosquitoes as an ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/CYSHgc90Gbg",
+      "publishedAt": "2026-12-23T12:05:56.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=CYSHgc90Gbg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Audio Out of Sync After Joining Clips? Check the Cut",
       "summary": "Audio out of sync after joining clips? Check where the first clip’s audio ends. In this 37-second video editing test, you can hear a 320 ms delay after the cut, then compare the same two clips before and after the fix. W",
       "canonicalUrl": "https://abvx.xyz/writing/videos/nhOBQe4YgBU",
@@ -12576,6 +12599,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Opus 5.6 Taught 26 Letters to Walk and Then Made Them Race",
+      "summary": "Anthropic showcased an unusual experiment with Claude Opus 5.6 called “Twenty-Six Ways to Cross a Room.” All 26 letters of the alphabet were placed inside a 3D physics simulation and given a single objective. Get to the ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/lGCfEY9lEjA",
+      "publishedAt": "2026-12-23T11:59:43.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=lGCfEY9lEjA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Opus 5.6: 4 Incredible AI 3D Animations | Creative Coding Showcase",
       "summary": "Claude Opus 5.6 is taking over X (Twitter), with developers sharing remarkable 3D animations created during early access to Anthropic's new AI model. This video brings together four particularly impressive examples, each",
       "canonicalUrl": "https://abvx.xyz/writing/videos/RdGQIupIeS4",
@@ -13039,7 +13085,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T11:50:10.448Z",
+      "updatedAt": "2026-12-23T12:16:02.915Z",
       "tags": [],
       "links": [],
       "related": []

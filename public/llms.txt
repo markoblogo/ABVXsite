@@ -1033,6 +1033,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/cYnrQDKcqxs
   Summary: What happens when GPT-6.3 Astra combines video understanding, mathematical reasoning and physical analysis with casino games? In this experiment, the AI attempts to predict three seemingly random outcomes: • The winning
 
+- Attack on Mosquitoes | AI Turns a Sleepless Night Into an Epic Anime Battle
+  URL: https://abvx.xyz/writing/videos/CYSHgc90Gbg
+  Summary: Just an ordinary summer night at Grandma's house in the countryside. One bedroom. An army of mosquitoes. Humanity's last line of defense. An AI creator reimagined the universal struggle against annoying mosquitoes as an
+
 - How We Built a Cyberpunk City in Blender with 3 Open-Source Tools
   URL: https://abvx.xyz/writing/videos/Cz0zQABRn5s
   Summary: How do you make one window stand out in a city of skyscrapers? We tested three open-source Blender tools on a 10-second camera flythrough for ZERO CENSUS, our sci-fi series. The first flight started 107 meters above the
@@ -2036,6 +2040,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - RelayVSR: Near Real-Time AI Video Upscaling in ComfyUI | 1080p, 4K & 29 FPS
   URL: https://abvx.xyz/writing/videos/LEuUaNL1R4A
   Summary: Remember when upscaling a short AI video meant waiting several minutes, or sometimes even longer? Well, things are getting considerably faster. ComfyUI just added support for RelayVSR, an open-source AI video upscaler ca
+
+- Claude Opus 5.6 Taught 26 Letters to Walk and Then Made Them Race
+  URL: https://abvx.xyz/writing/videos/lGCfEY9lEjA
+  Summary: Anthropic showcased an unusual experiment with Claude Opus 5.6 called “Twenty-Six Ways to Cross a Room.” All 26 letters of the alphabet were placed inside a 3D physics simulation and given a single objective. Get to the
 
 - ElevenLabs Releases Eleven Lipsync: AI Video Dubbing With Lip Synchronization
   URL: https://abvx.xyz/writing/videos/LGpR7P0826Y

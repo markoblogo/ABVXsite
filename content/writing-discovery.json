@@ -12122,6 +12122,17 @@
     },
     {
       "source": "youtube",
+      "title": "Kimi K3.2 Flash Challenges DeepSeek V.4.1 Flash in AI-Generated 3D Animation",
+      "url": "https://www.youtube.com/watch?v=uQiiCVN5rSE",
+      "publishedAt": "2026-12-23T19:45:31.000Z",
+      "excerpt": "Moonshot AI has introduced Kimi K3.2 Flash, a fast and affordable multimodal model with impressive capabilities in 3D graphics, spatial reasoning and code-generated animation. One of the first public demonstrations recre",
+      "coverImage": "https://i.ytimg.com/vi/uQiiCVN5rSE/hqdefault.jpg",
+      "videoDescription": "Moonshot AI has introduced Kimi K3.2 Flash, a fast and affordable multimodal model with impressive capabilities in 3D graphics, spatial reasoning and code-generated animation.\n\nOne of the first public demonstrations recreated the Game of Thrones opening sequence using Three.js, a single prompt and no external visual assets.\n\nAccording to the creator, the entire generation cost approximately $1.40.\n\nIn its official technical demonstration, Kimi also generated an interactive miniature garden in Godot 4, creating all visual assets programmatically.\n\nKey capabilities include:\n\n• Procedural 3D scene generation\n• Spatial reasoning and geometry\n• Dynamic lighting and realistic materials\n• Glass refraction and particle systems\n• Native image and video understanding\n• One-million-token context window\n• Code-based animation and motion design\n\nAnnounced API pricing per million tokens:\n\n• Input: $0.30\n• Output: $1.20\n• Cached input: $0.006\n\nKimi K3.2 Flash is rolling out across Kimi, Kimi Work and Kimi Code. Public API access and open model weights are expected in the coming weeks.\n\nDecember is turning into the month when coding models became serious contenders in 3D animation and video production.\n\nOfficial announcement:\nhttps://www.kimi.ai/blog/kimi-k3-2-flash\n\n#KimiK32 #KimiAI #MoonshotAI #ThreeJS #Godot #AIAnimation #CreativeCoding #3DAnimation",
+      "addedAt": "2026-12-23T19:50:10.927Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Virtual Apocalypse: Asteroids, Floods and Terraforming in Your Browser",
       "url": "https://www.youtube.com/watch?v=uQmAo6grUCk",
       "publishedAt": "2026-12-06T23:50:33.000Z",
@@ -12581,6 +12592,17 @@
       "coverImage": "https://i.ytimg.com/vi/VoNsfMMy44w/hqdefault.jpg",
       "videoDescription": "Google responds to OpenAI Skydive with three major free updates to its native Gemini application for macOS: Computer Use, Apple app integration and an integrated document workspace.\n\nFree Computer Use:\n• Autonomous interaction with applications, websites and local files.\n• Automated clicks, text input and form completion.\n• Background execution without occupying the user's physical cursor.\n• Confirmation before sensitive actions or data submission.\n\nNative Apple integrations:\n• Apple Mail, Notes, Reminders, Calendar and Messages.\n• Extract tasks from emails and conversations.\n• Turn travel notes into calendar events.\n• Prepare meeting briefings using personal information.\n\nIntegrated file workspace:\n• Create and edit documents, spreadsheets and presentations alongside the AI conversation.\n• Work with local folders, PDFs, CSV files and notes.\n• Export to DOCX, PPTX and XLSX.\n• Create web applications and Google Workspace files.\n\nThe application also supports global keyboard shortcuts, system-wide voice input, Nano Banana, Gemini Omni and direct access to Google Antigravity.\n\nSystem requirements:\nApple Silicon Mac with macOS Sequoia 15.0 or later.\n\nInitial availability is regionally restricted. Computer Use is launching in English in the United States, India, Japan and South Korea, while Apple app integrations are initially limited to the US.\n\nGoogle's strategy is particularly interesting: instead of competing solely on AI capabilities, the company is making advanced desktop automation available without a paid subscription.\n\nDownload Gemini for Mac:\nhttps://gemini.google/mac\n\n#GoogleGemini #GeminiForMac #ComputerUse #OpenAI #Skydive #AIAgents #macOS #AIProductivity",
       "addedAt": "2026-12-19T18:21:58.009Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "ChatGPT Simulated What Happens When You Buy Clothes From Temu",
+      "url": "https://www.youtube.com/watch?v=vppSwyXBxIo",
+      "publishedAt": "2026-12-23T19:38:59.000Z",
+      "excerpt": "What happens when AI discovers fast fashion? An enthusiast with no previous 3D modeling experience reportedly created this interactive Blender simulation in a single evening using just one ChatGPT prompt. The character f",
+      "coverImage": "https://i.ytimg.com/vi/vppSwyXBxIo/hqdefault.jpg",
+      "videoDescription": "What happens when AI discovers fast fashion?\n\nAn enthusiast with no previous 3D modeling experience reportedly created this interactive Blender simulation in a single evening using just one ChatGPT prompt.\n\nThe character features realistic skin, detailed tattoos and interactive cloth physics.\n\nA gentle pull with the mouse is enough to tear the tights and dress apart.\n\nApparently, we've achieved AGI in the field of budget textile quality simulation.\n\nOriginal creator:\nhttps://x.com/0xkumaa/status/2135501845862769003\n\n#ChatGPT #Blender #ClothSimulation #Temu #AIAnimation #3DModeling #AIMemes #Shorts",
+      "addedAt": "2026-12-23T19:50:10.927Z",
       "addedAtBasis": "observed"
     },
     {

@@ -11219,6 +11219,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "ChatGPT Simulated What Happens When You Buy Clothes From Temu",
+      "summary": "What happens when AI discovers fast fashion? An enthusiast with no previous 3D modeling experience reportedly created this interactive Blender simulation in a single evening using just one ChatGPT prompt. The character f",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/vppSwyXBxIo",
+      "publishedAt": "2026-12-23T19:38:59.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=vppSwyXBxIo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "ChatGPT Skydive Creates Live Music Visuals With Voice Commands",
       "summary": "One song. One video. One take. OpenAI demonstrated how ChatGPT Skydive can turn a music visualizer into a live, voice-controlled creative tool. While performing at his studio desk, the musician asks Skydive to change the",
       "canonicalUrl": "https://abvx.xyz/writing/videos/NqSNjsIaUBE",
@@ -13108,7 +13131,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T19:36:34.708Z",
+      "updatedAt": "2026-12-23T19:50:10.927Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20860,6 +20883,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=eqqcp_RuzB0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Kimi K3.2 Flash Challenges DeepSeek V.4.1 Flash in AI-Generated 3D Animation",
+      "summary": "Moonshot AI has introduced Kimi K3.2 Flash, a fast and affordable multimodal model with impressive capabilities in 3D graphics, spatial reasoning and code-generated animation. One of the first public demonstrations recre",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/uQiiCVN5rSE",
+      "publishedAt": "2026-12-23T19:45:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=uQiiCVN5rSE"
         }
       ],
       "related": []

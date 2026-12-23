@@ -1813,6 +1813,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Jqn22bz-vTE
   Summary: What if AI agents could make intelligent decisions directly on your smartphone without an internet connection, cloud infrastructure, or even generating a single output token? Google has introduced Decision Lab, a new exp
 
+- GPT-6.3 Astra Leads the First End-to-End Mechanical Engineering AI Benchmark
+  URL: https://abvx.xyz/writing/videos/jQpdmj5m0E4
+  Summary: Handshake AI has introduced ATLAS-Mechanical Engineering, a new benchmark designed to evaluate AI agents across the entire mechanical engineering workflow. Practicing engineers contributed 50 real-world tasks covering 10
+
 - Stageshow: Make Claude Code & Codex Create Beautiful UI Animations | Free AI Design Skill
   URL: https://abvx.xyz/writing/videos/Jrhm5lH7224
   Summary: AI coding agents can build entire applications. But why do their UI animations still look like they were designed by a programmer who discovered gradients yesterday? Well, someone decided to fix that. Meet Stageshow, a n
@@ -3412,6 +3416,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Toy Town: A Tiny City to Get Lost In | Relaxing Walk
   URL: https://abvx.xyz/writing/videos/VfdXpggan5A
   Summary: A tiny city, with nowhere you have to be. Toy Town by watabou is a browser-based 3D town visualizer you can explore on foot. This short review follows a quiet walk through daytime streets and a manually selected night pa
+
+- Mini Pupper 4: A $339 Open-Source Robot Dog You Can Train With AI
+  URL: https://abvx.xyz/writing/videos/vFl4YextVes
+  Summary: Meet Mini Pupper 4, a miniature open-source robot dog designed for learning robotics, artificial intelligence and autonomous movement. Launched on Kickstarter with a reported starting price of $339, this four-legged robo
 
 - Claude, Stop Time. What Could Go Wrong? #Claude #AI #Animation
   URL: https://abvx.xyz/writing/videos/vFnOpvYp00o

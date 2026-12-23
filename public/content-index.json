@@ -13039,7 +13039,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T11:22:02.272Z",
+      "updatedAt": "2026-12-23T11:36:47.236Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17170,6 +17170,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=7ercdRlXukA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Leads the First End-to-End Mechanical Engineering AI Benchmark",
+      "summary": "Handshake AI has introduced ATLAS-Mechanical Engineering, a new benchmark designed to evaluate AI agents across the entire mechanical engineering workflow. Practicing engineers contributed 50 real-world tasks covering 10",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/jQpdmj5m0E4",
+      "publishedAt": "2026-12-23T11:33:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=jQpdmj5m0E4"
         }
       ],
       "related": []
@@ -22105,6 +22128,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=-dS69uTjAbI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Mini Pupper 4: A $339 Open-Source Robot Dog You Can Train With AI",
+      "summary": "Meet Mini Pupper 4, a miniature open-source robot dog designed for learning robotics, artificial intelligence and autonomous movement. Launched on Kickstarter with a reported starting price of $339, this four-legged robo",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/vFl4YextVes",
+      "publishedAt": "2026-12-23T11:26:42.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=vFl4YextVes"
         }
       ],
       "related": []

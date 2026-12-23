@@ -13039,7 +13039,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T11:36:47.236Z",
+      "updatedAt": "2026-12-23T11:50:10.448Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14847,6 +14847,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=SET6nWjBNNE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Friend’s $999 AI Pendant Plan Explained: From Companion to Shopping Agent",
+      "summary": "The original Friend AI pendant trailer ended with a $99 preorder. Now Friend is pitching a $999 monthly plan that pairs the wearable with an AI agent. What would you actually get for that money, and when should an AI ask",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/SX8czusnc9o",
+      "publishedAt": "2026-12-23T11:41:22.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=SX8czusnc9o"
         }
       ],
       "related": []

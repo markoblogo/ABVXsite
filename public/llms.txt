@@ -3133,6 +3133,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/swwPLCu5v_k
   Summary: What if Claude could query three datasets, filter the rows, and return a summary without reading every raw result into its context? That’s what programmatic tool calling lets you do in the Claude API. Enable Code Executi
 
+- Friend’s $999 AI Pendant Plan Explained: From Companion to Shopping Agent
+  URL: https://abvx.xyz/writing/videos/SX8czusnc9o
+  Summary: The original Friend AI pendant trailer ended with a $99 preorder. Now Friend is pitching a $999 monthly plan that pairs the wearable with an AI agent. What would you actually get for that money, and when should an AI ask
+
 - Where We Live: What the 16% Map Really Shows
   URL: https://abvx.xyz/writing/videos/SxfQcGaOZMY
   Summary: Where We Live, and Where We Don’t is Alexander Bogachev’s interactive population globe. We explore its blue density columns, land layers, country views, capital comparison and guided story—and read the definition behind

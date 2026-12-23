@@ -12331,6 +12331,17 @@
     },
     {
       "source": "youtube",
+      "title": "Google Open-Sources GemJam: 8 Music Skills for AI Agents",
+      "url": "https://www.youtube.com/watch?v=v-Nl3wndIeY",
+      "publishedAt": "2026-12-23T19:53:37.000Z",
+      "excerpt": "Google Creative Lab has open-sourced GemJam, a collection of eight agent skills designed to give AI agents a deeper understanding of music. Created by Alvin Ghouas and Aaron Wade, the toolkit helps coding agents build in",
+      "coverImage": "https://i.ytimg.com/vi/v-Nl3wndIeY/hqdefault.jpg",
+      "videoDescription": "Google Creative Lab has open-sourced GemJam, a collection of eight agent skills designed to give AI agents a deeper understanding of music.\n\nCreated by Alvin Ghouas and Aaron Wade, the toolkit helps coding agents build interactive musical applications, analyze harmony and work with musical notation.\n\nThe eight skills cover:\n\n• Symbolic MIDI and music theory\n• Sheet music notation\n• Interactive piano rolls\n• Web Audio synthesis and playback\n• Interactive musical keyboards\n• Performance recording and evaluation\n• Musical example generation with Gemini\n• Harmonic analysis of audio recordings\n\nThe repository also includes five runnable examples:\n\n• Music Chat\n• Harmony Coach\n• Audio Reactive Playground\n• Puppet Choir\n• Jazz Trio\n\nWhat interests me most is the possibility of building personalized music production tools, interactive instruments and AI-powered music tutors using coding agents.\n\nThe collection is open source under the Apache 2.0 license.\n\nGitHub:\nhttps://github.com/googlecreativelab/agent-skills\n\nOfficial announcement:\nhttps://x.com/GoogleCL/status/2135429913058419135\n\n#GoogleCreativeLab #GemJam #AIMusic #AIAgents #Gemini #MusicProduction #MIDI #OpenSource",
+      "addedAt": "2026-12-23T20:11:32.011Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Mistral Crashtral: AI Simulates Car Crash Tests in Seconds",
       "url": "https://www.youtube.com/watch?v=v0mYGvMZ6I0",
       "publishedAt": "2026-12-03T16:46:04.000Z",

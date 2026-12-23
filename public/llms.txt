@@ -3437,6 +3437,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/V-nCEmr9kZw
   Summary: What if one of the most powerful AI video models could become an incredibly fast image generator? Not by simply asking it to generate a single frame. By rebuilding its architecture specifically for image generation. Meet
 
+- Google Open-Sources GemJam: 8 Music Skills for AI Agents
+  URL: https://abvx.xyz/writing/videos/v-Nl3wndIeY
+  Summary: Google Creative Lab has open-sourced GemJam, a collection of eight agent skills designed to give AI agents a deeper understanding of music. Created by Alvin Ghouas and Aaron Wade, the toolkit helps coding agents build in
+
 - Mistral Crashtral: AI Simulates Car Crash Tests in Seconds
   URL: https://abvx.xyz/writing/videos/v0mYGvMZ6I0
   Summary: What if a car crash simulation that can take up to 24 hours could give engineers a first prediction in seconds? Mistral Crash Dynamics, aka Crashtral, is a physics foundation model that predicts how a whole vehicle defor

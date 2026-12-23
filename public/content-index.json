@@ -13131,7 +13131,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T19:50:10.927Z",
+      "updatedAt": "2026-12-23T20:11:32.011Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16664,6 +16664,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=GmJzHfmfha0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google Open-Sources GemJam: 8 Music Skills for AI Agents",
+      "summary": "Google Creative Lab has open-sourced GemJam, a collection of eight agent skills designed to give AI agents a deeper understanding of music. Created by Alvin Ghouas and Aaron Wade, the toolkit helps coding agents build in",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/v-Nl3wndIeY",
+      "publishedAt": "2026-12-23T19:53:37.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=v-Nl3wndIeY"
         }
       ],
       "related": []

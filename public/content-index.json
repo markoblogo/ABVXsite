@@ -13108,7 +13108,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T18:50:25.569Z",
+      "updatedAt": "2026-12-23T19:10:08.144Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18788,6 +18788,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "How a Battery Noodle Powered a Medical Implant for 24 Hours",
+      "summary": "That black strand hanging from the fork is a battery. Researchers at Fudan University in Shanghai built it to solve a problem that comes with making medical implants smaller. Where do you put years of energy when you bar",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/fAKDkkGxsuM",
+      "publishedAt": "2026-12-23T18:53:57.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=fAKDkkGxsuM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "How a Rail Terminal Could Track Every Wagon | Transit Speed Mándok",
       "summary": "This concept film follows a rail wagon through a proposed terminal operations workflow at Mándok. See how document checks, mobile weighing, cargo moves and empty returns could stay connected from the waybill to the share",
       "canonicalUrl": "https://abvx.xyz/writing/videos/xC-3gGs4bTs",
@@ -22427,6 +22450,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=v0mYGvMZ6I0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Mistral Voxtral 3.1 Challenges ElevenLabs With AI Voices at One-Sixth the Price",
+      "summary": "Mistral AI has introduced Voxtral 3.1, a family of four speech AI models covering transcription, real-time voice processing and multilingual speech synthesis. The new lineup includes: • Voxtral Mini Transcribe 3.1 | 54 l",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/iFFAvEVR_DA",
+      "publishedAt": "2026-12-23T19:00:41.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=iFFAvEVR_DA"
         }
       ],
       "related": []
@@ -29631,6 +29677,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=NEbmecyitIs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Suno Adds 5 AI Video Models Including Seedance 2.6 and Kling 4.5",
+      "summary": "Suno has integrated five AI video generation models directly into its web platform, bringing music and video creation together in one place. The new Visual section now supports: • HappyWan • Seedance 2.5 • Seedance 2.6 •",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ybM0rgv8NRU",
+      "publishedAt": "2026-12-23T18:50:57.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ybM0rgv8NRU"
         }
       ],
       "related": []

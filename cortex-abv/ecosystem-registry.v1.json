@@ -4,9 +4,9 @@
   "version": "v1",
   "authority": "read",
   "externalSideEffects": false,
-  "generatedAt": "2026-12-22T19:24:41.081Z",
+  "generatedAt": "2026-12-23T01:24:48.807Z",
   "source": "cortex-abv/ecosystem-graph.v1.json",
-  "sourceDigest": "aef18da5a966e64a583190affca72ac1c9130e6e799f6f9a1e3a5ac6b4c28dfa",
+  "sourceDigest": "29371468acf0ee8546469d38bc2f4fa8f7bfdd3ea4d819315b0484a9b4a8a427",
   "coverage": {
     "nodes": 24,
     "publicNodes": 20,
@@ -503,9 +503,9 @@
       },
       "observedHomepageUrl": "https://youtu.be/YEk6wQTMyag",
       "release": {
-        "tag": "v0.44.0",
-        "url": "https://github.com/markoblogo/TONFELD/releases/tag/v0.44.0",
-        "publishedAt": "2026-12-22T19:21:26Z"
+        "tag": "v0.46.0",
+        "url": "https://github.com/markoblogo/TONFELD/releases/tag/v0.46.0",
+        "publishedAt": "2026-12-23T01:15:40Z"
       }
     }
   ],

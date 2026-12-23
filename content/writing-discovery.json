@@ -4003,6 +4003,17 @@
     },
     {
       "source": "youtube",
+      "title": "Perplexity Computer Adds On-Demand GPUs for AI Training and 3D Rendering",
+      "url": "https://www.youtube.com/watch?v=4N1A5CN9Jrk",
+      "publishedAt": "2026-12-23T18:30:25.000Z",
+      "excerpt": "Perplexity has introduced on-demand GPU access directly inside Perplexity Computer, allowing users to run computationally intensive tasks without setting up a separate cloud account or managing API keys. Powered by Modal",
+      "coverImage": "https://i.ytimg.com/vi/4N1A5CN9Jrk/hqdefault.jpg",
+      "videoDescription": "Perplexity has introduced on-demand GPU access directly inside Perplexity Computer, allowing users to run computationally intensive tasks without setting up a separate cloud account or managing API keys.\n\nPowered by Modal, the new research preview supports:\n\n• Fine-tuning open-weight AI models on custom datasets\n• Training predictive machine learning models\n• Rendering 3D scenes and WebGL graphics\n• Game development and prototyping\n• Computationally intensive physics simulations\n\nYour environment, saved datasets and model checkpoints remain available across tasks.\n\nAvailability and pricing:\n\n• Max and Enterprise Max subscribers\n• Web, macOS and Windows\n• Minimum balance of 20,000 credits\n• GPU usage billed through Perplexity credits\n• Maximum session duration of 24 hours\n• Default spending cap of $200 per billing period, adjustable from $1 to $5,000\n\nThis could be particularly useful for creators and developers working on laptops who occasionally need serious GPU computing power.\n\nOfficial announcement:\nhttps://x.com/perplexity_ai/status/2135463296618938651\n\nDocumentation:\nhttps://www.perplexity.ai/help-center/en/articles/2026122201-add-a-gpu-in-perplexity-computer\n\n#Perplexity #PerplexityComputer #CloudGPU #AITraining #MachineLearning #3DRendering #AIAgents",
+      "addedAt": "2026-12-23T18:50:25.569Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Open UI Is a Free Mobbin Alternative With 2,000+ Real App Interactions",
       "url": "https://www.youtube.com/watch?v=4PNmHL8PGKo",
       "publishedAt": "2026-12-22T19:49:11.000Z",
@@ -9877,6 +9888,17 @@
     },
     {
       "source": "youtube",
+      "title": "I Turned a Random Video Into a Playable Bike Racing Game With GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=OM0sJFpKs28",
+      "publishedAt": "2026-12-23T18:34:59.000Z",
+      "excerpt": "An hour ago, I stumbled across a video on social media and thought it would make a great game. So I asked GPT-6.3 Astra to help me build one. The result is a playable 3D bicycle racing game where you chase other riders, ",
+      "coverImage": "https://i.ytimg.com/vi/OM0sJFpKs28/hqdefault.jpg",
+      "videoDescription": "An hour ago, I stumbled across a video on social media and thought it would make a great game.\n\nSo I asked GPT-6.3 Astra to help me build one.\n\nThe result is a playable 3D bicycle racing game where you chase other riders, build up turbo, perform tricks and race along a ridge above the city.\n\nYou can play it directly in your browser.\n\nWe've reached a point where you can scroll through social media, see something interesting and turn it into a game before you've even finished your coffee.\n\nWhat a time to be alive.\n\nPlay the game:\nhttps://www.tsingular.ru/portfolio/velogonki/\n\n#GPT63 #Astra #VibeCoding #AIGameDev #BikeRacing #BrowserGame #GameDevelopment #OpenAI",
+      "addedAt": "2026-12-23T18:50:25.569Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Can a MacBook Read What You Type From Vibrations? The Keytremor Test",
       "url": "https://www.youtube.com/watch?v=oMt5sxB_htA",
       "publishedAt": "2026-12-15T19:52:19.000Z",
@@ -12603,6 +12625,17 @@
       "coverImage": "https://i.ytimg.com/vi/vZ2iE97Qncs/hqdefault.jpg",
       "videoDescription": "Two new AI image models just dropped. And they're approaching the same problem from completely different directions.\n\nBlack Forest Labs released FLUX 3 Image Klein. Krea launched Krea 3.\n\nOne focuses on powerful, affordable image generation that can run on your own GPU.\n\nThe other is all about making professional image editing ridiculously fast.\n\nAnd both are worth a closer look.\n\n1. FLUX 3 Image Klein: Powerful AI That Runs on 8GB VRAM\n\nBlack Forest Labs just released a surprisingly capable 5.6-billion-parameter image model with open weights.\n\nHere's what makes it interesting:\n\n5.6B parameters: A relatively compact model for image generation and editing\n\nUp to 4K output: High-resolution image generation, although quality may vary at larger sizes\n\n10 reference images: Combine multiple visual references in one generation\n\nBounding box controls: Specify exactly where objects should appear\n\n8GB VRAM: The INT8 version can run on consumer NVIDIA GPUs\n\nUnder 9 seconds: Generate a 1MP image on an RTX 4070 using the optimized 16-step model\n\nFrom $0.009 per image: API pricing at 1K resolution\n\nThere's also a base model designed for fine-tuning and a distilled version optimized for faster inference.\n\nOne important detail: the weights use the FLUX Kommunity License, which allows free commercial use for individuals and businesses earning under $5 million annually, subject to its terms.\n\n2. Krea 3: AI Image Editing in Under 8 Seconds\n\nMeanwhile, Krea has introduced a new image model focused on something that matters enormously in actual creative workflows.\n\nEditing existing images without ruining everything else.\n\nHere's what Krea 3 offers:\n\nUnder 8 seconds: Most edits complete at native 2K resolution\n\n6 reference images: Combine multiple visual references\n\nCharacter consistency: Preserve faces and identities across edited scenes\n\nProduct preservation: Change backgrounds while keeping logos, labels, and details intact\n\nFast scene changes: Modify lighting, environments, materials, and composition\n\n$0.03 per image at 1K\n\n$0.06 per image at 2K\n\nKrea 3 looks particularly interesting for advertising, product photography, and creative production.\n\nAlthough there's a catch.\n\nIts image editing capabilities look considerably more convincing than some of its text-to-image results, where artifacts can still be noticeable.\n\nAnd despite the speed improvements, we're not quite at real-time editing yet.\n\nSo which one is more interesting?\n\nFLUX 3 Image Klein is compelling if you want local generation, model customization, low API costs, and more control over image composition.\n\nKrea 3 looks especially useful if you're editing existing visuals and need fast, consistent results.\n\nBut here's the bigger picture.\n\nAI image generation is getting cheaper. AI image editing is getting faster. And the difference between generating an image and actually working with it is finally starting to disappear.\n\nAt this rate, spending several minutes waiting for a single AI image edit will soon feel positively prehistoric.\n\nFLUX 3 Image Klein announcement:\nhttps://bfl.ai/blog/flux-3-image-klein\n\nTry Krea 3:\nhttps://links.krea.ai/krea29560951\n\nKrea 3 official announcement:\nhttps://www.krea.ai/blog/introducing-krea-3\n\n#FLUX3 #FLUX3Klein #Krea3 #AIImageGeneration #AIImageEditing #GenerativeAI #Shorts",
       "addedAt": "2026-10-24T11:27:25.554Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Firecrawl Can Now Extract Raw JSON Directly From Websites Without LLMs",
+      "url": "https://www.youtube.com/watch?v=VZu3Ot9gxmo",
+      "publishedAt": "2026-12-23T18:40:24.000Z",
+      "excerpt": "Firecrawl can now extract raw JSON directly from websites without using language models. The new Network Capture feature intercepts XHR and fetch responses while a page loads, giving AI agents access to structured backen",
+      "coverImage": "https://i.ytimg.com/vi/VZu3Ot9gxmo/hqdefault.jpg",
+      "videoDescription": "Firecrawl can now extract raw JSON directly from websites without using language models.\n\nThe new Network Capture feature intercepts XHR and fetch responses while a page loads, giving AI agents access to structured backend data without parsing rendered HTML.\n\nThe update also introduces deterministic data extraction with zero LLM token consumption.\n\nKey features:\n\n• Capture raw JSON responses from websites\n• Extract structured data using CSS selectors\n• Collect validated email addresses\n• Extract phone numbers in E.164 format\n• Retrieve links with anchor text\n• Support for scraping, batch scraping and crawling\n\nThe biggest improvement is the cost. Network Capture and CSS-based extraction require just 1 credit per scrape compared with 5 credits for LLM-powered JSON extraction.\n\nThat's an 80% reduction in extraction costs.\n\nA useful upgrade for developers building AI agents, automated research tools, data pipelines and web monitoring systems.\n\nOfficial announcement:\nhttps://www.firecrawl.dev/changelog/network-capture\n\n#Firecrawl #WebScraping #JSON #AIAgents #DataExtraction #Automation #DeveloperTools",
+      "addedAt": "2026-12-23T18:50:25.569Z",
       "addedAtBasis": "observed"
     },
     {

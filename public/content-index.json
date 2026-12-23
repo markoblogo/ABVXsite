@@ -13108,7 +13108,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T14:22:27.531Z",
+      "updatedAt": "2026-12-23T18:50:25.569Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14490,6 +14490,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=xiUkE1jhTw8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Firecrawl Can Now Extract Raw JSON Directly From Websites Without LLMs",
+      "summary": "Firecrawl can now extract raw JSON directly from websites without using language models. The new Network Capture feature intercepts XHR and fetch responses while a page loads, giving AI agents access to structured backen",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/VZu3Ot9gxmo",
+      "publishedAt": "2026-12-23T18:40:24.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=VZu3Ot9gxmo"
         }
       ],
       "related": []
@@ -20226,6 +20249,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "I Turned a Random Video Into a Playable Bike Racing Game With GPT-6.3 Astra",
+      "summary": "An hour ago, I stumbled across a video on social media and thought it would make a great game. So I asked GPT-6.3 Astra to help me build one. The result is a playable 3D bicycle racing game where you chase other riders, ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/OM0sJFpKs28",
+      "publishedAt": "2026-12-23T18:34:59.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=OM0sJFpKs28"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "I Turned an Instagram Reel Into 4 Minutes of Ambient Music Using GPT-6 + Codex",
       "summary": "What if you could turn a random Instagram Reel into an entire ambient music track in just 12 minutes? Here's the experiment. I found a video of a musician creating strange, atmospheric sounds using everyday electrical de",
       "canonicalUrl": "https://abvx.xyz/writing/videos/_kzkJ6FKM28",
@@ -24794,6 +24840,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=2bf5fBEFtJY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Perplexity Computer Adds On-Demand GPUs for AI Training and 3D Rendering",
+      "summary": "Perplexity has introduced on-demand GPU access directly inside Perplexity Computer, allowing users to run computationally intensive tasks without setting up a separate cloud account or managing API keys. Powered by Modal",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/4N1A5CN9Jrk",
+      "publishedAt": "2026-12-23T18:30:25.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=4N1A5CN9Jrk"
         }
       ],
       "related": []

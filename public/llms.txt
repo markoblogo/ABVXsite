@@ -417,6 +417,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/4mCTIuA2Uio
   Summary: Could you pick Jun out of a lineup of 3D faces? We tried to recreate our ZERO CENSUS actress with Google GNM Head, then put the result beside our earlier Humanoit character in Blender. Watch the turn before you decide. W
 
+- Perplexity Computer Adds On-Demand GPUs for AI Training and 3D Rendering
+  URL: https://abvx.xyz/writing/videos/4N1A5CN9Jrk
+  Summary: Perplexity has introduced on-demand GPU access directly inside Perplexity Computer, allowing users to run computationally intensive tasks without setting up a separate cloud account or managing API keys. Powered by Modal
+
 - Open UI Is a Free Mobbin Alternative With 2,000+ Real App Interactions
   URL: https://abvx.xyz/writing/videos/4PNmHL8PGKo
   Summary: I used to pay for Mobbin to explore interfaces, animations and design patterns from popular apps and startups. It was also a great source of references for AI coding agents. Now I've found Open UI, a massive free collect
@@ -2549,6 +2553,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/OknfCwdyXIc
   Summary: Can an AI assistant create a database—and can you verify what it saved? I tested the official Prisma Codex plugin on a separate Free Plan database in Paris. The test created a table, saved a fictional 20-minute run, chan
 
+- I Turned a Random Video Into a Playable Bike Racing Game With GPT-6.3 Astra
+  URL: https://abvx.xyz/writing/videos/OM0sJFpKs28
+  Summary: An hour ago, I stumbled across a video on social media and thought it would make a great game. So I asked GPT-6.3 Astra to help me build one. The result is a playable 3D bicycle racing game where you chase other riders,
+
 - Can a MacBook Read What You Type From Vibrations? The Keytremor Test
   URL: https://abvx.xyz/writing/videos/oMt5sxB_htA
   Summary: Can a MacBook Air M5 tell which keys you press from tiny vibrations in its aluminum body? In Kimi Kuc’s Keytremor experiment, one detail changed the answer from 87.9% of characters recovered to 39.1%. The software got to
@@ -3532,6 +3540,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - FLUX 3 Image Klein vs Krea 3: Two New AI Image Models That Change the Game
   URL: https://abvx.xyz/writing/videos/vZ2iE97Qncs
   Summary: Two new AI image models just dropped. And they're approaching the same problem from completely different directions. Black Forest Labs released FLUX 3 Image Klein. Krea launched Krea 3. One focuses on powerful, affordabl
+
+- Firecrawl Can Now Extract Raw JSON Directly From Websites Without LLMs
+  URL: https://abvx.xyz/writing/videos/VZu3Ot9gxmo
+  Summary: Firecrawl can now extract raw JSON directly from websites without using language models. The new Network Capture feature intercepts XHR and fetch responses while a page loads, giving AI agents access to structured backen
 
 - Claude Code Tried to Make Me Watch 60 Videos at Once. I'm Scared.
   URL: https://abvx.xyz/writing/videos/vZW-Z4pYqzU

@@ -12970,7 +12970,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T00:28:58.793Z",
+      "updatedAt": "2026-12-23T00:47:16.572Z",
       "tags": [],
       "links": [],
       "related": []
@@ -32107,6 +32107,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Mw9YxTombVY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Violet Phone Explained: A $99 AI Phone That Can’t Make Calls",
+      "summary": "Would you pay $99 for a phone you can rewrite, even if it can't make a regular call? Violet puts that choice in unusually concrete terms. You can describe an app on your Mac and send it to the handset. But if you need to",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/9I8a8W5zYJc",
+      "publishedAt": "2026-12-23T00:39:48.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=9I8a8W5zYJc"
         }
       ],
       "related": []

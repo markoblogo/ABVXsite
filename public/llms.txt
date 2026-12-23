@@ -681,6 +681,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/9Ec72cA3hIk
   Summary: Google has officially released Nano Banana 3, and this time the most important improvements are not about generating prettier images. They are about making AI-generated images genuinely editable. Announced on December 8,
 
+- Violet Phone Explained: A $99 AI Phone That Can’t Make Calls
+  URL: https://abvx.xyz/writing/videos/9I8a8W5zYJc
+  Summary: Would you pay $99 for a phone you can rewrite, even if it can't make a regular call? Violet puts that choice in unusually concrete terms. You can describe an app on your Mac and send it to the handset. But if you need to
+
 - AssBench: AI’s Strangest 3D Coding Benchmark
   URL: https://abvx.xyz/writing/videos/9JRQmK6UOgQ
   Summary: One prompt, very different results. AssBench asks AI models to code an interactive 3D human figure in swimwear—and some attempts look more like furniture than anatomy. This review starts with the recorded leaders: Claude

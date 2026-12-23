@@ -8546,6 +8546,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AI Screened 65 Billion Molecules in Weeks in the Search for an Anti-Aging Pill",
+      "summary": "Harvard Medical School professor and geneticist David Sinclair revealed at GITEX Global in Dubai how artificial intelligence dramatically accelerated his team's longevity research. The researchers used AI to virtually sc",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/frINQ1TaagE",
+      "publishedAt": "2026-12-23T23:12:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=frINQ1TaagE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AI Slop So Bad It Becomes Art #AISlop #CursedAI #AIHorror #Shorts",
       "summary": "A cosmic wizard, orange nightmare people, and a prompt that should probably have stayed in drafts. This cursed AI video is so bad that I can't stop watching. A 59-second reaction edit with original English viewer comment",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ZjvYtyhGg1k",
@@ -13200,7 +13223,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T22:21:42.325Z",
+      "updatedAt": "2026-12-23T23:21:17.037Z",
       "tags": [],
       "links": [],
       "related": []

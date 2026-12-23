@@ -1345,6 +1345,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/FQy5IYL7LDY
   Summary: Just found a free tool that turns almost any website into an AI-ready brand kit for Claude Code, ChatGPT, Codex, Cursor, and other AI coding agents. And all you need is a URL. Meet AI Brand Kit by Baked Design Studio. Pa
 
+- AI Screened 65 Billion Molecules in Weeks in the Search for an Anti-Aging Pill
+  URL: https://abvx.xyz/writing/videos/frINQ1TaagE
+  Summary: Harvard Medical School professor and geneticist David Sinclair revealed at GITEX Global in Dubai how artificial intelligence dramatically accelerated his team's longevity research. The researchers used AI to virtually sc
+
 - Qwen4-35B-A3B on RTX 3060: 262K Context and 44 Tokens/s with Just 12GB VRAM
   URL: https://abvx.xyz/writing/videos/fSKMAwmGb2E
   Summary: Running a 35-billion-parameter multimodal AI model with a 262,000-token context window on a single NVIDIA RTX 3060? Apparently, you don't need an expensive workstation to experiment with long-context language models anym

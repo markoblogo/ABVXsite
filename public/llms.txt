@@ -1629,6 +1629,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/HVRE8iXEiig
   Summary: A video plays instantly on your computer,then makes everyone stare at a loading screen online. The problem can be the way the MP4 is packed. We tested HandBrake CLI1.11.2 with Web Optimized off and on,and inspected the a
 
+- Claude Opus 5.6 Built a Playable 3D Tropical Island From Just 3 Images
+  URL: https://abvx.xyz/writing/videos/hWVqki3MoTk
+  Summary: I tested Claude Opus 5.6 by giving it three AI-generated reference images and a single short prompt. Here's the English translation of the original prompt: “Create a real-time Three.js WebGL2 game about walking a dog alo
+
 - HyperFlow H3 Flash: 14B AI Video + Stereo Audio in 6 Steps | ComfyUI & GGUF
   URL: https://abvx.xyz/writing/videos/Hx3SofxSuCc
   Summary: VIDEO REBIRTH just compressed MiniMax-H3 from roughly 31 billion parameters to under 14 billion, and made it generate video AND sound in just six sampling steps. Meet HyperFlow H3 Flash, the latest release in the HyperFl

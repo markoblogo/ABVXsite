@@ -2191,6 +2191,16 @@
     },
     {
       "source": "medium",
+      "title": "The Software Singularity Is Here. Unfortunately, Management Still Has Meetings",
+      "url": "https://abvcreative.medium.com/the-software-singularity-is-here-unfortunately-management-still-has-meetings-b0fa4aecc5c6",
+      "publishedAt": "2026-12-23T23:51:25.000Z",
+      "excerpt": "Claude Code creator Boris Cherny believes artificial intelligence is making software faster to build than humans can plan it. Having spent…",
+      "coverImage": "https://cdn-images-1.medium.com/max/1536/1*V9fm9u4d76sYHBOnmE3f1w.png",
+      "addedAt": "2026-12-24T00:28:39.416Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "medium",
       "title": "UBTree Makes Large Language Models Nearly 7× Faster. Without Making Them Any Smarter.",
       "url": "https://abvcreative.medium.com/ubtree-makes-large-language-models-nearly-7-faster-without-making-them-any-smarter-a6cef1aae9c6",
       "publishedAt": "2026-11-07T16:42:32.000Z",
@@ -2385,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2865,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },

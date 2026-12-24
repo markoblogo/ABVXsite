@@ -13246,7 +13246,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-24T17:10:08.830Z",
+      "updatedAt": "2026-12-24T17:21:16.202Z",
       "tags": [],
       "links": [],
       "related": []
@@ -24751,6 +24751,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=cyKJ2K2Ggsk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI Sound: ChatGPT and Codex Can Now Generate Audio",
+      "summary": "OpenAI added audio generation to ChatGPT and Codex. The built-in Sound plugin can create and layer stereo sound effects, background ambience, instrumental music, and synthetic speech for games, videos, and animations. Th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7PfE3I-LjSM",
+      "publishedAt": "2026-12-24T17:15:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7PfE3I-LjSM"
         }
       ],
       "related": []

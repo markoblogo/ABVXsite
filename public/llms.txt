@@ -3825,6 +3825,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/xiUkE1jhTw8
   Summary: Remember the shot, but not the filename? EmbeddingGemma 2 points toward a different way to search a video archive: describe the moment you want to find. This short explainer follows a simple example—an ostrich kicking a
 
+- Kling AI WorldFlow: A Video Model That Builds the Scene Before the Pixels
+  URL: https://abvx.xyz/writing/videos/xlCNZEbx48o
+  Summary: Kling AI’s WorldFlow takes a different approach to text-to-video generation: model what’s happening in the scene first, then decide what it looks like. Think of it as blocking a shot before you worry about textures and l
+
 - How an AI Sold Two Tons of Diamonds From a Vending Machine
   URL: https://abvx.xyz/writing/videos/xNWitkAjiLw
   Summary: A vending machine sold two metric tons of diamonds overnight. The AI running it took one look at the sales figures, decided something was wrong and cut the price to $15.5 trillion a ton. Who paid? Nobody. The customers,

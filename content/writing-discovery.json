@@ -13430,6 +13430,17 @@
     },
     {
       "source": "youtube",
+      "title": "Kling AI WorldFlow: A Video Model That Builds the Scene Before the Pixels",
+      "url": "https://www.youtube.com/watch?v=xlCNZEbx48o",
+      "publishedAt": "2026-12-24T18:42:39.000Z",
+      "excerpt": "Kling AI’s WorldFlow takes a different approach to text-to-video generation: model what’s happening in the scene first, then decide what it looks like. Think of it as blocking a shot before you worry about textures and l",
+      "coverImage": "https://i.ytimg.com/vi/xlCNZEbx48o/hqdefault.jpg",
+      "videoDescription": "Kling AI’s WorldFlow takes a different approach to text-to-video generation: model what’s happening in the scene first, then decide what it looks like. Think of it as blocking a shot before you worry about textures and lighting. It’s a research prototype, not a new production model in the Kling app.\n\nThe idea connects to Yann LeCun’s JEPA research. To predict what happens when a glass falls off a table, you don’t need to know the color of every pixel or where each reflection lands. You need to know roughly where the glass is and how it’s moving. Meta’s V-JEPA 2.1 learns a representation from video that captures more of that scene structure and motion, without having to reconstruct every visual detail.\n\nWorldFlow uses that representation as something to generate. The first stage turns a text prompt into a latent state that describes the scene across time. The second stage renders that state into visible frames using an LTX-2.3-based pipeline. It’s not a literal set full of 3D objects, but the distinction matters: the same underlying state can drive color video, depth maps, optical flow, segmentation, and human pose, including DensePose. For anyone who works in VFX, think aligned render passes, not a new roll of the dice for each output.\n\nThere’s a catch. The current release generates five-second, silent clips at 768 × 448 and 24 fps. The paper puts the two-stage sampling cost at about three times that of its single-stage baseline. Code and weights are public, but this is nowhere near a drop-in replacement for a production video model, and it isn’t a physics simulator or a 3D engine.\n\nWhat I find interesting is the order of operations. If future models let us inspect and revise the scene before rendering it, we might be able to fix the blocking without asking the model to reinvent the entire shot.\n\nWorldFlow research paper:\nhttps://arxiv.org/abs/2612.35523\n\nMeta’s V-JEPA 2.1 paper:\nhttps://arxiv.org/abs/2603.14482\n\nProject page and demos:\nhttps://tianxingwu.github.io/pages/WorldFlow/\n\nCode:\nhttps://github.com/KlingAIResearch/WorldFlow\n\nModel weights:\nhttps://huggingface.co/TianxingWu/WorldFlow\n\n#KlingAI #WorldFlow #AIVideo #WorldModels #JEPA",
+      "addedAt": "2026-12-24T18:50:18.825Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "How an AI Sold Two Tons of Diamonds From a Vending Machine",
       "url": "https://www.youtube.com/watch?v=xNWitkAjiLw",
       "publishedAt": "2026-12-18T17:46:44.000Z",

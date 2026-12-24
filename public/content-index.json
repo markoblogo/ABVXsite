@@ -13246,7 +13246,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-24T17:21:16.202Z",
+      "updatedAt": "2026-12-24T18:50:18.825Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21334,6 +21334,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=dD4bzOiqGM8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Kling AI WorldFlow: A Video Model That Builds the Scene Before the Pixels",
+      "summary": "Kling AI’s WorldFlow takes a different approach to text-to-video generation: model what’s happening in the scene first, then decide what it looks like. Think of it as blocking a shot before you worry about textures and l",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/xlCNZEbx48o",
+      "publishedAt": "2026-12-24T18:42:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=xlCNZEbx48o"
         }
       ],
       "related": []

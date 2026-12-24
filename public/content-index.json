@@ -8569,6 +8569,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AI Search Is Eating Google Traffic. What Should Creators Build Instead?",
+      "summary": "In 2025, Condé Nast CEO Roger Lynch told his teams to plan as if search traffic were zero. He wasn’t saying Google had disappeared. He was saying the company behind Vogue, GQ, The New Yorker, WIRED, and Vanity Fair could",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/D0UyxRdFr9g",
+      "publishedAt": "2026-12-24T16:23:01.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=D0UyxRdFr9g"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AI Slop So Bad It Becomes Art #AISlop #CursedAI #AIHorror #Shorts",
       "summary": "A cosmic wizard, orange nightmare people, and a prompt that should probably have stayed in drafts. This cursed AI video is so bad that I can't stop watching. A 59-second reaction edit with original English viewer comment",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ZjvYtyhGg1k",
@@ -13223,7 +13246,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-24T16:21:51.673Z",
+      "updatedAt": "2026-12-24T16:50:20.191Z",
       "tags": [],
       "links": [],
       "related": []

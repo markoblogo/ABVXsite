@@ -13223,7 +13223,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-24T14:50:16.575Z",
+      "updatedAt": "2026-12-24T15:22:04.118Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19993,6 +19993,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=XBpboKIoozo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Built an Off-Road Buggy Game With One Prompt and One Image",
+      "summary": "I gave an AI one prompt and a reference image of a buggy. It gave me a playable off-road driving game with dynamic suspension, rocky mountain terrain, lakes, and a day–night cycle. And the detail that got me wasn’t the m",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/n3H8TOFArlM",
+      "publishedAt": "2026-12-24T15:09:42.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=n3H8TOFArlM"
         }
       ],
       "related": []

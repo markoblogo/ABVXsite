@@ -2395,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2875,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -9409,6 +9409,17 @@
       "coverImage": "https://i.ytimg.com/vi/n3btOQ-khCU/hqdefault.jpg",
       "videoDescription": "A quick scroll through seven wonderfully nerdy Halloween costumes: escaped AI agents, fluid dynamics, the trolley problem, survivorship bias, OpenClaw, a secret key and the AI executive starter pack.\n\nCome for the costumes. Stay for the footnotes.\nWhich one wins?\n\nThis is a playful personal selection from supplied X screenshots, not a comprehensive ranking. The post captions are costume jokes, not confirmation of the scientific or security claims they reference.\n\nScreenshot credits, in order:\nAashima Arora — @asharoraa\nMelissa Chen — @MsMelChen\nLinda Dong — @lindadong\njasmine — @jasminecoded_\nraghav srivastava — @raghavtheraghav\nOpenHack — @openhAck\nApoorv — @apoorvardshan\n\nEdited with Framewright. Original photographs preserved; phone/cafe staging is AI-generated. English voice generated with ElevenLabs.\nCafe ambience: “Cafe ambient sound.mp3” by evsecrets, CC0:\nhttps://freesound.org/people/evsecrets/sounds/332271/\n\n#Halloween2026 #NerdCostumes #SanFrancisco",
       "addedAt": "2026-11-02T16:38:38.891Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "I Built an Off-Road Buggy Game With One Prompt and One Image",
+      "url": "https://www.youtube.com/watch?v=n3H8TOFArlM",
+      "publishedAt": "2026-12-24T15:09:42.000Z",
+      "excerpt": "I gave an AI one prompt and a reference image of a buggy. It gave me a playable off-road driving game with dynamic suspension, rocky mountain terrain, lakes, and a day–night cycle. And the detail that got me wasn’t the m",
+      "coverImage": "https://i.ytimg.com/vi/n3H8TOFArlM/hqdefault.jpg",
+      "videoDescription": "I gave an AI one prompt and a reference image of a buggy. It gave me a playable off-road driving game with dynamic suspension, rocky mountain terrain, lakes, and a day–night cycle. And the detail that got me wasn’t the mountains. It was the mud.\n\nDrive through a muddy patch and grime builds up on the tires and bodywork. Drive into water and it washes off. Head back into the mud and the buggy gets dirty all over again. Splash the windshield enough and the wiper kicks in. It’s a tiny detail until you remember how much work it used to take to make all of that happen in 3D.\n\nThis was the first iteration, and I kept the prompt deliberately small. I wanted to see whether the core idea worked: a powerful buggy, rough terrain, and a vehicle that visibly reacts to what you drive through. Once that’s fun, I can decide what’s worth adding. One prompt got me a prototype I could already play, not a finished game.\n\nThat’s the part of vibe coding I still find startling. “Make me an off-road game for tonight” is starting to sound less like science fiction and more like something you might actually say on a Friday evening.\n\nFellow 3D dinosaurs, remember setting up the mud, the wash-off, and the mud again? This time the brief was closer to: “Opus, make it look good.”\n\n#VibeCoding #AIGameDevelopment #OffRoadGaming #GameDev",
+      "addedAt": "2026-12-24T15:22:04.118Z",
       "addedAtBasis": "observed"
     },
     {

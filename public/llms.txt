@@ -2373,6 +2373,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/n3btOQ-khCU
   Summary: A quick scroll through seven wonderfully nerdy Halloween costumes: escaped AI agents, fluid dynamics, the trolley problem, survivorship bias, OpenClaw, a secret key and the AI executive starter pack. Come for the costume
 
+- I Built an Off-Road Buggy Game With One Prompt and One Image
+  URL: https://abvx.xyz/writing/videos/n3H8TOFArlM
+  Summary: I gave an AI one prompt and a reference image of a buggy. It gave me a playable off-road driving game with dynamic suspension, rocky mountain terrain, lakes, and a day–night cycle. And the detail that got me wasn’t the m
+
 - GPT-6 Astra vs DeepSeek V4.1 Flash: Same Prompt, $7 vs $0.90. Who Did Better?
   URL: https://abvx.xyz/writing/videos/n5HYXnUWoNY
   Summary: What happens when you give two powerful AI models exactly the same creative challenge? One developer decided to find out. They tested GPT-6 Astra against DeepSeek V4.1-1017 Flash, using the same prompt and maximum reason

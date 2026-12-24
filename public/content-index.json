@@ -13223,7 +13223,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-24T14:37:06.730Z",
+      "updatedAt": "2026-12-24T14:50:16.575Z",
       "tags": [],
       "links": [],
       "related": []
@@ -32728,6 +32728,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ZL5yspq-hQg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Vibe Coding Has a Steam Game Now: VibeDev Simulator",
+      "summary": "Steam has a game about flooding a knockoff Steam with AI slop. It’s called VibeDev Simulator, and your business plan is simple: quit your job, clone whatever’s trending, promise players the world, and hope you have enoug",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-AKk5TBa1cM",
+      "publishedAt": "2026-12-24T14:44:16.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-AKk5TBa1cM"
         }
       ],
       "related": []

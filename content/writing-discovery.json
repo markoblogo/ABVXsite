@@ -11261,6 +11261,17 @@
     },
     {
       "source": "youtube",
+      "title": "NVIDIA Nanolize: AI Agents Make 4K Video With Code",
+      "url": "https://www.youtube.com/watch?v=RgFQxPZWYOM",
+      "publishedAt": "2026-12-24T16:13:40.000Z",
+      "excerpt": "NVIDIA’s Nanolize project has an open-source skill called nano-code2video that lets AI coding agents create procedural video. The difference from a typical text-to-video model: you get the rendered clip and the editable ",
+      "coverImage": "https://i.ytimg.com/vi/RgFQxPZWYOM/hqdefault.jpg",
+      "videoDescription": "NVIDIA’s Nanolize project has an open-source skill called nano-code2video that lets AI coding agents create procedural video. The difference from a typical text-to-video model: you get the rendered clip and the editable code that made it. Want to move the camera, change the lighting, or reuse the scene? You can edit the source and render it again.\n\nNanolize already existed as a project for keeping agent-written code compact. Nano-code2video adds instructions for building geometry, materials, lighting, camera moves, and animation. It works with Claude Code, Codex, Gemini, Google Antigravity, and Cursor, with examples spanning Blender Cycles, Three.js, WebGL, GLSL shaders, and custom C++ renderers.\n\nIn 23 side-by-side procedural video tests, the project reported an average of 51.4% less code, 68.7% fewer session tokens, and 53.2% lower cost with the skill enabled. Some costs were estimated. Those numbers describe the coding runs; they don’t mean the final render is cheap. One 15-second demo made with GPT-6.3 Astra and Blender 4.5 Cycles ran at 4K and 24 fps and took about 12.5 GPU-hours on a single NVIDIA H100.\n\nThe bigger idea is a separate research preview: a multi-agent system that works like a film crew. The researchers describe dozens or even hundreds of agents handling the concept, references, scene building, camera setup, rendering, and revisions. The skill and demo source are already public; the researcher announced a planned Christmas release for the full system. They’re not the same release.\n\nMy bet for early 2027: code-to-video becomes interesting less because it can spit out another clip, and more because it gives you a scene you can actually go back and change.\n\nNanolize repository:\nhttps://github.com/NVlabs/nanolize\n\nCode2Video demos and comparisons:\nhttps://nanolize.github.io/nanolize-code2video-page/\n\n#NVIDIA #Nanolize #CodeToVideo #AIFilmmaking #Blender",
+      "addedAt": "2026-12-24T16:21:51.673Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Running Qwen3.6-35B on RTX 3090 Without Linux or CUDA | 528KB Bare-Metal AI Engine",
       "url": "https://www.youtube.com/watch?v=RgGA-aFtEXk",
       "publishedAt": "2026-12-05T15:16:32.000Z",

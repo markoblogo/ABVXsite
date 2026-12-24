@@ -3045,6 +3045,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/rfClK3jPHlw
   Summary: A destination that always stays just ahead. Follow a moonlit Möbius path for 20 minutes, with gentle ambient piano, river sounds, crickets and frogs. No voiceover or on-screen captions — just a continuous background jour
 
+- NVIDIA Nanolize: AI Agents Make 4K Video With Code
+  URL: https://abvx.xyz/writing/videos/RgFQxPZWYOM
+  Summary: NVIDIA’s Nanolize project has an open-source skill called nano-code2video that lets AI coding agents create procedural video. The difference from a typical text-to-video model: you get the rendered clip and the editable
+
 - Running Qwen3.6-35B on RTX 3090 Without Linux or CUDA | 528KB Bare-Metal AI Engine
   URL: https://abvx.xyz/writing/videos/RgGA-aFtEXk
   Summary: Who needs Linux, CUDA, NVIDIA drivers, or even a conventional operating system to run a large language model? Developer alesha-pro has demonstrated Qwen3.6-35B-A3B running directly on an NVIDIA RTX 3090 with a 64K contex

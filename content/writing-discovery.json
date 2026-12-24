@@ -2395,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2875,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -12303,6 +12303,17 @@
       "coverImage": "https://i.ytimg.com/vi/uQmAo6grUCk/hqdefault.jpg",
       "videoDescription": "One click, a new coastline. Virtual Apocalypse is a browser sandbox that lets you drop asteroids, open water sources, split the crust and experiment with a planet that keeps reacting.\n\nThis first look combines supplied gameplay with my own desktop-browser recordings: an adjustable asteroid, supervolcanoes, flooding, a tectonic rift, orbital freezing and a barren world in Terraform mode. The game describes real ETOPO elevation data as its terrain source; this review does not validate scientific accuracy.\n\nI tracked the falling population, but did not verify the advertised survival-ark or orbital-station launches. After large disaster cascades, this session slowed substantially. Selected sequences are visibly marked as time-compressed.\n\n00:00 A planet and a terrible idea\n00:16 Asteroids and a new coastline\n00:34 What happens after the impact\n00:53 The disaster toolbox\n01:13 Humanity and the escape-route claim\n01:31 Terraforming a barren world\n01:49 First-look verdict\n\nPlay Virtual Apocalypse: https://virtuapocalypse.pages.dev/\nMechanics source: the project’s in-game About panel.\n\nEdited gameplay commentary; original game audio omitted. Synthetic English narration, a studio-owned instrumental score and the canonical Framewright ending.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#VirtualApocalypse #BrowserGames #SandboxGame #Terraforming #PlanetSimulator",
       "addedAt": "2026-12-06T23:52:01.642Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Vibe Coding a Moscow Tunnel: The First Demo Took 26 Minutes",
+      "url": "https://www.youtube.com/watch?v=uRKRv1gimtI",
+      "publishedAt": "2026-12-24T17:01:51.000Z",
+      "excerpt": "The first playable demo took 26 minutes. It also looked almost nothing like the real place. This is how @derivanov used Codex and GPT-6.3 Astra to recreate Moscow’s Syromyatnichesky Tunnel near Artplay as a 3D browser ga",
+      "coverImage": "https://i.ytimg.com/vi/uRKRv1gimtI/hqdefault.jpg",
+      "videoDescription": "The first playable demo took 26 minutes. It also looked almost nothing like the real place. This is how @derivanov used Codex and GPT-6.3 Astra to recreate Moscow’s Syromyatnichesky Tunnel near Artplay as a 3D browser game, and what he had to rebuild after the AI gave him something that technically worked.\n\nThe goal wasn’t to make a generic tunnel. It was to capture this particular tunnel as it looked in 2020, using the creator’s own drone footage shot on June 18 of that year. He shortened the in-game tunnel from 54 to 33 meters, checked the terrain against NASA data, rebuilt the vehicles, baked the static lighting, and added an editor for placing notes directly in the scene. The project took about a week, not 26 minutes.\n\nThere’s a reason to explore, too: your job is to return a pressure gauge to the Manometr factory. Finish the game and you unlock historical plaques and a photo mode. It’s part browser game, part portrait of a place, with a bit of the spirit of making your own Half-Life maps after school.\n\nWhat interests me most is how AI flips the workflow. You used to start with a blank file and work toward a playable build. Now you can start with a playable build and work backward, pulling it apart to figure out what to keep, what to throw out, and what needs to be built properly. The first demo is faster. The decisions that make it feel like this place, and not just any tunnel, are still the work.\n\nOriginal build thread by @derivanov, with screenshots and video:\nhttps://x.com/derivanov/status/2135811773781729494\n\n#VibeCoding #AIGameDevelopment #BrowserGame #GameDev",
+      "addedAt": "2026-12-24T17:10:08.830Z",
       "addedAtBasis": "observed"
     },
     {

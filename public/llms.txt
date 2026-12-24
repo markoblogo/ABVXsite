@@ -3421,6 +3421,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/uQmAo6grUCk
   Summary: One click, a new coastline. Virtual Apocalypse is a browser sandbox that lets you drop asteroids, open water sources, split the crust and experiment with a planet that keeps reacting. This first look combines supplied ga
 
+- Vibe Coding a Moscow Tunnel: The First Demo Took 26 Minutes
+  URL: https://abvx.xyz/writing/videos/uRKRv1gimtI
+  Summary: The first playable demo took 26 minutes. It also looked almost nothing like the real place. This is how @derivanov used Codex and GPT-6.3 Astra to recreate Moscow’s Syromyatnichesky Tunnel near Artplay as a 3D browser ga
+
 - MOSS TTS 2.0 Pro: Leading AI Voice Cloning at Just $2.99 per Million Characters
   URL: https://abvx.xyz/writing/videos/UrnJ5s_MeI4
   Summary: MOSS AI introduces MOSS-TTS-2.0-Pro-Preview, a new speech synthesis and voice cloning model combining competitive audio quality with remarkably low API pricing. The model shares first place with QwenAudio4-TTS-Preview on

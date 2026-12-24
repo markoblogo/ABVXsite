@@ -2445,6 +2445,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/nhOBQe4YgBU
   Summary: Audio out of sync after joining clips? Check where the first clip’s audio ends. In this 37-second video editing test, you can hear a 320 ms delay after the cut, then compare the same two clips before and after the fix. W
 
+- This Robot Leg Lands on Potato Chips Without Breaking Them
+  URL: https://abvx.xyz/writing/videos/Ni9bgc5rPKk
+  Summary: A robot leg lands on a pile of potato chips without breaking them. The trick? An electrical reflex that lets it change its stiffness and damping in just 0.2 milliseconds. Researchers at the Max Planck Institute for Intel
+
 - AI, Rats and Bird Poop: The Coral Reef Connection
   URL: https://abvx.xyz/writing/videos/NKNzPMeytEg
   Summary: AI is helping conservationists find invasive rats. The surprising connection to coral reefs runs through seabirds — and their poop. Seabirds feed at sea and bring ocean nutrients back to nesting islands. Those nutrients
@@ -2840,6 +2844,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Meetings: AI Joins Google Meet and Builds Documents Live
   URL: https://abvx.xyz/writing/videos/q7ihe1jmKiQ
   Summary: Anthropic just launched Claude Meetings, a new AI meeting assistant that joins Google Meet calls as an actual participant and starts doing the work while everyone is still talking. And it's much more than another AI meet
+
+- Interactive Portfolio Website: Image Trails, ASCII Art & Hover Effects
+  URL: https://abvx.xyz/writing/videos/q8cswi-Nmq8
+  Summary: Move the cursor and a trail of images follows. Hover over the text and the letters warp. This quick screen recording explores the interactive portfolio of Viacheslav Novoseltsev, a designer and creative developer based i
 
 - I Explored Floor 796 — A Space Station Full of Familiar Faces
   URL: https://abvx.xyz/writing/videos/q9f_fESuNpc

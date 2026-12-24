@@ -13223,7 +13223,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-23T23:21:17.037Z",
+      "updatedAt": "2026-12-24T14:37:06.730Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20768,6 +20768,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=JDPXIbGzLsk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Interactive Portfolio Website: Image Trails, ASCII Art & Hover Effects",
+      "summary": "Move the cursor and a trail of images follows. Hover over the text and the letters warp. This quick screen recording explores the interactive portfolio of Viacheslav Novoseltsev, a designer and creative developer based i",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/q8cswi-Nmq8",
+      "publishedAt": "2026-12-24T14:16:33.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=q8cswi-Nmq8"
         }
       ],
       "related": []
@@ -31641,6 +31664,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=MoY8w8m-_oY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "This Robot Leg Lands on Potato Chips Without Breaking Them",
+      "summary": "A robot leg lands on a pile of potato chips without breaking them. The trick? An electrical reflex that lets it change its stiffness and damping in just 0.2 milliseconds. Researchers at the Max Planck Institute for Intel",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Ni9bgc5rPKk",
+      "publishedAt": "2026-12-24T14:29:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Ni9bgc5rPKk"
         }
       ],
       "related": []

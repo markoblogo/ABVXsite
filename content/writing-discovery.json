@@ -2395,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2875,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -9611,6 +9611,17 @@
     },
     {
       "source": "youtube",
+      "title": "This Robot Leg Lands on Potato Chips Without Breaking Them",
+      "url": "https://www.youtube.com/watch?v=Ni9bgc5rPKk",
+      "publishedAt": "2026-12-24T14:29:19.000Z",
+      "excerpt": "A robot leg lands on a pile of potato chips without breaking them. The trick? An electrical reflex that lets it change its stiffness and damping in just 0.2 milliseconds. Researchers at the Max Planck Institute for Intel",
+      "coverImage": "https://i.ytimg.com/vi/Ni9bgc5rPKk/hqdefault.jpg",
+      "videoDescription": "A robot leg lands on a pile of potato chips without breaking them. The trick? An electrical reflex that lets it change its stiffness and damping in just 0.2 milliseconds.\n\nResearchers at the Max Planck Institute for Intelligent Systems in Stuttgart, Germany, built a bio-inspired robotic leg powered by soft artificial muscles called HASEL actuators. They dropped it onto potato chips with the reflex switched off and then with it switched on. Without the reflex, the leg crushed the chips. With it, the leg softened on contact and the chips stayed intact.\n\nHow does the electrical reflex work? The team changes the resistance and capacitance in a circuit connected to the artificial muscle. That changes how strongly the leg resists motion and how much energy it dissipates on impact. Think of a spring and a shock absorber you can tune electronically as the foot touches down. The 0.2 ms figure is how quickly the leg adjusts those properties, not how long the whole landing takes.\n\nIn the researchers’ tests, the active reflex cut peak impact force by 26% and let the leg absorb 120% more kinetic energy than without active adjustment. The potato chips make that difference easy to see. The bigger question for soft robotics is whether the same approach can help legged robots handle unexpected contact on rough or delicate surfaces. The experiment demonstrates the landing mechanism on a single leg, not a full robot walking over fragile terrain.\n\nPhysical AI Garage, put potato chips on the lab supplies list.\n\nTech Xplore:\nhttps://techxplore.com/news/2026-12-faster-snap-robot-leg-reacts.html\n\nResearch paper in Advanced Science:\nhttps://doi.org/10.1002/advs.79292\n\n#SoftRobotics #Robotics #ArtificialMuscles #PhysicalAI",
+      "addedAt": "2026-12-24T14:37:06.730Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "AI, Rats and Bird Poop: The Coral Reef Connection",
       "url": "https://www.youtube.com/watch?v=NKNzPMeytEg",
       "publishedAt": "2026-12-09T00:01:46.000Z",
@@ -10696,6 +10707,17 @@
       "coverImage": "https://i.ytimg.com/vi/q7ihe1jmKiQ/hqdefault.jpg",
       "videoDescription": "Anthropic just launched Claude Meetings, a new AI meeting assistant that joins Google Meet calls as an actual participant and starts doing the work while everyone is still talking.\n\nAnd it's much more than another AI meeting summarizer.\n\nInstead of simply recording discussions and generating notes afterward, Claude can create documents, interactive whiteboards, project plans, and action lists in real time.\n\nJust invite Claude to your meeting and ask it to get started.\n\nWHAT CAN CLAUDE MEETINGS DO?\n\n• Join Google Meet calls: Claude appears as a separate, visible participant in your video meeting.\n\n• Live meeting notes: automatically captures discussions, decisions, summaries, and action items.\n\n• Create documents during calls: ask Claude to draft a project plan, proposal, or other document while your team discusses it.\n\n• Interactive whiteboards: turn conversations into visual plans, timelines, tasks, and collaborative workspaces.\n\n• Answer questions in meeting chat: ask Claude something by voice or text, and it responds in writing.\n\n• Connected tools: with individual permission, Claude can retrieve information from connected applications and use it during the conversation.\n\n• Collaborative editing: invited teammates can refine the documents and whiteboards Claude creates.\n\n• Meeting memory: after the call, everything is organized on a dedicated meeting page in claude.ai.\n\n• Search past meetings: ask Claude questions about previous calls directly from your regular Claude conversations.\n\n• Privacy controls: Claude saves transcripts, summaries, and screen descriptions, but not audio recordings.\n\nHOW IS THIS DIFFERENT FROM TRADITIONAL AI MEETING TOOLS?\n\nMost AI meeting assistants focus on transcription, summaries, and follow-up notes.\n\nClaude Meetings goes further by turning conversations into actual deliverables before the meeting is even over.\n\nImagine discussing a new product launch and asking Claude to create the project plan, organize deadlines on a whiteboard, retrieve last year's budget, and summarize everyone's responsibilities.\n\nAll without leaving the video call.\n\nAVAILABILITY AND LIMITATIONS\n\nClaude Meetings is currently in beta for Anthropic Team and Enterprise customers.\n\nGoogle Meet is the first supported video conferencing platform, with additional platforms planned.\n\nBy default, Claude won't join meetings with external guests and will leave if an external participant joins. Administrators can change this policy.\n\nClaude's notes, transcripts, and standard meeting answers are free during the beta. Documents, whiteboards, and other generated artifacts are free through February 10, 2027.\n\nResponses involving connected tools count toward plan usage.\n\nThe bigger shift is obvious.\n\nAI assistants are moving from documenting meetings to actively participating in the work.\n\nMaybe the future of meetings isn't better summaries.\n\nMaybe it's having the actual work finished before everyone hangs up.\n\nOfficial Anthropic announcement:\nhttps://claude.com/resources/articles/claude-meetings\n\nClaude:\nhttps://claude.ai/\n\nWould you invite an AI agent to your meetings, or is having another participant the last thing your team needs?\n\n#ClaudeMeetings #Anthropic #AIAgents",
       "addedAt": "2026-11-12T23:10:35.295Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Interactive Portfolio Website: Image Trails, ASCII Art & Hover Effects",
+      "url": "https://www.youtube.com/watch?v=q8cswi-Nmq8",
+      "publishedAt": "2026-12-24T14:16:33.000Z",
+      "excerpt": "Move the cursor and a trail of images follows. Hover over the text and the letters warp. This quick screen recording explores the interactive portfolio of Viacheslav Novoseltsev, a designer and creative developer based i",
+      "coverImage": "https://i.ytimg.com/vi/q8cswi-Nmq8/hqdefault.jpg",
+      "videoDescription": "Move the cursor and a trail of images follows. Hover over the text and the letters warp. This quick screen recording explores the interactive portfolio of Viacheslav Novoseltsev, a designer and creative developer based in Tbilisi, Georgia.\n\nThe site combines animated image trails, ASCII-style graphics, and distorted typography. A great bit of web design inspiration if you’re looking for ways to make a portfolio feel alive.\n\nExplore the site: https://vshslv.com/ (https://vshslv.com/?utm_source=chatgpt.com)\n\n#WebDesign #PortfolioWebsite #CreativeCoding",
+      "addedAt": "2026-12-24T14:37:06.730Z",
       "addedAtBasis": "observed"
     },
     {

@@ -2395,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2875,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -6454,6 +6454,17 @@
     },
     {
       "source": "youtube",
+      "title": "AI Video With a Transparent Background: Liquid Studio H3 Alpha",
+      "url": "https://www.youtube.com/watch?v=F1gqMO54de8",
+      "publishedAt": "2026-12-25T15:06:26.000Z",
+      "excerpt": "Liquid Studio H3 Alpha combines transparent AI video generation with first-and-last-frame control. Give it a starting image and an ending image, and it generates the motion between them with an alpha channel instead of a",
+      "coverImage": "https://i.ytimg.com/vi/F1gqMO54de8/hqdefault.jpg",
+      "videoDescription": "Liquid Studio H3 Alpha combines transparent AI video generation with first-and-last-frame control. Give it a starting image and an ending image, and it generates the motion between them with an alpha channel instead of a baked-in background.\n\nWhy does that matter? Normally, if you want to put a generated character, product or effect over another shot, you have to remove the background first. Generating with alpha gives you a foreground layer you can composite over footage, a new background or another animation without starting with a green screen.\n\nThe first-and-last-frame controls make this especially interesting for motion design. Start a character in one pose and land it in another. Rotate a product between two angles. Or design a transition around the exact frame your next shot needs. You define the endpoints; the model fills in the movement.\n\nThe test I’d run: put the same clip over black, white and moving footage. That’s where you’ll see whether the edges hold up, especially around hair, motion blur and fine details. A clean preview over a checkerboard is one thing. An element you can actually drop into a composite is another.\n\nTry the H3 Alpha demo (sign-in required):\nhttps://platform.liquidinteractive.ai/h3-alpha\n\n#AIVideo #MotionDesign #Compositing",
+      "addedAt": "2026-12-25T15:10:22.136Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "GTA SAN ANDREAS. BUT CJ IS A VIBE CODER NOW.",
       "url": "https://www.youtube.com/watch?v=f4FOeK8bSvk",
       "publishedAt": "2026-11-06T11:56:30.000Z",
@@ -8364,6 +8375,17 @@
       "coverImage": "https://i.ytimg.com/vi/Kf0M-fmdlME/hqdefault.jpg",
       "videoDescription": "What if Claude could tell the story of its own evolution?\n\nThis little film follows the Claude mascot as it grows throughout 2026, revisiting the models, milestones and capabilities that impressed us along the way.\n\nThe timeline ends with Claude Opus 5.6, the very model that created the entire film.\n\nEvery scene, including the ones representing January, was built with code. Claude started with HTML and SVG, moved on to 3D animation in Blender using Python, and even created the sound itself.\n\nA year of AI progress told through the evolution of one little mascot.\n\nTurn the sound on.\n\n#ClaudeOpus56 #ClaudeAI #Anthropic #AIFilmmaking #Blender #CreativeCoding #AIAnimation #VibeCoding",
       "addedAt": "2026-12-22T13:36:34.351Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "No Seedance: This 3D Octopus Was Built in Blender With Python",
+      "url": "https://www.youtube.com/watch?v=KfmVHdHOXlQ",
+      "publishedAt": "2026-12-25T14:55:33.000Z",
+      "excerpt": "This 3D octopus wasn’t made with Seedance. Octopus Lab is an open-source procedural animation project by Pradeep Kapoor: Python builds the octopus and simulates its movement, then Blender renders the shots. The result is",
+      "coverImage": "https://i.ytimg.com/vi/KfmVHdHOXlQ/hqdefault.jpg",
+      "videoDescription": "This 3D octopus wasn’t made with Seedance. Octopus Lab is an open-source procedural animation project by Pradeep Kapoor: Python builds the octopus and simulates its movement, then Blender renders the shots.\n\nThe result is a 30-second underwater film: six shots, 720 frames at 24 fps, and 1,185 suckers. Each arm is simulated as a chain of 84 points, so it can bend, stretch, grip and push off the seabed. The movement draws on published octopus research, but this is animation, not a scientific simulation.\n\nThe interesting part isn’t just how it looks. It’s what you can change after the render. Want a different skin pattern, a lower camera angle or a slower reach? Change that part of the pipeline and render the shot again. You have the scene and the source code, not just an MP4.\n\nThe repository includes instructions for rendering a quick clay preview before committing to the full film. The project credits list Blender, Python and Voyager for the visuals, and ElevenLabs for the original film’s sound. The audio isn’t included in the repository.\n\nOctopus Lab source code and render instructions:\nhttps://github.com/pradeepxkapoor/octopus-lab\n\nProject credits and research references:\nhttps://github.com/pradeepxkapoor/octopus-lab/blob/main/CREDITS.md\n\n#Blender #ProceduralAnimation #Python",
+      "addedAt": "2026-12-25T15:10:22.136Z",
       "addedAtBasis": "observed"
     },
     {
@@ -13679,6 +13701,17 @@
       "coverImage": "https://i.ytimg.com/vi/YCjVZhjXxWY/hqdefault.jpg",
       "videoDescription": "n8n just launched Nod, a free, open-source desktop AI agent that can browse websites, use your apps, and complete real-world tasks on your computer.\n\nThink Claude Cowork, OpenAI Codex, or other autonomous AI assistants, but with n8n's automation DNA.\n\nNod is a standalone application from n8n Labs, currently available as a research preview.\n\nWhat's inside?\n\n• Local sandbox: Nod operates in an isolated environment with its own browser and workspace.\n\n• MCP integration: connect external tools and services through the Model Context Protocol.\n\n• Browser automation: navigate websites, fill out forms, download files, and complete multi-step tasks.\n\n• App integrations: work with Gmail, Google Calendar, Slack, Notion, and other connected services.\n\n• Bring your own AI model: support for multiple AI providers, including OpenAI and Anthropic.\n\n• Scheduled tasks: automate recurring activities like monitoring prices, preparing reports, and checking invoices.\n\n• Permission controls: Nod checks actions against your instructions and asks for approval when necessary.\n\n• Open source: the code is available on GitHub under the Apache 2.0 license.\n\nUnlike traditional n8n workflows, Nod is designed for individual users who want to delegate tasks directly to an AI agent.\n\nIt's an interesting entry into an increasingly crowded desktop agent market.\n\nThe real question is whether n8n's automation experience can make Nod more reliable and useful than the alternatives.\n\nNod is still experimental, and its security checks and task execution aren't guaranteed to be error-free.\n\nDownload Nod:\nhttps://nod.n8n.io/\n\nGitHub:\nhttps://github.com/n8n-io/nod\n\nOfficial announcement:\nhttps://blog.n8n.io/meet-nod/\n\nWould you use Nod instead of Claude Cowork or Codex?\n\n#n8n #AIAgents #OpenSourceAI",
       "addedAt": "2026-11-11T10:37:29.738Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "These Glacier Climbers Are Made of Code. Are We in a Simulation Too?",
+      "url": "https://www.youtube.com/watch?v=yckQFAglGGY",
+      "publishedAt": "2026-12-25T15:01:14.000Z",
+      "excerpt": "The climbers, the ice, the mountain: everything you see in this glacier scene is generated by code. It looks like footage. We know it isn't because we can look at it from the outside. What if we didn't have that option? ",
+      "coverImage": "https://i.ytimg.com/vi/yckQFAglGGY/hqdefault.jpg",
+      "videoDescription": "The climbers, the ice, the mountain: everything you see in this glacier scene is generated by code. It looks like footage. We know it isn't because we can look at it from the outside. What if we didn't have that option?\n\nThe simulation hypothesis usually casts us as either the people running the simulation or the people living inside it. But why not both? You can build a world without knowing whether someone built yours.\n\nSo where are we? Four possibilities:\n\n1. The infinite nesting doll. Every universe sits inside another, and every black hole could contain a new one. There’s always another layer.\n\n2. The closed loop. Each universe gives rise to the next, and the last gives rise to the first. The snake eats its own tail. Good luck finding the start button.\n\n3. The root universe. Somewhere there’s a base reality that nobody launched. All the other universes run beneath it like child processes.\n\n4. Pure computronium. Borrowing from Max Tegmark’s mathematical universe and Stephen Wolfram’s ruliad, what if there’s no separate machine running reality? The rules are the reality, not instructions being executed somewhere else.\n\nA convincing render isn’t evidence that we live in a simulation. But it makes the question harder to shrug off: what would count as evidence if you couldn’t step outside?\n\nWhich would you pick: nested worlds, a closed loop, a root universe, or no simulator at all?\n\n#SimulationHypothesis #ProceduralAnimation #CGI",
+      "addedAt": "2026-12-25T15:10:22.136Z",
       "addedAtBasis": "observed"
     },
     {

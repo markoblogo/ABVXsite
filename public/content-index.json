@@ -9638,6 +9638,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Beethoven’s Moonlight Sonata Synthesized with Code | Building a DAW with Astra",
+      "summary": "This is Beethoven’s Moonlight Sonata, but you’re not hearing a piano recording. The sound is synthesized with mathematical formulas, and the algorithms producing it scroll on screen alongside the music. It’s a demo from ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/KZV8frs38O4",
+      "publishedAt": "2026-12-25T16:32:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=KZV8frs38O4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Before You Let AI Rewrite Your Code, Capture One Result",
       "summary": "Before you let an AI assistant rewrite a legacy tool, save one result you can run again. A cleaner implementation can still change the answer—even by one cent. We use an original calculator demonstration to show why the ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/n5zeTdTZA-s",
@@ -13292,7 +13315,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-25T16:21:34.183Z",
+      "updatedAt": "2026-12-25T16:36:21.738Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18918,6 +18941,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=NxtUsSNvHHA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Home Alone: The Action Movie Sequel We’ll Never Get",
+      "summary": "What if the next Home Alone movie were an action thriller instead of a Christmas comedy? This unofficial fan concept, made with help from Astra, takes the familiar setup and plays it straight: one kid, one house, and the",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7fxZTB6slp4",
+      "publishedAt": "2026-12-25T16:22:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7fxZTB6slp4"
         }
       ],
       "related": []

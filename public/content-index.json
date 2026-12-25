@@ -13361,7 +13361,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-25T20:11:00.641Z",
+      "updatedAt": "2026-12-25T22:10:24.617Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13385,6 +13385,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=k7DYPrNV7ZY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Controlling Facial Expressions in Blender | The Running Man Was Early",
+      "summary": "In this Blender demo, facial controls change how a 3D character reacts. A shift in expression can change the meaning of a shot without changing the dialogue or moving the camera. For character animation, that’s a useful ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/IUeI81znRjE",
+      "publishedAt": "2026-12-25T21:58:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=IUeI81znRjE"
         }
       ],
       "related": []

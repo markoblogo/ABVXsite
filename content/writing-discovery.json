@@ -2395,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2875,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -7847,6 +7847,17 @@
       "coverImage": "https://i.ytimg.com/vi/ITwh3XYj7-8/hqdefault.jpg",
       "videoDescription": "While The Roveheart is in development, its creator decided to explore GPT-6.3 Astra as a tool for 3D modeling, character creation, animation, shading and cinematic production.\n\nThe challenge was ambitious: reconstruct one of the Seven Wonders of the Ancient World, the Lighthouse of Alexandria, and visualize its construction through an animated time-lapse.\n\nThe artistic direction draws inspiration from Ralph Bakshi and classic animated fantasy films, combining historical architecture with expressive, stylized animation.\n\nBeyond the historical reconstruction itself, this experiment explores the potential of code-driven animation and AI agents as tools for independent game development.\n\nRather than relying exclusively on conventional video generation models, developers can increasingly use AI agents to create specialized 3D production pipelines and reusable skills for future games, cinematics and animated films.\n\nAn artistic interpretation of ancient Alexandria rather than a scientifically validated archaeological reconstruction.\n\n#GPT63 #Astra #LighthouseOfAlexandria #AncientEgypt #AIAnimation #AIFilmmaking #GameDevelopment #TheRoveheart",
       "addedAt": "2026-12-16T21:36:31.622Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Controlling Facial Expressions in Blender | The Running Man Was Early",
+      "url": "https://www.youtube.com/watch?v=IUeI81znRjE",
+      "publishedAt": "2026-12-25T21:58:13.000Z",
+      "excerpt": "In this Blender demo, facial controls change how a 3D character reacts. A shift in expression can change the meaning of a shot without changing the dialogue or moving the camera. For character animation, that’s a useful ",
+      "coverImage": "https://i.ytimg.com/vi/IUeI81znRjE/hqdefault.jpg",
+      "videoDescription": "In this Blender demo, facial controls change how a 3D character reacts. A shift in expression can change the meaning of a shot without changing the dialogue or moving the camera. For character animation, that’s a useful way to direct a performance.\n\nIt also made me think of The Running Man (1987). Remember how Ben Richards is framed for killing civilians with doctored footage? This demo animates a digital character; it doesn’t fake footage of a real person. But it gets at what made that scene unsettling: change the performance on screen and you can change what people think happened.\n\nFilmmakers will use this to get a better take. The internet, I suspect, will use it to produce an industrial quantity of “corn.”\n\nWe’re cooked.\n\n#Blender #FacialAnimation #TheRunningMan",
+      "addedAt": "2026-12-25T22:10:24.617Z",
       "addedAtBasis": "observed"
     },
     {

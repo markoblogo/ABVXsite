@@ -1805,6 +1805,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ITwh3XYj7-8
   Summary: While The Roveheart is in development, its creator decided to explore GPT-6.3 Astra as a tool for 3D modeling, character creation, animation, shading and cinematic production. The challenge was ambitious: reconstruct one
 
+- Controlling Facial Expressions in Blender | The Running Man Was Early
+  URL: https://abvx.xyz/writing/videos/IUeI81znRjE
+  Summary: In this Blender demo, facial controls change how a 3D character reacts. A shift in expression can change the meaning of a shot without changing the dialogue or moving the camera. For character animation, that’s a useful
+
 - 12 Tools to Fix AI Design Slop: UI Components, Motion & DESIGN.md
   URL: https://abvx.xyz/writing/videos/ivSAJBjeOuA
   Summary: Tired of AI-generated websites that all look the same? The same gradients. The same rounded cards. The same generic SaaS landing pages. Here's a collection of 12 design resources that can help Claude Code, Codex, Cursor,

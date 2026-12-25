@@ -2105,6 +2105,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/L4GLBHHPrI4
   Summary: A rotating scanner plays on a white page in two browsers. In Chrome you can see the page between the rings. In Safari the same animation sits inside a solid black rectangle. The file opens, the clock runs and every orbit
 
+- macOS 27 Runs Natively on a Raspberry Pi 5. No VM.
+  URL: https://abvx.xyz/writing/videos/L6oMtJEnWNg
+  Summary: Two experimental projects, Pectin and Project Malum, have brought the macOS 27 desktop to a Raspberry Pi 5. It runs on the board itself. There’s no virtual machine, no remote Mac, and no Linux desktop pretending to be ma
+
 - Claude Quick Write: System-Wide AI Dictation and Voice-Powered Text Editing
   URL: https://abvx.xyz/writing/videos/LAMdBX9X9q8
   Summary: Anthropic introduces Quick Write, a new beta feature for Claude Desktop that brings AI-powered voice dictation to macOS, Windows and Linux. Simply hold a keyboard shortcut, speak naturally, and Claude inserts the text di
@@ -2753,6 +2757,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/P_WWlqEP_1U
   Summary: I keep saying that Nano Banana 3 is no longer just an AI image generator. It is becoming a general-purpose engine for visual computing. Google has integrated research from its Vision Banana project into Nano Banana 3, en
 
+- Instagram Beat X for Newsletter Growth in 2026 | beehiiv Data
+  URL: https://abvx.xyz/writing/videos/P3P8AZDje2E
+  Summary: The old newsletter growth playbook was simple: write a Twitter thread, drop a signup link at the end, or tease tomorrow’s issue and ask people to subscribe. According to beehiiv, X was the top organic source of newslette
+
 - How 668 Nobel Laureates Trace Back to One Professor in Basel
   URL: https://abvx.xyz/writing/videos/P5wakfODBHc
   Summary: How can 668 Nobel laureates trace a line back to one professor who taught medicine in seventeenth-century Basel? His name was Emmanuel Stupanus. You can still see it on the title page of a medical disputation dated April
@@ -3388,6 +3396,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Rail Terminal Operations Walkthrough | Transit Speed Mándok Demo
   URL: https://abvx.xyz/writing/videos/tyhMWxCJrEg
   Summary: Follow a wagon through the Transit Speed Mándok terminal demo. Import its waybill, confirm arrivals, record mobile weighing, allocate cargo to a truck or stock, and close an empty return. The walkthrough also covers onwa
+
+- Can GPT-6.3 Astra Guess What You Ate From a Fart? (Reddit Parody)
+  URL: https://abvx.xyz/writing/videos/tytO3QjOv6U
+  Summary: Most AI demos ask the model to write code or identify an object. This Reddit parody asks GPT-6.3 Astra to identify lunch from a fart. The mock interface calls it “Acoustic Meal Reconstruction.” Feed it more than four sec
 
 - Every Startup Founder Has That ONE Deal That Never Closes
   URL: https://abvx.xyz/writing/videos/U-cVLltmoRM

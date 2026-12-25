@@ -10602,6 +10602,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can GPT-6.3 Astra Guess What You Ate From a Fart? (Reddit Parody)",
+      "summary": "Most AI demos ask the model to write code or identify an object. This Reddit parody asks GPT-6.3 Astra to identify lunch from a fart. The mock interface calls it “Acoustic Meal Reconstruction.” Feed it more than four sec",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/tytO3QjOv6U",
+      "publishedAt": "2026-12-25T18:05:45.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=tytO3QjOv6U"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can GPT-6.3 Astra Read Passwords From Eye Reflections? A Disturbing AI Experiment",
       "summary": "Remember those Hollywood spy movies where investigators recover confidential information from tiny reflections in someone's eyes? A recent experiment suggests that this science fiction scenario may be getting closer to r",
       "canonicalUrl": "https://abvx.xyz/writing/videos/IbnSdljcA-E",
@@ -13315,7 +13338,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-25T17:21:00.259Z",
+      "updatedAt": "2026-12-25T18:24:44.570Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20916,6 +20939,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Instagram Beat X for Newsletter Growth in 2026 | beehiiv Data",
+      "summary": "The old newsletter growth playbook was simple: write a Twitter thread, drop a signup link at the end, or tease tomorrow’s issue and ask people to subscribe. According to beehiiv, X was the top organic source of newslette",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/P3P8AZDje2E",
+      "publishedAt": "2026-12-25T18:16:09.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=P3P8AZDje2E"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Instagram Edits for Mac: Claude & Codex Can Edit Videos via MCP",
       "summary": "Instagram just launched Edits for macOS, a free CapCut alternative with built-in MCP support that lets Claude Code, OpenAI Codex, and Meta's Muse edit videos directly inside the app. I connected Claude, asked it to edit ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/JDPXIbGzLsk",
@@ -21886,6 +21932,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=MeZClW1b__E"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "macOS 27 Runs Natively on a Raspberry Pi 5. No VM.",
+      "summary": "Two experimental projects, Pectin and Project Malum, have brought the macOS 27 desktop to a Raspberry Pi 5. It runs on the board itself. There’s no virtual machine, no remote Mac, and no Linux desktop pretending to be ma",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/L6oMtJEnWNg",
+      "publishedAt": "2026-12-25T18:22:58.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=L6oMtJEnWNg"
         }
       ],
       "related": []

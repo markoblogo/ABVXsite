@@ -8676,6 +8676,17 @@
     },
     {
       "source": "youtube",
+      "title": "macOS 27 Runs Natively on a Raspberry Pi 5. No VM.",
+      "url": "https://www.youtube.com/watch?v=L6oMtJEnWNg",
+      "publishedAt": "2026-12-25T18:22:58.000Z",
+      "excerpt": "Two experimental projects, Pectin and Project Malum, have brought the macOS 27 desktop to a Raspberry Pi 5. It runs on the board itself. There’s no virtual machine, no remote Mac, and no Linux desktop pretending to be ma",
+      "coverImage": "https://i.ytimg.com/vi/L6oMtJEnWNg/hqdefault.jpg",
+      "videoDescription": "Two experimental projects, Pectin and Project Malum, have brought the macOS 27 desktop to a Raspberry Pi 5. It runs on the board itself. There’s no virtual machine, no remote Mac, and no Linux desktop pretending to be macOS.\n\nHere’s the twist: the developers started with a macOS kernel built for Apple’s virtual platform and adapted it to run directly on the Pi’s processor. The kernel’s origin is virtual; the execution isn’t. The two projects share engineering work, and both demonstrate Metal graphics accelerated by the Pi’s own GPU.\n\nThat doesn’t make the Pi a drop-in Mac replacement. Project Malum shows Safari running, but some websites and system features are broken or untested, and Metal app compatibility varies. Don’t count on normal macOS updates. Preparing the boot drive also requires an Apple silicon Mac. Apple’s standard macOS license restricts installation to Apple-branded computers; the projects’ public source code doesn’t change those terms.\n\nThe impressive part isn’t that you should replace your Mac with a Pi. It’s that the board is drawing a real macOS desktop at all.\n\nPectin on GitHub:\nhttps://github.com/Cosmo/pectin\n\nProject Malum on GitHub:\nhttps://github.com/Cam396/ProjectMalum\n\nApple macOS 27 software license:\nhttps://images.apple.com/legal/sla/docs/macOS27.pdf\n\n#RaspberryPi5 #macOS27 #Pectin",
+      "addedAt": "2026-12-25T18:24:44.570Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Claude Quick Write: System-Wide AI Dictation and Voice-Powered Text Editing",
       "url": "https://www.youtube.com/watch?v=LAMdBX9X9q8",
       "publishedAt": "2026-12-19T17:04:08.000Z",
@@ -10458,6 +10469,17 @@
     },
     {
       "source": "youtube",
+      "title": "Instagram Beat X for Newsletter Growth in 2026 | beehiiv Data",
+      "url": "https://www.youtube.com/watch?v=P3P8AZDje2E",
+      "publishedAt": "2026-12-25T18:16:09.000Z",
+      "excerpt": "The old newsletter growth playbook was simple: write a Twitter thread, drop a signup link at the end, or tease tomorrow’s issue and ask people to subscribe. According to beehiiv, X was the top organic source of newslette",
+      "coverImage": "https://i.ytimg.com/vi/P3P8AZDje2E/hqdefault.jpg",
+      "videoDescription": "The old newsletter growth playbook was simple: write a Twitter thread, drop a signup link at the end, or tease tomorrow’s issue and ask people to subscribe. According to beehiiv, X was the top organic source of newsletter signups in 2023. By 2026, it had fallen to sixth, while Instagram took the top spot again.\n\nThe chart is about organic email signups in beehiiv’s data, not social media reach, paid ads or the performance of every newsletter. It doesn’t tell you to abandon X. It does tell you not to assume the platform that built your list is still the best place to grow it.\n\nIf I were testing this, I’d take the same newsletter idea and turn it into two things: a thread on X and an Instagram carousel that gives readers something useful before asking them to subscribe. Give each a separate tracking link and compare confirmed email signups. Ten thousand views don’t mean much if nobody asks for the next issue.\n\nWhere do your actual newsletter subscribers come from today?\n\nOriginal beehiiv post:\nhttps://x.com/beehiiv/status/2136078858956783918\n\n#NewsletterGrowth #beehiiv #CreatorEconomy",
+      "addedAt": "2026-12-25T18:24:44.570Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "How 668 Nobel Laureates Trace Back to One Professor in Basel",
       "url": "https://www.youtube.com/watch?v=P5wakfODBHc",
       "publishedAt": "2026-12-20T10:04:30.000Z",
@@ -12215,6 +12237,17 @@
       "coverImage": "https://i.ytimg.com/vi/tyhMWxCJrEg/hqdefault.jpg",
       "videoDescription": "Follow a wagon through the Transit Speed Mándok terminal demo. Import its waybill, confirm arrivals, record mobile weighing, allocate cargo to a truck or stock, and close an empty return. The walkthrough also covers onward rail and truck shipments, Excel exports and partner tracking.\n\nFollow along with fictional training data: https://terminal.mn7r.com/\n\n00:00 Terminal demo and sample data\n00:19 Wagon register\n00:42 Import a waybill\n01:05 Confirm arrivals\n01:25 Mobile weighing\n02:09 Allocate cargo and update stock\n02:47 Empty wagon return\n03:26 Ship from stock\n03:50 Truck dispatch and CMR\n04:10 Outbound train\n04:33 Logistics swap\n04:58 Registers, Excel and archive\n05:16 Directory and activity log\n05:36 Partner tracking and next steps\n\nMade in Framewright.",
       "addedAt": "2026-11-23T01:14:44.547Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Can GPT-6.3 Astra Guess What You Ate From a Fart? (Reddit Parody)",
+      "url": "https://www.youtube.com/watch?v=tytO3QjOv6U",
+      "publishedAt": "2026-12-25T18:05:45.000Z",
+      "excerpt": "Most AI demos ask the model to write code or identify an object. This Reddit parody asks GPT-6.3 Astra to identify lunch from a fart. The mock interface calls it “Acoustic Meal Reconstruction.” Feed it more than four sec",
+      "coverImage": "https://i.ytimg.com/vi/tytO3QjOv6U/hqdefault.jpg",
+      "videoDescription": "Most AI demos ask the model to write code or identify an object. This Reddit parody asks GPT-6.3 Astra to identify lunch from a fart.\n\nThe mock interface calls it “Acoustic Meal Reconstruction.” Feed it more than four seconds of raw audio and, according to the joke, it can infer your diet with 95% accuracy. In the clip, the dashboard comes back 98.2% confident it heard a Sunday roast. It even lists roast beef, potatoes and Brussels sprouts, because apparently a fake benchmark still needs a breakdown by ingredient.\n\nThe joke works because the interface looks exactly like a serious AI research preview: a spectrogram, a checkpoint name, probability bars and decimals precise enough to make you briefly forget what’s being measured.\n\nThis is satire, not an OpenAI feature or a verified benchmark. But if it gets the Yorkshire pudding right, I’m prepared to reopen the AGI debate.\n\nOriginal video by u/After_Weather_5685 on r/accelerate:\nhttps://www.reddit.com/r/accelerate/comments/1ys3dra/astra_63_can_infer_your_diet_from_a_single_fart/\n\n#GPT63Astra #AIParody #Reddit",
+      "addedAt": "2026-12-25T18:24:44.570Z",
       "addedAtBasis": "observed"
     },
     {

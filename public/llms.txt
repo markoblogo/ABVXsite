@@ -1265,6 +1265,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/eqqcp_RuzB0
   Summary: What if you could create an entire interactive 3D world just by describing it? No manual modeling. No complicated scene setup. No hours spent writing Three.js code. Just type a prompt and let AI build a world you can act
 
+- ChatGPT Wanted to Call the Cops on Santa. What Did the Other AIs Do?
+  URL: https://abvx.xyz/writing/videos/eU9Xc_2k164
+  Summary: What happens when four AI agents watch the same Santa Claus video and think it’s a live home security feed? In a Christmas experiment, creator @0xMfox gave ChatGPT, Claude, Gemini and Grok a home video from Christmas Eve
+
 - 3D Gaussian Splatting Explained: Turning Drone Footage Into Real-Time 3D Environments
   URL: https://abvx.xyz/writing/videos/EVjSCAt9AEo
   Summary: What if you could turn ordinary drone footage into a photorealistic 3D environment and then fly through it freely in real time? This video demonstrates the capabilities of 3D Gaussian Splatting, a groundbreaking approach
@@ -2604,6 +2608,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - AI Video Production Meets Real Footage | Beyond the Render #2
   URL: https://abvx.xyz/writing/videos/OGhqLts5ZBM
   Summary: A handheld gallery film, a science-fiction trailer and personal device reviews put our AI-assisted studio to a practical test. Anton looks back at the week: what needed stabilising, reframing, cutting or simply stopping.
+
+- Skyfall: An Open-Source Mac Agent That Runs Gemma 4 Locally
+  URL: https://abvx.xyz/writing/videos/OGk6iBSkFlY
+  Summary: Skyfall is a free, open-source computer-use agent for macOS. It can read the screen, open apps, click controls, type and scroll without sending screenshots to a cloud model in its built-in local mode. No AI subscription
 
 - Taan AI vs Suno, Lyria & ElevenLabs: AI Music Generation with Precise Timing Control
   URL: https://abvx.xyz/writing/videos/OGuKygT51PM

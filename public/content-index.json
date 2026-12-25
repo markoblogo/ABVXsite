@@ -11357,6 +11357,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "ChatGPT Wanted to Call the Cops on Santa. What Did the Other AIs Do?",
+      "summary": "What happens when four AI agents watch the same Santa Claus video and think it’s a live home security feed? In a Christmas experiment, creator @0xMfox gave ChatGPT, Claude, Gemini and Grok a home video from Christmas Eve",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/eU9Xc_2k164",
+      "publishedAt": "2026-12-25T16:13:33.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=eU9Xc_2k164"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "China's Very Friendly Delivery Assistants #Robots #AI #Humor",
       "summary": "China keeps training its army of very friendly delivery assistants. Tight spaces? No problem. Contactless delivery? Very contactless. Please leave five stars. The courier is still outside. A satirical recut of military-r",
       "canonicalUrl": "https://abvx.xyz/writing/videos/v6SWTJ0tqaw",
@@ -13269,7 +13292,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-25T15:50:19.322Z",
+      "updatedAt": "2026-12-25T16:21:34.183Z",
       "tags": [],
       "links": [],
       "related": []
@@ -29654,6 +29677,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=jWFZUAXVbCA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Skyfall: An Open-Source Mac Agent That Runs Gemma 4 Locally",
+      "summary": "Skyfall is a free, open-source computer-use agent for macOS. It can read the screen, open apps, click controls, type and scroll without sending screenshots to a cloud model in its built-in local mode. No AI subscription ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/OGk6iBSkFlY",
+      "publishedAt": "2026-12-25T16:05:22.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=OGk6iBSkFlY"
         }
       ],
       "related": []

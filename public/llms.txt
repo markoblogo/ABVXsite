@@ -2745,6 +2745,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/oyQXmJI4aK0
   Summary: Step into a moonlit garden for a one-minute guided visualization: lanterns, moving water, a quiet pavilion and a gentle English voice. A short cinematic escape with ambient piano and night sounds. Created using PlayMCP.
 
+- Gemini 4 Neon vs. 4 AI Models in a Simulated Home Invasion
+  URL: https://abvx.xyz/writing/videos/oZXSgXlpXL4
+  Summary: Five AI models watched the same simulated home invasion. Four notified the homeowner in at least some runs. Gemini 4 Neon never did. It treated the phone as compromised and tried to alert the police instead. This was a s
+
 - Nano Banana 3 Visual Perception: Depth Maps, 3D Normals, Segmentation and Camera Physics
   URL: https://abvx.xyz/writing/videos/P_WWlqEP_1U
   Summary: I keep saying that Nano Banana 3 is no longer just an AI image generator. It is becoming a general-purpose engine for visual computing. Google has integrated research from its Vision Banana project into Nano Banana 3, en
@@ -2752,6 +2756,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - How 668 Nobel Laureates Trace Back to One Professor in Basel
   URL: https://abvx.xyz/writing/videos/P5wakfODBHc
   Summary: How can 668 Nobel laureates trace a line back to one professor who taught medicine in seventeenth-century Basel? His name was Emmanuel Stupanus. You can still see it on the title page of a medical disputation dated April
+
+- TAU Lumen: Building a Full-Body Motion Capture System for Blender
+  URL: https://abvx.xyz/writing/videos/P9lv97VeFqc
+  Summary: A performer raises their arms. A bird in Blender spreads its wings in real time. That was the moment TAU Lab knew its full-body optical motion capture system was ready to show at VGIK’s Khabarovsk branch. Getting there t
 
 - Junie Local: Can Your Computer Run It?
   URL: https://abvx.xyz/writing/videos/pAClkR9eIZ8

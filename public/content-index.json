@@ -13315,7 +13315,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-25T16:36:21.738Z",
+      "updatedAt": "2026-12-25T17:21:00.259Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15758,6 +15758,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=IS5NYE8TUxc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Gemini 4 Neon vs. 4 AI Models in a Simulated Home Invasion",
+      "summary": "Five AI models watched the same simulated home invasion. Four notified the homeowner in at least some runs. Gemini 4 Neon never did. It treated the phone as compromised and tried to alert the police instead. This was a s",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/oZXSgXlpXL4",
+      "publishedAt": "2026-12-25T17:12:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=oZXSgXlpXL4"
         }
       ],
       "related": []
@@ -30436,6 +30459,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=OGuKygT51PM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "TAU Lumen: Building a Full-Body Motion Capture System for Blender",
+      "summary": "A performer raises their arms. A bird in Blender spreads its wings in real time. That was the moment TAU Lab knew its full-body optical motion capture system was ready to show at VGIK’s Khabarovsk branch. Getting there t",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/P9lv97VeFqc",
+      "publishedAt": "2026-12-25T17:02:35.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=P9lv97VeFqc"
         }
       ],
       "related": []

@@ -13269,7 +13269,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-25T15:36:29.155Z",
+      "updatedAt": "2026-12-25T15:50:19.322Z",
       "tags": [],
       "links": [],
       "related": []
@@ -34766,6 +34766,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=rZ2b1P4ricU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Will AI End Work by 2030? What Happens When Paychecks Disappear?",
+      "summary": "What happens to the economy if AI and robots do all the work? David Scott Patterson, a Canadian futurist and author of End State 2030, predicts that automation could take over all human jobs by 2030 and raise economic ou",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/8WuYiXkF-AA",
+      "publishedAt": "2026-12-25T15:49:52.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=8WuYiXkF-AA"
         }
       ],
       "related": []

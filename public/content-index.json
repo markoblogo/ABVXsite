@@ -12760,6 +12760,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Opus 5.6 Built a Blender Scene That Looks Like Phone Footage",
+      "summary": "It looks like someone picked up their phone and walked through an old family home in rural Zhejiang, China. But the entire 46-second shot was rendered in Blender. Developer Gary Cao (曹淦) used Claude Opus 5.6 to write the",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/dASpQ4F13TY",
+      "publishedAt": "2026-12-25T20:09:53.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=dASpQ4F13TY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Opus 5.6 Built a Playable 3D Tropical Island From Just 3 Images",
       "summary": "I tested Claude Opus 5.6 by giving it three AI-generated reference images and a single short prompt. Here's the English translation of the original prompt: “Create a real-time Three.js WebGL2 game about walking a dog alo",
       "canonicalUrl": "https://abvx.xyz/writing/videos/hWVqki3MoTk",
@@ -13338,7 +13361,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-25T18:24:44.570Z",
+      "updatedAt": "2026-12-25T20:11:00.641Z",
       "tags": [],
       "links": [],
       "related": []
@@ -34375,6 +34398,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=A6iPUeoXWeQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Who’s the Biggest YouTuber in Antarctica? Explore the 3D YouTube Map",
+      "summary": "Who has the most subscribers in Antarctica? That’s the rabbit hole that sent me spinning a 3D globe of YouTube channels instead of doing whatever I was supposed to be doing. In this screencast, I explore Creator Universe",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/38X-JOk_3Oc",
+      "publishedAt": "2026-12-25T20:01:05.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=38X-JOk_3Oc"
         }
       ],
       "related": []

@@ -317,6 +317,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/33xlqfz0Rfc
   Summary: Jun knows which stair will give way. She knows which letter on the restaurant sign will stay lit. And when the phone rings, she knows the voice on the other end. If you could remember a life you never lived, what would g
 
+- Who’s the Biggest YouTuber in Antarctica? Explore the 3D YouTube Map
+  URL: https://abvx.xyz/writing/videos/38X-JOk_3Oc
+  Summary: Who has the most subscribers in Antarctica? That’s the rabbit hole that sent me spinning a 3D globe of YouTube channels instead of doing whatever I was supposed to be doing. In this screencast, I explore Creator Universe
+
 - MiniMax H3 Lip Sync Test in ComfyUI | 1080p Video with Character, Motion & Audio References
   URL: https://abvx.xyz/writing/videos/3B-mYw9RQls
   Summary: How good is MiniMax H3 at AI lip synchronization? In this video, I share my own practical tests of MiniMax H3 using ComfyUI, combining character references, reference footage, and original dialogue audio to generate anim
@@ -1120,6 +1124,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Slow Roads Review: A Relaxing Browser Drive With No Destination
   URL: https://abvx.xyz/writing/videos/Da5dqHIFS6o
   Summary: A quiet browser drive with no finish line — until a detour turns into a backwards ride down a ridge. Slow Roads lets you choose a ride, road style, season and time of day, then wander through a procedural landscape. This
+
+- Claude Opus 5.6 Built a Blender Scene That Looks Like Phone Footage
+  URL: https://abvx.xyz/writing/videos/dASpQ4F13TY
+  Summary: It looks like someone picked up their phone and walked through an old family home in rural Zhejiang, China. But the entire 46-second shot was rendered in Blender. Developer Gary Cao (曹淦) used Claude Opus 5.6 to write the
 
 - Kling 4.5 Preview Tested: Short vs Long Prompts, Finger Counting and AI Video Quality
   URL: https://abvx.xyz/writing/videos/dD4bzOiqGM8

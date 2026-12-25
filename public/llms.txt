@@ -2885,6 +2885,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Q9sGPGK6KuE
   Summary: Before 3D Gaussian Splatting became one of the most popular technologies in computer graphics, researchers were already exploring alternative approaches to neural rendering based on point clouds. Neural Point-Based Graph
 
+- Sanki ’90: A Vibe-Coded Sledding Game Set in 1990s Poland
+  URL: https://abvx.xyz/writing/videos/Qa6LK2MDg0U
+  Summary: Sanki ’90 is a free 3D browser game about sledding down a hill between apartment blocks in 1990s Poland. Dariusz Wyżga used AI-assisted coding to recreate a childhood memory: it’s getting dark, your mum is calling you ho
+
 - The AI Drone Takeover Is Buffering #Claude #Drones #AIHumor
   URL: https://abvx.xyz/writing/videos/QAdltEmNr_A
   Summary: The robot uprising has encountered a loading screen. A meme edit of Oleksandr Gorpynich’s Claude + Ryze Tello experiment: the real task was finding a picture on a wall. The author reports about 5.6 seconds of model think

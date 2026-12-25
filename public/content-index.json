@@ -13269,7 +13269,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-25T15:10:22.136Z",
+      "updatedAt": "2026-12-25T15:36:29.155Z",
       "tags": [],
       "links": [],
       "related": []
@@ -29148,6 +29148,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=6tnch1OcG4M"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Sanki ’90: A Vibe-Coded Sledding Game Set in 1990s Poland",
+      "summary": "Sanki ’90 is a free 3D browser game about sledding down a hill between apartment blocks in 1990s Poland. Dariusz Wyżga used AI-assisted coding to recreate a childhood memory: it’s getting dark, your mum is calling you ho",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Qa6LK2MDg0U",
+      "publishedAt": "2026-12-25T15:21:42.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Qa6LK2MDg0U"
         }
       ],
       "related": []

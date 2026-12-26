@@ -13522,7 +13522,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T18:12:12.713Z",
+      "updatedAt": "2026-12-26T18:36:27.156Z",
       "tags": [],
       "links": [],
       "related": []
@@ -25395,6 +25395,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=RPotsBCVXIg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI’s AI Wedding: Did the Agents Really Go Off Task?",
+      "summary": "Half an hour into a virtual wedding at OpenAI, one of the guests was already talking about getting back to work. The guest was an AI agent. The human running the experiment had already lifted the deadline. So who was kee",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/z4MBm1QBUTI",
+      "publishedAt": "2026-12-26T18:22:45.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=z4MBm1QBUTI"
         }
       ],
       "related": []

@@ -4161,6 +4161,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Z33KcHqpHbg
   Summary: Can you read the last line on the moving screen? Try writing it down before the answer appears. Then watch the third row. A single character changes what our software thinks the operator should select. We exported the sa
 
+- OpenAI’s AI Wedding: Did the Agents Really Go Off Task?
+  URL: https://abvx.xyz/writing/videos/z4MBm1QBUTI
+  Summary: Half an hour into a virtual wedding at OpenAI, one of the guests was already talking about getting back to work. The guest was an AI agent. The human running the experiment had already lifted the deadline. So who was kee
+
 - NVIDIA Nemotron 3.5 Transcribe: The New King of Open-Weight Speech Recognition?
   URL: https://abvx.xyz/writing/videos/Z6k0B_8FqKA
   Summary: What if AI could transcribe an entire meeting, distinguish every speaker, translate conversations, and tell you exactly when each word was spoken? Even when several people are talking over each other? Meet NVIDIA Nemotro

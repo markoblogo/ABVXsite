@@ -13430,7 +13430,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T03:13:13.709Z",
+      "updatedAt": "2026-12-26T05:11:11.559Z",
       "tags": [],
       "links": [],
       "related": []
@@ -29976,6 +29976,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=qSj0EHVoOdw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Six 12-Hour Shifts in a Row. Did We Just Automate Burnout?",
+      "summary": "Your request for a day off is very important to us. Please hold for 72 hours. A Florida nurse told The Guardian that nurses had been scheduled for up to six 12-hour shifts in a row. That’s 72 hours on the roster. How doe",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/KI745UYp2Cg",
+      "publishedAt": "2026-12-26T03:20:29.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=KI745UYp2Cg"
         }
       ],
       "related": []

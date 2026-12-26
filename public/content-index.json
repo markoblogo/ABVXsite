@@ -10374,6 +10374,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can a Browser Sound Like a Grand Piano? We Played an Original Piece",
+      "summary": "Can a browser make a convincing concert grand without playing back recordings of a piano? Put on headphones for a six-note listening test, then hear Copper Rain, an original eight-bar piece played by the simulator. Try t",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/QqDKvViS0e4",
+      "publishedAt": "2026-12-26T18:55:33.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=QqDKvViS0e4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can a Fly’s Brain Wiring Make It Walk?",
       "summary": "A fly’s wiring map, its body and its movement controller are different ingredients. A walking animation alone does not tell us how much each one contributes. This short overview looks at Mauricio Muñoz Arias’s November 2",
       "canonicalUrl": "https://abvx.xyz/writing/videos/XGivYH6Yzh4",
@@ -13522,7 +13545,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T18:36:27.156Z",
+      "updatedAt": "2026-12-26T19:08:31.520Z",
       "tags": [],
       "links": [],
       "related": []

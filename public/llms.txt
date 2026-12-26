@@ -493,6 +493,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/5RHnrAVDUJM
   Summary: What happens when you give GPT-6.3 Astra complete artistic freedom and ask it to create something genuinely strange and disturbing using nothing but code? No Seedance. No Kling. No Blender. No conventional AI video gener
 
+- We Turned Off Video Autoplay and Cut Data by 91%. Did the Page Load Faster?
+  URL: https://abvx.xyz/writing/videos/5t_wIcpYdA0
+  Summary: Turning off video autoplay cut the data our test page sent by 91% before anyone pressed Play. On a Moto G15, the preview image appeared 112 milliseconds earlier. Would you notice the difference? Play QuadLab here → https
+
 - Grok Bot Turns AI Agents Into Active Slack Team Members
   URL: https://abvx.xyz/writing/videos/5T4nmN3Qjd4
   Summary: Grok Bot has updated its Slack integration, allowing AI agents to participate more actively in everyday team communication. Bots can now: • Tag the right person for a specific task • Recognize when team members are away

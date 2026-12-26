@@ -13476,7 +13476,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T16:11:06.865Z",
+      "updatedAt": "2026-12-26T17:09:08.885Z",
       "tags": [],
       "links": [],
       "related": []
@@ -34227,6 +34227,29 @@
           "relation": "same-project"
         }
       ]
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "We Turned Off Video Autoplay and Cut Data by 91%. Did the Page Load Faster?",
+      "summary": "Turning off video autoplay cut the data our test page sent by 91% before anyone pressed Play. On a Moto G15, the preview image appeared 112 milliseconds earlier. Would you notice the difference? Play QuadLab here → https",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/5t_wIcpYdA0",
+      "publishedAt": "2026-12-26T16:46:20.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=5t_wIcpYdA0"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",

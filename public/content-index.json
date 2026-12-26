@@ -8385,6 +8385,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AI Could Replace 18 Million Jobs. Who Gets the 19 Million New Ones?",
+      "summary": "AI could displace 18 million jobs and create 19 million by 2032. If you lose your job at the checkout, which of those new jobs could you start on Monday? Read the World Economic Forum’s Future of Jobs Report 2027 https:/",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/eUJhzutUWFM",
+      "publishedAt": "2026-12-26T13:12:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=eUJhzutUWFM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AI Filmmaking Is Getting Insane: 45 Days and $100K for Nexus",
       "summary": "AI filmmaking is getting better at an astonishing pace. And looking at projects like this, I wouldn't be surprised if 2027 becomes the year we see genuinely compelling feature-length AI films. This is Nexus: Prison Break",
       "canonicalUrl": "https://abvx.xyz/writing/videos/Tbpv22FFvXI",
@@ -13430,7 +13453,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T05:11:11.559Z",
+      "updatedAt": "2026-12-26T13:36:14.640Z",
       "tags": [],
       "links": [],
       "related": []

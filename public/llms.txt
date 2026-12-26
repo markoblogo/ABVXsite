@@ -1289,6 +1289,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/eU9Xc_2k164
   Summary: What happens when four AI agents watch the same Santa Claus video and think it’s a live home security feed? In a Christmas experiment, creator @0xMfox gave ChatGPT, Claude, Gemini and Grok a home video from Christmas Eve
 
+- AI Could Replace 18 Million Jobs. Who Gets the 19 Million New Ones?
+  URL: https://abvx.xyz/writing/videos/eUJhzutUWFM
+  Summary: AI could displace 18 million jobs and create 19 million by 2032. If you lose your job at the checkout, which of those new jobs could you start on Monday? Read the World Economic Forum’s Future of Jobs Report 2027 https:/
+
 - 3D Gaussian Splatting Explained: Turning Drone Footage Into Real-Time 3D Environments
   URL: https://abvx.xyz/writing/videos/EVjSCAt9AEo
   Summary: What if you could turn ordinary drone footage into a photorealistic 3D environment and then fly through it freely in real time? This video demonstrates the capabilities of 3D Gaussian Splatting, a groundbreaking approach

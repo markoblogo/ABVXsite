@@ -1977,6 +1977,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/k7DYPrNV7ZY
   Summary: A signed commodity contract is only the beginning. The Contract Execution Officer Handbook explores the work that follows: documents, logistics, inspections, payment control, financial reconciliation and contract closeou
 
+- Open Maker Is a Free Open-Source Alternative to Claude 3D Builds
+  URL: https://abvx.xyz/writing/videos/K7krqtffi9E
+  Summary: Open Maker is a free, open-source tool that lets you design functional 3D models, replacement parts and complex mechanical assemblies using AI coding agents. Describe what you want to build, upload a photograph, sketch o
+
 - Andrej Karpathy's USA Civ: Building a Real-World Civilization with Claude Opus 5.5
   URL: https://abvx.xyz/writing/videos/K87mzoksOrc
   Summary: Is the metaverse dead? Andrej Karpathy may have just demonstrated a far more interesting version of it. Instead of building another virtual world filled with artificial economies, fictional cities, and virtual real estat

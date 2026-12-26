@@ -13407,7 +13407,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T00:54:38.912Z",
+      "updatedAt": "2026-12-26T01:11:57.229Z",
       "tags": [],
       "links": [],
       "related": []
@@ -24728,6 +24728,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=VPqHDX-Jtn8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Open Maker Is a Free Open-Source Alternative to Claude 3D Builds",
+      "summary": "Open Maker is a free, open-source tool that lets you design functional 3D models, replacement parts and complex mechanical assemblies using AI coding agents. Describe what you want to build, upload a photograph, sketch o",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/K7krqtffi9E",
+      "publishedAt": "2026-12-26T00:57:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=K7krqtffi9E"
         }
       ],
       "related": []

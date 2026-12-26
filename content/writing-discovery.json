@@ -2395,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2875,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -8320,6 +8320,17 @@
       "coverImage": "https://i.ytimg.com/vi/k7DYPrNV7ZY/hqdefault.jpg",
       "videoDescription": "A signed commodity contract is only the beginning. The Contract Execution Officer Handbook explores the work that follows: documents, logistics, inspections, payment control, financial reconciliation and contract closeout.\n\nExplore the handbook and available editions:\nhttps://books.1d3x.com/books/contract-execution-officer-handbook\n\nA practical guide to physical commodity contract execution with MN7R, for execution officers, brokers, traders, logistics and operations teams, finance professionals and managers.\n\nThis short book trailer illustrates the execution workflow with original motion graphics. The diagrams are conceptual illustrations, not recordings of the MN7R interface or live transactions.\n\nProduction note: AI-generated English narration using Supertonic 3. Created with Framewright using an adapted Prompt Motion reference, authored Remotion animation and original synthesized background music and effects.\nFramewright: https://github.com/markoblogo/framewright\nCreative reference: https://prompt-motion.com/alex-prompter-1ea044\n\n#CommodityTrading #ContractExecution #MN7R",
       "addedAt": "2026-10-15T16:44:56.964Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Open Maker Is a Free Open-Source Alternative to Claude 3D Builds",
+      "url": "https://www.youtube.com/watch?v=K7krqtffi9E",
+      "publishedAt": "2026-12-26T00:57:39.000Z",
+      "excerpt": "Open Maker is a free, open-source tool that lets you design functional 3D models, replacement parts and complex mechanical assemblies using AI coding agents. Describe what you want to build, upload a photograph, sketch o",
+      "coverImage": "https://i.ytimg.com/vi/K7krqtffi9E/hqdefault.jpg",
+      "videoDescription": "Open Maker is a free, open-source tool that lets you design functional 3D models, replacement parts and complex mechanical assemblies using AI coding agents.\n\nDescribe what you want to build, upload a photograph, sketch or PDF drawing, and let your AI agent create a parametric CAD model.\n\nKey features include:\n\n• Generate 3D models from text and visual references\n• Adjust dimensions using interactive sliders\n• Modify designs through natural language prompts\n• Explore exploded views of mechanical assemblies\n• Simulate moving parts and mechanisms\n• Test whether objects tip over when pushed\n• Detect common 3D printing problems\n• Export STL, 3MF and STEP files\n\nOpen Maker works on macOS and Windows and supports Claude Code, Codex, Cursor and OpenCode.\n\nThe application itself is free, although your connected AI agent may have its own usage costs.\n\nWe've been vibe coding websites, applications and games. Now we can vibe code physical objects.\n\nGitHub and installation:\nhttps://github.com/afterlight-engineering/open-maker\n\n#OpenMaker #Claude3DBuilds #3DPrinting #AICAD #VibeCoding #OpenSource #ClaudeCode #Codex",
+      "addedAt": "2026-12-26T01:11:57.229Z",
       "addedAtBasis": "observed"
     },
     {

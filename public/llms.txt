@@ -2957,6 +2957,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ppz1g7gRDds
   Summary: Apparently, CapCut couldn't just sit back and watch creators automate their video editing workflows with Claude Code and DaVinci Resolve. So now CapCut is coming directly to ChatGPT. Announced at CapCut World LA on Octob
 
+- Can You Beat Downhill SF With Just One Key?
+  URL: https://abvx.xyz/writing/videos/prfqHGgKzHg
+  Summary: Play Downhill SF on a desktop browser with a keyboard → https://downhill-sf.pages.dev/ Can you finish a downhill skateboarding game by holding one key? I recorded two runs through San Francisco on the same Mac. In one, I
+
 - What Informed Copilot’s Code Review?
   URL: https://abvx.xyz/writing/videos/pT83dCFVxLU
   Summary: GitHub Copilot code review can report the skills, MCP servers and custom instructions associated with a review comment. But seeing the source is only the start: the finding still needs to be checked and tested. This vide

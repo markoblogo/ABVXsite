@@ -11085,6 +11085,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Beat Downhill SF With Just One Key?",
+      "summary": "Play Downhill SF on a desktop browser with a keyboard → https://downhill-sf.pages.dev/ Can you finish a downhill skateboarding game by holding one key? I recorded two runs through San Francisco on the same Mac. In one, I",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/prfqHGgKzHg",
+      "publishedAt": "2026-12-26T22:47:47.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=prfqHGgKzHg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Buy a French Vineyard With No Money?",
       "summary": "Could you buy a French vineyard without putting your own money down? We take the idea from an Instagram reel about business acquisitions and put it next to a real Safer listing near Duras. The asking price was €2.6 milli",
       "canonicalUrl": "https://abvx.xyz/writing/videos/Woi6ZaNdiMs",
@@ -13660,7 +13683,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T22:37:49.678Z",
+      "updatedAt": "2026-12-26T22:50:10.902Z",
       "tags": [],
       "links": [],
       "related": []

@@ -1205,6 +1205,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Dt7spGvR3fI
   Summary: Our first AI skill got six editorial decisions right out of six. Then we took the skill away. Six out of six again. So what did we actually build? Watch the original Framewright reviews Elephant Walk 3.0 • Can you play M
 
+- Can One AI Outvote Itself? IBM’s Experiment With AI Voting
+  URL: https://abvx.xyz/writing/videos/DudVRIBihdw
+  Summary: If you asked the same AI a question five times, would you trust the majority answer? Researchers at IBM and the University of Minnesota tried a different kind of vote. They gave each version of a language model a small,
+
 - Anthropic Just Filed for an IPO. Claude Is Going to Wall Street
   URL: https://abvx.xyz/writing/videos/dUtmkNClf74
   Summary: Well, it finally happened. Anthropic, the company behind Claude AI, has officially filed for an IPO. On October 26, 2026, Anthropic submitted its S-1 registration statement to the U.S. Securities and Exchange Commission.

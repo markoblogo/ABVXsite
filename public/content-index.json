@@ -10809,6 +10809,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can One AI Outvote Itself? IBM’s Experiment With AI Voting",
+      "summary": "If you asked the same AI a question five times, would you trust the majority answer? Researchers at IBM and the University of Minnesota tried a different kind of vote. They gave each version of a language model a small, ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/DudVRIBihdw",
+      "publishedAt": "2026-12-26T17:58:48.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=DudVRIBihdw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can OpenAI Astra Turn One 3D Part into Three Technical Views?",
       "summary": "Can Astra turn a 3D model into a technical drawing? OpenAI shows a bracket becoming a dimensioned drawing. We built a different part in Blender, removed one face and checked three views. The broken mesh and the intact on",
       "canonicalUrl": "https://abvx.xyz/writing/videos/i30i45K2buc",
@@ -13499,7 +13522,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T17:20:59.964Z",
+      "updatedAt": "2026-12-26T18:12:12.713Z",
       "tags": [],
       "links": [],
       "related": []

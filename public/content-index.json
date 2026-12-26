@@ -13568,7 +13568,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T19:20:47.093Z",
+      "updatedAt": "2026-12-26T19:36:00.187Z",
       "tags": [],
       "links": [],
       "related": []
@@ -31352,6 +31352,29 @@
           "type": "section",
           "label": "Working Stories",
           "url": "https://abvx.xyz/writing/working-stories"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "The Entire Bible as an Anime | 3.5 Hours | Japanese Audio, English Subtitles",
+      "summary": "The entire Bible reimagined as a Japanese anime. Three and a half hours of AI-generated animation bringing biblical stories, ancient civilizations, divine miracles and epic battles to life through the visual language of ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/LEZiy06rmHw",
+      "publishedAt": "2026-12-26T19:28:49.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=LEZiy06rmHw"
         }
       ],
       "related": []

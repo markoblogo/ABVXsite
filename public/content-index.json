@@ -13591,7 +13591,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T20:21:29.347Z",
+      "updatedAt": "2026-12-26T20:36:09.436Z",
       "tags": [],
       "links": [],
       "related": []
@@ -34592,6 +34592,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=N_v7L7eZk60"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "What If AI Automates Its Own Lab First?",
+      "summary": "What if the first job AI labs race to automate is their own? Your train is late. Coffee costs the same. You still have a job. Somewhere else, an AI system just helped design the next experiment that could make its succes",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/R-bi8dzW3l8",
+      "publishedAt": "2026-12-26T20:31:46.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=R-bi8dzW3l8"
         }
       ],
       "related": []

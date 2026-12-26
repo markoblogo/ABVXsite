@@ -13430,7 +13430,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T02:15:29.761Z",
+      "updatedAt": "2026-12-26T02:36:38.842Z",
       "tags": [],
       "links": [],
       "related": []
@@ -13592,6 +13592,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ko9WaH4FrFk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Could Someone Read Your Messages From 2017? The Five Worlds of Privacy",
+      "summary": "You sent a message in 2017. You deleted it. So did the reporter who received it. If somebody else kept an encrypted copy, what changes when you update your phone today? SOURCES Russell Impagliazzo, A Personal View of Ave",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/to3UhEyMpyg",
+      "publishedAt": "2026-12-26T02:32:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=to3UhEyMpyg"
         }
       ],
       "related": []

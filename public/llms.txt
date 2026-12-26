@@ -3401,6 +3401,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/tmnlZ0lrjrI
   Summary: Why do some animations created with Claude look like animated films, while others look like PowerPoint presentations? The difference is not necessarily the AI model or the prompt. It is often the choice of tools availabl
 
+- Could Someone Read Your Messages From 2017? The Five Worlds of Privacy
+  URL: https://abvx.xyz/writing/videos/to3UhEyMpyg
+  Summary: You sent a message in 2017. You deleted it. So did the reporter who received it. If somebody else kept an encrypted copy, what changes when you update your phone today? SOURCES Russell Impagliazzo, A Personal View of Ave
+
 - HeyPCB Tested: 42,000 Boards, Real Files and a Wrong-Chip Match
   URL: https://abvx.xyz/writing/videos/toaWKCa6uMA
   Summary: HeyPCB’s Explore page displayed 42,195 boards when I tested it. But can you go from a natural-language request to a design that actually meets your requirements? I tried two concrete searches, downloaded the real KiCad f

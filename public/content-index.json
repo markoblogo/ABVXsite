@@ -10489,6 +10489,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can AI Survive a Game That Won’t Pause? Inside Thaw",
+      "summary": "Your crew is out mining ore. The heating reserve is falling. One scientist needs to turn back, but which one? In Thaw, an AI agent can spend precious seconds deciding while everyone else keeps moving. By the time the ans",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/1za9-n8S3Ts",
+      "publishedAt": "2026-12-26T00:20:55.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=1za9-n8S3Ts"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can AI Write an Internet in 15 Days? What the Numbers Mean",
       "summary": "Could AI write the equivalent of the searchable web in 15 days? SID Research estimates that it could, at the average rate projected for 2026. Change one assumption about the size of the web and the same calculation gives",
       "canonicalUrl": "https://abvx.xyz/writing/videos/GFRExPVctpU",
@@ -13361,7 +13384,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-25T22:10:24.617Z",
+      "updatedAt": "2026-12-26T00:46:22.113Z",
       "tags": [],
       "links": [],
       "related": []

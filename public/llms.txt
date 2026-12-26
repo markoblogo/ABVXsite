@@ -257,6 +257,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/1Y0feA5hb1k
   Summary: What if robots could think and react five times faster without upgrading their hardware? And what if they became more accurate at the same time? Meet NVIDIA VFlash, a new visual planning framework designed to make AI-pow
 
+- Can AI Survive a Game That Won’t Pause? Inside Thaw
+  URL: https://abvx.xyz/writing/videos/1za9-n8S3Ts
+  Summary: Your crew is out mining ore. The heating reserve is falling. One scientist needs to turn back, but which one? In Thaw, an AI agent can spend precious seconds deciding while everyone else keeps moving. By the time the ans
+
 - Cinetic v3: AI Motion Design and Video Production With Claude Code and Codex
   URL: https://abvx.xyz/writing/videos/1zELnKWt7lE
   Summary: Cinetic v3 is an open-source agent skill that turns Claude Code and Codex into a complete motion design studio. Describe your idea or provide a visual reference, and the AI agent handles the entire production workflow: •

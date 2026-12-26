@@ -2189,6 +2189,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/L6oMtJEnWNg
   Summary: Two experimental projects, Pectin and Project Malum, have brought the macOS 27 desktop to a Raspberry Pi 5. It runs on the board itself. There’s no virtual machine, no remote Mac, and no Linux desktop pretending to be ma
 
+- Google’s New AI Skill Turns Research Into Charts, Diagrams and 3D Cutaways
+  URL: https://abvx.xyz/writing/videos/l9Ny59880Fc
+  Summary: Google has released research-visuals, an open-source AI agent skill that turns complex research into clear, detailed visual explanations. The skill combines HTML and SVG for precise charts and diagrams with Nano Banana 3
+
 - Claude Quick Write: System-Wide AI Dictation and Voice-Powered Text Editing
   URL: https://abvx.xyz/writing/videos/LAMdBX9X9q8
   Summary: Anthropic introduces Quick Write, a new beta feature for Claude Desktop that brings AI-powered voice dictation to macOS, Windows and Linux. Simply hold a keyboard shortcut, speak naturally, and Claude inserts the text di

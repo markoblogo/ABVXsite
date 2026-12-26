@@ -13683,7 +13683,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T22:50:10.902Z",
+      "updatedAt": "2026-12-26T23:21:25.558Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17538,6 +17538,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Wi2Pj_x-SCU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Google’s New AI Skill Turns Research Into Charts, Diagrams and 3D Cutaways",
+      "summary": "Google has released research-visuals, an open-source AI agent skill that turns complex research into clear, detailed visual explanations. The skill combines HTML and SVG for precise charts and diagrams with Nano Banana 3",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/l9Ny59880Fc",
+      "publishedAt": "2026-12-26T23:17:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=l9Ny59880Fc"
         }
       ],
       "related": []

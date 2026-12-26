@@ -2395,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2875,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -8903,6 +8903,17 @@
       "coverImage": "https://i.ytimg.com/vi/L6oMtJEnWNg/hqdefault.jpg",
       "videoDescription": "Two experimental projects, Pectin and Project Malum, have brought the macOS 27 desktop to a Raspberry Pi 5. It runs on the board itself. There’s no virtual machine, no remote Mac, and no Linux desktop pretending to be macOS.\n\nHere’s the twist: the developers started with a macOS kernel built for Apple’s virtual platform and adapted it to run directly on the Pi’s processor. The kernel’s origin is virtual; the execution isn’t. The two projects share engineering work, and both demonstrate Metal graphics accelerated by the Pi’s own GPU.\n\nThat doesn’t make the Pi a drop-in Mac replacement. Project Malum shows Safari running, but some websites and system features are broken or untested, and Metal app compatibility varies. Don’t count on normal macOS updates. Preparing the boot drive also requires an Apple silicon Mac. Apple’s standard macOS license restricts installation to Apple-branded computers; the projects’ public source code doesn’t change those terms.\n\nThe impressive part isn’t that you should replace your Mac with a Pi. It’s that the board is drawing a real macOS desktop at all.\n\nPectin on GitHub:\nhttps://github.com/Cosmo/pectin\n\nProject Malum on GitHub:\nhttps://github.com/Cam396/ProjectMalum\n\nApple macOS 27 software license:\nhttps://images.apple.com/legal/sla/docs/macOS27.pdf\n\n#RaspberryPi5 #macOS27 #Pectin",
       "addedAt": "2026-12-25T18:24:44.570Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Google’s New AI Skill Turns Research Into Charts, Diagrams and 3D Cutaways",
+      "url": "https://www.youtube.com/watch?v=l9Ny59880Fc",
+      "publishedAt": "2026-12-26T23:17:31.000Z",
+      "excerpt": "Google has released research-visuals, an open-source AI agent skill that turns complex research into clear, detailed visual explanations. The skill combines HTML and SVG for precise charts and diagrams with Nano Banana 3",
+      "coverImage": "https://i.ytimg.com/vi/l9Ny59880Fc/hqdefault.jpg",
+      "videoDescription": "Google has released research-visuals, an open-source AI agent skill that turns complex research into clear, detailed visual explanations.\n\nThe skill combines HTML and SVG for precise charts and diagrams with Nano Banana 3 for illustrations, maps and detailed technical visuals.\n\nWhat can it create?\n\n• Scientific illustrations\n• Interactive HTML and SVG graphics\n• Data visualizations and charts\n• Labeled hardware cutaways\n• Anatomical diagrams\n• Geographic maps\n• Visual explanations of physical processes\n\nIn Google's blind AI-judged evaluation across 40 topics, reports created with research-visuals outperformed the standard deep-research workflow with Mermaid diagrams in 97.5% of comparisons.\n\nThe skill works alongside deep-research and can be used with Claude Code, Codex and Cursor.\n\nInstall research-visuals:\n\nnpx skills add google-gemini/demolab --skill research-visuals\n\nInstall the companion research skill:\n\nnpx skills add google-gemini/demolab --skill deep-research\n\nGitHub:\nhttps://github.com/google-gemini/demolab\n\n#GoogleAI #NanoBanana3 #ClaudeCode #Codex #DeepResearch #DataVisualization #AIAgents #OpenSource",
+      "addedAt": "2026-12-26T23:21:25.558Z",
       "addedAtBasis": "observed"
     },
     {

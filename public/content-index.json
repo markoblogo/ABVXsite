@@ -10489,6 +10489,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can AI Run a Company? The $3 Soda Test",
+      "summary": "Would you pay $3 for a Coke if the next fridge had the same drink for free? Someone asked the AI running an office shop that very question. The price stayed put. In Project Vend, Anthropic and Andon Labs gave Claude a re",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Nm1e6QGwVGQ",
+      "publishedAt": "2026-12-26T01:33:47.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Nm1e6QGwVGQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can AI Survive a Game That Won’t Pause? Inside Thaw",
       "summary": "Your crew is out mining ore. The heating reserve is falling. One scientist needs to turn back, but which one? In Thaw, an AI agent can spend precious seconds deciding while everyone else keeps moving. By the time the ans",
       "canonicalUrl": "https://abvx.xyz/writing/videos/1za9-n8S3Ts",
@@ -13407,7 +13430,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T01:11:57.229Z",
+      "updatedAt": "2026-12-26T01:39:07.844Z",
       "tags": [],
       "links": [],
       "related": []

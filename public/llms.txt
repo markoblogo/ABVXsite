@@ -3125,6 +3125,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/qZFQlbAcW1Y
   Summary: Claude can already generate animations and videos. But there's always been one annoying problem. What happens when you want to actually edit the result? An AI-generated MP4 isn't an editable Premiere Pro timeline. You ca
 
+- Claude Opus 5.6 Turns Smart Glasses Into a Real-Life Need for Speed HUD
+  URL: https://abvx.xyz/writing/videos/r_EK0IHpbaE
+  Summary: What if you could bring a Need for Speed interface into the real world? This experimental smart glasses demo, created using Claude Opus 5.6, shows an augmented reality driving interface that can: • Identify surrounding c
+
 - Unreal Engine 5.9: AI Agents, Unreal MCP, Canvas & WebGPU
   URL: https://abvx.xyz/writing/videos/r_Un8eTLLUc
   Summary: Epic Games just released Unreal Engine 5.9 Preview, bringing AI coding agents directly into Unreal Editor, a new generative workspace called Unreal Canvas, and experimental browser exports using WebAssembly and WebGPU. B

@@ -11481,6 +11481,17 @@
     },
     {
       "source": "youtube",
+      "title": "Claude Opus 5.6 Turns Smart Glasses Into a Real-Life Need for Speed HUD",
+      "url": "https://www.youtube.com/watch?v=r_EK0IHpbaE",
+      "publishedAt": "2026-12-26T20:17:25.000Z",
+      "excerpt": "What if you could bring a Need for Speed interface into the real world? This experimental smart glasses demo, created using Claude Opus 5.6, shows an augmented reality driving interface that can: • Identify surrounding c",
+      "coverImage": "https://i.ytimg.com/vi/r_EK0IHpbaE/hqdefault.jpg",
+      "videoDescription": "What if you could bring a Need for Speed interface into the real world?\n\nThis experimental smart glasses demo, created using Claude Opus 5.6, shows an augmented reality driving interface that can:\n\n• Identify surrounding car models\n• Display estimated horsepower\n• Overlay virtual overtaking trajectories on the road\n• Recreate a racing game-style HUD in real-world traffic\n\nIt's an interesting demonstration of computer vision, augmented reality and AI-assisted development. The driving guidance has not been independently validated for road safety.\n\nNow we just need a version that shows BMW drivers where their turn signals are.\n\nOriginal demo:\nhttps://x.com/SkadooshGG/status/2136533862956314849\n\n#ClaudeOpus56 #SmartGlasses #NeedForSpeed #AugmentedReality #ComputerVision #VibeCoding #AI",
+      "addedAt": "2026-12-26T20:21:29.347Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Unreal Engine 5.9: AI Agents, Unreal MCP, Canvas & WebGPU",
       "url": "https://www.youtube.com/watch?v=r_Un8eTLLUc",
       "publishedAt": "2026-11-11T13:07:17.000Z",

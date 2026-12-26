@@ -13105,6 +13105,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Opus 5.6 Turns Smart Glasses Into a Real-Life Need for Speed HUD",
+      "summary": "What if you could bring a Need for Speed interface into the real world? This experimental smart glasses demo, created using Claude Opus 5.6, shows an augmented reality driving interface that can: • Identify surrounding c",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/r_EK0IHpbaE",
+      "publishedAt": "2026-12-26T20:17:25.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=r_EK0IHpbaE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Opus 5.6: 4 Incredible AI 3D Animations | Creative Coding Showcase",
       "summary": "Claude Opus 5.6 is taking over X (Twitter), with developers sharing remarkable 3D animations created during early access to Anthropic's new AI model. This video brings together four particularly impressive examples, each",
       "canonicalUrl": "https://abvx.xyz/writing/videos/RdGQIupIeS4",
@@ -13568,7 +13591,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T20:10:08.331Z",
+      "updatedAt": "2026-12-26T20:21:29.347Z",
       "tags": [],
       "links": [],
       "related": []

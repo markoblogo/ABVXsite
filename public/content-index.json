@@ -13430,7 +13430,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T01:39:07.844Z",
+      "updatedAt": "2026-12-26T02:15:29.761Z",
       "tags": [],
       "links": [],
       "related": []
@@ -24774,6 +24774,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=K7krqtffi9E"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Open Maker vs Blender: Why Did This STL Import Go Wrong?",
+      "summary": "Our latch swung perfectly until we opened four STL files in Blender. The handle sank into the base. Where did the missing 4.5 mm go? Open Maker on GitHub https://github.com/afterlight-engineering/open-maker We built the ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/hdlZutdBkNY",
+      "publishedAt": "2026-12-26T02:13:16.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=hdlZutdBkNY"
         }
       ],
       "related": []

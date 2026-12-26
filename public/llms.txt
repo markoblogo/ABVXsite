@@ -1629,6 +1629,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/hBU0WpTTbes
   Summary: What if you could make Claude Code more efficient by giving each AI model a different job? Instead of using the most expensive model for everything, try a smarter multi-model setup: Sonnet does the coding. Opus provides
 
+- Open Maker vs Blender: Why Did This STL Import Go Wrong?
+  URL: https://abvx.xyz/writing/videos/hdlZutdBkNY
+  Summary: Our latch swung perfectly until we opened four STL files in Blender. The handle sank into the base. Where did the missing 4.5 mm go? Open Maker on GitHub https://github.com/afterlight-engineering/open-maker We built the
+
 - GenOffice: Free Microsoft Office Alternative Built for Humans and AI Agents
   URL: https://abvx.xyz/writing/videos/hDvrBePzC8s
   Summary: Genspark introduces GenOffice, a free alternative to Microsoft Office designed for both traditional productivity workflows and AI-powered document creation. GenOffice combines multiple editors into a single desktop appli

@@ -13568,7 +13568,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T19:36:00.187Z",
+      "updatedAt": "2026-12-26T20:10:08.331Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21113,6 +21113,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=NyCCQNZ8UZQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "If AI Saves Us Time, Why Do We Keep Doing More?",
+      "summary": "If AI saves us an hour, who gets to decide what that hour is for? We went looking for an answer in a piece of music. Our first browser piano performance took 48 notes. By the time we added a violin, the piano alone had 1",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/B50fuF8BLFM",
+      "publishedAt": "2026-12-26T19:50:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=B50fuF8BLFM"
         }
       ],
       "related": []
@@ -32768,6 +32791,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=BaEAvh-BLqQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Tiantongyuan (天通苑) | The Modern Human Life in 3 Minutes | AI Short Film",
+      "summary": "Tiantongyuan (天通苑) is a three-minute AI-generated animated short film without a single spoken word or subtitle. Located on the outskirts of Beijing, Tiantongyuan is often described as Asia's largest residential community",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/jW4PoF3OQXM",
+      "publishedAt": "2026-12-26T20:01:57.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=jW4PoF3OQXM"
         }
       ],
       "related": []

@@ -10489,6 +10489,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can a Virtual Violin and Piano Play a Duet in Two Browser Tabs?",
+      "summary": "One virtual violin, one grand piano, two browser tabs. Can they play together? Jump to 1:30 for Copper Rain, our original violin and piano duet, or start at the beginning to hear what happens when you push a virtual bow ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/WyWtOtXY0b4",
+      "publishedAt": "2026-12-26T19:19:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=WyWtOtXY0b4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can AI Build Your Database? Prisma Plugin Tested",
       "summary": "Can an AI assistant create a database—and can you verify what it saved? I tested the official Prisma Codex plugin on a separate Free Plan database in Paris. The test created a table, saved a fictional 20-minute run, chan",
       "canonicalUrl": "https://abvx.xyz/writing/videos/OknfCwdyXIc",
@@ -13545,7 +13568,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T19:08:31.520Z",
+      "updatedAt": "2026-12-26T19:20:47.093Z",
       "tags": [],
       "links": [],
       "related": []

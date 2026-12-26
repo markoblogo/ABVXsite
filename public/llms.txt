@@ -705,6 +705,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/8WuYiXkF-AA
   Summary: What happens to the economy if AI and robots do all the work? David Scott Patterson, a Canadian futurist and author of End State 2030, predicts that automation could take over all human jobs by 2030 and raise economic ou
 
+- We Built 3 AI Skills. Could They Beat a Good Brief?
+  URL: https://abvx.xyz/writing/videos/8xqMx7s9Ino
+  Summary: We built three AI skills for filmmaking and tested them against a good production brief. The reviewers tied three times. So why are we keeping the calculators? Watch the orange ball in the opening shot. Then play it agai
+
 - This AI Skill Makes Your UI Gestures Feel Like Native Apps
   URL: https://abvx.xyz/writing/videos/8yIr6zNuJPA
   Summary: Most AI coding agents can build a mobile interface. But making it feel smooth, natural, and responsive is a completely different challenge. Meet /gestures, a free agent skill created by design engineer Emil Kowalski that

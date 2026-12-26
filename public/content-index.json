@@ -13453,7 +13453,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T14:09:52.012Z",
+      "updatedAt": "2026-12-26T14:36:02.429Z",
       "tags": [],
       "links": [],
       "related": []
@@ -33789,6 +33789,29 @@
           "relation": "same-project"
         }
       ]
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "We Built 3 AI Skills. Could They Beat a Good Brief?",
+      "summary": "We built three AI skills for filmmaking and tested them against a good production brief. The reviewers tied three times. So why are we keeping the calculators? Watch the orange ball in the opening shot. Then play it agai",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/8xqMx7s9Ino",
+      "publishedAt": "2026-12-26T14:30:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=8xqMx7s9Ino"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",

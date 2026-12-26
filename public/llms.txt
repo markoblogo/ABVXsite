@@ -1537,6 +1537,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/gknj7mp3kOo
   Summary: Another useful addition to my growing collection of design resources for AI coding agents. Because apparently, having an AI that can build an entire website isn't enough. You also need to stop it from generating the same
 
+- Can an AI Film Feel Honest?
+  URL: https://abvx.xyz/writing/videos/glHzHbiTHFk
+  Summary: Watch Jun smile twice. Did you trust her the second time? We made a little editing experiment with a shot from ZERO CENSUS, our AI-assisted science fiction series. Then we tried something you can do without touching a si
+
 - GitHub Desktop 3.7: Multiple Accounts on One Computer
   URL: https://abvx.xyz/writing/videos/gm4LecfmGYk
   Summary: Using GitHub Desktop for both personal projects and work? GitHub Desktop 3.7.0 introduces support for multiple signed-in accounts on the same host, with an account association for each repository. In this short explainer
@@ -2168,6 +2172,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Viggle Image Swap: Replace Entire People in Photos with Qwen-Image-2.1 LoRA
   URL: https://abvx.xyz/writing/videos/l_4VzQRwurA
   Summary: Face swap? Cute. Viggle wants to replace the ENTIRE person. Meet Viggle Image Swap, a new LoRA for Qwen-Image-2.1 that takes a character sheet and replaces someone in an existing photo. Not just the face. Hair, body, and
+
+- Conceptual Rigging: AI Agents Can Now Understand Character Movement in Blender
+  URL: https://abvx.xyz/writing/videos/L-SSUuiPoMY
+  Summary: Meet Conceptual Smooth Rigging, an open-source skill that helps AI agents create more natural character rigs and animations in Blender. Traditional automatic rigging often focuses on the character itself. But what happen
 
 - Paint a Plate 1.12: Local AI VFX Compositing in ComfyUI with Just 16GB VRAM
   URL: https://abvx.xyz/writing/videos/L0Guy-OF6aw

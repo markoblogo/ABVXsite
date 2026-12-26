@@ -11200,6 +11200,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Trust an AI Face? Two Performances That Feel Real | Zero Video Trust",
+      "summary": "You know both faces are AI-generated. Does that change what you feel when you watch them? An actress says “You came” four times. First she’s delighted. Then she’s hurt. By the fourth take, you might wish whoever came thr",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/FN1F60Saevc",
+      "publishedAt": "2026-12-26T15:54:29.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=FN1F60Saevc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can Your Breathing Reveal Antidepressant Use? MIT’s New AI",
       "summary": "Could a bedside sensor infer antidepressant exposure from breathing during sleep? MIT researchers report a promising AI biomarker—but “84% accurate” is not what the main result means. We explain the contactless radio sen",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ILpl3o1-aeU",
@@ -13453,7 +13476,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T15:36:03.345Z",
+      "updatedAt": "2026-12-26T16:11:06.865Z",
       "tags": [],
       "links": [],
       "related": []

@@ -13683,7 +13683,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T23:21:25.558Z",
+      "updatedAt": "2026-12-26T23:36:10.757Z",
       "tags": [],
       "links": [],
       "related": []
@@ -31011,6 +31011,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=7bZuoAPZrhw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Suno Studio Adds MPE Support for Expressive MIDI Performance",
+      "summary": "Suno Studio is introducing support for MPE (MIDI Polyphonic Expression), bringing more expressive performance and detailed MIDI editing to AI music production. With MPE, individual notes can have their own expression cur",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/S4XSLPmSMBw",
+      "publishedAt": "2026-12-26T23:29:37.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=S4XSLPmSMBw"
         }
       ],
       "related": []

@@ -3309,6 +3309,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/s3BBP698_r8
   Summary: A software launch. A book trailer. A cinematic interface demo. Different briefs need different video workflows. Framewright is an evolving collection of video-production methods, agent skills and lessons from real ABVX p
 
+- Suno Studio Adds MPE Support for Expressive MIDI Performance
+  URL: https://abvx.xyz/writing/videos/S4XSLPmSMBw
+  Summary: Suno Studio is introducing support for MPE (MIDI Polyphonic Expression), bringing more expressive performance and detailed MIDI editing to AI music production. With MPE, individual notes can have their own expression cur
+
 - Google Antigravity vs AI Studio vs Gemini App: Same AI Model, Different Results
   URL: https://abvx.xyz/writing/videos/S9ELL-BBQQA
   Summary: Same AI model. Same prompt. Three different environments. Surprisingly different results. Before diving into video reverse engineering, let's start with a simple experiment demonstrating why the environment in which an A

@@ -11987,6 +11987,17 @@
     },
     {
       "source": "youtube",
+      "title": "Suno Studio Adds MPE Support for Expressive MIDI Performance",
+      "url": "https://www.youtube.com/watch?v=S4XSLPmSMBw",
+      "publishedAt": "2026-12-26T23:29:37.000Z",
+      "excerpt": "Suno Studio is introducing support for MPE (MIDI Polyphonic Expression), bringing more expressive performance and detailed MIDI editing to AI music production. With MPE, individual notes can have their own expression cur",
+      "coverImage": "https://i.ytimg.com/vi/S4XSLPmSMBw/hqdefault.jpg",
+      "videoDescription": "Suno Studio is introducing support for MPE (MIDI Polyphonic Expression), bringing more expressive performance and detailed MIDI editing to AI music production.\n\nWith MPE, individual notes can have their own expression curves, allowing musicians to control pitch, vibrato and timbre independently, even within the same chord.\n\nThe demonstration showcases:\n\n• Individual pitch bends for each note\n• Per-note vibrato and timbre control\n• Continuous finger movement tracking\n• Expression curves inside the piano roll\n• Integration with the MIDI-to-Audio workflow\n\nThis follows the release of Suno Studio 2.1, which introduced Vocal Tune, Actions and video tracks.\n\nSuno recommends Google Chrome for MIDI connectivity because Safari currently lacks Web MIDI support.\n\nThe full list of compatible MPE controllers and subscription requirements has yet to be confirmed.\n\nSuno is gradually becoming a more interesting production environment for musicians who want hands-on control over AI-generated music.\n\nStudio 2.1 announcement:\nhttps://suno.com/blog/studio-2-1\n\nMIDI documentation:\nhttps://help.suno.com/en/articles/13670593\n\n#Suno #SunoStudio #MPE #MIDI #AIMusic #MusicProduction #DAW #SoundDesign",
+      "addedAt": "2026-12-26T23:36:10.757Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Google Antigravity vs AI Studio vs Gemini App: Same AI Model, Different Results",
       "url": "https://www.youtube.com/watch?v=S9ELL-BBQQA",
       "publishedAt": "2026-11-25T14:36:09.000Z",

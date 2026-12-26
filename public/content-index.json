@@ -13430,7 +13430,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T02:36:38.842Z",
+      "updatedAt": "2026-12-26T03:13:13.709Z",
       "tags": [],
       "links": [],
       "related": []
@@ -34224,6 +34224,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=N_v7L7eZk60"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "What If AI Needed 99% Less Compute? The JEPA Plot Twist",
+      "summary": "What if one GPU rack could do the work of a hundred? Before you cancel the other 99, ask what your customers would do with cheaper AI. The 100× efficiency gain is our thought experiment. We didn’t measure it, and the JEP",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/65S99hvONdw",
+      "publishedAt": "2026-12-26T02:51:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=65S99hvONdw"
         }
       ],
       "related": []

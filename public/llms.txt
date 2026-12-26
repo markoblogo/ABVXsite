@@ -505,6 +505,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/6-VMwHGiQxw
   Summary: That night photo was almost perfect. Except your hands decided to shake at exactly the wrong moment. Meet ComfyUI-PhotoDeblur, a free, open-source node pack by porfeng that helps restore photos affected by camera shake a
 
+- What If AI Needed 99% Less Compute? The JEPA Plot Twist
+  URL: https://abvx.xyz/writing/videos/65S99hvONdw
+  Summary: What if one GPU rack could do the work of a hundred? Before you cancel the other 99, ask what your customers would do with cheaper AI. The 100× efficiency gain is our thought experiment. We didn’t measure it, and the JEP
+
 - Florida vs Man Gameplay — Pixel-Art Browser Roguelite Review
   URL: https://abvx.xyz/writing/videos/67nzMseumzc
   Summary: Can you survive five minutes in a Florida backyard? Florida vs Man is a pixel-art browser roguelite with a wonderfully absurd sense of humor, inspired by Florida's famous strange headlines. In this quick gameplay review,

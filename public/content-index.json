@@ -10512,6 +10512,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can AI Win in Bed? We Changed One Rule in COITAL-BENCH",
+      "summary": "GPT-6.3 Astra picked two centimetres. Llama 4 Maverick picked four. Which AI won? In COITAL-BENCH, you can get two different answers from the same table. We compiled the simulator, reproduced the published results and ch",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/q3xM-9p0fR0",
+      "publishedAt": "2026-12-26T00:46:45.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=q3xM-9p0fR0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can AI Write an Internet in 15 Days? What the Numbers Mean",
       "summary": "Could AI write the equivalent of the searchable web in 15 days? SID Research estimates that it could, at the average rate projected for 2026. Change one assumption about the size of the web and the same calculation gives",
       "canonicalUrl": "https://abvx.xyz/writing/videos/GFRExPVctpU",
@@ -13384,7 +13407,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T00:46:22.113Z",
+      "updatedAt": "2026-12-26T00:54:38.912Z",
       "tags": [],
       "links": [],
       "related": []

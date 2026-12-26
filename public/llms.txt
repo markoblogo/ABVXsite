@@ -1189,6 +1189,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/dsjSce9vvrM
   Summary: Rainbolt might finally have some serious competition. GPT-6.3 Astra reportedly achieved an almost perfect GeoGuessr score of 24,993 out of 25,000 points in an autonomous gameplay experiment. The AI independently operates
 
+- We Built an AI Skill for Product Reviews. Could It Beat a Good Brief?
+  URL: https://abvx.xyz/writing/videos/Dt7spGvR3fI
+  Summary: Our first AI skill got six editorial decisions right out of six. Then we took the skill away. Six out of six again. So what did we actually build? Watch the original Framewright reviews Elephant Walk 3.0 • Can you play M
+
 - Anthropic Just Filed for an IPO. Claude Is Going to Wall Street
   URL: https://abvx.xyz/writing/videos/dUtmkNClf74
   Summary: Well, it finally happened. Anthropic, the company behind Claude AI, has officially filed for an IPO. On October 26, 2026, Anthropic submitted its S-1 registration statement to the U.S. Securities and Exchange Commission.

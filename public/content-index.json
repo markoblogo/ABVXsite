@@ -13453,7 +13453,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T13:36:14.640Z",
+      "updatedAt": "2026-12-26T14:09:52.012Z",
       "tags": [],
       "links": [],
       "related": []
@@ -33789,6 +33789,29 @@
           "relation": "same-project"
         }
       ]
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "We Built an AI Skill for Product Reviews. Could It Beat a Good Brief?",
+      "summary": "Our first AI skill got six editorial decisions right out of six. Then we took the skill away. Six out of six again. So what did we actually build? Watch the original Framewright reviews Elephant Walk 3.0 • Can you play M",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Dt7spGvR3fI",
+      "publishedAt": "2026-12-26T13:45:40.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Dt7spGvR3fI"
+        }
+      ],
+      "related": []
     },
     {
       "type": "working-story",

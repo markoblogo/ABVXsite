@@ -13591,7 +13591,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T20:36:09.436Z",
+      "updatedAt": "2026-12-26T21:09:22.536Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23577,6 +23577,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=2po93Gv-MuY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "My AI Hired Me to Solve a CAPTCHA #Shorts #AIComedy #CAPTCHA",
+      "summary": "My AI assistant can read my emails and move every meeting on my calendar. Then a CAPTCHA asks it to find the buses. Suddenly, I have a job. The interview lasted one question. The job required one finger. Somehow there wa",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/C8e6-CYyoQg",
+      "publishedAt": "2026-12-26T20:53:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=C8e6-CYyoQg"
         }
       ],
       "related": []

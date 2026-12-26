@@ -13453,7 +13453,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T14:36:02.429Z",
+      "updatedAt": "2026-12-26T15:36:03.345Z",
       "tags": [],
       "links": [],
       "related": []
@@ -34204,6 +34204,29 @@
           "relation": "same-project"
         }
       ]
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Welcome to ABVx | AI Filmmaking, Music & Creative Tech",
+      "summary": "Can you recognize the same character when she moves from a sci-fi film to a 3D model? Take a look at Jun, then pause at 0:07. We kept both attempts in the trailer. Neither face made it into the series. Welcome to ABVx. I",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7y7wp3V7-gE",
+      "publishedAt": "2026-12-26T15:32:47.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7y7wp3V7-gE"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",

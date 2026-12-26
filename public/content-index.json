@@ -10397,6 +10397,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can a Humanoid Robot Escape an Industrial Shredder? #AIVideo #Robots #Seedance",
+      "summary": "A humanoid robot loses its footing over a pair of spinning steel rollers. Watch what it grabs next. Original AI video by EugBass https://x.com/EugBass/status/2135672274434900266 EugBass credits Picsart and Seedance 2.5. ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/T6YwVW83hk0",
+      "publishedAt": "2026-12-26T17:05:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=T6YwVW83hk0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can a MacBook Pick the Better Desk by the Window?",
       "summary": "Where should you put your laptop to avoid window glare? At desk A the window is behind you. At desk B the light comes from the side. Pick a seat before the camera turns, then see what a MacBook can actually tell you abou",
       "canonicalUrl": "https://abvx.xyz/writing/videos/sL89G1oBxaE",
@@ -13476,7 +13499,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T17:09:08.885Z",
+      "updatedAt": "2026-12-26T17:20:59.964Z",
       "tags": [],
       "links": [],
       "related": []

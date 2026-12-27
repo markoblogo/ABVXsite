@@ -10075,6 +10075,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Blue Kenworth Chase in Tennessee | Why Did the Internet Say “Free Clyde”?",
+      "summary": "A blue Kenworth rolls through East Tennessee on its rims. The cab clears the frame. Police cars keep coming. If you saw the Christmas Eve chase on your phone, you might have met “Clyde” before you ever heard the name Sha",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/pdMqAJFIgMY",
+      "publishedAt": "2026-12-27T01:38:54.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=pdMqAJFIgMY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Blue Lagoon IPO: Iceland’s Geothermal Spa Lists on Nasdaq Iceland",
       "summary": "A day after Anthropic’s Nasdaq debut in the United States, Iceland’s Blue Lagoon began trading on Nasdaq Iceland under BLUE. CNBC put the geothermal spa operator’s IPO valuation at about $787 million. The last frame is m",
       "canonicalUrl": "https://abvx.xyz/writing/videos/7dVALyWwIyY",
@@ -13729,7 +13752,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-27T01:12:02.609Z",
+      "updatedAt": "2026-12-27T01:50:26.346Z",
       "tags": [],
       "links": [],
       "related": []

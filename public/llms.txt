@@ -2897,6 +2897,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/pByrCDOJ0EM
   Summary: Learning algorithms, data structures, and computer science fundamentals doesn't have to mean reading hundreds of pages of theory. Byte-Sized Algorithms is a free interactive computer science course featuring 86 visual le
 
+- Blue Kenworth Chase in Tennessee | Why Did the Internet Say “Free Clyde”?
+  URL: https://abvx.xyz/writing/videos/pdMqAJFIgMY
+  Summary: A blue Kenworth rolls through East Tennessee on its rims. The cab clears the frame. Police cars keep coming. If you saw the Christmas Eve chase on your phone, you might have met “Clyde” before you ever heard the name Sha
+
 - Reverse Engineering Video with REA Video: Shot Analysis & VIDEO.md
   URL: https://abvx.xyz/writing/videos/pdWiWzb4t28
   Summary: Can you reverse engineer a finished video to understand its editing, camera motion and production techniques? I tested REA Video on a controlled 12-second MP4 with a known original edit, then checked what its analysis ac

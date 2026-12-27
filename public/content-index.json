@@ -13752,7 +13752,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-27T01:50:26.346Z",
+      "updatedAt": "2026-12-27T02:27:54.678Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20777,6 +20777,29 @@
         }
       ],
       "collection": "kitchen-notes"
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Got 50 Points for a Paper Jam | Testing YC’s Astra 6.3 Games",
+      "summary": "Dave needs a sign for the boardroom door. I print it, he picks it up, and my score stays at zero. I try again, jam the sheet and earn 50 points. Welcome to Office Printer, where you play the least popular machine on the ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/HpfD49BCkbU",
+      "publishedAt": "2026-12-27T02:18:09.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=HpfD49BCkbU"
+        }
+      ],
+      "related": []
     },
     {
       "type": "writing",

@@ -85,6 +85,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/_wdtdleWiBI
   Summary: Can you recognize the same character after a trip from a live-action-style shot to a 3D editor? We tried to recreate Jun from ZERO CENSUS in Humanoit, exported a rigged GLB to Blender and put the result next to the origi
 
+- We Built 4 AI Skills for Video Production and Tried to Break Them
+  URL: https://abvx.xyz/writing/videos/_Ys9ASvoLLQ
+  Summary: The title is right. The description is perfect. The file is the wrong video. Would your YouTube workflow catch it? We built four new AI agent skills for Framewright, our independent production studio, and gave each one f
+
 - Bruno Simon’s Portfolio Let Me Drive Across the Sea
   URL: https://abvx.xyz/writing/videos/_ziZIZ9nj0w
   Summary: I opened creative developer Bruno Simon’s portfolio and ended up driving across the sea. This interactive browser world has roads, obstacles, playful objects and plenty of places to explore. In my recording, the keyboard
@@ -3356,6 +3360,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - GPT-6.3 Astra Persistent Mode: Cinematic GPU Rendering Without Blender
   URL: https://abvx.xyz/writing/videos/SgVGq9FsA4Y
   Summary: What if you no longer needed Blender, Unreal Engine, or even a conventional video generation model to create a cinematic 3D sequence? Dominik Kundel tested GPT-6.3 Astra in Persistent Mode with a particularly ambitious a
+
+- 3 Months of AI Game Development | Before and After With GliderX
+  URL: https://abvx.xyz/writing/videos/sHBz6bGKTPc
+  Summary: This is what three months of experimenting with AI-assisted game development looks like at the end of 2026. GliderX is a playable 3D browser game and an experiment in how far AI coding agents can take an independent deve
 
 - Turn Any Video Into ASCII Art for Free | This Retro Art Generator Is Amazing
   URL: https://abvx.xyz/writing/videos/ShcaeYiVVK4

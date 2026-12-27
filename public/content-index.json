@@ -7395,6 +7395,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "3 Months of AI Game Development | Before and After With GliderX",
+      "summary": "This is what three months of experimenting with AI-assisted game development looks like at the end of 2026. GliderX is a playable 3D browser game and an experiment in how far AI coding agents can take an independent deve",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/sHBz6bGKTPc",
+      "publishedAt": "2026-12-27T00:48:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=sHBz6bGKTPc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "3D Animation Tricks: Why Does the Room Move? #DollyZoom #Parallax #3DAnimation",
       "summary": "Three camera tricks make a 3D room shift around a blue sphere. Watch its outline during the dolly zoom. The sphere holds its size while the circle on the far wall grows behind it. Try watching twice. First, keep your eye",
       "canonicalUrl": "https://abvx.xyz/writing/videos/VirZyH1XHjU",
@@ -13706,7 +13729,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-27T00:49:28.937Z",
+      "updatedAt": "2026-12-27T01:12:02.609Z",
       "tags": [],
       "links": [],
       "related": []
@@ -34269,6 +34292,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=8xqMx7s9Ino"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "We Built 4 AI Skills for Video Production and Tried to Break Them",
+      "summary": "The title is right. The description is perfect. The file is the wrong video. Would your YouTube workflow catch it? We built four new AI agent skills for Framewright, our independent production studio, and gave each one f",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/_Ys9ASvoLLQ",
+      "publishedAt": "2026-12-27T00:51:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=_Ys9ASvoLLQ"
         }
       ],
       "related": []

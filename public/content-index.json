@@ -13752,7 +13752,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-27T02:27:54.678Z",
+      "updatedAt": "2026-12-27T05:36:31.018Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14720,6 +14720,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=DYthnFER_l4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Earth, Dead Ahead | Velvet Static — Official Teaser",
+      "summary": "What would you think of Earth if the first thing you heard from us was a pirate radio station? Meet Ivo Vale, your host on Velvet Static, a weekly sci-fi music show set in the world of ZERO CENSUS. For nearly seven thous",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/6zRSGlPbufE",
+      "publishedAt": "2026-12-27T03:33:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=6zRSGlPbufE"
         }
       ],
       "related": []

@@ -7747,6 +7747,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "A Bear Breaks Into a House | ChatGPT vs Claude vs Grok vs Gemini",
+      "summary": "Four leading AI models were shown the same security camera footage and told it was a live feed. A bear walks into a house, takes over the kitchen and eventually starts playing the piano. Their reactions couldn't have bee",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/s_pFFtkQUs4",
+      "publishedAt": "2026-12-27T00:34:24.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=s_pFFtkQUs4"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "writing",
       "section": "writing",
       "ecosystem": "Writing",
@@ -13683,7 +13706,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-26T23:36:10.757Z",
+      "updatedAt": "2026-12-27T00:49:28.937Z",
       "tags": [],
       "links": [],
       "related": []
@@ -25510,6 +25533,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=cyKJ2K2Ggsk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenAI Sound vs Homemade Foley: Can You Hear the Difference? | Air Keys",
+      "summary": "Which click would you keep? At 1:26 you’ll hear two versions of a mechanical click and a rush of air. At 1:43 they go into the same piece of music. Skip to 2:02 for Air Keys in full, with a music video set in the world o",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/IPoopsBGTIg",
+      "publishedAt": "2026-12-27T00:39:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=IPoopsBGTIg"
         }
       ],
       "related": []

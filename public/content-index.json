@@ -11062,6 +11062,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can Three Browser Violins Play a Waltz With a Grand Piano?",
+      "summary": "One laptop, three virtual violins and a grand piano. We went back to the browser violin from our first duet to see what changed in the hands and hear what changed in the sound. Skip to 1:41 for Glasshouse, our original w",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Ws3xbGr7qT0",
+      "publishedAt": "2026-12-27T17:46:43.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Ws3xbGr7qT0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can Two Browsers Render the Same Frame Together?",
       "summary": "Can two browsers render the same frame together? Watch the bright rim of the eclipse. We ran two copies of Chrome on one Mac and found a way to make both of them work without improving the picture by a single pixel. Chan",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ntIaUz0Jwks",
@@ -13775,7 +13798,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-27T17:09:00.501Z",
+      "updatedAt": "2026-12-27T17:50:33.898Z",
       "tags": [],
       "links": [],
       "related": []

@@ -11177,6 +11177,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Build a Spaceship Out of Music? | Velvet Static 001",
+      "summary": "The fastest ship Ivo Vale has ever seen runs on Detroit techno. He caught a glimpse of it at an interstellar crossroads, just long enough to get the number. Then he went home to find out what record it was made of. Welco",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/qqhlIK4sIcs",
+      "publishedAt": "2026-12-27T16:59:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=qqhlIK4sIcs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Buy a French Vineyard With No Money?",
       "summary": "Could you buy a French vineyard without putting your own money down? We take the idea from an Instagram reel about business acquisitions and put it next to a real Safer listing near Duras. The asking price was €2.6 milli",
       "canonicalUrl": "https://abvx.xyz/writing/videos/Woi6ZaNdiMs",
@@ -13752,7 +13775,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-27T05:36:31.018Z",
+      "updatedAt": "2026-12-27T17:09:00.501Z",
       "tags": [],
       "links": [],
       "related": []

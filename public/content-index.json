@@ -13913,7 +13913,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T16:36:45.371Z",
+      "updatedAt": "2026-12-28T17:10:38.182Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20936,6 +20936,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=XBpboKIoozo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Built a Bridge to Nowhere in Tidenook. Now the Mayor Swims to Work.",
+      "summary": "I built a bridge in Tidenook and forgot to connect it to land. At either end. Then I clicked Walk In and discovered how the mayor gets to work. Play Tidenook in English on Meshy Land https://meshy.land/en/games/tidenook-",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Re8v_uIfVPA",
+      "publishedAt": "2026-12-28T16:50:34.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Re8v_uIfVPA"
         }
       ],
       "related": []

@@ -10627,6 +10627,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can a Robot Learn by Watching Your Hands? Inside AgenticFocus",
+      "summary": "Can a robot learn to use a spoon by watching you cook? The moment you show it how to grip the handle, your fingers hide the very thing it needs to see. AgenticFocus tackles that problem using first-person video. Watch th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/bH98VLTzxaA",
+      "publishedAt": "2026-12-28T17:49:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=bH98VLTzxaA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can a Virtual Violin and Piano Play a Duet in Two Browser Tabs?",
       "summary": "One virtual violin, one grand piano, two browser tabs. Can they play together? Jump to 1:30 for Copper Rain, our original violin and piano duet, or start at the beginning to hear what happens when you push a virtual bow ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/WyWtOtXY0b4",
@@ -13959,7 +13982,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T17:50:16.404Z",
+      "updatedAt": "2026-12-28T18:13:37.624Z",
       "tags": [],
       "links": [],
       "related": []

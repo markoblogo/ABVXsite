@@ -13982,7 +13982,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T20:11:12.030Z",
+      "updatedAt": "2026-12-28T21:09:55.912Z",
       "tags": [],
       "links": [],
       "related": []
@@ -30022,6 +30022,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=1fJxInrYbsU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Retake: A Free Open-Source Music Studio Controlled by AI Agents",
+      "summary": "Matthias Georgi has introduced Retake, a free, open-source music production studio where every song is a program. The notes, instruments and even the singing voices are written in code. All sounds are synthesized without",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/jiEgiNoDpdw",
+      "publishedAt": "2026-12-28T20:57:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=jiEgiNoDpdw"
         }
       ],
       "related": []

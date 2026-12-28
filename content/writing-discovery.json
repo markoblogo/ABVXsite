@@ -8335,6 +8335,17 @@
     },
     {
       "source": "youtube",
+      "title": "Retake: A Free Open-Source Music Studio Controlled by AI Agents",
+      "url": "https://www.youtube.com/watch?v=jiEgiNoDpdw",
+      "publishedAt": "2026-12-28T20:57:17.000Z",
+      "excerpt": "Matthias Georgi has introduced Retake, a free, open-source music production studio where every song is a program. The notes, instruments and even the singing voices are written in code. All sounds are synthesized without",
+      "coverImage": "https://i.ytimg.com/vi/jiEgiNoDpdw/hqdefault.jpg",
+      "videoDescription": "Matthias Georgi has introduced Retake, a free, open-source music production studio where every song is a program.\n\nThe notes, instruments and even the singing voices are written in code. All sounds are synthesized without samples, using instruments built in the Blood programming language.\n\nRetake includes more than 80 presets across nine instruments, including emulations inspired by legendary synthesizers and keyboards:\n\n• Minimoog Model D\n• Sequential Prophet-5\n• Roland Juno-60\n• Yamaha DX7\n• Hammond B-3\n\nEvery instrument's source code is accessible and editable.\n\nThe most interesting feature is how AI-assisted editing works.\n\nSelect a section of your composition, describe the changes you want in plain language, and the coding agent rewrites the underlying code while the music continues playing.\n\nRetake rejects changes outside the selected region and protects notes you've manually edited.\n\nThe studio runs locally on macOS and Linux, with experimental Windows support. There is no built-in AI model, so you'll need a separate coding agent. The developers currently test it with Claude Code.\n\nThe project is available under the MIT license, with separate licenses for certain third-party components.\n\nWe've been vibe coding applications and games. Now we're vibe coding entire songs.\n\nGitHub:\nhttps://github.com/nodetool-ai/retake\n\nOriginal demonstration:\nhttps://x.com/mgeorgi/status/2137230422157177255\n\n#Retake #AIMusic #ClaudeCode #MusicProduction #OpenSource #BloodLang #SoundDesign #VibeCoding",
+      "addedAt": "2026-12-28T21:09:55.912Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "TenPix Cloth: New GPU Cloth Simulator for 3ds Max | Tearing, Soft Bodies & Realistic Fabric",
       "url": "https://www.youtube.com/watch?v=JkmkICJoNwY",
       "publishedAt": "2026-11-04T21:36:07.000Z",

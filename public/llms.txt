@@ -397,6 +397,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/40-j5UmXFZk
   Summary: Emil Kowalski introduces /ui-research, an open-source skill that helps AI agents make better interface design decisions through actual research rather than relying solely on their training data. When given a UI or UX pro
 
+- How to Create Spider-Verse Style AI Animation With Midjourney and Kling 4.5
+  URL: https://abvx.xyz/writing/videos/400qVgjCgrc
+  Summary: Create cinematic AI animation inspired by the visual style of Spider-Verse using Midjourney and Kling 4.5. AI creator XinWEN2001 shared a detailed workflow for transforming static illustrations into dynamic animated sequ
+
 - Blend Online: Real-Time Multiplayer Collaboration in Blender
   URL: https://abvx.xyz/writing/videos/46Uv1zGXIUg
   Summary: What if Blender worked like Google Docs, allowing multiple 3D artists to edit the same scene at the same time? Blend Online is a new Blender add-on developed by Pamir Bal that introduces real-time multiplayer collaborati
@@ -1465,6 +1469,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/fXdkp8TxEJQ
   Summary: OpenAI has unveiled GPT-Ada, a new frontier AI model available through its invitation-only Voyager program. Designed to tackle complex engineering, scientific and creative challenges, GPT-Ada has already demonstrated som
 
+- FREEFALL | OpenAI Sound and Codex Create a Cinematic Audio Experience
+  URL: https://abvx.xyz/writing/videos/FYdUmNaWeUo
+  Summary: FREEFALL is a 90-second cinematic audio demonstration by Alex Patrascu, founder of Massive Studios, created using OpenAI's new Sound model and Codex. The production features 14 scenes combining: • Cinematic sound design
+
 - Codex Brought My Childhood PS1 Game Back to Life on Mac in 90 Minutes | Sheep, Dog 'n' Wolf
   URL: https://abvx.xyz/writing/videos/FywKwcaiEUE
   Summary: Sometimes AI feels less like technology and more like a magician that can take you straight back to childhood. Let me tell you a story. I was eight years old when I got my first PlayStation. It was New Year's Eve. I open
@@ -2029,6 +2037,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/jylE3yG54ho
   Summary: What if you could design an entire electronic device with AI and then manufacture its physical components at home? Well, November 2026 is making that future look considerably closer. Bambu Lab just introduced the H3C, it
 
+- I Explored Saint Petersburg in 3D Without Leaving My Browser
+  URL: https://abvx.xyz/writing/videos/JzlmKWE2esU
+  Summary: How do you make the Neva River disappear without moving a single step across Saint Petersburg? Drop below the roof of the Winter Palace. I tried it in a 3D city that runs in a browser, then switched on the rain to see wh
+
 - I Asked Claude Opus to Recreate Hackers (1995) as Looping Pixel Art | AI Animation
   URL: https://abvx.xyz/writing/videos/k4dStFV8d1c
   Summary: Apparently, the internet has rediscovered pixel art. Over the weekend, X (Twitter) was flooded with 8-bit animations, isometric dioramas, and tiny top-down RPG worlds. And naturally, I couldn't resist. So I gave Claude O
@@ -2192,6 +2204,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Viggle Image Swap: Replace Entire People in Photos with Qwen-Image-2.1 LoRA
   URL: https://abvx.xyz/writing/videos/l_4VzQRwurA
   Summary: Face swap? Cute. Viggle wants to replace the ENTIRE person. Meet Viggle Image Swap, a new LoRA for Qwen-Image-2.1 that takes a character sheet and replaces someone in an existing photo. Not just the face. Hair, body, and
+
+- Grok Bot + Grok Build | How SpaceXSI Is Building an AI Software Factory
+  URL: https://abvx.xyz/writing/videos/l_kBf0a6OYY
+  Summary: Matt Palmer from SpaceXSI shares an 18-minute walkthrough of how the company is building a software factory powered by Grok Bot and Grok Build. Grok Bot acts as a proactive AI assistant for knowledge work, scheduling and
 
 - Conceptual Rigging: AI Agents Can Now Understand Character Movement in Blender
   URL: https://abvx.xyz/writing/videos/L-SSUuiPoMY
@@ -4288,6 +4304,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Your AI Avatar Can Lip-Sync. Can It Act? | Kandinsky S2V
   URL: https://abvx.xyz/writing/videos/zCNWJxI6XqU
   Summary: An AI avatar can match every syllable and still feel wrong. This 94-second explainer looks beyond the mouth: expression, head movement and gestures. Using labelled official Kandinsky S2V examples and original animated di
+
+- I Sent an AI Agent to Draw a Duck. Another Agent Finished It.
+  URL: https://abvx.xyz/writing/videos/Zgas5L0a_lY
+  Summary: I sent an AI agent into Pixel Battle to draw a tiny rubber duck. Fifteen seconds into a break, the duck had a new tail, a pool of water and a second artist. The completion notice only named the agent who placed the last
 
 - Openjutsu: Free Open-Source Higgsfield Genjutsu Alternative | MiniMax H3 + ComfyUI
   URL: https://abvx.xyz/writing/videos/zHiaMUJCwh8

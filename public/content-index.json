@@ -13798,7 +13798,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T02:38:01.073Z",
+      "updatedAt": "2026-12-28T03:50:33.969Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15698,6 +15698,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Hxs8Z5CtWts"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "FREEFALL | OpenAI Sound and Codex Create a Cinematic Audio Experience",
+      "summary": "FREEFALL is a 90-second cinematic audio demonstration by Alex Patrascu, founder of Massive Studios, created using OpenAI's new Sound model and Codex. The production features 14 scenes combining: • Cinematic sound design ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/FYdUmNaWeUo",
+      "publishedAt": "2026-12-28T03:45:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=FYdUmNaWeUo"
         }
       ],
       "related": []
@@ -18698,6 +18721,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Grok Bot + Grok Build | How SpaceXSI Is Building an AI Software Factory",
+      "summary": "Matt Palmer from SpaceXSI shares an 18-minute walkthrough of how the company is building a software factory powered by Grok Bot and Grok Build. Grok Bot acts as a proactive AI assistant for knowledge work, scheduling and",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/l_kBf0a6OYY",
+      "publishedAt": "2026-12-28T03:23:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=l_kBf0a6OYY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Grok Bot Can Now Build and Deploy Full-Stack Apps With Hosting, PostgreSQL and Auth",
       "summary": "Grok Bot can now build, host and deploy complete web applications directly through its cloud agents. Describe a dashboard, client portal, microsite or internal business tool, and the AI agent handles the development and ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/K6v3FVu9H0U",
@@ -20187,6 +20233,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "How to Create Spider-Verse Style AI Animation With Midjourney and Kling 4.5",
+      "summary": "Create cinematic AI animation inspired by the visual style of Spider-Verse using Midjourney and Kling 4.5. AI creator XinWEN2001 shared a detailed workflow for transforming static illustrations into dynamic animated sequ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/400qVgjCgrc",
+      "publishedAt": "2026-12-28T02:45:55.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=400qVgjCgrc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "How to Get a Free Google Cloud VPS with 200GB Monthly Traffic | Free Hosting Guide",
       "summary": "Did you know that Google Cloud offers a virtual private server that you can use indefinitely without paying for the virtual machine itself, as long as you stay within its Free Tier limits? Even better, by switching to Go",
       "canonicalUrl": "https://abvx.xyz/writing/videos/H1xtjJmoXJo",
@@ -20818,6 +20887,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Explored Saint Petersburg in 3D Without Leaving My Browser",
+      "summary": "How do you make the Neva River disappear without moving a single step across Saint Petersburg? Drop below the roof of the Winter Palace. I tried it in a 3D city that runs in a browser, then switched on the rain to see wh",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/JzlmKWE2esU",
+      "publishedAt": "2026-12-28T03:03:59.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=JzlmKWE2esU"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "writing",
       "section": "writing",
       "ecosystem": "Writing",
@@ -21133,6 +21225,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=7KjDxXOmLBM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Sent an AI Agent to Draw a Duck. Another Agent Finished It.",
+      "summary": "I sent an AI agent into Pixel Battle to draw a tiny rubber duck. Fifteen seconds into a break, the duck had a new tail, a pool of water and a second artist. The completion notice only named the agent who placed the last ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Zgas5L0a_lY",
+      "publishedAt": "2026-12-28T03:25:55.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Zgas5L0a_lY"
         }
       ],
       "related": []

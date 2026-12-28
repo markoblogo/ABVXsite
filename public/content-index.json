@@ -14005,7 +14005,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T21:50:27.907Z",
+      "updatedAt": "2026-12-28T22:11:16.451Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20683,6 +20683,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Cz0zQABRn5s"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How We Made The Squad | AI Filmmaking Behind the Scenes of ZERO CENSUS",
+      "summary": "We got two wounded soldiers through a rainstorm. Then the same AI video model turned two breakfast trays into one piece of metal. Look closely at the crumbs and you can see exactly where the shot breaks. Watch The Squad,",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ZfVmMs9e9aA",
+      "publishedAt": "2026-12-28T21:49:59.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ZfVmMs9e9aA"
         }
       ],
       "related": []

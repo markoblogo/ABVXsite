@@ -13982,7 +13982,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T19:50:57.295Z",
+      "updatedAt": "2026-12-28T20:11:12.030Z",
       "tags": [],
       "links": [],
       "related": []
@@ -27221,6 +27221,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=nqcI4COtP8c"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "POV: You’re a Programmer’s Monitor | A Day in the Life of a Developer",
+      "summary": "Through the Eyes of a Monitor. A one-minute animated short film about an ordinary working day in the life of an IT professional, told entirely from the perspective of his computer monitor. We spend thousands of hours sta",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/N_UhYQhddSc",
+      "publishedAt": "2026-12-28T20:10:18.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=N_UhYQhddSc"
         }
       ],
       "related": []

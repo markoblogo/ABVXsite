@@ -2395,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2875,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -4470,6 +4470,17 @@
       "coverImage": "https://i.ytimg.com/vi/7-o-kzsM3PU/hqdefault.jpg",
       "videoDescription": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6. But how much better is the new generation?\n\nThis video compares Claude Opus 5.5 and Opus 5.6 side by side, letting you judge the differences for yourself.\n\nThe new release also introduces stricter safeguards across several research areas:\n\n• LLM pretraining and advanced AI research\n• Computational biology\n• Cybersecurity\n• Cryptography and certain areas of mathematics\n\nSome requests are automatically redirected to earlier Claude models.\n\nAPI pricing remains unchanged per million tokens:\n\n• Opus 5.6: $4 input / $20 output\n• Sonnet 5.6: $2 input / $10 output\n\nSonnet 5.6 also becomes the default model for free users, while paid subscribers receive temporarily increased usage limits for the holiday season.\n\nAnthropic has acknowledged criticism of its new restrictions but is keeping the safeguards in place.\n\nWhich model delivers the better result? Opus 5.5 or Opus 5.6?\n\nOfficial announcement:\nhttps://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\n\n#ClaudeOpus56 #ClaudeOpus55 #ClaudeAI #Anthropic #Sonnet56 #AIComparison #ClaudeCode #AI",
       "addedAt": "2026-12-23T20:37:04.888Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "OpenCode Creators Launch Blood, a New Programming Language for AI Agents",
+      "url": "https://www.youtube.com/watch?v=719Pt5_vxH4",
+      "publishedAt": "2026-12-28T02:22:05.000Z",
+      "excerpt": "The creators of OpenCode have introduced Blood, a new open-source programming language designed with AI coding agents in mind. Its creator, Kit Langton, combined ideas from Rust, Haskell, Scala, Zig, TypeScript, Swift an",
+      "coverImage": "https://i.ytimg.com/vi/719Pt5_vxH4/hqdefault.jpg",
+      "videoDescription": "The creators of OpenCode have introduced Blood, a new open-source programming language designed with AI coding agents in mind.\n\nIts creator, Kit Langton, combined ideas from Rust, Haskell, Scala, Zig, TypeScript, Swift and several other programming languages.\n\nKey features include:\n\n• Automatic memory management without garbage collection\n• Compile-time memory safety checks\n• Built-in code verification tools\n• Native machine code compilation\n• WebAssembly support\n\nDespite being in pre-alpha, Blood has already been used to build a web browser, a voice dictation application and an entire code-based filmmaking studio for AI agents.\n\nAnd here's the best part.\n\nThe video introducing Blood was created using Bloodshot, a filmmaking studio written in Blood itself.\n\nThe OpenCode team reportedly plans to rewrite much of its own software using the new language.\n\nBlood:\nhttps://github.com/anomalyco/blood\n\nBlood Browser:\nhttps://github.com/context-dot-dev/blood-browser\n\nVoice dictation app:\nhttps://anoma.ly/hex/blood/\n\nBloodshot filmmaking studio:\nhttps://github.com/anomalyco/bloodshot\n\nOriginal announcement:\nhttps://x.com/kitlangton/status/2119137520529375499\n\n#BloodLang #OpenCode #Programming #AIAgents #VibeCoding #OpenSource #WebAssembly #AIFilmmaking",
+      "addedAt": "2026-12-28T02:38:01.073Z",
       "addedAtBasis": "observed"
     },
     {
@@ -11785,6 +11796,17 @@
       "coverImage": "https://i.ytimg.com/vi/RdGQIupIeS4/hqdefault.jpg",
       "videoDescription": "Claude Opus 5.6 is taking over X (Twitter), with developers sharing remarkable 3D animations created during early access to Anthropic's new AI model.\n\nThis video brings together four particularly impressive examples, each exploring a completely different visual world, from realistic natural phenomena to surreal storytelling and miniature cinematic environments.\n\nFour animations. Four different creative visions. One AI model.\n\n1. Storms Across a Raging Ocean\n\nA dramatic, realistic ocean battered by violent storms and towering waterspouts. Turbulent waves, atmospheric lighting, and powerful natural forces create an immersive cinematic spectacle.\n\n2. A Surreal Asian Market Adventure\n\nAn unexpected journey through a vibrant Asian street market while riding a giant pelican.\n\nA playful combination of animated world-building, surreal imagination, environmental design, and unconventional visual storytelling.\n\n3. The Lonely Robot and the Stars\n\nAn abandoned observatory at night. A solitary robot gazes into the sky, observing distant stars and constellations.\n\nAn atmospheric and contemplative animated scene that demonstrates how digital environments can communicate loneliness, curiosity, and wonder without relying on dialogue.\n\n4. An Apocalypse Inside a Glass Sphere\n\nA futuristic miniature metropolis enclosed within a decorative glass sphere.\n\nInside, a technologically advanced city comes alive at night, only to experience increasingly catastrophic events: meteorite impacts, floods, and even the entire world being turned upside down.\n\nA miniature universe becomes an experimental playground for destruction, environmental animation, and visual storytelling.\n\nBeyond Traditional AI Video Generation\n\nThese early Claude Opus 5.6 experiments highlight the growing potential of AI-assisted creative coding and programmatic 3D animation.\n\nInstead of using AI exclusively to generate images or video clips, developers are increasingly exploring its ability to construct entire digital environments, design animated scenes, simulate natural phenomena, and create cinematic experiences through code.\n\nThis opens interesting possibilities for:\n\n- Procedural 3D animation\n- Cinematic world-building\n- Creative coding\n- Environmental simulations\n- Generative art\n- Motion graphics\n- Interactive storytelling\n- AI filmmaking\n- Game development\n- Digital installation art\n- Experimental computer graphics\n\nThe Creative Potential of Claude Opus 5.6\n\nPerhaps the most fascinating aspect of these demonstrations is their creative diversity.\n\nA realistic ocean simulation, a surreal pelican ride, a melancholic robot beneath the stars, and an apocalyptic miniature city have almost nothing in common aesthetically.\n\nYet all four demonstrate how AI-assisted development can become a medium for artistic expression.\n\nAs coding agents become more capable, the distance between imagining a world and actually creating it is shrinking.\n\nThese animations are selected demonstrations shared by developers with early access to Claude Opus 5.6, rather than a standardized performance benchmark.\n\nExplore Claude:\nhttps://claude.ai/\n\nWhich animation is your favorite?\n\n1. The raging ocean\n2. The pelican adventure\n3. The lonely robot\n4. The miniature apocalypse\n\nShare your choice in the comments.\n\nSubscribe for more Claude Opus experiments, AI-generated 3D animation, creative coding, generative art, AI filmmaking, procedural graphics, and emerging creative technologies.\n\n#ClaudeOpus56 #ClaudeAI #3DAnimation #CreativeCoding #GenerativeArt #AICoding #AIFilmmaking #VibeCoding #DigitalArt",
       "addedAt": "2026-11-28T01:13:45.802Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Unitree G1 Humanoid Robot Learns to Skateboard and Perform Tricks",
+      "url": "https://www.youtube.com/watch?v=rdw6HIHy1Jg",
+      "publishedAt": "2026-12-28T02:31:20.000Z",
+      "excerpt": "The Unitree G1 humanoid robot has officially entered the world of skateboarding. As part of a research project called The Blind Skateboarder, researchers taught the robot to control a skateboard without relying on visual",
+      "coverImage": "https://i.ytimg.com/vi/rdw6HIHy1Jg/hqdefault.jpg",
+      "videoDescription": "The Unitree G1 humanoid robot has officially entered the world of skateboarding.\n\nAs part of a research project called The Blind Skateboarder, researchers taught the robot to control a skateboard without relying on visual feedback.\n\nIts growing collection of tricks includes:\n\n• Ollie\n• Shuvit\n• Manual\n• Walk the Dog\n• Pushing and balancing\n\nI spent the entire video waiting for a kickflip.\n\nApparently, it's already getting there. In a separate experiment, the robot managed to get both feet back onto the board after a kickflip before losing its balance.\n\nSomewhere, Tony Hawk is getting nervous.\n\nResearch project and additional demonstrations:\nhttps://aditya.bhatts.org/TheBlindSkateboarder/\n\n#UnitreeG1 #HumanoidRobot #Skateboarding #Robotics #PhysicalAI #TonyHawk #ReinforcementLearning #AI",
+      "addedAt": "2026-12-28T02:38:01.073Z",
       "addedAtBasis": "observed"
     },
     {

@@ -13798,7 +13798,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-27T17:50:33.898Z",
+      "updatedAt": "2026-12-28T02:38:01.073Z",
       "tags": [],
       "links": [],
       "related": []
@@ -25865,6 +25865,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "OpenCode Creators Launch Blood, a New Programming Language for AI Agents",
+      "summary": "The creators of OpenCode have introduced Blood, a new open-source programming language designed with AI coding agents in mind. Its creator, Kit Langton, combined ideas from Rust, Haskell, Scala, Zig, TypeScript, Swift an",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/719Pt5_vxH4",
+      "publishedAt": "2026-12-28T02:22:05.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=719Pt5_vxH4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "OpenCode Mobile: Control Your AI Coding Agent from Anywhere with QR Code Login",
       "summary": "OpenCode has officially gone mobile! You can now connect to your AI coding environment directly from your smartphone, continue development sessions, communicate with your AI agent by voice, and manage ongoing tasks from ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/w4o8vT89npc",
@@ -33694,6 +33717,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=phvfrx8rbcE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Unitree G1 Humanoid Robot Learns to Skateboard and Perform Tricks",
+      "summary": "The Unitree G1 humanoid robot has officially entered the world of skateboarding. As part of a research project called The Blind Skateboarder, researchers taught the robot to control a skateboard without relying on visual",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/rdw6HIHy1Jg",
+      "publishedAt": "2026-12-28T02:31:20.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=rdw6HIHy1Jg"
         }
       ],
       "related": []

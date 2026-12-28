@@ -577,6 +577,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/7-o-kzsM3PU
   Summary: Anthropic has released Claude Opus 5.6 and Sonnet 5.6. But how much better is the new generation? This video compares Claude Opus 5.5 and Opus 5.6 side by side, letting you judge the differences for yourself. The new rel
 
+- OpenCode Creators Launch Blood, a New Programming Language for AI Agents
+  URL: https://abvx.xyz/writing/videos/719Pt5_vxH4
+  Summary: The creators of OpenCode have introduced Blood, a new open-source programming language designed with AI coding agents in mind. Its creator, Kit Langton, combined ideas from Rust, Haskell, Scala, Zig, TypeScript, Swift an
+
 - InfraShield: UCLA’s AI Intersection Safety Prototype
   URL: https://abvx.xyz/writing/videos/71ffaVEMzzY
   Summary: Can a roadside system notice a cyclist hidden from a driver? UCLA’s InfraShield proposes combining several sensors to anticipate intersection conflicts. This review separates the proposal from the evidence. The three-yea
@@ -3236,6 +3240,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Opus 5.6: 4 Incredible AI 3D Animations | Creative Coding Showcase
   URL: https://abvx.xyz/writing/videos/RdGQIupIeS4
   Summary: Claude Opus 5.6 is taking over X (Twitter), with developers sharing remarkable 3D animations created during early access to Anthropic's new AI model. This video brings together four particularly impressive examples, each
+
+- Unitree G1 Humanoid Robot Learns to Skateboard and Perform Tricks
+  URL: https://abvx.xyz/writing/videos/rdw6HIHy1Jg
+  Summary: The Unitree G1 humanoid robot has officially entered the world of skateboarding. As part of a research project called The Blind Skateboarder, researchers taught the robot to control a skateboard without relying on visual
 
 - GPT-6.3 Astra Runs 888 Physics Simulations to Design the Perfect Anti-Splash Toilet
   URL: https://abvx.xyz/writing/videos/relaPkTlVnY

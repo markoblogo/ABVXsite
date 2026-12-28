@@ -10993,6 +10993,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can Nine Drawings Save a Shot? | Making ZERO CENSUS",
+      "summary": "How do you direct an AI video model to get a character halfway to her feet, lose her balance, and try again? For five seconds of ZERO CENSUS, we tried giving it nine drawings on a single sheet. Watch the hand on the wet ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/pFK43x1ympk",
+      "publishedAt": "2026-12-28T05:19:24.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=pFK43x1ympk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can One AI Outvote Itself? IBM’s Experiment With AI Voting",
       "summary": "If you asked the same AI a question five times, would you trust the majority answer? Researchers at IBM and the University of Minnesota tried a different kind of vote. They gave each version of a language model a small, ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/DudVRIBihdw",
@@ -13844,7 +13867,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T04:29:17.493Z",
+      "updatedAt": "2026-12-28T08:17:46.046Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20269,6 +20292,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=kmetMMc52LM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How This Robot Skateboards Without Seeing the Board",
+      "summary": "How does a Unitree G1 land a skateboard trick when it can’t see the board or feel it through touch sensors in its feet? Watch the blue foot. When the researchers give the robot a skateboard longer than a small car, you c",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/C4B-WE6ildk",
+      "publishedAt": "2026-12-28T04:31:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=C4B-WE6ildk"
         }
       ],
       "related": []
@@ -31586,6 +31632,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=kYh_e3cIx3o"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Telegram TinyASR vs Whisper Large v3: Can 33 MB Beat 3 GB?",
+      "summary": "Telegram’s TinyASR heard “eleven out of twelve” and gave our skateboarding robot an eleven-hour workout. Whisper Large v3 got the score right, then invented a new robot called the G18. You can hear the original lines and",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/laeEjm2Bkjs",
+      "publishedAt": "2026-12-28T04:52:27.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=laeEjm2Bkjs"
         }
       ],
       "related": []

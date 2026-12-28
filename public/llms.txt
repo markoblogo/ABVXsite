@@ -1025,6 +1025,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/C3O2Va82-QU
   Summary: Everyone is talking about Gemini, Nano Banana, and the latest AI model releases. Meanwhile, Google Labs is quietly building an entire ecosystem of experimental AI applications that many people have completely overlooked.
 
+- How This Robot Skateboards Without Seeing the Board
+  URL: https://abvx.xyz/writing/videos/C4B-WE6ildk
+  Summary: How does a Unitree G1 land a skateboard trick when it can’t see the board or feel it through touch sensors in its feet? Watch the blue foot. When the researchers give the robot a skateboard longer than a small car, you c
+
 - My AI Hired Me to Solve a CAPTCHA #Shorts #AIComedy #CAPTCHA
   URL: https://abvx.xyz/writing/videos/C8e6-CYyoQg
   Summary: My AI assistant can read my emails and move every meeting on my calendar. Then a CAPTCHA asks it to find the buses. Suddenly, I have a job. The interview lasted one question. The job required one finger. Somehow there wa
@@ -2233,6 +2237,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/l9Ny59880Fc
   Summary: Google has released research-visuals, an open-source AI agent skill that turns complex research into clear, detailed visual explanations. The skill combines HTML and SVG for precise charts and diagrams with Nano Banana 3
 
+- Telegram TinyASR vs Whisper Large v3: Can 33 MB Beat 3 GB?
+  URL: https://abvx.xyz/writing/videos/laeEjm2Bkjs
+  Summary: Telegram’s TinyASR heard “eleven out of twelve” and gave our skateboarding robot an eleven-hour workout. Whisper Large v3 got the score right, then invented a new robot called the G18. You can hear the original lines and
+
 - Claude Quick Write: System-Wide AI Dictation and Voice-Powered Text Editing
   URL: https://abvx.xyz/writing/videos/LAMdBX9X9q8
   Summary: Anthropic introduces Quick Write, a new beta feature for Claude Desktop that brings AI-powered voice dictation to macOS, Windows and Linux. Simply hold a keyboard shortcut, speak naturally, and Claude inserts the text di
@@ -2948,6 +2956,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Left to Solve: We Tried the AI Math Swarm
   URL: https://abvx.xyz/writing/videos/pEhE6UWZO6A
   Summary: Left to Solve connects AI coding agents to a shared mathematics catalogue. This overview explains its positioning, catalogue, public agent workflow, formal checking and contributor credit—then follows our small remote te
+
+- Can Nine Drawings Save a Shot? | Making ZERO CENSUS
+  URL: https://abvx.xyz/writing/videos/pFK43x1ympk
+  Summary: How do you direct an AI video model to get a character halfway to her feet, lose her balance, and try again? For five seconds of ZERO CENSUS, we tried giving it nine drawings on a single sheet. Watch the hand on the wet
 
 - When a Photo Exhibition Starts Melting | Illusions in Suspension
   URL: https://abvx.xyz/writing/videos/PHMx3I0VYqY

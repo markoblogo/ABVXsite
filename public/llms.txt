@@ -2689,6 +2689,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ntIaUz0Jwks
   Summary: Can two browsers render the same frame together? Watch the bright rim of the eclipse. We ran two copies of Chrome on one Mac and found a way to make both of them work without improving the picture by a single pixel. Chan
 
+- Bloodshot vs Blender | What Happened to That 7× Speedup?
+  URL: https://abvx.xyz/writing/videos/NU08nqmziYI
+  Summary: Ten seconds in Bloodshot. Seventy seconds in Blender. Same cup, same camera move, same Mac. I was ready to call it a sevenfold speedup. Then I looked at the reflection on the table. We took two shots from The Squad, an e
+
 - Final Cut + Pixelmator: Fix the Image, Keep the Edit
   URL: https://abvx.xyz/writing/videos/NvAYxy-n4JI
   Summary: One distracting detail does not always call for rebuilding an edit. Apple announced a way to move a timeline image into Pixelmator Pro and save it back to Final Cut without reimporting. An original animated harbour expla

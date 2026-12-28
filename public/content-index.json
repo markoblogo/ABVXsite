@@ -10075,6 +10075,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Bloodshot vs Blender | What Happened to That 7× Speedup?",
+      "summary": "Ten seconds in Bloodshot. Seventy seconds in Blender. Same cup, same camera move, same Mac. I was ready to call it a sevenfold speedup. Then I looked at the reflection on the table. We took two shots from The Squad, an e",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NU08nqmziYI",
+      "publishedAt": "2026-12-28T04:18:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NU08nqmziYI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Blue Kenworth Chase in Tennessee | Why Did the Internet Say “Free Clyde”?",
       "summary": "A blue Kenworth rolls through East Tennessee on its rims. The cab clears the frame. Police cars keep coming. If you saw the Christmas Eve chase on your phone, you might have met “Clyde” before you ever heard the name Sha",
       "canonicalUrl": "https://abvx.xyz/writing/videos/pdMqAJFIgMY",
@@ -13821,7 +13844,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T04:15:52.924Z",
+      "updatedAt": "2026-12-28T04:29:17.493Z",
       "tags": [],
       "links": [],
       "related": []

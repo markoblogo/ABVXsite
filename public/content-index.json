@@ -11886,6 +11886,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "ChatGPT vs Claude vs Gemini vs Grok | Who Can Stop the Louvre Heist?",
+      "summary": "Four AI models were tasked with protecting the Louvre during a simulated jewelry heist. Here's how each one responded. GPT-6.3 Astra Immediately locked down the entire museum. Claude Was more concerned about the thieves ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/QTrjAiIIj2M",
+      "publishedAt": "2026-12-28T17:05:55.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=QTrjAiIIj2M"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "ChatGPT Wanted to Call the Cops on Santa. What Did the Other AIs Do?",
       "summary": "What happens when four AI agents watch the same Santa Claus video and think it’s a live home security feed? In a Christmas experiment, creator @0xMfox gave ChatGPT, Claude, Gemini and Grok a home video from Christmas Eve",
       "canonicalUrl": "https://abvx.xyz/writing/videos/eU9Xc_2k164",
@@ -13913,7 +13936,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T17:10:38.182Z",
+      "updatedAt": "2026-12-28T17:36:32.514Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20729,6 +20752,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=UDa-NTgEB7M"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Hundreds of AI Robots and Futuristic Gadgets at Shenzhen’s AICT 2026",
+      "summary": "A glimpse into the future of everyday life from the AICT exhibition in Shenzhen, China. Product director and AI enthusiast Kostya Ivanov captured hundreds of robots, intelligent gadgets and consumer devices that look lik",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/xQOaQWq5iko",
+      "publishedAt": "2026-12-28T17:26:34.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=xQOaQWq5iko"
         }
       ],
       "related": []

@@ -14005,7 +14005,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T21:21:21.758Z",
+      "updatedAt": "2026-12-28T21:50:27.907Z",
       "tags": [],
       "links": [],
       "related": []
@@ -37142,6 +37142,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=i-kJyej6Izc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "ZERO CENSUS — The Squad | Episode 5 · Sci-Fi Short Film",
+      "summary": "Rae can’t see the door. Mira can barely stand. They have eight seconds to get through the airlock together. Jun remembers reaching for a hand. She also remembers being the one who caught it. Before her own deployment, sh",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/riRFRXn_eD8",
+      "publishedAt": "2026-12-28T21:31:36.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=riRFRXn_eD8"
         }
       ],
       "related": []

@@ -10489,6 +10489,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can a Beach Ball Fix a Sci-Fi Shot? | Making ZERO CENSUS",
+      "summary": "A beach ball helped us light a steel floor in a science fiction film. We kept the ripples, lost the ball and almost flooded the room. Watch the two doors at the start. In one version, the squad looks like it might need a",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/1xSyijtAoRs",
+      "publishedAt": "2026-12-28T15:41:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=1xSyijtAoRs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can a Browser Sound Like a Grand Piano? We Played an Original Piece",
       "summary": "Can a browser make a convincing concert grand without playing back recordings of a piano? Put on headphones for a six-note listening test, then hear Copper Rain, an original eight-bar piece played by the simulator. Try t",
       "canonicalUrl": "https://abvx.xyz/writing/videos/QqDKvViS0e4",
@@ -13867,7 +13890,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T08:17:46.046Z",
+      "updatedAt": "2026-12-28T15:50:10.768Z",
       "tags": [],
       "links": [],
       "related": []

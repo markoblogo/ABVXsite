@@ -13982,7 +13982,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T18:13:37.624Z",
+      "updatedAt": "2026-12-28T19:50:57.295Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20237,6 +20237,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=47LszRzAgU8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How Far Behind Is Laptop AI? 5 Months for Code, 28.5 for Facts",
+      "summary": "How far behind is the AI that fits on a laptop? Epoch AI found a gap of five months on one coding test and 28.5 months on a test of factual recall. The difference matters if you use the same local assistant to write a sc",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/CHDegUXsARA",
+      "publishedAt": "2026-12-28T19:37:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=CHDegUXsARA"
         }
       ],
       "related": []

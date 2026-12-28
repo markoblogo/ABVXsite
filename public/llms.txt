@@ -261,6 +261,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/1Pm76_Cmkdw
   Summary: ByteDance Seedance 2.6 versus Meta Muse Video 2. Two advanced AI video generation models, tested using exactly the same prompt. This side-by-side comparison allows you to evaluate how differently each model interprets th
 
+- GTA VI by Drone: LeonidaFPV vs GTA V and San Andreas
+  URL: https://abvx.xyz/writing/videos/1sYNIwgA9YY
+  Summary: A dirt track flips overhead in about a second. The pilot is still standing next to a parked car. LeonidaFPV turns GTA VI into a first-person drone playground, and that roll gave us a surprisingly difficult question. How
+
 - Monody AI DAW: Transform Songs Into Editable MIDI and Audio Stems
   URL: https://abvx.xyz/writing/videos/1uhFkuWgwsU
   Summary: Monody, an AI-powered digital audio workstation for Windows and macOS, introduces a new feature for reconstructing existing songs as editable multitrack projects. Instead of simply separating audio into stems, Monody con

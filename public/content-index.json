@@ -14005,7 +14005,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T22:11:16.451Z",
+      "updatedAt": "2026-12-28T22:38:34.436Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19194,6 +19194,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=f4FOeK8bSvk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GTA VI by Drone: LeonidaFPV vs GTA V and San Andreas",
+      "summary": "A dirt track flips overhead in about a second. The pilot is still standing next to a parked car. LeonidaFPV turns GTA VI into a first-person drone playground, and that roll gave us a surprisingly difficult question. How ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/1sYNIwgA9YY",
+      "publishedAt": "2026-12-28T22:22:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=1sYNIwgA9YY"
         }
       ],
       "related": []

@@ -97,6 +97,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/_ziZIZ9nj0w
   Summary: I opened creative developer Bruno Simon’s portfolio and ended up driving across the sea. This interactive browser world has roads, obstacles, playful objects and plenty of places to explore. In my recording, the keyboard
 
+- Claude Opus 5.6 Created 936,000 Hairs and 2,660 Feathers in Blender
+  URL: https://abvx.xyz/writing/videos/-1gEjNM6vbA
+  Summary: I honestly thought realistic hair, fur and feathers would keep 3D artists ahead of AI for a little longer. Apparently not. Claude Opus 5.6 created this incredibly detailed 3D model inside Blender, reportedly requiring ju
+
 - How OpenAI Astra Tracked a Tennis Ball in 3D With One Camera
   URL: https://abvx.xyz/writing/videos/-1UOQQg06EQ
   Summary: How can one camera tell you how high a tennis ball cleared the net? OpenAI gave GPT-6.3 Astra a single view of a synthetic rally. We built a 3D court to show why two very different shots can look identical from behind th

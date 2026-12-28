@@ -12001,6 +12001,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude + NVIDIA Warp + Blender | 5 Million Particles in Just 19 Minutes",
+      "summary": "What happens when AI coding agents start building their own physics engines for individual VFX shots? NVIDIA Warp is an open-source Python framework that uses JIT compilation to transform Python functions into optimized ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/FXRQywMn1so",
+      "publishedAt": "2026-12-28T16:15:10.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=FXRQywMn1so"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude 3D Builds Turns Your Ideas Into Real 3D-Printable Objects",
       "summary": "Anthropic has introduced Claude 3D Builds, a built-in 3D design tool that turns text descriptions, photographs, sketches and CAD files into physical objects you can manufacture and assemble. Everything happens directly i",
       "canonicalUrl": "https://abvx.xyz/writing/videos/vVW3MLWdvgw",
@@ -13890,7 +13913,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T15:50:10.768Z",
+      "updatedAt": "2026-12-28T16:36:45.371Z",
       "tags": [],
       "links": [],
       "related": []
@@ -27060,6 +27083,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=nqcI4COtP8c"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "PPK Play Tested | Can a Browser Synth Keep Up With Violin and Piano?",
+      "summary": "Can a browser synth hold its own alongside a violin and a grand piano? We took six notes through three sounds in PPK Play, changed one filter setting, then wrote a piece around the sound we liked best. Jump to 01:52 for ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/H6aPEJR-CK0",
+      "publishedAt": "2026-12-28T16:17:34.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=H6aPEJR-CK0"
         }
       ],
       "related": []

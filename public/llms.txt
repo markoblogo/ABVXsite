@@ -1481,6 +1481,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/fXdkp8TxEJQ
   Summary: OpenAI has unveiled GPT-Ada, a new frontier AI model available through its invitation-only Voyager program. Designed to tackle complex engineering, scientific and creative challenges, GPT-Ada has already demonstrated som
 
+- Claude + NVIDIA Warp + Blender | 5 Million Particles in Just 19 Minutes
+  URL: https://abvx.xyz/writing/videos/FXRQywMn1so
+  Summary: What happens when AI coding agents start building their own physics engines for individual VFX shots? NVIDIA Warp is an open-source Python framework that uses JIT compilation to transform Python functions into optimized
+
 - FREEFALL | OpenAI Sound and Codex Create a Cinematic Audio Experience
   URL: https://abvx.xyz/writing/videos/FYdUmNaWeUo
   Summary: FREEFALL is a 90-second cinematic audio demonstration by Alex Patrascu, founder of Massive Studios, created using OpenAI's new Sound model and Codex. The production features 14 scenes combining: • Cinematic sound design
@@ -1672,6 +1676,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Vidu S3 Released: Real-Time 1080p AI Avatars, Open Weights and Serious Restrictions
   URL: https://abvx.xyz/writing/videos/H4MBKYqX5BM
   Summary: In a rather unexpected move, Chinese AI company ShengShu Technology has released the model weights for Vidu S3, a family of AI models capable of generating interactive talking avatars and editing video streams in real ti
+
+- PPK Play Tested | Can a Browser Synth Keep Up With Violin and Piano?
+  URL: https://abvx.xyz/writing/videos/H6aPEJR-CK0
+  Summary: Can a browser synth hold its own alongside a violin and a grand piano? We took six notes through three sounds in PPK Play, changed one filter setting, then wrote a piece around the sound we liked best. Jump to 01:52 for
 
 - Agri-Commodity Brokerage | A Practical Guide to Grains & Oilseeds Markets
   URL: https://abvx.xyz/writing/videos/H6l1leVo34A

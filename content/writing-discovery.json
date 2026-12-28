@@ -13044,6 +13044,17 @@
     },
     {
       "source": "youtube",
+      "title": "A 7-Year-Old Built This Game in 15 Minutes Using Claude AI on an iPad",
+      "url": "https://www.youtube.com/watch?v=uCZ--JBIfVo",
+      "publishedAt": "2026-12-28T21:06:44.000Z",
+      "excerpt": "Two years ago, building our first game took two days and a lot of debugging. Yesterday, my seven-year-old son built a new one in just 15 minutes while lying in a hotel room with an iPad. Claude handled the code, music, v",
+      "coverImage": "https://i.ytimg.com/vi/uCZ--JBIfVo/hqdefault.jpg",
+      "videoDescription": "Two years ago, building our first game took two days and a lot of debugging.\n\nYesterday, my seven-year-old son built a new one in just 15 minutes while lying in a hotel room with an iPad.\n\nClaude handled the code, music, video, voice and other assets.\n\nIt's obviously no GTA 6, but I'd argue it's more entertaining than many games on Roblox. He's already spent three hours playing it himself.\n\nSandbox Toy Factory is surprisingly complex under the hood.\n\n• Permanent upgrades\n• Prestige mechanics\n• A dynamic economy\n• Three different gameplay systems for wooden, plastic and plush toys\n• Upgradeable tools\n• A collectible toy index\n\nMy only contribution was helping connect GitHub and configure DNS for deployment.\n\nWhat fascinates me most is that he enjoys making games just as much as playing them.\n\nThe bigger story here is what happens to the gaming industry when millions of people can turn their ideas into playable experiences almost instantly.\n\nImagine 1,000 times more games being created and 50 times more genuinely good ideas making it into production.\n\nWhat happens to game prices, intellectual property and traditional development studios when making your own game becomes as accessible as playing one?\n\nPlay Sandbox Toy Factory:\nhttps://sandbox-toy-factory.credentia.workers.dev/\n\n#ClaudeAI #VibeCoding #AIGameDev #GameDevelopment #iPad #Roblox #FutureOfGaming #AICoding",
+      "addedAt": "2026-12-28T21:21:21.758Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Humans Found a New Way to Argue With Self-Driving Cars #robotaxi #selfdriving",
       "url": "https://www.youtube.com/watch?v=UDa-NTgEB7M",
       "publishedAt": "2026-11-13T12:31:54.000Z",

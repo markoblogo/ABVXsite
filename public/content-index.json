@@ -7775,6 +7775,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "A 7-Year-Old Built This Game in 15 Minutes Using Claude AI on an iPad",
+      "summary": "Two years ago, building our first game took two days and a lot of debugging. Yesterday, my seven-year-old son built a new one in just 15 minutes while lying in a hotel room with an iPad. Claude handled the code, music, v",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/uCZ--JBIfVo",
+      "publishedAt": "2026-12-28T21:06:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=uCZ--JBIfVo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "A Bear Breaks Into a House | ChatGPT vs Claude vs Grok vs Gemini",
       "summary": "Four leading AI models were shown the same security camera footage and told it was a live feed. A bear walks into a house, takes over the kitchen and eventually starts playing the piano. Their reactions couldn't have bee",
       "canonicalUrl": "https://abvx.xyz/writing/videos/s_pFFtkQUs4",
@@ -13982,7 +14005,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T21:09:55.912Z",
+      "updatedAt": "2026-12-28T21:21:21.758Z",
       "tags": [],
       "links": [],
       "related": []

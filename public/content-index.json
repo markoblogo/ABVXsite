@@ -11637,6 +11637,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can YouTube Demonetize a Series? We Tested 4 of Our Own Videos",
+      "summary": "Four of our YouTube videos end with almost exactly the same 29 frames. When creators started reporting that their channels had lost monetization for repetitive content, we had a very practical question. Should we retire ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/P5oGlwTgEV4",
+      "publishedAt": "2026-12-28T23:31:53.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=P5oGlwTgEV4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "CapCut Is Coming to ChatGPT! AI Video Editing Just Got Interesting",
       "summary": "Apparently, CapCut couldn't just sit back and watch creators automate their video editing workflows with Claude Code and DaVinci Resolve. So now CapCut is coming directly to ChatGPT. Announced at CapCut World LA on Octob",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ppz1g7gRDds",
@@ -14005,7 +14028,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T23:10:02.893Z",
+      "updatedAt": "2026-12-28T23:37:15.313Z",
       "tags": [],
       "links": [],
       "related": []

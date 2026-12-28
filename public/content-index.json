@@ -11794,6 +11794,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "ChatGPT vs Claude vs Gemini vs Grok | Who Actually Broke the Vase?",
+      "summary": "Four AI models were shown footage of a husky sitting next to a broken vase. There was just one catch. The first two seconds of the video had been removed. GPT-6.3 Astra found the dog guilty with 94% confidence. Claude im",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/_nAJocIPm9E",
+      "publishedAt": "2026-12-28T03:53:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=_nAJocIPm9E"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "ChatGPT Wanted to Call the Cops on Santa. What Did the Other AIs Do?",
       "summary": "What happens when four AI agents watch the same Santa Claus video and think it’s a live home security feed? In a Christmas experiment, creator @0xMfox gave ChatGPT, Claude, Gemini and Grok a home video from Christmas Eve",
       "canonicalUrl": "https://abvx.xyz/writing/videos/eU9Xc_2k164",
@@ -13798,7 +13821,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T03:50:33.969Z",
+      "updatedAt": "2026-12-28T04:15:52.924Z",
       "tags": [],
       "links": [],
       "related": []
@@ -36396,6 +36419,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=yYEv0vRNTM4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "xQc Built a Virtual Office for AI Agents and Immediately Became a Dictator",
+      "summary": "xQc turned AI agent management into a video game and immediately became the world's worst virtual boss. He built a virtual office, assigned AI employees to individual rooms and started personally inspecting their work, y",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/nSFzKa_uxjo",
+      "publishedAt": "2026-12-28T04:05:23.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=nSFzKa_uxjo"
         }
       ],
       "related": []

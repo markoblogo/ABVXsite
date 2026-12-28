@@ -73,6 +73,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/_kzkJ6FKM28
   Summary: What if you could turn a random Instagram Reel into an entire ambient music track in just 12 minutes? Here's the experiment. I found a video of a musician creating strange, atmospheric sounds using everyday electrical de
 
+- ChatGPT vs Claude vs Gemini vs Grok | Who Actually Broke the Vase?
+  URL: https://abvx.xyz/writing/videos/_nAJocIPm9E
+  Summary: Four AI models were shown footage of a husky sitting next to a broken vase. There was just one catch. The first two seconds of the video had been removed. GPT-6.3 Astra found the dog guilty with 94% confidence. Claude im
+
 - Will Your Codex Limit Last Until Friday? A Switchyard Forecast Test
   URL: https://abvx.xyz/writing/videos/_TVA9MXywFU
   Summary: Will 40% of your Codex limit last until Friday? We ran Switchyard’s forecast code with two fictional projects. One gets to Friday with room to spare. The other runs out on Wednesday night. Both start with exactly the sam
@@ -2676,6 +2680,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Blender vs Physika: Which Engine Throws a Block Farther?
   URL: https://abvx.xyz/writing/videos/Ns_p8FI8r5s
   Summary: A 65 kg ball drops onto a wall of 90 loose blocks. In Blender, the ball bounces higher. In Physika, one block ends up more than nine meters from where it started. But the first difference between the two simulations show
+
+- xQc Built a Virtual Office for AI Agents and Immediately Became a Dictator
+  URL: https://abvx.xyz/writing/videos/nSFzKa_uxjo
+  Summary: xQc turned AI agent management into a video game and immediately became the world's worst virtual boss. He built a virtual office, assigned AI employees to individual rooms and started personally inspecting their work, y
 
 - Can Two Browsers Render the Same Frame Together?
   URL: https://abvx.xyz/writing/videos/ntIaUz0Jwks

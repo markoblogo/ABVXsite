@@ -10852,6 +10852,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Can an AI Agent Edit Just the Cello? | Music Lab × Retake",
+      "summary": "Can an AI agent give the cello a better line without touching the piano or violin? We tried it on Copper Rain, our original browser duet. Listen to the two takes at 01:28, or jump to 01:59 for the complete piano, violin ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MWbL2B3ZaUo",
+      "publishedAt": "2026-12-29T00:31:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MWbL2B3ZaUo"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "writing",
       "section": "writing",
       "ecosystem": "Writing",
@@ -14028,7 +14051,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-28T23:37:15.313Z",
+      "updatedAt": "2026-12-29T00:33:18.445Z",
       "tags": [],
       "links": [],
       "related": []
@@ -34545,6 +34568,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=hbti2kXL4xA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Vaybolet’s New Year Update: A Flying Carpet, 125 Easter Eggs and Photo Mode",
+      "summary": "“Dad, don’t vibe code!” That’s what the first billboard told me when I took a flying carpet out for New Year’s. I went back to photograph it and discovered a very good reason to frame the picture before pressing the shut",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Cyp54-FdJq8",
+      "publishedAt": "2026-12-28T23:55:36.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Cyp54-FdJq8"
         }
       ],
       "related": []

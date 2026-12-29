@@ -3737,6 +3737,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/UDa-NTgEB7M
   Summary: When a robotaxi parks in the wrong place, there's no driver to yell at. So these guys found another solution: show the AI a STOP sign directly in front of its cameras. And the car appears to back away like it's seen a gh
 
+- CutBay AI Review: Why Fixing a Chart Cost More Than Starting Over
+  URL: https://abvx.xyz/writing/videos/uDRKQtOx8v8
+  Summary: Fixing a seven-second chart in CutBay cost more credits than asking the AI video agent to start over. And when we exported the new animation, the bottom of the number 3 was still missing. We put CutBay up against a local
+
 - DeepSeek Creator Mode: Build Your Own AI Agent Interface Just by Prompting
   URL: https://abvx.xyz/writing/videos/uDYjI2-QvpQ
   Summary: What if your AI assistant could redesign its own interface whenever you wanted? Not just change the colors. Actually build new tools, install them as plugins, and integrate them directly into the application. Meet Creato

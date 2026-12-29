@@ -14097,7 +14097,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T14:12:10.359Z",
+      "updatedAt": "2026-12-29T15:50:12.569Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14397,6 +14397,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=gzJKkAVAZsM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "CutBay AI Review: Why Fixing a Chart Cost More Than Starting Over",
+      "summary": "Fixing a seven-second chart in CutBay cost more credits than asking the AI video agent to start over. And when we exported the new animation, the bottom of the number 3 was still missing. We put CutBay up against a local",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/uDRKQtOx8v8",
+      "publishedAt": "2026-12-29T15:31:23.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=uDRKQtOx8v8"
         }
       ],
       "related": []

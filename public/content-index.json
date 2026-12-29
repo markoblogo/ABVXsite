@@ -11522,6 +11522,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Spot an 8-Frame VFX Trick? OpenGame GUI & NVIDIA Warp in ZERO",
+      "summary": "Watch the thumb. You have eight frames to spot the instant a prosthetic arm locks into place. Then watch the floor under the market gate. Would you have noticed the dust if we hadn't told you where to look? We took two s",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-p5h8RkG0xg",
+      "publishedAt": "2026-12-29T00:58:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-p5h8RkG0xg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Spot What Changed in Evidence Required? #IndieHorror #SpotTheDifference #HorrorGame",
       "summary": "Can you spot what changed in the kitchen? Evidence Required is a free browser horror game where you’re on vacation, someone has been in your house, and the police want five pieces of evidence. All you have are six securi",
       "canonicalUrl": "https://abvx.xyz/writing/videos/GHU1xfbbZh4",
@@ -14051,7 +14074,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T00:33:18.445Z",
+      "updatedAt": "2026-12-29T01:31:18.229Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21051,6 +21074,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=sL87UJN54t8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Asked a Calculator AI What 2 + 2 Is. It Had Questions. | USTM-1",
+      "summary": "Ask a calculator what two plus two is and you expect a number. Ask the tiny chatbot running on it and you might get a question back. We tried six ways of typing the same sum. We got four different replies, and none of th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/wQ9TKB1iPzk",
+      "publishedAt": "2026-12-29T01:19:04.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=wQ9TKB1iPzk"
         }
       ],
       "related": []

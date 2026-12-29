@@ -157,6 +157,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/-o4L46K5Wgs
   Summary: This is what the future of human-computer interaction could look like. On December 14, 2026, OpenAI officially introduced Skydive, a new interface that allows ChatGPT to operate your computer in real time through voice a
 
+- Can You Spot an 8-Frame VFX Trick? OpenGame GUI & NVIDIA Warp in ZERO
+  URL: https://abvx.xyz/writing/videos/-p5h8RkG0xg
+  Summary: Watch the thumb. You have eight frames to spot the instant a prosthetic arm locks into place. Then watch the floor under the market gate. Would you have noticed the dust if we hadn't told you where to look? We took two s
+
 - Hermes Agent v0.23: Images Now Render Directly in Your Terminal!
   URL: https://abvx.xyz/writing/videos/-VfmvCVWkSs
   Summary: Well, I guess it's time to uninstall Hermes Desktop and move back into the terminal. Hermes Agent v0.23.0 just added native inline image rendering. And honestly, this is exactly the kind of small improvement that makes t
@@ -4068,6 +4072,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Reverse Tetris Where You Sabotage the AI | Music Game Gameplay
   URL: https://abvx.xyz/writing/videos/wPIyeBYJZbQ
   Summary: The AI builds. You break. SIRTET flips the falling-block puzzle: the machine tries to clear rows, while you move and rotate pieces to bury it. Play SIRTET on desktop: https://playmcp.io/g/g_hxx3yDS0 This gameplay overvie
+
+- I Asked a Calculator AI What 2 + 2 Is. It Had Questions. | USTM-1
+  URL: https://abvx.xyz/writing/videos/wQ9TKB1iPzk
+  Summary: Ask a calculator what two plus two is and you expect a number. Ask the tiny chatbot running on it and you might get a question back. We tried six ways of typing the same sum. We got four different replies, and none of th
 
 - Game-Anything: Turn Any Learning Topic Into a Playable Browser Game with AI
   URL: https://abvx.xyz/writing/videos/WqjyQsIzono

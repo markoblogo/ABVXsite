@@ -2395,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!xsTd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69d8e6ff-86f9-474a-831b-0441e3fbb95f_1280x720.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2875,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!klIR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7befe784-b93f-46d4-b303-87798651bb6f_1920x1080.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!xsTd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69d8e6ff-86f9-474a-831b-0441e3fbb95f_1280x720.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -2978,6 +2978,16 @@
       "coverImage": "https://substackcdn.com/image/fetch/$s_!2Ex5!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49735011-11b3-4fd2-a7de-f40dcd2a37c4_1536x1024.png",
       "addedAt": "2026-09-23T15:09:15.000Z",
       "addedAtBasis": "legacy-source"
+    },
+    {
+      "source": "substack",
+      "title": "The Sound of a Change | Beyond the Render #5",
+      "url": "https://abvx.substack.com/p/the-sound-of-a-change-beyond-the",
+      "publishedAt": "2026-12-29T01:55:38.000Z",
+      "excerpt": "I’d like to try a little listening test. Start at 00:33. Let both takes play, then pause at 00:50. Which instrument caught your ear? Mine went straight to the high notes. Three seconds of complete silence At 01:44, you’l",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!xsTd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69d8e6ff-86f9-474a-831b-0441e3fbb95f_1280x720.png",
+      "addedAt": "2026-12-29T01:59:55.159Z",
+      "addedAtBasis": "observed"
     },
     {
       "source": "substack",
@@ -6758,6 +6768,17 @@
       "coverImage": "https://i.ytimg.com/vi/f_qFpZGfFq8/hqdefault.jpg",
       "videoDescription": "Can Klap find a moment that works as a short on its own? I tested the AI clipping tool on two Framewright productions: an AllWeb3 explainer and the fictional BuyMore shopping film.\n\nSee how Klap suggested a standalone idea from AllWeb3, how a caption preset transferred between projects, and how I trimmed, reframed and finished the BuyMore clip with my own title, logo and cutaway. The video identifies the features listed by Klap separately from the workflows demonstrated here.\n\nTry Klap: https://klap.app?via=anton-biletskyi-volokh\nThis is an affiliate link, and I may earn a commission if you subscribe. Klap provided trial access for the review.\n\n00:00 What Klap does\n00:14 Feature overview\n00:40 AllWeb3: finding a standalone idea\n00:59 Reusing a caption style\n01:17 BuyMore: trimming and reframing\n01:37 Title, logo and cutaway\n01:55 A first project to try\n\n#Klap #AIVideoEditing #CreatorTools",
       "addedAt": "2026-11-20T22:21:12.287Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Can You Hear What the AI Changed? | Beyond the Render #5",
+      "url": "https://www.youtube.com/watch?v=F-nacy3qG2s",
+      "publishedAt": "2026-12-29T01:51:12.000Z",
+      "excerpt": "Can you tell which instrument an AI agent changed? Listen at 00:33 and 00:43 with the volume left exactly where it is. Seven seconds each, the same stretch of music, one edit. Pause at 00:50 and pick a player before you ",
+      "coverImage": "https://i.ytimg.com/vi/F-nacy3qG2s/hqdefault.jpg",
+      "videoDescription": "Can you tell which instrument an AI agent changed? Listen at 00:33 and 00:43 with the volume left exactly where it is. Seven seconds each, the same stretch of music, one edit. Pause at 00:50 and pick a player before you read the rest.\n\nThis is Beyond the Render, the Framewright studio podcast. I’m Anton Biletskiy-Volokh. This week I’m handing the controls to my co-host after the opening listening test.\n\nThe three seconds of silence at 01:47 are intentional.\n\n00:00 The Sound of a Change\n01:33 The missing piano\n02:34 ZERO CENSUS V — The Squad\n03:25 Follow the crumbs\n04:21 A question mark\n05:07 Velvet Static — Meet Ivo Vale\n06:13 One more listen\n\nTHE FIRST LISTEN\n\nCopper Rain started as a duet for violin and grand piano. We came back to the piece with a cello and a very small request for an agent in Retake. In two bars, replace two sustained cello notes with a short answer to the violin. Leave the other players alone.\n\nThe new line has eight notes. I knew that before I pressed play. Even so, I found myself following the high part. There’s a funny difference between the player whose part you notice and the player whose part actually moved.\n\nAt 01:03 you’ll hear an odd little performance that nobody played. We lined up the two takes and subtracted the first from the second. Anything exactly the same in both drops out. What’s left has traces of both cello lines. You can compare the old part on its own at 01:19 with the replacement at 01:27.\n\nHOW TO MAKE A PIANO DISAPPEAR\n\nWe compared the original samples before the sound went through a podcast encoder. At 48,000 sample frames per second, even a tiny slip in timing can leave something audible behind when you subtract two recordings.\n\nWe checked the piano and violin separately. Both matched sample for sample. The cello first differed about 10.45 seconds into the original piece. The two versions share the opening note of the phrase, so the first audible difference comes later than you might guess from looking at the edit.\n\nZERO CENSUS V — THE SQUAD\n\nAt 02:54, hear Rae and Mira in the hospital after the evacuation. Mira reaches for a memory of breakfast.\n\nIn our ZERO CENSUS episode The Squad, two people sitting across from each other exchange steel trays. Watch the crumbs on the left tray.\n\nOn the first pass, the hands looked convincing. As the rims crossed, an extra divider appeared in the metal. The trays came apart and the crumbs ended up on the side where they started.\n\nWe saved less than a second of the generated take and went back to the drawings we’d used to plan it. Five panels carry the exchange through the tricky part. In the finished scene the whole gesture takes about three seconds. Now we have a simple question to ask before we make another shot like that. What detail should you be able to follow from one side of the frame to the other?\n\nTHE TINIEST EDIT\n\nA developer put a small chatbot on a Casio graphing calculator. We ran the project’s engine locally on a Mac and tried asking for the same sum six ways. We cleared the conversation between attempts. Adding a single question mark changed the reply from a scolding to a question.\n\nSix inputs gave us four distinct answers. None gave us four. The training notes explain why we’re cautious about drawing conclusions from that result. The author wanted a character who would dodge maths questions.\n\nVELVET STATIC\n\nOur new music podcast broadcasts from the world of ZERO. Ivo Vale collects Earth records. In The Loom and the Great Synthesizer, he tells a story about a spaceship powered by Detroit techno. At 05:41, hear him try to make us feel airborne with Air Keys.\n\nAt 06:37 the trio comes back. Follow the low part this time. Would you keep the long notes or the answer to the violin? Tell us which instrument you picked on the first listen, too.\n\nWATCH THE EPISODES\n\nGrand piano https://youtu.be/QqDKvViS0e4\nViolin and piano https://youtu.be/WyWtOtXY0b4\nRetake trio https://youtu.be/MWbL2B3ZaUo\nThe Squad https://youtu.be/riRFRXn_eD8\nMaking The Squad https://youtu.be/ZfVmMs9e9aA\nCalculator chatbot https://youtu.be/wQ9TKB1iPzk\nVelvet Static trailer https://youtu.be/6zRSGlPbufE\nVelvet Static 001 https://youtu.be/qqhlIK4sIcs\nAir Keys https://youtu.be/IPoopsBGTIg\nBeyond the Render 04 https://youtu.be/WCnlzTk1sr8\n\nZERO CENSUS https://www.youtube.com/playlist?list=PLC62MEgvyzvs\nVelvet Static https://www.youtube.com/playlist?list=PLGOFyQCwzY9g\nRetake https://github.com/nodetool-ai/retake\nFramewright https://markoblogo.github.io/framewright/\n\nHosted by Anton Biletskiy-Volokh and a synthetic co-host. Both studio voices are generated locally. Anton’s voice is based on his own recordings. Music includes Copper Rain, Air Keys and Ethereal Void. Calculator demo by the developer. Photo via GIGAZINE.",
+      "addedAt": "2026-12-29T01:59:55.159Z",
       "addedAtBasis": "observed"
     },
     {

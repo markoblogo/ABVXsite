@@ -7349,6 +7349,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "18 Million Lines of Lean — What Is MIT Checking in the Langlands Proof Claim?",
+      "summary": "Open Challenge.lean at line 37,775 and you’ll find a theorem ending with the word “sorry”. How can a project containing more than 18 million lines of Lean code make extraordinary claims about the Langlands program and le",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/msokr9HYpaw",
+      "publishedAt": "2026-12-29T22:46:55.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=msokr9HYpaw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "20-Minute Easy Run | Return to Running | RUN//SIGNAL M01: The First Relay",
       "summary": "Your first mission starts inside the protected perimeter of Haven Nine. You have 20 minutes, five shelters, and one dispatcher on the radio. RUN//SIGNAL is an audio-first sci-fi running series. Each workout is a mission ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/XYRVeefj6aM",
@@ -14212,7 +14235,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T22:36:37.333Z",
+      "updatedAt": "2026-12-29T22:50:13.127Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23404,6 +23427,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=MFfITa0mjjs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "MAGI-2 in 2 Bits: From 352p to 60 FPS in Just 11 Minutes",
+      "summary": "The 482-billion-parameter MAGI-2 video generation model has been compressed to just 2-bit weights, making local generation possible on consumer hardware. This experiment combines aggressive quantization, expert caching, ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/7QG9YZ9mXZc",
+      "publishedAt": "2026-12-29T22:43:37.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=7QG9YZ9mXZc"
         }
       ],
       "related": []

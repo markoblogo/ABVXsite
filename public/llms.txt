@@ -685,6 +685,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/7PfE3I-LjSM
   Summary: OpenAI added audio generation to ChatGPT and Codex. The built-in Sound plugin can create and layer stereo sound effects, background ambience, instrumental music, and synthetic speech for games, videos, and animations. Th
 
+- MAGI-2 in 2 Bits: From 352p to 60 FPS in Just 11 Minutes
+  URL: https://abvx.xyz/writing/videos/7QG9YZ9mXZc
+  Summary: The 482-billion-parameter MAGI-2 video generation model has been compressed to just 2-bit weights, making local generation possible on consumer hardware. This experiment combines aggressive quantization, expert caching,
+
 - Why Subtitles Go Out of Sync After a Cut | FilmCraft & Parakeet MLX
   URL: https://abvx.xyz/writing/videos/7QGfC0fhTts
   Summary: Why do subtitles go out of sync after a cut, even when the words are correct? We remove 0.8 seconds from an original 20-second clip, then compare native caption sync in FilmCraft with rebuilding subtitles from the final
@@ -2564,6 +2568,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Yumina: Open-Source AI Game Engine with 2D Character Animation, Comfy Cloud & MCP
   URL: https://abvx.xyz/writing/videos/MrsHezVTFhI
   Summary: What if you could turn a single image into an interactive animated character that breathes, blinks, follows your cursor, changes facial expressions, and responds to events in real time? Yumina is an open-source AI game e
+
+- 18 Million Lines of Lean — What Is MIT Checking in the Langlands Proof Claim?
+  URL: https://abvx.xyz/writing/videos/msokr9HYpaw
+  Summary: Open Challenge.lean at line 37,775 and you’ll find a theorem ending with the word “sorry”. How can a project containing more than 18 million lines of Lean code make extraordinary claims about the Langlands program and le
 
 - ChatGPT Images 2.6: I Tested AI GIFs Up to 256 Frames! Plus a Big Update on Real Faces
   URL: https://abvx.xyz/writing/videos/msQXaBAvh1g

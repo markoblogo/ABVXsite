@@ -3141,6 +3141,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/pxvPatcIsg8
   Summary: Can automatic video editing remove the pauses without keeping the wrong take? We tested MakeMyClip 0.7.0 and auto-editor on one controlled English recording, then checked an editable graphics workflow in a retained local
 
+- Claude Opus Turned a Hand-Drawn Sketch Into a 132-Part Watch
+  URL: https://abvx.xyz/writing/videos/PzdBBsYFkIQ
+  Summary: A watch designer gave Claude Opus a simple hand-drawn sketch on a piece of paper. The result was a detailed 3D watch design consisting of 132 individual components. The demonstration shows how AI can interpret a rough co
+
 - Even Begging Got Automated #Robots #AI #Automation
   URL: https://abvx.xyz/writing/videos/PZkZhRppxno
   Summary: If robots and AI take your job, begging might sound like a backup plan. Then you see this robot. Even Plan B has been automated. And it takes contactless. A quick robotics comedy edit built around an actual clip: a human

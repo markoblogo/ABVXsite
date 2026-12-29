@@ -2395,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!xsTd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69d8e6ff-86f9-474a-831b-0441e3fbb95f_1280x720.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2875,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!xsTd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69d8e6ff-86f9-474a-831b-0441e3fbb95f_1280x720.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -11531,6 +11531,17 @@
       "coverImage": "https://i.ytimg.com/vi/pxvPatcIsg8/hqdefault.jpg",
       "videoDescription": "Can automatic video editing remove the pauses without keeping the wrong take? We tested MakeMyClip 0.7.0 and auto-editor on one controlled English recording, then checked an editable graphics workflow in a retained local build of OpenMotion.\n\nThe 42.97-second recording contains a false start, a clean retake, meaningful pauses and deliberate emphasis. MakeMyClip removed 11 pauses and produced a 28.72-second edit, but its retake command found no ranges to remove. The false start stayed. You can hear the actual exported audio in this video, with no music over the evidence.\n\nThis is one bounded test, not a verdict on every recording. The Kdenlive project export worked; its graphical editing round trip is still unverified. OpenMotion footage uses the retained local fcbaa2b build, not the current cloud service. The test recording and narration use synthetic voices.\n\n00:00 Shorter—but better?\n00:17 What should stay in the edit\n00:33 Listen to the actual automatic result\n00:53 Comparison and editable graphics\n01:16 The handoff and boundary checks\n01:34 What to check before accepting a cut\n\nTools and source versions:\nMakeMyClip 0.7.0: https://github.com/MakeMyClip/editor/releases/tag/v0.7.0\nAuto-editor 31.9.0: https://github.com/WyattBlue/auto-editor/releases/tag/31.9.0\nOpenMotion: https://github.com/nexu-io/openmotion\nFramewright: https://github.com/markoblogo/framewright\n\nIllustrative footage and photograph: Ludovic Delot (Pexels 15517230), Vlada Karpovich (Pexels 5271737), Josh Sorenson (Pexels 19554896). These are working-environment illustrations, not recordings of the tests or endorsements. Real software captures and controlled source audio were recorded for this test. Original locally composed soundtrack.",
       "addedAt": "2026-12-08T17:11:29.493Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Claude Opus Turned a Hand-Drawn Sketch Into a 132-Part Watch",
+      "url": "https://www.youtube.com/watch?v=PzdBBsYFkIQ",
+      "publishedAt": "2026-12-29T21:39:11.000Z",
+      "excerpt": "A watch designer gave Claude Opus a simple hand-drawn sketch on a piece of paper. The result was a detailed 3D watch design consisting of 132 individual components. The demonstration shows how AI can interpret a rough co",
+      "coverImage": "https://i.ytimg.com/vi/PzdBBsYFkIQ/hqdefault.jpg",
+      "videoDescription": "A watch designer gave Claude Opus a simple hand-drawn sketch on a piece of paper. The result was a detailed 3D watch design consisting of 132 individual components.\n\nThe demonstration shows how AI can interpret a rough concept and translate it into a complex mechanical assembly.\n\nWhile the demo has been adapted for visual clarity, it offers a fascinating glimpse into the future of AI-assisted engineering, industrial design and mechanical watchmaking.\n\nThe design would still require engineering validation before manufacturing.\n\nFrom a pen and paper to a detailed digital prototype.\n\nApparently, AI is working hard to make sure everyone can afford a Rolex.\n\n#ClaudeOpus #Anthropic #AIDesign #Watchmaking #3DModeling #MechanicalEngineering #CAD #AI",
+      "addedAt": "2026-12-29T21:50:08.985Z",
       "addedAtBasis": "observed"
     },
     {

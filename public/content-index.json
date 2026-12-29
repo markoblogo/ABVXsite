@@ -13703,6 +13703,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Opus Turned a Hand-Drawn Sketch Into a 132-Part Watch",
+      "summary": "A watch designer gave Claude Opus a simple hand-drawn sketch on a piece of paper. The result was a detailed 3D watch design consisting of 132 individual components. The demonstration shows how AI can interpret a rough co",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/PzdBBsYFkIQ",
+      "publishedAt": "2026-12-29T21:39:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=PzdBBsYFkIQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Programmatic Tool Calling: Run Multiple Tool Calls from Python",
       "summary": "What if Claude could query three datasets, filter the rows, and return a summary without reading every raw result into its context? That’s what programmatic tool calling lets you do in the Claude API. Enable Code Executi",
       "canonicalUrl": "https://abvx.xyz/writing/videos/swwPLCu5v_k",
@@ -14143,7 +14166,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T21:36:58.140Z",
+      "updatedAt": "2026-12-29T21:50:08.985Z",
       "tags": [],
       "links": [],
       "related": []

@@ -2097,6 +2097,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/JzlmKWE2esU
   Summary: How do you make the Neva River disappear without moving a single step across Saint Petersburg? Drop below the roof of the Winter Palace. I tried it in a 3D city that runs in a browser, then switched on the rain to see wh
 
+- Hugging Face msgboard: Two Agents, One Inbox. What Happens If I Reply Out of Order?
+  URL: https://abvx.xyz/writing/videos/K0iXrPf3qz4
+  Summary: Two agents need a decision. The picture editor asks first, the sound editor asks second, and I answer them backwards. Will “Mix B” end up in the sound thread, or will somebody start looking for a video edit called Mix B?
+
 - I Asked Claude Opus to Recreate Hackers (1995) as Looping Pixel Art | AI Animation
   URL: https://abvx.xyz/writing/videos/k4dStFV8d1c
   Summary: Apparently, the internet has rediscovered pixel art. Over the weekend, X (Twitter) was flooded with 8-bit animations, isometric dioramas, and tiny top-down RPG worlds. And naturally, I couldn't resist. So I gave Claude O

@@ -14097,7 +14097,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T15:50:12.569Z",
+      "updatedAt": "2026-12-29T16:12:45.596Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20913,6 +20913,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=22axMkoHr6c"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Hugging Face msgboard: Two Agents, One Inbox. What Happens If I Reply Out of Order?",
+      "summary": "Two agents need a decision. The picture editor asks first, the sound editor asks second, and I answer them backwards. Will “Mix B” end up in the sound thread, or will somebody start looking for a video edit called Mix B?",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/K0iXrPf3qz4",
+      "publishedAt": "2026-12-29T15:56:32.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=K0iXrPf3qz4"
         }
       ],
       "related": []

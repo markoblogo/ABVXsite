@@ -14097,7 +14097,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T01:59:55.159Z",
+      "updatedAt": "2026-12-29T14:12:10.359Z",
       "tags": [],
       "links": [],
       "related": []
@@ -36376,6 +36376,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ZjD-BNQQ2pI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why Does Shakespeare Disappear? Testing OldMapsOnline in 1575",
+      "summary": "Two clicks make William Shakespeare disappear from a map of England. Francis Drake stays put. The year is still 1575. Then I move the timeline back to a year before William was born, and there’s a Shakespeare on the map ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/U1AVNz8ru1E",
+      "publishedAt": "2026-12-29T14:02:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=U1AVNz8ru1E"
         }
       ],
       "related": []

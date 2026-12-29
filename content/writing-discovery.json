@@ -13076,6 +13076,17 @@
     },
     {
       "source": "youtube",
+      "title": "MAGI-2 Is Here: 482 Billion Parameters for AI Video With Native Audio",
+      "url": "https://www.youtube.com/watch?v=tQN5_g0y2tk",
+      "publishedAt": "2026-12-29T22:17:23.000Z",
+      "excerpt": "Sand.ai has released the weights of MAGI-2, a massive 482-billion-parameter AI model that generates video and synchronized audio in a single pass. The model accepts text, images, videos and audio recordings as creative r",
+      "coverImage": "https://i.ytimg.com/vi/tQN5_g0y2tk/hqdefault.jpg",
+      "videoDescription": "Sand.ai has released the weights of MAGI-2, a massive 482-billion-parameter AI model that generates video and synchronized audio in a single pass.\n\nThe model accepts text, images, videos and audio recordings as creative references.\n\nKey specifications:\n\n• 482 billion total parameters\n• 27 billion active parameters per token\n• Video generation up to 30 seconds\n• Native 540p and 720p resolution\n• Up to 25 FPS\n• Stereo audio at 44.1 kHz\n• 16 diffusion steps without classifier-free guidance\n• PyTorch and FlashAttention support\n• No additional upscaling or frame interpolation\n\nThere is just one small problem with running it locally.\n\nThe official hardware configuration requires eight GPUs with approximately 240 GB of VRAM each. The BF16 transformer weights alone occupy around 146 GB per GPU.\n\nThat's nearly 2 TB of combined GPU memory in the recommended setup.\n\nMeanwhile, MAGI-2.5 has also launched exclusively on Higgsfield.\n\nMAGI-2 weights and inference code are available for non-commercial use. Commercial applications require a separate written license.\n\nModel weights:\nhttps://huggingface.co/sand-ai/MAGI-2\n\nSource code:\nhttps://github.com/SandAI-org/MAGI-2\n\nTime to upgrade that gaming PC. And possibly the entire building's electrical infrastructure.\n\n#MAGI2 #SandAI #AIVideo #VideoGeneration #GenerativeAI #OpenWeights #ArtificialIntelligence #AIFilmmaking",
+      "addedAt": "2026-12-29T22:21:14.865Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Brik Review: Custom AI Design Tools Tested on Images and Video",
       "url": "https://www.youtube.com/watch?v=TQttD_92l2w",
       "publishedAt": "2026-12-05T20:41:19.000Z",

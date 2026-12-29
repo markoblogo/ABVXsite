@@ -14189,7 +14189,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T22:09:35.054Z",
+      "updatedAt": "2026-12-29T22:21:14.865Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23358,6 +23358,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=xV7eNOdO9SA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "MAGI-2 Is Here: 482 Billion Parameters for AI Video With Native Audio",
+      "summary": "Sand.ai has released the weights of MAGI-2, a massive 482-billion-parameter AI model that generates video and synchronized audio in a single pass. The model accepts text, images, videos and audio recordings as creative r",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/tQN5_g0y2tk",
+      "publishedAt": "2026-12-29T22:17:23.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=tQN5_g0y2tk"
         }
       ],
       "related": []

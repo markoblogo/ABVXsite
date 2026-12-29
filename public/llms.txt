@@ -3697,6 +3697,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/toaWKCa6uMA
   Summary: HeyPCB’s Explore page displayed 42,195 boards when I tested it. But can you go from a natural-language request to a design that actually meets your requirements? I tried two concrete searches, downloaded the real KiCad f
 
+- MAGI-2 Is Here: 482 Billion Parameters for AI Video With Native Audio
+  URL: https://abvx.xyz/writing/videos/tQN5_g0y2tk
+  Summary: Sand.ai has released the weights of MAGI-2, a massive 482-billion-parameter AI model that generates video and synchronized audio in a single pass. The model accepts text, images, videos and audio recordings as creative r
+
 - Brik Review: Custom AI Design Tools Tested on Images and Video
   URL: https://abvx.xyz/writing/videos/TQttD_92l2w
   Summary: Brik is a browser-based creative platform by Wix where a prompt can become an adjustable design tool. I tested it with existing images and video from our science-fiction series ZERO CENSUS, then checked the downloaded fi

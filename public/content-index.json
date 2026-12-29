@@ -14120,7 +14120,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T17:36:37.114Z",
+      "updatedAt": "2026-12-29T19:50:28.828Z",
       "tags": [],
       "links": [],
       "related": []
@@ -14512,6 +14512,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=kvgIB_DtZnU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Decal Control Makes Applying Decals in Blender Ridiculously Easy",
+      "summary": "Applying decals to curved surfaces in Blender just got a lot easier. Decal Control is a new Blender add-on by Jesse Miettinen that uses shader-based projection to prevent unwanted stretching on bottles, pipes, spheres an",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/PD5GHVIGZ4Q",
+      "publishedAt": "2026-12-29T19:37:37.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=PD5GHVIGZ4Q"
         }
       ],
       "related": []

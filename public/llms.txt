@@ -3017,6 +3017,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/pByrCDOJ0EM
   Summary: Learning algorithms, data structures, and computer science fundamentals doesn't have to mean reading hundreds of pages of theory. Byte-Sized Algorithms is a free interactive computer science course featuring 86 visual le
 
+- Decal Control Makes Applying Decals in Blender Ridiculously Easy
+  URL: https://abvx.xyz/writing/videos/PD5GHVIGZ4Q
+  Summary: Applying decals to curved surfaces in Blender just got a lot easier. Decal Control is a new Blender add-on by Jesse Miettinen that uses shader-based projection to prevent unwanted stretching on bottles, pipes, spheres an
+
 - Blue Kenworth Chase in Tennessee | Why Did the Internet Say “Free Clyde”?
   URL: https://abvx.xyz/writing/videos/pdMqAJFIgMY
   Summary: A blue Kenworth rolls through East Tennessee on its rims. The cab clears the frame. Police cars keep coming. If you saw the Christmas Eve chase on your phone, you might have met “Clyde” before you ever heard the name Sha

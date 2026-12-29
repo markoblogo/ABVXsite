@@ -1217,6 +1217,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/dD4bzOiqGM8
   Summary: I'm testing the new Kling 4.5 Preview, and the initial results suggest that this could be a genuine breakthrough in AI video quality. My preferred approach is to give ChatGPT the Kling prompting documentation and ask it
 
+- A Robot on a Ball Looks Just Like a Picasso Painting #HumanoidRobot #Picasso #Robotics
+  URL: https://abvx.xyz/writing/videos/DfQbgBF444M
+  Summary: A humanoid robot balancing on a ball gave me a flashback to art class. Do you recognize the painting before it appears? In 1905, Pablo Picasso painted a young acrobat balancing on a ball while a seated athlete watched. M
+
 - GPT-6.3 Astra Attempts to Recover a Smartphone Passcode From Video
   URL: https://abvx.xyz/writing/videos/DGBBSd18ec0
   Summary: Another unsettling demonstration of GPT-6.3 Astra's video understanding capabilities. In this experiment, the AI model reportedly identifies a smartphone passcode by analyzing a video recording. Following recent experime

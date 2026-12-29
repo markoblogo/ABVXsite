@@ -8059,6 +8059,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "A Robot on a Ball Looks Just Like a Picasso Painting #HumanoidRobot #Picasso #Robotics",
+      "summary": "A humanoid robot balancing on a ball gave me a flashback to art class. Do you recognize the painting before it appears? In 1905, Pablo Picasso painted a young acrobat balancing on a ball while a seated athlete watched. M",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/DfQbgBF444M",
+      "publishedAt": "2026-12-29T17:28:16.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=DfQbgBF444M"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "video-feed",
       "section": "writing",
       "ecosystem": "Writing",
@@ -14097,7 +14120,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T16:12:45.596Z",
+      "updatedAt": "2026-12-29T17:36:37.114Z",
       "tags": [],
       "links": [],
       "related": []

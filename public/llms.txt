@@ -161,6 +161,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/-p5h8RkG0xg
   Summary: Watch the thumb. You have eight frames to spot the instant a prosthetic arm locks into place. Then watch the floor under the market gate. Would you have noticed the dust if we hadn't told you where to look? We took two s
 
+- $10 vs $500 AI Animation: How Much Does Your Token Budget Matter?
+  URL: https://abvx.xyz/writing/videos/-qOG2wAv6-Q
+  Summary: Does having access to the same AI model mean everyone has the same opportunities? Peter Gostev put GPT-6.3 Astra to the test by asking it to create and animate a realistic 3D human hand with progressively larger computat
+
 - Hermes Agent v0.23: Images Now Render Directly in Your Terminal!
   URL: https://abvx.xyz/writing/videos/-VfmvCVWkSs
   Summary: Well, I guess it's time to uninstall Hermes Desktop and move back into the terminal. Hermes Agent v0.23.0 just added native inline image rendering. And honestly, this is exactly the kind of small improvement that makes t

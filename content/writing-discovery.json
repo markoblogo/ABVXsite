@@ -3329,6 +3329,17 @@
     },
     {
       "source": "youtube",
+      "title": "$10 vs $500 AI Animation: How Much Does Your Token Budget Matter?",
+      "url": "https://www.youtube.com/watch?v=-qOG2wAv6-Q",
+      "publishedAt": "2026-12-29T20:36:50.000Z",
+      "excerpt": "Does having access to the same AI model mean everyone has the same opportunities? Peter Gostev put GPT-6.3 Astra to the test by asking it to create and animate a realistic 3D human hand with progressively larger computat",
+      "coverImage": "https://i.ytimg.com/vi/-qOG2wAv6-Q/hqdefault.jpg",
+      "videoDescription": "Does having access to the same AI model mean everyone has the same opportunities?\n\nPeter Gostev put GPT-6.3 Astra to the test by asking it to create and animate a realistic 3D human hand with progressively larger computational budgets.\n\nStarting at $10 and working up to $500 in cumulative API-equivalent costs, the experiment compares six versions of the hand across eight different movements.\n\nThe experiment ran on a Codex subscription, with costs calculated using equivalent API pricing.\n\nWatch how the geometry, finger articulation, joint movement and overall realism evolve as the AI gets more resources to refine its work.\n\nThis raises an interesting question about the future of AI.\n\nIf two people have access to exactly the same model, but one can afford 50 times more computation, how equal are their opportunities?\n\nAnd at what point do the improvements stop being worth the extra cost?\n\nInteractive comparison:\nhttps://hand-movement.petergostev.chatgpt.site/\n\nSource code:\nhttps://github.com/petergpt/astra-hand\n\nOriginal experiment by Peter Gostev:\nhttps://x.com/petergostev/status/2137330455955337246\n\n#GPT63 #Astra #OpenAI #AIAnimation #3DModeling #AICoding #ArtificialIntelligence #codex",
+      "addedAt": "2026-12-29T20:50:15.349Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Hermes Agent v0.23: Images Now Render Directly in Your Terminal!",
       "url": "https://www.youtube.com/watch?v=-VfmvCVWkSs",
       "publishedAt": "2026-11-07T13:12:35.000Z",

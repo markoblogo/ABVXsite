@@ -7096,6 +7096,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "$10 vs $500 AI Animation: How Much Does Your Token Budget Matter?",
+      "summary": "Does having access to the same AI model mean everyone has the same opportunities? Peter Gostev put GPT-6.3 Astra to the test by asking it to create and animate a realistic 3D human hand with progressively larger computat",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-qOG2wAv6-Q",
+      "publishedAt": "2026-12-29T20:36:50.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-qOG2wAv6-Q"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "$15 E-Ink Price Tag Becomes a Grok AI Trading Desk with 34 Agents",
       "summary": "What happens when an engineering student looks at an electronic supermarket price tag and decides that it would make an excellent dashboard for an AI agent? This is exactly what happened with a $15 e-ink electronic shelf",
       "canonicalUrl": "https://abvx.xyz/writing/videos/ChOGQjtbb9g",
@@ -14120,7 +14143,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T20:12:13.336Z",
+      "updatedAt": "2026-12-29T20:50:15.349Z",
       "tags": [],
       "links": [],
       "related": []

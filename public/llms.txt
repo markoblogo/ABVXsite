@@ -3573,6 +3573,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/SO0JK_FKF9U
   Summary: How do you present a sophisticated AI-powered hardware product through an engaging digital experience? Square Kiosk is an excellent example of how modern web design, detailed 3D product rendering, motion graphics, and vi
 
+- Can You Build an iPhone App on Your iPhone? Codex Cloud in 47 Seconds
+  URL: https://abvx.xyz/writing/videos/sO6-MRVQjeQ
+  Summary: A snowboarder lands a backflip for 500 points. A few seconds earlier, the game didn’t even have a Flip button. In OpenAI’s demo, the entire feature request fits in one line of chat. The interesting part comes after Codex
+
 - Google Genie 4 API Is Here: Playable AI Worlds for $0.10 Per Second
   URL: https://abvx.xyz/writing/videos/SQJGzQOYP70
   Summary: Google just opened Genie 4 to developers through the Gemini API and Google AI Studio. And this is a significant step for generative world models. Instead of generating a video that you simply watch, Genie 4 creates an in

@@ -11407,6 +11407,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Build an iPhone App on Your iPhone? Codex Cloud in 47 Seconds",
+      "summary": "A snowboarder lands a backflip for 500 points. A few seconds earlier, the game didn’t even have a Flip button. In OpenAI’s demo, the entire feature request fits in one line of chat. The interesting part comes after Codex",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/sO6-MRVQjeQ",
+      "publishedAt": "2026-12-29T21:53:03.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=sO6-MRVQjeQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Buy a French Vineyard With No Money?",
       "summary": "Could you buy a French vineyard without putting your own money down? We take the idea from an Instagram reel about business acquisitions and put it next to a real Safer listing near Duras. The asking price was €2.6 milli",
       "canonicalUrl": "https://abvx.xyz/writing/videos/Woi6ZaNdiMs",
@@ -14166,7 +14189,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T21:50:08.985Z",
+      "updatedAt": "2026-12-29T22:09:35.054Z",
       "tags": [],
       "links": [],
       "related": []

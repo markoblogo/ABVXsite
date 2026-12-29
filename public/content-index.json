@@ -14143,7 +14143,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T21:21:18.929Z",
+      "updatedAt": "2026-12-29T21:36:58.140Z",
       "tags": [],
       "links": [],
       "related": []
@@ -37270,6 +37270,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=h0ZTfFPKbcs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "You Can Now Build iPhone Apps Directly on Your iPhone With Codex",
+      "summary": "You can now build and preview iPhone apps directly from your iPhone using OpenAI Codex Cloud. Simply describe the app you want to create, interact with a live preview inside the chat and ask Codex to make changes as you ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/lIKGuytNeuo",
+      "publishedAt": "2026-12-29T21:34:54.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=lIKGuytNeuo"
         }
       ],
       "related": []

@@ -9379,6 +9379,17 @@
     },
     {
       "source": "youtube",
+      "title": "You Can Now Build iPhone Apps Directly on Your iPhone With Codex",
+      "url": "https://www.youtube.com/watch?v=lIKGuytNeuo",
+      "publishedAt": "2026-12-29T21:34:54.000Z",
+      "excerpt": "You can now build and preview iPhone apps directly from your iPhone using OpenAI Codex Cloud. Simply describe the app you want to create, interact with a live preview inside the chat and ask Codex to make changes as you ",
+      "coverImage": "https://i.ytimg.com/vi/lIKGuytNeuo/hqdefault.jpg",
+      "videoDescription": "You can now build and preview iPhone apps directly from your iPhone using OpenAI Codex Cloud.\n\nSimply describe the app you want to create, interact with a live preview inside the chat and ask Codex to make changes as you go.\n\nNo local Xcode installation required for prototyping.\n\nHow it works:\n\n• Open Codex on your smartphone or computer\n• Select a cloud environment\n• Describe your iOS app in plain English\n• Interact with the live preview\n• Refine the interface and functionality through conversation\n\nThe feature supports both iPhone and iPad app previews and is available on ChatGPT Plus, Pro and Business plans.\n\nNative device testing and App Store distribution remain separate steps.\n\nVibe coding has officially gone mobile.\n\nLearn more:\nhttps://learn.chatgpt.com/docs/cloud\n\n#OpenAI #Codex #iOSDevelopment #VibeCoding #ChatGPT #AppDevelopment #AICoding #iPhone",
+      "addedAt": "2026-12-29T21:36:58.140Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "MAGI-2 vs Seedance 2.5 vs Wan 3.0 | AI Video Generation Side-by-Side Comparison",
       "url": "https://www.youtube.com/watch?v=LITjarecJ1M",
       "publishedAt": "2026-11-25T16:21:57.000Z",

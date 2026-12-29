@@ -2357,6 +2357,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/LIbkbgDCgKM
   Summary: Tiny robots can jump, swim, walk and grip using engineered living muscle. But the key idea in this ETH Zurich research is how the muscle and its soft scaffold are designed together. This short explainer combines real res
 
+- You Can Now Build iPhone Apps Directly on Your iPhone With Codex
+  URL: https://abvx.xyz/writing/videos/lIKGuytNeuo
+  Summary: You can now build and preview iPhone apps directly from your iPhone using OpenAI Codex Cloud. Simply describe the app you want to create, interact with a live preview inside the chat and ask Codex to make changes as you
+
 - MAGI-2 vs Seedance 2.5 vs Wan 3.0 | AI Video Generation Side-by-Side Comparison
   URL: https://abvx.xyz/writing/videos/LITjarecJ1M
   Summary: MAGI-2 vs Seedance 2.5 vs Wan 3.0. How does Sand.ai's massive 480-billion-parameter AI video model compare with two of its major competitors? In this video, we put these next-generation AI video generators head-to-head u

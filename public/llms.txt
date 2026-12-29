@@ -1537,6 +1537,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/FYdUmNaWeUo
   Summary: FREEFALL is a 90-second cinematic audio demonstration by Alex Patrascu, founder of Massive Studios, created using OpenAI's new Sound model and Codex. The production features 14 scenes combining: • Cinematic sound design
 
+- Treg Gives AI Agents 10,000 Free API Calls Every Month
+  URL: https://abvx.xyz/writing/videos/fyQ9AEoJl94
+  Summary: Treg has opened its free tier to everyone, offering approximately 10,000 API calls per month without requiring a credit card. Think of it as OpenRouter for AI tools. A single API key connects your AI agents to a catalog
+
 - Codex Brought My Childhood PS1 Game Back to Life on Mac in 90 Minutes | Sheep, Dog 'n' Wolf
   URL: https://abvx.xyz/writing/videos/FywKwcaiEUE
   Summary: Sometimes AI feels less like technology and more like a magician that can take you straight back to childhood. Let me tell you a story. I was eight years old when I got my first PlayStation. It was New Year's Eve. I open
@@ -4316,6 +4320,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - BRIA RMBG-3.0: AI Background Removal Beats Photoroom & remove.bg?
   URL: https://abvx.xyz/writing/videos/y3RQhebByO0
   Summary: BRIA AI just released RMBG-3.0, a new generative AI background removal model built on Fibo 2.0. And according to BRIA's own benchmark, it outperforms Photoroom, remove.bg, Ideogram, BiRefNet, and the previous RMBG-2.0 on
+
+- Why Is Neon Yelling at Its Subagents?
+  URL: https://abvx.xyz/writing/videos/y43ju_99VaA
+  Summary: “Did Neon just yell at us?” “No. That’s just how he writes.” Two AI subagents are working the night shift. Their boss wants a few options. At least, that’s what they thought until the office intercom started reading the
 
 - Meituan LongCat Avatar 1.6: 10-Minute AI Talking & Singing Videos
   URL: https://abvx.xyz/writing/videos/Y45MXRfjOdM

@@ -14235,7 +14235,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T22:50:13.127Z",
+      "updatedAt": "2026-12-29T23:10:34.755Z",
       "tags": [],
       "links": [],
       "related": []
@@ -34342,6 +34342,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Treg Gives AI Agents 10,000 Free API Calls Every Month",
+      "summary": "Treg has opened its free tier to everyone, offering approximately 10,000 API calls per month without requiring a credit card. Think of it as OpenRouter for AI tools. A single API key connects your AI agents to a catalog ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/fyQ9AEoJl94",
+      "publishedAt": "2026-12-29T22:56:26.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=fyQ9AEoJl94"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Tripo Agentic Canvas: AI Automates 3D Workflows for Unreal Engine & 3D Printing",
       "summary": "What if an AI agent could handle an entire 3D production pipeline? Meet Tripo Agentic Canvas, a new AI-powered workspace inside Tripo Studio. And this is a pretty interesting step toward autonomous 3D production. Here's ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/1gTkltk6MPQ",
@@ -36883,6 +36906,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=EwWDrLhDjww"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why Is Neon Yelling at Its Subagents?",
+      "summary": "“Did Neon just yell at us?” “No. That’s just how he writes.” Two AI subagents are working the night shift. Their boss wants a few options. At least, that’s what they thought until the office intercom started reading the ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/y43ju_99VaA",
+      "publishedAt": "2026-12-29T23:01:12.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=y43ju_99VaA"
         }
       ],
       "related": []

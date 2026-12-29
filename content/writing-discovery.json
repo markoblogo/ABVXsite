@@ -8587,6 +8587,17 @@
     },
     {
       "source": "youtube",
+      "title": "Off-Grid OS Turns a Tiny ESP32 Into a Messenger Without Internet",
+      "url": "https://www.youtube.com/watch?v=JU2HcqK100Y",
+      "publishedAt": "2026-12-29T21:10:43.000Z",
+      "excerpt": "What happens when the internet goes down and cellular networks stop working? Devsec AI has introduced Off-Grid OS, an open-source operating system that turns ESP32-S3 development boards into standalone communication devi",
+      "coverImage": "https://i.ytimg.com/vi/JU2HcqK100Y/hqdefault.jpg",
+      "videoDescription": "What happens when the internet goes down and cellular networks stop working?\n\nDevsec AI has introduced Off-Grid OS, an open-source operating system that turns ESP32-S3 development boards into standalone communication devices using long-range LoRa radio.\n\nYou can send messages without cellular coverage, Wi-Fi or an internet connection.\n\nKey features:\n\n• MeshCore, Meshtastic and Raw LoRa support\n• One-tap switching between radio protocols\n• More than 40 preconfigured channels\n• Offline GPS maps and navigation\n• Smartphone-compatible chat interface\n• Mesh network repeater functionality\n• Signal strength and message route tracking\n• Encrypted notes and Lua applications\n• Wireless firmware updates with automatic rollback\n\nThere's even an optional Agentic AI Mode that automatically responds to messages over LoRa using Grok, OpenAI or a locally hosted language model. AI-generated replies require access to the selected model, with a fallback response available offline.\n\nSupported hardware:\n\n• LILYGO T-Deck Plus\n• Heltec WiFi LoRa 32 V3\n\nThe entire project is open source under the GPL-3.0 license.\n\nSomething worth exploring before everything goes offline.\n\nOfficial website:\nhttps://offgrid.devsecai.sh/\n\nSource code:\nhttps://github.com/marcho78/offgrid-os\n\nOriginal announcement:\nhttps://x.com/devsec_ai/status/2137626363813384536\n\n#OffGrid #ESP32 #LoRa #Meshtastic #OpenSource #MeshCore #DIYTech #RadioCommunication",
+      "addedAt": "2026-12-29T21:21:18.929Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "GPT-6.3 Astra vs Gemini 4 Carbon: Impressive 3D Modeling Results in Unreal Engine 5",
       "url": "https://www.youtube.com/watch?v=jU8g0r5kBDo",
       "publishedAt": "2026-12-12T21:43:12.000Z",

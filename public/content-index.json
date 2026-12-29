@@ -14143,7 +14143,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T20:50:15.349Z",
+      "updatedAt": "2026-12-29T21:21:18.929Z",
       "tags": [],
       "links": [],
       "related": []
@@ -25832,6 +25832,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=KbObKhxwReA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Off-Grid OS Turns a Tiny ESP32 Into a Messenger Without Internet",
+      "summary": "What happens when the internet goes down and cellular networks stop working? Devsec AI has introduced Off-Grid OS, an open-source operating system that turns ESP32-S3 development boards into standalone communication devi",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/JU2HcqK100Y",
+      "publishedAt": "2026-12-29T21:10:43.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=JU2HcqK100Y"
         }
       ],
       "related": []

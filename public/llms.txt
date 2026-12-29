@@ -2069,6 +2069,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Jrhm5lH7224
   Summary: AI coding agents can build entire applications. But why do their UI animations still look like they were designed by a programmer who discovered gradients yesterday? Well, someone decided to fix that. Meet Stageshow, a n
 
+- Off-Grid OS Turns a Tiny ESP32 Into a Messenger Without Internet
+  URL: https://abvx.xyz/writing/videos/JU2HcqK100Y
+  Summary: What happens when the internet goes down and cellular networks stop working? Devsec AI has introduced Off-Grid OS, an open-source operating system that turns ESP32-S3 development boards into standalone communication devi
+
 - GPT-6.3 Astra vs Gemini 4 Carbon: Impressive 3D Modeling Results in Unreal Engine 5
   URL: https://abvx.xyz/writing/videos/jU8g0r5kBDo
   Summary: All right, I'll admit it. GPT-6.3 Astra is seriously good at 3D modeling. I switched an existing Unreal Engine 5 project from Google Gemini 4 Carbon to OpenAI's GPT-6.3 Astra, and the improvement in scene quality, object

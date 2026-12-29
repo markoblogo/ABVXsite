@@ -2493,6 +2493,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/MfaQeGwm0Lg
   Summary: Someone built a sailing simulator, put the world's leading AI models behind the wheel, and discovered something fascinating about how these models actually solve problems. Or, more accurately, behind the rudder. Develope
 
+- MAGI-2 Cloud vs RTX 5090: How Much Quality Does Quantization Cost?
+  URL: https://abvx.xyz/writing/videos/MFfITa0mjjs
+  Summary: What happens when you compress a 482-billion-parameter AI video model enough to run on a single consumer GPU? This side-by-side comparison shows the cloud version of MAGI-2 against a heavily compressed local version runn
+
 - GPT-6.3 Astra: AI Lip-Reading Analysis of Trump's 1992 Conversation With Jeffrey Epstein
   URL: https://abvx.xyz/writing/videos/mfSbXQLaJk4
   Summary: More than three decades later, archival footage of Donald Trump and Jeffrey Epstein is attracting renewed attention thanks to artificial intelligence. A viral video uses GPT-6.3 Astra to visualize a lip-reading interpret
@@ -3816,6 +3820,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Virtual Apocalypse: Asteroids, Floods and Terraforming in Your Browser
   URL: https://abvx.xyz/writing/videos/uQmAo6grUCk
   Summary: One click, a new coastline. Virtual Apocalypse is a browser sandbox that lets you drop asteroids, open water sources, split the crust and experiment with a planet that keeps reacting. This first look combines supplied ga
+
+- Claude vs. Codex — The Repo Wars
+  URL: https://abvx.xyz/writing/videos/uqUMp9V1_7Y
+  Summary: At 12:41 a.m., John sends the kind of message you really don’t want to get about your project. “Dude. Claude and Codex are fighting again.” Codex called Claude an overrated neural net. Claude revoked terminal access. Cod
 
 - Vibe Coding a Moscow Tunnel: The First Demo Took 26 Minutes
   URL: https://abvx.xyz/writing/videos/uRKRv1gimtI

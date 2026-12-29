@@ -9753,6 +9753,17 @@
     },
     {
       "source": "youtube",
+      "title": "MAGI-2 Cloud vs RTX 5090: How Much Quality Does Quantization Cost?",
+      "url": "https://www.youtube.com/watch?v=MFfITa0mjjs",
+      "publishedAt": "2026-12-29T22:22:43.000Z",
+      "excerpt": "What happens when you compress a 482-billion-parameter AI video model enough to run on a single consumer GPU? This side-by-side comparison shows the cloud version of MAGI-2 against a heavily compressed local version runn",
+      "coverImage": "https://i.ytimg.com/vi/MFfITa0mjjs/hqdefault.jpg",
+      "videoDescription": "What happens when you compress a 482-billion-parameter AI video model enough to run on a single consumer GPU?\n\nThis side-by-side comparison shows the cloud version of MAGI-2 against a heavily compressed local version running on an NVIDIA RTX 5090.\n\nThe most noticeable differences appear in fine details, surface textures and overall image clarity.\n\nThe original MAGI-2 hardware configuration calls for eight GPUs with approximately 240 GB of VRAM each. The RTX 5090 has just 32 GB.\n\nGetting the model running on consumer hardware is already an impressive technical achievement. Preserving the original generation quality is another challenge entirely.\n\nWould you sacrifice visual quality for the freedom to generate videos locally?\n\nOriginal model:\nhttps://huggingface.co/sand-ai/MAGI-2\n\nSource code:\nhttps://github.com/SandAI-org/MAGI-2\n\n#MAGI2 #RTX5090 #AIVideo #LocalAI #Quantization #NVIDIA #GenerativeAI #AIFilmmaking",
+      "addedAt": "2026-12-29T22:36:37.333Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "GPT-6.3 Astra: AI Lip-Reading Analysis of Trump's 1992 Conversation With Jeffrey Epstein",
       "url": "https://www.youtube.com/watch?v=mfSbXQLaJk4",
       "publishedAt": "2026-12-18T13:36:06.000Z",
@@ -13402,6 +13413,17 @@
       "coverImage": "https://i.ytimg.com/vi/uQmAo6grUCk/hqdefault.jpg",
       "videoDescription": "One click, a new coastline. Virtual Apocalypse is a browser sandbox that lets you drop asteroids, open water sources, split the crust and experiment with a planet that keeps reacting.\n\nThis first look combines supplied gameplay with my own desktop-browser recordings: an adjustable asteroid, supervolcanoes, flooding, a tectonic rift, orbital freezing and a barren world in Terraform mode. The game describes real ETOPO elevation data as its terrain source; this review does not validate scientific accuracy.\n\nI tracked the falling population, but did not verify the advertised survival-ark or orbital-station launches. After large disaster cascades, this session slowed substantially. Selected sequences are visibly marked as time-compressed.\n\n00:00 A planet and a terrible idea\n00:16 Asteroids and a new coastline\n00:34 What happens after the impact\n00:53 The disaster toolbox\n01:13 Humanity and the escape-route claim\n01:31 Terraforming a barren world\n01:49 First-look verdict\n\nPlay Virtual Apocalypse: https://virtuapocalypse.pages.dev/\nMechanics source: the project’s in-game About panel.\n\nEdited gameplay commentary; original game audio omitted. Synthetic English narration, a studio-owned instrumental score and the canonical Framewright ending.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#VirtualApocalypse #BrowserGames #SandboxGame #Terraforming #PlanetSimulator",
       "addedAt": "2026-12-06T23:52:01.642Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Claude vs. Codex — The Repo Wars",
+      "url": "https://www.youtube.com/watch?v=uqUMp9V1_7Y",
+      "publishedAt": "2026-12-29T22:26:08.000Z",
+      "excerpt": "At 12:41 a.m., John sends the kind of message you really don’t want to get about your project. “Dude. Claude and Codex are fighting again.” Codex called Claude an overrated neural net. Claude revoked terminal access. Cod",
+      "coverImage": "https://i.ytimg.com/vi/uqUMp9V1_7Y/hqdefault.jpg",
+      "videoDescription": "At 12:41 a.m., John sends the kind of message you really don’t want to get about your project.\n\n“Dude. Claude and Codex are fighting again.”\n\nCodex called Claude an overrated neural net. Claude revoked terminal access. Codex called in DeepSeek. By the time John asked about peace talks, the repository had a border running straight through it.\n\nThen he opened war_status.log.\n\nREPO WARS is a one-minute animated retelling of two screenshots shared with us. You’ll see the original Russian chat and terminal excerpts alongside our English adaptation. We changed the human’s name to John. The pixel characters, voices, territorial map and 7B mobilization announcement are part of the dramatization.\n\nA small detail to watch for when ChatGPT enters the negotiations. For a fraction of a second, both sides agree on something.\n\nIf you were the only human left on this project, which agent would you trust with the rollback?\n\nMORE FROM THE STUDIO\n\nWhat happens when two agents actually need a decision from one human? We tried answering them out of order in Hugging Face msgboard.\nhttps://youtu.be/K0iXrPf3qz4\n\nHow far can you get on an iPhone before you need a native build? Here’s our look at Codex Cloud.\nhttps://youtu.be/sO6-MRVQjeQ\n\nAnimation, English adaptation and sound design by Framewright. Voices synthesized locally with Kokoro. English captions are available in the YouTube player.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#ClaudeCode #Codex #ProgrammerHumor",
+      "addedAt": "2026-12-29T22:36:37.333Z",
       "addedAtBasis": "observed"
     },
     {

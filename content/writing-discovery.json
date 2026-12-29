@@ -6904,6 +6904,17 @@
     },
     {
       "source": "youtube",
+      "title": "Modeler 27 for Houdini 22 Brings Powerful New 3D Modeling Tools",
+      "url": "https://www.youtube.com/watch?v=FGtmYztlmzY",
+      "publishedAt": "2026-12-29T20:01:51.000Z",
+      "excerpt": "Alexey Vanzhula has released Modeler 27, a major update to the direct polygon modeling toolkit for Houdini 22. The new version introduces a completely rebuilt PolyPen, faster retopology, improved boolean operations and B",
+      "coverImage": "https://i.ytimg.com/vi/FGtmYztlmzY/hqdefault.jpg",
+      "videoDescription": "Alexey Vanzhula has released Modeler 27, a major update to the direct polygon modeling toolkit for Houdini 22.\n\nThe new version introduces a completely rebuilt PolyPen, faster retopology, improved boolean operations and Blender-style transform controls, all while preserving Houdini’s procedural workflow.\n\nWhat's new in Modeler 27?\n\n• Rebuilt PolyPen with faster polygon creation and editing\n• Automatic quad patches from drawn outlines\n• One-stroke retopology for limbs and cylindrical shapes\n• Fusion for smooth boolean transitions and panel cuts\n• Improved brushes with masking and pen pressure support\n• Blender-style move, rotate and scale controls\n• Interactive MultiLoft between curves\n• Native symmetry and retopology tools\n• Redesigned Bevel, Bridge and Fill nodes\n• Unified Modeler Panel and customizable hotkeys\n\nModel directly in the viewport while Modeler automatically builds the procedural node network behind the scenes.\n\nPrice starts at $80.\n\nGet Modeler 27:\nhttps://alexeyvanzhula.gumroad.com/l/mawqbxn/\n\n#Houdini #Modeler27 #Houdini22 #3DModeling #Retopology #VFX #CGI #SideFX",
+      "addedAt": "2026-12-29T20:12:13.336Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Did AI Find the SS Vedamore? Testing a WWI Shipwreck Claim",
       "url": "https://www.youtube.com/watch?v=fH_TRIImOAY",
       "publishedAt": "2026-12-12T12:22:38.000Z",

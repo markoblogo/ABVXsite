@@ -1457,6 +1457,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ffBjGBXVqbE
   Summary: AI can now look at a LEGO model, figure out where the bricks belong, and attempt to reconstruct the hidden structure from just one image. Meet BrickFlow, a new AI research project exploring something much bigger than ass
 
+- Modeler 27 for Houdini 22 Brings Powerful New 3D Modeling Tools
+  URL: https://abvx.xyz/writing/videos/FGtmYztlmzY
+  Summary: Alexey Vanzhula has released Modeler 27, a major update to the direct polygon modeling toolkit for Houdini 22. The new version introduces a completely rebuilt PolyPen, faster retopology, improved boolean operations and B
+
 - Did AI Find the SS Vedamore? Testing a WWI Shipwreck Claim
   URL: https://abvx.xyz/writing/videos/fH_TRIImOAY
   Summary: Did AI locate the SS Vedamore, a British merchant steamer lost off Ireland in 1917? Rohan Philip reports that about two and a half hours with Astra 6.3 led him to an unidentified wreck. We went back to a wartime telegram

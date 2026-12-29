@@ -14120,7 +14120,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T19:50:28.828Z",
+      "updatedAt": "2026-12-29T20:12:13.336Z",
       "tags": [],
       "links": [],
       "related": []
@@ -24382,6 +24382,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=TISOtCghMVY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Modeler 27 for Houdini 22 Brings Powerful New 3D Modeling Tools",
+      "summary": "Alexey Vanzhula has released Modeler 27, a major update to the direct polygon modeling toolkit for Houdini 22. The new version introduces a completely rebuilt PolyPen, faster retopology, improved boolean operations and B",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/FGtmYztlmzY",
+      "publishedAt": "2026-12-29T20:01:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=FGtmYztlmzY"
         }
       ],
       "related": []

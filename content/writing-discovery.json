@@ -2395,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!7I21!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fce5908-e20f-4748-a8f1-81931421c7f0_1536x1024.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2875,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!7I21!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fce5908-e20f-4748-a8f1-81931421c7f0_1536x1024.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -9753,6 +9753,17 @@
     },
     {
       "source": "youtube",
+      "title": "China Unveils a 96GB GPU With 3x the VRAM of an RTX 5090",
+      "url": "https://www.youtube.com/watch?v=MAYTFXIQ8fA",
+      "publishedAt": "2026-12-30T16:11:33.000Z",
+      "excerpt": "Chinese GPU manufacturer Moore Threads has unveiled the MTT S180, a desktop graphics card featuring an impressive 96 GB of VRAM. That's three times the memory capacity of NVIDIA's flagship GeForce RTX 5090 on a single gr",
+      "coverImage": "https://i.ytimg.com/vi/MAYTFXIQ8fA/hqdefault.jpg",
+      "videoDescription": "Chinese GPU manufacturer Moore Threads has unveiled the MTT S180, a desktop graphics card featuring an impressive 96 GB of VRAM.\n\nThat's three times the memory capacity of NVIDIA's flagship GeForce RTX 5090 on a single graphics card.\n\nKey specifications:\n\n• 96 GB of VRAM\n• 920 GB/s memory bandwidth\n• 920 TFLOPS of AI compute performance\n• Support for llama.cpp, vLLM and SGLang\n\nAccording to the manufacturer, the GPU delivers up to 7x faster prefill performance than an RTX 5080-class graphics card when running DeepSeek-V4-Flash.\n\nThat figure refers specifically to prompt processing, while real-world generation speeds still need independent testing.\n\nFor local AI enthusiasts, 96 GB of VRAM could make running large language models, image generators and video generation models considerably more accessible.\n\nThe real questions are pricing, software compatibility and availability outside China.\n\nMeanwhile, NVIDIA is still giving us 32 GB.\n\n#MooreThreads #MTTS180 #LocalAI #GPU #RTX5090 #DeepSeek #AIHardware #VRAM",
+      "addedAt": "2026-12-30T16:12:42.191Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Claude Code Meets 3D Printing: A Tower for 4 DGX Sparks",
       "url": "https://www.youtube.com/watch?v=mbMIlkylFbI",
       "publishedAt": "2026-12-01T23:10:00.000Z",
@@ -12378,6 +12389,17 @@
       "coverImage": "https://i.ytimg.com/vi/RdGQIupIeS4/hqdefault.jpg",
       "videoDescription": "Claude Opus 5.6 is taking over X (Twitter), with developers sharing remarkable 3D animations created during early access to Anthropic's new AI model.\n\nThis video brings together four particularly impressive examples, each exploring a completely different visual world, from realistic natural phenomena to surreal storytelling and miniature cinematic environments.\n\nFour animations. Four different creative visions. One AI model.\n\n1. Storms Across a Raging Ocean\n\nA dramatic, realistic ocean battered by violent storms and towering waterspouts. Turbulent waves, atmospheric lighting, and powerful natural forces create an immersive cinematic spectacle.\n\n2. A Surreal Asian Market Adventure\n\nAn unexpected journey through a vibrant Asian street market while riding a giant pelican.\n\nA playful combination of animated world-building, surreal imagination, environmental design, and unconventional visual storytelling.\n\n3. The Lonely Robot and the Stars\n\nAn abandoned observatory at night. A solitary robot gazes into the sky, observing distant stars and constellations.\n\nAn atmospheric and contemplative animated scene that demonstrates how digital environments can communicate loneliness, curiosity, and wonder without relying on dialogue.\n\n4. An Apocalypse Inside a Glass Sphere\n\nA futuristic miniature metropolis enclosed within a decorative glass sphere.\n\nInside, a technologically advanced city comes alive at night, only to experience increasingly catastrophic events: meteorite impacts, floods, and even the entire world being turned upside down.\n\nA miniature universe becomes an experimental playground for destruction, environmental animation, and visual storytelling.\n\nBeyond Traditional AI Video Generation\n\nThese early Claude Opus 5.6 experiments highlight the growing potential of AI-assisted creative coding and programmatic 3D animation.\n\nInstead of using AI exclusively to generate images or video clips, developers are increasingly exploring its ability to construct entire digital environments, design animated scenes, simulate natural phenomena, and create cinematic experiences through code.\n\nThis opens interesting possibilities for:\n\n- Procedural 3D animation\n- Cinematic world-building\n- Creative coding\n- Environmental simulations\n- Generative art\n- Motion graphics\n- Interactive storytelling\n- AI filmmaking\n- Game development\n- Digital installation art\n- Experimental computer graphics\n\nThe Creative Potential of Claude Opus 5.6\n\nPerhaps the most fascinating aspect of these demonstrations is their creative diversity.\n\nA realistic ocean simulation, a surreal pelican ride, a melancholic robot beneath the stars, and an apocalyptic miniature city have almost nothing in common aesthetically.\n\nYet all four demonstrate how AI-assisted development can become a medium for artistic expression.\n\nAs coding agents become more capable, the distance between imagining a world and actually creating it is shrinking.\n\nThese animations are selected demonstrations shared by developers with early access to Claude Opus 5.6, rather than a standardized performance benchmark.\n\nExplore Claude:\nhttps://claude.ai/\n\nWhich animation is your favorite?\n\n1. The raging ocean\n2. The pelican adventure\n3. The lonely robot\n4. The miniature apocalypse\n\nShare your choice in the comments.\n\nSubscribe for more Claude Opus experiments, AI-generated 3D animation, creative coding, generative art, AI filmmaking, procedural graphics, and emerging creative technologies.\n\n#ClaudeOpus56 #ClaudeAI #3DAnimation #CreativeCoding #GenerativeArt #AICoding #AIFilmmaking #VibeCoding #DigitalArt",
       "addedAt": "2026-11-28T01:13:45.802Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "South Korea Launches an AI K-Pop Survival Show Where Losers Get Deleted",
+      "url": "https://www.youtube.com/watch?v=rDrSDdXA4aI",
+      "publishedAt": "2026-12-30T16:02:34.000Z",
+      "excerpt": "South Korea has officially launched a survival reality show for artificial intelligence. Debut or Delete follows AI-generated trainees competing for a place in a virtual K-pop group. The stakes? Make the final lineup or ",
+      "coverImage": "https://i.ytimg.com/vi/rDrSDdXA4aI/hqdefault.jpg",
+      "videoDescription": "South Korea has officially launched a survival reality show for artificial intelligence.\n\nDebut or Delete follows AI-generated trainees competing for a place in a virtual K-pop group.\n\nThe stakes? Make the final lineup or face permanent deletion of your digital identity, according to the show's premise.\n\nThe six-episode series features AI-generated characters, environments and performances, complete with friendships, rivalries, emotional conflicts and elimination rounds.\n\nThe winners are scheduled to debut as a virtual K-pop group called Invincible Armada in January 2027.\n\nHumanity invented artificial intelligence and immediately made it compete in reality television for the right to exist.\n\nBlack Mirror is going to need some new ideas.\n\n#Kpop #AIIdols #DebutOrDelete #ArtificialIntelligence #VirtualIdols #AIEntertainment #BlackMirror #KoreanRealityShow",
+      "addedAt": "2026-12-30T16:12:42.191Z",
       "addedAtBasis": "observed"
     },
     {

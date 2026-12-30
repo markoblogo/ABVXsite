@@ -12254,6 +12254,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "China Unveils a 96GB GPU With 3x the VRAM of an RTX 5090",
+      "summary": "Chinese GPU manufacturer Moore Threads has unveiled the MTT S180, a desktop graphics card featuring an impressive 96 GB of VRAM. That's three times the memory capacity of NVIDIA's flagship GeForce RTX 5090 on a single gr",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MAYTFXIQ8fA",
+      "publishedAt": "2026-12-30T16:11:33.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MAYTFXIQ8fA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "China's Very Friendly Delivery Assistants #Robots #AI #Humor",
       "summary": "China keeps training its army of very friendly delivery assistants. Tight spaces? No problem. Contactless delivery? Very contactless. Please leave five stars. The courier is still outside. A satirical recut of military-r",
       "canonicalUrl": "https://abvx.xyz/writing/videos/v6SWTJ0tqaw",
@@ -14373,7 +14396,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T15:50:14.597Z",
+      "updatedAt": "2026-12-30T16:12:42.191Z",
       "tags": [],
       "links": [],
       "related": []
@@ -32092,6 +32115,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=h7kOnAtn188"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "South Korea Launches an AI K-Pop Survival Show Where Losers Get Deleted",
+      "summary": "South Korea has officially launched a survival reality show for artificial intelligence. Debut or Delete follows AI-generated trainees competing for a place in a virtual K-pop group. The stakes? Make the final lineup or ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/rDrSDdXA4aI",
+      "publishedAt": "2026-12-30T16:02:34.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=rDrSDdXA4aI"
         }
       ],
       "related": []

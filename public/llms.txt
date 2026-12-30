@@ -2493,6 +2493,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/m9lKpzSPnws
   Summary: Can Tulvo take a freelance or creative studio project from client inquiry to delivery planning? I used Framewright as the example and ran a fictional product-video brief through a private Tulvo workspace, from intake and
 
+- China Unveils a 96GB GPU With 3x the VRAM of an RTX 5090
+  URL: https://abvx.xyz/writing/videos/MAYTFXIQ8fA
+  Summary: Chinese GPU manufacturer Moore Threads has unveiled the MTT S180, a desktop graphics card featuring an impressive 96 GB of VRAM. That's three times the memory capacity of NVIDIA's flagship GeForce RTX 5090 on a single gr
+
 - Claude Code Meets 3D Printing: A Tower for 4 DGX Sparks
   URL: https://abvx.xyz/writing/videos/mbMIlkylFbI
   Summary: What happens when Claude Code meets a practical hardware problem? This project explores a custom 3D-printed tower for four NVIDIA DGX Spark systems, with stackable modules and a two-fan front panel. According to the crea
@@ -3448,6 +3452,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Opus 5.6: 4 Incredible AI 3D Animations | Creative Coding Showcase
   URL: https://abvx.xyz/writing/videos/RdGQIupIeS4
   Summary: Claude Opus 5.6 is taking over X (Twitter), with developers sharing remarkable 3D animations created during early access to Anthropic's new AI model. This video brings together four particularly impressive examples, each
+
+- South Korea Launches an AI K-Pop Survival Show Where Losers Get Deleted
+  URL: https://abvx.xyz/writing/videos/rDrSDdXA4aI
+  Summary: South Korea has officially launched a survival reality show for artificial intelligence. Debut or Delete follows AI-generated trainees competing for a place in a virtual K-pop group. The stakes? Make the final lineup or
 
 - Unitree G1 Humanoid Robot Learns to Skateboard and Perform Tricks
   URL: https://abvx.xyz/writing/videos/rdw6HIHy1Jg

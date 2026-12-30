@@ -8546,6 +8546,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "AI Discovered a 26-Year-Old Linux Bug That Grants Root Access",
+      "summary": "An AI security agent uncovered a critical flaw that had been hiding inside Linux systems for 26 years. Researchers at Wakefield discovered a vulnerability in glibc, one of the fundamental libraries used by Linux distribu",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/cZa4mlpcij4",
+      "publishedAt": "2026-12-30T15:11:26.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=cZa4mlpcij4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "AI Filmmaking Is Getting Insane: 45 Days and $100K for Nexus",
       "summary": "AI filmmaking is getting better at an astonishing pace. And looking at projects like this, I wouldn't be surprised if 2027 becomes the year we see genuinely compelling feature-length AI films. This is Nexus: Prison Break",
       "canonicalUrl": "https://abvx.xyz/writing/videos/Tbpv22FFvXI",
@@ -14327,7 +14350,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T15:10:46.736Z",
+      "updatedAt": "2026-12-30T15:21:51.506Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19125,6 +19148,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=8kBIHc2tf6I"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6.3 Astra Replaces Video Backgrounds Using Code and Blender",
+      "summary": "Just a few months ago, replacing video backgrounds like this was one of the most impressive features of Runway and Kling. Now GPT-6.3 Astra can achieve similar results through programming, computer vision and Blender. Th",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/26HFH4KZekg",
+      "publishedAt": "2026-12-30T15:19:35.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=26HFH4KZekg"
         }
       ],
       "related": []

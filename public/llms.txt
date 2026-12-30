@@ -309,6 +309,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/22axMkoHr6c
   Summary: Hugging Face introduces Diffusers.js, a JavaScript library that brings generative AI models directly into the browser using WebGPU. Generate images, videos and music on your own GPU without a backend server, Python envir
 
+- GPT-6.3 Astra Replaces Video Backgrounds Using Code and Blender
+  URL: https://abvx.xyz/writing/videos/26HFH4KZekg
+  Summary: Just a few months ago, replacing video backgrounds like this was one of the most impressive features of Runway and Kling. Now GPT-6.3 Astra can achieve similar results through programming, computer vision and Blender. Th
+
 - Perfect’s $70M Bet: An AI Video Feed Made Just for You
   URL: https://abvx.xyz/writing/videos/2bf5fBEFtJY
   Summary: Perfect wants to generate a personalized AI video feed instead of choosing from videos that already exist. Its $70M seed round starts with shopping—but would a video made just for you be more useful, or simply more persu
@@ -1204,6 +1208,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - How We Built a Cyberpunk City in Blender with 3 Open-Source Tools
   URL: https://abvx.xyz/writing/videos/Cz0zQABRn5s
   Summary: How do you make one window stand out in a city of skyscrapers? We tested three open-source Blender tools on a 10-second camera flythrough for ZERO CENSUS, our sci-fi series. The first flight started 107 meters above the
+
+- AI Discovered a 26-Year-Old Linux Bug That Grants Root Access
+  URL: https://abvx.xyz/writing/videos/cZa4mlpcij4
+  Summary: An AI security agent uncovered a critical flaw that had been hiding inside Linux systems for 26 years. Researchers at Wakefield discovered a vulnerability in glibc, one of the fundamental libraries used by Linux distribu
 
 - AI Salmon 2022 vs 2026: From a Hilarious AI Mistake to a Playable Game
   URL: https://abvx.xyz/writing/videos/CzaDN2s_7G8

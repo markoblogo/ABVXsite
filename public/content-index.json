@@ -14488,7 +14488,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T20:12:03.555Z",
+      "updatedAt": "2026-12-30T20:36:43.688Z",
       "tags": [],
       "links": [],
       "related": []
@@ -34526,6 +34526,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "This Server Needs Feeding. Did the Donors Know?",
+      "summary": "Every three days, someone has to feed the living cells inside a server rack in Singapore. Look closely at the drop in the opening shot. It’s part of the upkeep of a biological computer at the National University of Singa",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/pmFpKKLPeDw",
+      "publishedAt": "2026-12-30T20:35:05.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=pmFpKKLPeDw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "This Smart Ring Tells You When to Pray",
       "summary": "Your watch says take a walk. This ring says pray. The Elah Ring S1 can vibrate or light up a cross when it detects certain stress-related signals. Its app also has FaithMate, an AI faith companion. Glorify takes a differ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/rGz5ialbeXI",
@@ -35534,6 +35557,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=hbti2kXL4xA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Unsloth Creative Studio Generates AI Video, Images, Music and Voices Locally",
+      "summary": "Unsloth has released Creative Studio, a free, open-source application for generating and editing images, videos, music and speech directly on your computer. No monthly subscriptions or per-generation fees when running mo",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/j7zbTbQcABQ",
+      "publishedAt": "2026-12-30T20:27:03.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=j7zbTbQcABQ"
         }
       ],
       "related": []

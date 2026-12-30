@@ -2041,6 +2041,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/J7Ve8RvOTYY
   Summary: Take a 44-second virtual tour of a digital Babylon: a blue gateway, city views, the riverside, a temple tower, rooftops and a night panorama. Explore the original interactive world: https://claude.ai/artifact/CTjrZXVdUgK
 
+- Unsloth Creative Studio Generates AI Video, Images, Music and Voices Locally
+  URL: https://abvx.xyz/writing/videos/j7zbTbQcABQ
+  Summary: Unsloth has released Creative Studio, a free, open-source application for generating and editing images, videos, music and speech directly on your computer. No monthly subscriptions or per-generation fees when running mo
+
 - Nano Banana 3 Generates Animation and Sound in a Single Image Using Spectrograms
   URL: https://abvx.xyz/writing/videos/j9kQb-2zDJY
   Summary: Perhaps the most unexpected application of Google's Nano Banana 3 is using an image generation model to generate sound. Not by connecting it to a separate audio generation model, but by asking it to draw the sound itself
@@ -3184,6 +3188,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Fable 5.2 Built a Game in 8 Hours. Here's the Real Breakthrough
   URL: https://abvx.xyz/writing/videos/pmD9KZeVvAQ
   Summary: Claude Fable 5.2 and Mythos 5.2 are here. AI can now build playable games from a single prompt, work on complex projects for hours, and coordinate increasingly sophisticated software systems. But does that mean game deve
+
+- This Server Needs Feeding. Did the Donors Know?
+  URL: https://abvx.xyz/writing/videos/pmFpKKLPeDw
+  Summary: Every three days, someone has to feed the living cells inside a server rack in Singapore. Look closely at the drop in the opening shot. It’s part of the upkeep of a biological computer at the National University of Singa
 
 - Jeanne la bataillonneuse — Géo Chkouroupiy | Bande-annonce
   URL: https://abvx.xyz/writing/videos/PmhWa-V00zc

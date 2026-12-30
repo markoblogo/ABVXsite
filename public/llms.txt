@@ -125,6 +125,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/-dS69uTjAbI
   Summary: Midjourney V9 is officially here, bringing real-time image previews, improved prompt understanding, advanced typography, a new editing model, and 4K upscaling. Released on December 9, 2026, V9 replaces V8.2 as the defaul
 
+- A Developer Built an Entire AI Text-to-Speech Engine in Just 26 KB
+  URL: https://abvx.xyz/writing/videos/-DYEEW_55Yw
+  Summary: While AI companies are building models with hundreds of billions of parameters, one developer managed to fit an entire neural text-to-speech engine into just 26 KB. That's smaller than most images on the internet. Everyt
+
 - Nano Banana 3 + Antigravity: Building a 74-Layer Interactive 4K Product Showcase with AI
   URL: https://abvx.xyz/writing/videos/-fD-e6BS61w
   Summary: What happens when you stop treating Nano Banana 3 as an image generator and start using it as a visual computing engine? Google Developer Relations engineer Genevieve has demonstrated an impressive interactive jewelry sh
@@ -4368,6 +4372,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Kling AI WorldFlow: A Video Model That Builds the Scene Before the Pixels
   URL: https://abvx.xyz/writing/videos/xlCNZEbx48o
   Summary: Kling AI’s WorldFlow takes a different approach to text-to-video generation: model what’s happening in the scene first, then decide what it looks like. Think of it as blocking a shot before you worry about textures and l
+
+- Unsloth Creative Studio on a 16 GB Mac: Voice, Music, Images and Video Tested
+  URL: https://abvx.xyz/writing/videos/xN6EB6HZY-k
+  Summary: Our piano trio has no drummer. Unsloth Creative Studio gave us a drum track anyway. So we opened the original session, pulled out the instrument tracks and measured what the model had actually found. We ran the beta on a
 
 - How an AI Sold Two Tons of Diamonds From a Vending Machine
   URL: https://abvx.xyz/writing/videos/xNWitkAjiLw

@@ -1161,6 +1161,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/cMcVebqs5zs
   Summary: Explore Event Horizon, an interactive black hole sandbox you can control in your browser. This 32-second walkthrough switches visual presets, shows the polar jets, and uses the Disk Tilt slider to change the angle of the
 
+- Alibaba’s Qwen-Image 3.5 Can Edit the Same Image 100 Times Without Losing Detail
+  URL: https://abvx.xyz/writing/videos/CodumANokso
+  Summary: Alibaba has released Qwen-Image-3.5, a new AI image generation and editing model designed to solve one of the biggest problems in AI image editing: gradual quality degradation after repeated modifications. According to t
+
 - She Made a Short Film to Get Hired. It Went Viral With 2.7M Views
   URL: https://abvx.xyz/writing/videos/CptYVxnfa0o
   Summary: Quick question: When did applying for a job start requiring an autobiographical short film? Because apparently, sending a résumé and a portfolio isn't enough anymore. Meet Darshita Patankar, a visual designer who decided

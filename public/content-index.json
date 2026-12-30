@@ -9144,6 +9144,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Alibaba’s Qwen-Image 3.5 Can Edit the Same Image 100 Times Without Losing Detail",
+      "summary": "Alibaba has released Qwen-Image-3.5, a new AI image generation and editing model designed to solve one of the biggest problems in AI image editing: gradual quality degradation after repeated modifications. According to t",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/CodumANokso",
+      "publishedAt": "2026-12-30T17:35:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=CodumANokso"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "All Tests Passed. Why AI Code Can Still Be Wrong",
       "summary": "The tests are green. The patch can still miss the requirement that matters. InfraDev studies coding-agent changes to AI infrastructure. This short explainer shows why checking the expected output is different from checki",
       "canonicalUrl": "https://abvx.xyz/writing/videos/h3xC5FRlW30",
@@ -14442,7 +14465,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T17:21:19.809Z",
+      "updatedAt": "2026-12-30T17:37:06.033Z",
       "tags": [],
       "links": [],
       "related": []

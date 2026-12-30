@@ -6090,6 +6090,17 @@
     },
     {
       "source": "youtube",
+      "title": "Alibaba’s Qwen-Image 3.5 Can Edit the Same Image 100 Times Without Losing Detail",
+      "url": "https://www.youtube.com/watch?v=CodumANokso",
+      "publishedAt": "2026-12-30T17:35:13.000Z",
+      "excerpt": "Alibaba has released Qwen-Image-3.5, a new AI image generation and editing model designed to solve one of the biggest problems in AI image editing: gradual quality degradation after repeated modifications. According to t",
+      "coverImage": "https://i.ytimg.com/vi/CodumANokso/hqdefault.jpg",
+      "videoDescription": "Alibaba has released Qwen-Image-3.5, a new AI image generation and editing model designed to solve one of the biggest problems in AI image editing: gradual quality degradation after repeated modifications.\n\nAccording to the developers, the model maintains pixel-level consistency even after more than 100 consecutive editing rounds.\n\nKey features:\n\n• 100+ consecutive edits with improved visual consistency\n• Up to 10 simultaneous reference images\n• Native RGBA generation with transparent backgrounds\n• Multilingual text generation and image localization\n• Improved spatial reasoning\n• Precise object-level editing\n• Better understanding of complex instructions\n\nNative transparency makes the model particularly interesting for graphic designers, game developers and UI designers who need production-ready assets without manual background removal.\n\nAPI pricing per image:\n\n• Input image: $0.008\n• 1K generation: $0.012\n• 2K generation: $0.024\n\nThat's just $12 for 1,000 generated images at 1K resolution, excluding input image costs.\n\nQwen-Image-3.5 also reportedly scored 1481 points on Image Arena, placing Alibaba second among AI labs at launch.\n\nOfficial announcement and examples:\nhttps://qwen.ai/blog?id=qwen-image-3.5\n\nTry the model:\nhttps://www.qwencloud.com/models/qwen-image-3.5\n\n#Qwen #QwenImage #Alibaba #AIImageGeneration #AIImageEditing #GenerativeAI #AITools #GraphicDesign",
+      "addedAt": "2026-12-30T17:37:06.033Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "She Made a Short Film to Get Hired. It Went Viral With 2.7M Views",
       "url": "https://www.youtube.com/watch?v=CptYVxnfa0o",
       "publishedAt": "2026-10-20T10:11:55.000Z",

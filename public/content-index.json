@@ -12875,6 +12875,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Code Privacy — What Still Leaves Your Laptop With Telemetry Off?",
+      "summary": "A developer counted 47 HTTPS requests with telemetry on and nine with it off. Which of those nine carried a private file? The request count alone can’t tell you. To see why, we put a lunch order in a file called .env and",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/20DcP4cun_4",
+      "publishedAt": "2026-12-29T23:45:10.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=20DcP4cun_4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Code Skill Turns Excel Data Into 54 Interactive Hand-Drawn Charts",
       "summary": "This free Claude Code skill transforms Excel and CSV data into beautiful, interactive, hand-drawn charts, with 54 different visualization types. Meet MiniCharts by April Zhu. Instead of boring bar charts and generic dash",
       "canonicalUrl": "https://abvx.xyz/writing/videos/32UkYwQbtKk",
@@ -14235,7 +14258,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-29T23:10:34.755Z",
+      "updatedAt": "2026-12-30T00:29:10.835Z",
       "tags": [],
       "links": [],
       "related": []

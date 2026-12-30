@@ -11706,6 +11706,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can You Spot the 480p Draft? We Upscaled Our Film to 1080p",
+      "summary": "One of the three eyes in the opening shot comes straight from our 1080p master. The other two passed through a 480p draft. Pick A, B or C before the reveal. Then try the same test on the stitching above a brass button. W",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/SdiwlgFUrv8",
+      "publishedAt": "2026-12-30T04:22:46.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=SdiwlgFUrv8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can You Spot What Changed in Evidence Required? #IndieHorror #SpotTheDifference #HorrorGame",
       "summary": "Can you spot what changed in the kitchen? Evidence Required is a free browser horror game where you’re on vacation, someone has been in your house, and the police want five pieces of evidence. All you have are six securi",
       "canonicalUrl": "https://abvx.xyz/writing/videos/GHU1xfbbZh4",
@@ -14304,7 +14327,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T04:14:03.601Z",
+      "updatedAt": "2026-12-30T04:26:01.906Z",
       "tags": [],
       "links": [],
       "related": []

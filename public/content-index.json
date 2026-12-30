@@ -14258,7 +14258,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T00:29:10.835Z",
+      "updatedAt": "2026-12-30T01:12:27.778Z",
       "tags": [],
       "links": [],
       "related": []
@@ -19401,6 +19401,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ogc-oZoebH0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GTA 6 Iron Man Mod Lets You Fly Across Vice City",
+      "summary": "Forget stealing cars. Just build an Iron Man suit and fly across Vice City. This GTA VI mod showcase imagines what happens when superhero technology meets Rockstar's open world. A fully armored Iron Man suit, high-speed ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/QOx79Mt2_Lo",
+      "publishedAt": "2026-12-30T01:06:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=QOx79Mt2_Lo"
         }
       ],
       "related": []
@@ -33803,6 +33826,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=8yIr6zNuJPA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "This AI-Built DJ Simulator Lets You Control a Crowd of 80,000 People",
+      "summary": "Ever wondered what it feels like to perform at a massive electronic music festival? WAIT FOR IT is a free first-person DJ simulator built on Spawn, an AI-powered game development platform. Step behind the decks and take ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/bli5erGkNmM",
+      "publishedAt": "2026-12-30T00:58:29.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=bli5erGkNmM"
         }
       ],
       "related": []

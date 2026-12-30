@@ -14327,7 +14327,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T04:26:01.906Z",
+      "updatedAt": "2026-12-30T15:10:46.736Z",
       "tags": [],
       "links": [],
       "related": []
@@ -37592,6 +37592,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ANLG1Yv-0cI"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Xiaomi’s New AI Can Perform Over 200 Robot Tasks With One Model",
+      "summary": "Xiaomi has introduced Xiaomi-Robotics-2, a general-purpose AI model capable of performing more than 200 robotic tasks using a single set of weights. The model can follow natural language instructions and perform unfamili",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/OoJf8jEY0z0",
+      "publishedAt": "2026-12-30T15:04:25.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=OoJf8jEY0z0"
         }
       ],
       "related": []

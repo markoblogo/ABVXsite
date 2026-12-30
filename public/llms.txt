@@ -2961,6 +2961,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/OoiTbDAXSoA
   Summary: Forget multimillion-dollar humanoid robots. The real breakthrough in robotics might be a Coke can equipped with a $2 vibration motor. In this hilarious reinforcement learning experiment, a simulated soda can learns how t
 
+- Xiaomi’s New AI Can Perform Over 200 Robot Tasks With One Model
+  URL: https://abvx.xyz/writing/videos/OoJf8jEY0z0
+  Summary: Xiaomi has introduced Xiaomi-Robotics-2, a general-purpose AI model capable of performing more than 200 robotic tasks using a single set of weights. The model can follow natural language instructions and perform unfamili
+
 - Why GLB Is Perfect for AI Agents | 3D Animation with Three.js, No Blender Required
   URL: https://abvx.xyz/writing/videos/oPvkNkSqqwk
   Summary: If you're creating 3D animations with AI agents, there's one file format you should seriously consider: GLB. And the interesting part is that your agent might not need Blender at all. Just a 3D model, some JavaScript, an

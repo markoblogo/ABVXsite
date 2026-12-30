@@ -11040,6 +11040,17 @@
     },
     {
       "source": "youtube",
+      "title": "Xiaomi’s New AI Can Perform Over 200 Robot Tasks With One Model",
+      "url": "https://www.youtube.com/watch?v=OoJf8jEY0z0",
+      "publishedAt": "2026-12-30T15:04:25.000Z",
+      "excerpt": "Xiaomi has introduced Xiaomi-Robotics-2, a general-purpose AI model capable of performing more than 200 robotic tasks using a single set of weights. The model can follow natural language instructions and perform unfamili",
+      "coverImage": "https://i.ytimg.com/vi/OoJf8jEY0z0/hqdefault.jpg",
+      "videoDescription": "Xiaomi has introduced Xiaomi-Robotics-2, a general-purpose AI model capable of performing more than 200 robotic tasks using a single set of weights.\n\nThe model can follow natural language instructions and perform unfamiliar tasks in environments it has never encountered during training.\n\nXiaomi has already tested the technology at its automotive factory.\n\nThe results:\n\n• 20 hours of continuous operation\n• 3,294 cardboard boxes assembled autonomously\n• One box every 22 seconds on average\n• Real-time adjustments to changing object positions\n• Adaptation to friction changes and partially obstructed vision\n\nAccording to Xiaomi, the model can also match the performance of previous-generation models using just one-fifth of the fine-tuning data on complex manipulation tasks.\n\nThe same AI model can handle multi-step household chores, manipulate flexible objects and operate tools without switching between specialized neural networks.\n\nOne step closer to robots that can work in factories during the day and help around the house at night.\n\nTechnical details and video demonstrations:\nhttps://robotics.xiaomi.com/xiaomi-robotics-2.html\n\n#Xiaomi #Robotics #PhysicalAI #ArtificialIntelligence #AIRobots #Automation #MachineLearning #EmbodiedAI",
+      "addedAt": "2026-12-30T15:10:46.736Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Why GLB Is Perfect for AI Agents | 3D Animation with Three.js, No Blender Required",
       "url": "https://www.youtube.com/watch?v=oPvkNkSqqwk",
       "publishedAt": "2026-11-07T17:16:53.000Z",

@@ -11200,6 +11200,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can Nine Frames Hide a Camera Move? A 3D Test for AI Video",
+      "summary": "Watch the black flask behind the cup. One of the two cameras doubles back. Can you tell which one before the replay? We made two camera moves in Blender and pulled nine stills from each. The two storyboards match down to",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/bB36EKE0L60",
+      "publishedAt": "2026-12-30T16:30:15.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=bB36EKE0L60"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can One AI Outvote Itself? IBM’s Experiment With AI Voting",
       "summary": "If you asked the same AI a question five times, would you trust the majority answer? Researchers at IBM and the University of Minnesota tried a different kind of vote. They gave each version of a language model a small, ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/DudVRIBihdw",
@@ -14396,7 +14419,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T16:21:25.860Z",
+      "updatedAt": "2026-12-30T16:37:03.320Z",
       "tags": [],
       "links": [],
       "related": []

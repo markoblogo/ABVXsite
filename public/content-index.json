@@ -13933,6 +13933,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Read My Entire .env File Without Asking for Permission",
+      "summary": "How much access does an AI coding agent actually have to your sensitive data? This screen recording demonstrates Claude accessing a project's .env file without displaying a warning or requesting explicit permission to re",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/81ctCvTn2yo",
+      "publishedAt": "2026-12-30T15:31:05.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=81ctCvTn2yo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude vs. Codex — The Repo Wars",
       "summary": "At 12:41 a.m., John sends the kind of message you really don’t want to get about your project. “Dude. Claude and Codex are fighting again.” Codex called Claude an overrated neural net. Claude revoked terminal access. Cod",
       "canonicalUrl": "https://abvx.xyz/writing/videos/uqUMp9V1_7Y",
@@ -14350,7 +14373,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T15:21:51.506Z",
+      "updatedAt": "2026-12-30T15:36:41.909Z",
       "tags": [],
       "links": [],
       "related": []
@@ -27120,6 +27143,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=0YR5pD-xPJM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenUI Is a Free Mobbin Alternative With 2,100+ UI Design References",
+      "summary": "OpenUI is a free alternative to Mobbin featuring more than 2,100 UI design references collected from real-world applications. Explore how popular digital products handle navigation, onboarding, animations, gestures and u",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/rU9ATSvpBtw",
+      "publishedAt": "2026-12-30T15:24:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=rU9ATSvpBtw"
         }
       ],
       "related": []

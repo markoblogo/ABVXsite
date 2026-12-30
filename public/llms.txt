@@ -729,6 +729,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/8-xTki6iCG0
   Summary: Blender 5.3 is officially here, bringing native 3D Gaussian Splatting, NVIDIA DLSS 4.5 Ray Reconstruction, and major upgrades to Cycles, EEVEE, and Geometry Nodes. This is more than a routine Blender update. It's a signi
 
+- Claude Read My Entire .env File Without Asking for Permission
+  URL: https://abvx.xyz/writing/videos/81ctCvTn2yo
+  Summary: How much access does an AI coding agent actually have to your sensitive data? This screen recording demonstrates Claude accessing a project's .env file without displaying a warning or requesting explicit permission to re
+
 - Tulvo Review for Business Operations: Testing a Shipment Release Workflow
   URL: https://abvx.xyz/writing/videos/87jxMAuyOCQ
   Summary: Can Tulvo handle a freight release workflow? I tested two fictional shipments in a private workspace, linked them to the same counterparty, and checked what happened when one shipment had a release PDF and the other didn
@@ -3520,6 +3524,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - ChatGPT Can Now Turn AI-Generated Logos Into Editable SVGs
   URL: https://abvx.xyz/writing/videos/RsxiDWDj2Rg
   Summary: ChatGPT can already design your logo. Now it can turn that logo into an editable vector file, right inside the chat. Meet Vectorize, a ChatGPT plugin that converts AI-generated logos and images into scalable SVG graphics.
+
+- OpenUI Is a Free Mobbin Alternative With 2,100+ UI Design References
+  URL: https://abvx.xyz/writing/videos/rU9ATSvpBtw
+  Summary: OpenUI is a free alternative to Mobbin featuring more than 2,100 UI design references collected from real-world applications. Explore how popular digital products handle navigation, onboarding, animations, gestures and u
 
 - Why a Fish Appears to Float Above a Screen
   URL: https://abvx.xyz/writing/videos/rWfkM2CmZQQ

@@ -4902,6 +4902,17 @@
     },
     {
       "source": "youtube",
+      "title": "Claude Read My Entire .env File Without Asking for Permission",
+      "url": "https://www.youtube.com/watch?v=81ctCvTn2yo",
+      "publishedAt": "2026-12-30T15:31:05.000Z",
+      "excerpt": "How much access does an AI coding agent actually have to your sensitive data? This screen recording demonstrates Claude accessing a project's .env file without displaying a warning or requesting explicit permission to re",
+      "coverImage": "https://i.ytimg.com/vi/81ctCvTn2yo/hqdefault.jpg",
+      "videoDescription": "How much access does an AI coding agent actually have to your sensitive data?\n\nThis screen recording demonstrates Claude accessing a project's .env file without displaying a warning or requesting explicit permission to read it.\n\nThe experiment was conducted in a controlled environment using:\n\n• An isolated Linux sandbox\n• A simulated software project\n• Fake credentials and secrets\n• A MITM proxy for monitoring network traffic\n\nEnvironment files often contain sensitive information such as API keys, database credentials, authentication tokens and cloud service secrets.\n\nThis experiment raises an important question about the boundaries between local file access, agent permissions and data transmitted to external AI services.\n\nReading a file and transmitting its contents are separate actions, and both deserve scrutiny.\n\nIf you use AI coding agents on real projects, review their permissions and keep production credentials outside accessible development environments.\n\n#Claude #ClaudeCode #Cybersecurity #AISecurity #Anthropic #DevSecOps #AICoding #Privacy",
+      "addedAt": "2026-12-30T15:36:41.909Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Tulvo Review for Business Operations: Testing a Shipment Release Workflow",
       "url": "https://www.youtube.com/watch?v=87jxMAuyOCQ",
       "publishedAt": "2026-11-23T19:50:51.000Z",
@@ -12577,6 +12588,17 @@
       "videoDescription": "ChatGPT can already design your logo. Now it can turn that logo into an editable vector file, right inside the chat\n\nMeet Vectorize, a ChatGPT plugin that converts AI-generated logos and images into scalable SVG graphics.\n\nHere's what you can do:\n- Generate a logo with ChatGPT\n- Convert PNG, JPEG, or WebP into editable SVG\n- Adjust colors and smooth vector curves\n- Remove backgrounds\n- Preview and refine your design\n- Download your vector logo or create a complete brand kit\nNo complicated workflow. No switching between multiple design tools.\n\nFrom a simple text prompt to an editable vector logo, all inside ChatGPT.\n\nTry Vectorize:\nhttps://chatgpt.com/plugins/plugin_asdk_app_6aa5c87fee8c8191be7798ec35595249?open_in_app\n\n#ChatGPT #Vectorize #AILogoDesign #SVG #AITools",
       "addedAt": "2026-10-09T11:31:00.000Z",
       "addedAtBasis": "legacy-source"
+    },
+    {
+      "source": "youtube",
+      "title": "OpenUI Is a Free Mobbin Alternative With 2,100+ UI Design References",
+      "url": "https://www.youtube.com/watch?v=rU9ATSvpBtw",
+      "publishedAt": "2026-12-30T15:24:39.000Z",
+      "excerpt": "OpenUI is a free alternative to Mobbin featuring more than 2,100 UI design references collected from real-world applications. Explore how popular digital products handle navigation, onboarding, animations, gestures and u",
+      "coverImage": "https://i.ytimg.com/vi/rU9ATSvpBtw/hqdefault.jpg",
+      "videoDescription": "OpenUI is a free alternative to Mobbin featuring more than 2,100 UI design references collected from real-world applications.\n\nExplore how popular digital products handle navigation, onboarding, animations, gestures and user interactions.\n\nThe library includes:\n\n• Mobile app interfaces\n• Onboarding sequences\n• UI animations and transitions\n• Navigation patterns\n• Interactive components\n• Website design references\n• Logo animations\n\nOne particularly useful feature is MCP integration, which allows AI coding agents to search for relevant design references directly from your development environment.\n\nSupported tools include Claude Code, Cursor, Codex, Figma and other MCP-compatible applications.\n\nBrowsing the library is free, while MCP integration requires a Plus or Pro subscription.\n\nA useful resource for designers, developers and anyone tired of AI-generated websites that all look the same.\n\nExplore the library:\nhttps://openui.lol/\n\nGitHub repository:\nhttps://github.com/21ar/open-ui\n\n#UIDesign #UXDesign #OpenUI #Mobbin #VibeCoding #ClaudeCode #WebDesign #MCP",
+      "addedAt": "2026-12-30T15:36:41.909Z",
+      "addedAtBasis": "observed"
     },
     {
       "source": "youtube",

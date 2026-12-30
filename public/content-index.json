@@ -14511,7 +14511,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T23:10:09.998Z",
+      "updatedAt": "2026-12-30T23:50:12.392Z",
       "tags": [],
       "links": [],
       "related": []
@@ -37273,6 +37273,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=NZwlCfNKa-k"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Whose Dream Was It? | Velvet Static 002",
+      "summary": "Ivo Vale falls asleep in an office full of strangers. Somebody has left the television on. He’s just about to complain when the talk show host steps out of the screen and puts a hand on his shoulder. It’s an odd dream ev",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Tb7ihCFzvdM",
+      "publishedAt": "2026-12-30T23:42:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Tb7ihCFzvdM"
         }
       ],
       "related": []

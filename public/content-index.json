@@ -14442,7 +14442,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T17:10:27.018Z",
+      "updatedAt": "2026-12-30T17:21:19.809Z",
       "tags": [],
       "links": [],
       "related": []
@@ -27281,6 +27281,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=rU9ATSvpBtw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenUI Review | A Coffee Grinder for Video Editing",
+      "summary": "I wanted frame 49. My cursor kept landing on 51. The most useful idea I found for fixing that came from a coffee grinder. In this OpenUI review, we search a public library of recorded app interactions, follow two example",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/E4OqsTFfK58",
+      "publishedAt": "2026-12-30T17:09:38.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=E4OqsTFfK58"
         }
       ],
       "related": []

@@ -14511,7 +14511,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T22:50:18.004Z",
+      "updatedAt": "2026-12-30T23:10:09.998Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15433,6 +15433,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=YZ9RZd7RihE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Drip vs PPK Play: Can One Browser Synth Play All Four Parts?",
+      "summary": "A blue drop plays electric piano. A whale takes the bass line. Who gets the drums? We put Drip, a free browser synth written in Blood, up against PPK Play and recorded a short piece called Pocket Weather in four passes. ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/PqOZocBdZv4",
+      "publishedAt": "2026-12-30T22:58:13.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=PqOZocBdZv4"
         }
       ],
       "related": []

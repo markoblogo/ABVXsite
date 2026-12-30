@@ -3225,6 +3225,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ppz1g7gRDds
   Summary: Apparently, CapCut couldn't just sit back and watch creators automate their video editing workflows with Claude Code and DaVinci Resolve. So now CapCut is coming directly to ChatGPT. Announced at CapCut World LA on Octob
 
+- Drip vs PPK Play: Can One Browser Synth Play All Four Parts?
+  URL: https://abvx.xyz/writing/videos/PqOZocBdZv4
+  Summary: A blue drop plays electric piano. A whale takes the bass line. Who gets the drums? We put Drip, a free browser synth written in Blood, up against PPK Play and recorded a short piece called Pocket Weather in four passes.
+
 - Can You Beat Downhill SF With Just One Key?
   URL: https://abvx.xyz/writing/videos/prfqHGgKzHg
   Summary: Play Downhill SF on a desktop browser with a keyboard → https://downhill-sf.pages.dev/ Can you finish a downhill skateboarding game by holding one key? I recorded two runs through San Francisco on the same Mac. In one, I

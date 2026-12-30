@@ -14465,7 +14465,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T17:37:06.033Z",
+      "updatedAt": "2026-12-30T17:50:13.616Z",
       "tags": [],
       "links": [],
       "related": []
@@ -27327,6 +27327,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=E4OqsTFfK58"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "OpenUI vs Lazyweb: Three Real Design Tasks With MCP",
+      "summary": "A six-second chapter in Velvet Static takes up just over two pixels on our podcast timeline. Try to land on it with the mouse and you can easily end up in the next track. We gave OpenUI and Lazyweb the same three design ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/o5iqfvuvCsA",
+      "publishedAt": "2026-12-30T17:39:53.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=o5iqfvuvCsA"
         }
       ],
       "related": []

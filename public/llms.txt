@@ -2921,6 +2921,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ojZUWO3s3vs
   Summary: “Trying to restrict research confuses us.” NVIDIA CEO Jensen Huang explains why open source is fundamentally necessary for the future of artificial intelligence. NVIDIA doesn't explicitly name any company or specific res
 
+- Can You Play a Crowd? WAIT FOR IT on Spawn | Music Lab
+  URL: https://abvx.xyz/writing/videos/ok6qiS_9MQk
+  Summary: One click too early and the stadium lets you know. Wait a whole bar and you’ve missed the peak. Somewhere between those two clicks, we found the idea for a piece of music. WAIT FOR IT is a DJ game by @robot on Spawn. We
+
 - Can AI Build Your Database? Prisma Plugin Tested
   URL: https://abvx.xyz/writing/videos/OknfCwdyXIc
   Summary: Can an AI assistant create a database—and can you verify what it saved? I tested the official Prisma Codex plugin on a separate Free Plan database in Paris. The test created a table, saved a fictional 20-minute run, chan

@@ -14488,7 +14488,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T20:36:43.688Z",
+      "updatedAt": "2026-12-30T22:10:25.836Z",
       "tags": [],
       "links": [],
       "related": []
@@ -20068,6 +20068,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Ao-_E_l6F98"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "He Vibe Coded a Working Drum Kit Using Pillows",
+      "summary": "Apparently, buying a drum kit is optional now. A creative vibe coding experiment turned ordinary pillows into a fully playable virtual drum kit. Every hit triggers a drum sound, transforming everyday household objects in",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/zA_pPQ33pqI",
+      "publishedAt": "2026-12-30T21:55:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=zA_pPQ33pqI"
         }
       ],
       "related": []

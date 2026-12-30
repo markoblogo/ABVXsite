@@ -2797,6 +2797,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/NqSNjsIaUBE
   Summary: One song. One video. One take. OpenAI demonstrated how ChatGPT Skydive can turn a music visualizer into a live, voice-controlled creative tool. While performing at his studio desk, the musician asks Skydive to change the
 
+- We Re-Edited 3 Videos with deslop-video. What Did You Notice First?
+  URL: https://abvx.xyz/writing/videos/NQu43EJIa3I
+  Summary: A passenger loses his legs on a train platform. I noticed the sign first. We’d caught a great animation glitch in a screen recording. Then we put two views of the station side by side, added labels and drew circles aroun
+
 - KriptoK Explained: Is an NVDA Token the Same as a Share?
   URL: https://abvx.xyz/writing/videos/NQX0F57Iy7g
   Summary: Is a token carrying NVIDIA's NVDA ticker the same thing as owning NVIDIA stock? This KriptoK explainer follows one specific example: NVIDIA / Robinhood Token on Robinhood Chain. The ticker is familiar. The product struct

@@ -14304,7 +14304,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T03:26:20.267Z",
+      "updatedAt": "2026-12-30T04:14:03.601Z",
       "tags": [],
       "links": [],
       "related": []
@@ -35882,6 +35882,29 @@
           "type": "case-study",
           "label": "See the Savin Product visual case study on Behance",
           "url": "https://www.behance.net/gallery/211405181/Savin-Product-Extreme-Natural-Delicacies"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "We Re-Edited 3 Videos with deslop-video. What Did You Notice First?",
+      "summary": "A passenger loses his legs on a train platform. I noticed the sign first. We’d caught a great animation glitch in a screen recording. Then we put two views of the station side by side, added labels and drew circles aroun",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/NQu43EJIa3I",
+      "publishedAt": "2026-12-30T03:48:51.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=NQu43EJIa3I"
         }
       ],
       "related": []

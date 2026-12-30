@@ -14488,7 +14488,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T19:50:08.649Z",
+      "updatedAt": "2026-12-30T20:12:03.555Z",
       "tags": [],
       "links": [],
       "related": []
@@ -36639,6 +36639,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=RndRgdnwPJQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "What Does a $539 PCB Printer Actually Print?",
+      "summary": "Watch the copper blank turn over inside the Iterx A1. That little flip solves a surprisingly awkward problem. If you drill a hole eight millimeters from the left edge, turn the board over and use the exact same coordinat",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/5XzjiFBR3X0",
+      "publishedAt": "2026-12-30T20:01:20.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=5XzjiFBR3X0"
         }
       ],
       "related": []

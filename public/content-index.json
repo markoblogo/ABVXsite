@@ -14373,7 +14373,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T15:36:41.909Z",
+      "updatedAt": "2026-12-30T15:50:14.597Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23982,6 +23982,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=ztviGVU6hAU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Meet NORA, China's Hyperrealistic Humanoid Robot That Remembers You",
+      "summary": "Shanghai-based robotics company AgiBot has unveiled NORA, a hyperrealistic humanoid robot described as the world's first embodied AI idol. Designed to bring virtual characters into the physical world, NORA combines artif",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-QoEYf4GPkU",
+      "publishedAt": "2026-12-30T15:38:43.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-QoEYf4GPkU"
         }
       ],
       "related": []

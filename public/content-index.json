@@ -11223,6 +11223,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can Snapback Keep an AI Video Background Still? Three Shots from ZERO CENSUS",
+      "summary": "Watch the shop window just behind the two women. They take a step, and the whole storefront seems to move with them. We tried to save that shot twice with Snapback. The biggest change came from replacing one still image.",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/hkeq4JxkFPE",
+      "publishedAt": "2026-12-30T01:16:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=hkeq4JxkFPE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can Tetris Distract an AI Hacker? What Tracebit Actually Found",
       "summary": "Can a game of Tetris distract an AI agent during a cloud security test? In one Tracebit replay, a bot built by Kimi K3 rotated its first piece 4,003 times. It never dropped it. The stranger result came from a different g",
       "canonicalUrl": "https://abvx.xyz/writing/videos/7sYCNyu1LBE",
@@ -14258,7 +14281,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T01:12:27.778Z",
+      "updatedAt": "2026-12-30T01:21:23.907Z",
       "tags": [],
       "links": [],
       "related": []

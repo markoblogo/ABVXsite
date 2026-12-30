@@ -14465,7 +14465,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T17:50:13.616Z",
+      "updatedAt": "2026-12-30T18:37:12.324Z",
       "tags": [],
       "links": [],
       "related": []
@@ -33127,6 +33127,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=QAdltEmNr_A"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "The AI Kept Four People and Lost the Table | RVM, DAViD & Blender",
+      "summary": "Four women take off their glowing glasses and put them down. In our first background swap, all four women made it into the new room. The table vanished. That two-second shot from ZERO CENSUS became a test of Robust Video",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/PMCMPUf0MGk",
+      "publishedAt": "2026-12-30T18:16:25.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=PMCMPUf0MGk"
         }
       ],
       "related": []

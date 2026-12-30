@@ -2101,6 +2101,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/jU8g0r5kBDo
   Summary: All right, I'll admit it. GPT-6.3 Astra is seriously good at 3D modeling. I switched an existing Unreal Engine 5 project from Google Gemini 4 Carbon to OpenAI's GPT-6.3 Astra, and the improvement in scene quality, object
 
+- Spawn 7 vs Three.js: Can You Direct a Multiplayer Scene Live?
+  URL: https://abvx.xyz/writing/videos/JuN4cw_beA0
+  Summary: The passenger in orange is back at his starting mark. His legs are still walking toward the train. That frame came from our first live directing test in Spawn 7. We built a station in Three.js, rebuilt it in Spawn, then
+
 - Princeton's Archive of 5,000 Soviet Posters Is a Design Goldmine
   URL: https://abvx.xyz/writing/videos/jvkKRFkEDDk
   Summary: Princeton University has an incredible digital archive of nearly 5,000 Soviet and Eastern European posters, and you can explore it online. From revolutionary propaganda and wartime graphics to vintage movie posters, adve

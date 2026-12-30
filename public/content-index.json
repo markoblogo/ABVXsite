@@ -14281,7 +14281,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T01:50:25.374Z",
+      "updatedAt": "2026-12-30T02:37:15.321Z",
       "tags": [],
       "links": [],
       "related": []
@@ -32000,6 +32000,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=aaW8vE4AGDM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Spawn 7 vs Three.js: Can You Direct a Multiplayer Scene Live?",
+      "summary": "The passenger in orange is back at his starting mark. His legs are still walking toward the train. That frame came from our first live directing test in Spawn 7. We built a station in Three.js, rebuilt it in Spawn, then ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/JuN4cw_beA0",
+      "publishedAt": "2026-12-30T02:31:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=JuN4cw_beA0"
         }
       ],
       "related": []

@@ -14488,7 +14488,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T19:10:13.659Z",
+      "updatedAt": "2026-12-30T19:50:08.649Z",
       "tags": [],
       "links": [],
       "related": []
@@ -21764,6 +21764,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Re8v_uIfVPA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Built a Tiny Island in Shadeland. Then I Sank It.",
+      "summary": "I found a patch of shallow water with a fish swimming through it and decided it looked like prime real estate. A few brush strokes later I had a beach, two palms, a bush and a rock. Then I took away the ground under one ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/XV2Su-rkGqs",
+      "publishedAt": "2026-12-30T19:30:34.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=XV2Su-rkGqs"
         }
       ],
       "related": []

@@ -11177,6 +11177,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can MAGI-2 Keep Track of 10 Characters?",
+      "summary": "Watch the red eye. Ten faces go behind a shutter, ten come back, and somebody is missing. Can you spot who disappeared before the replay? AI Video School asked whether MAGI-2 could keep ten characters consistent for thir",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/wR-kVYYAdBU",
+      "publishedAt": "2026-12-30T16:46:16.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=wR-kVYYAdBU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can Nine Drawings Save a Shot? | Making ZERO CENSUS",
       "summary": "How do you direct an AI video model to get a character halfway to her feet, lose her balance, and try again? For five seconds of ZERO CENSUS, we tried giving it nine drawings on a single sheet. Watch the hand on the wet ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/pFK43x1ympk",
@@ -14419,7 +14442,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T16:37:03.320Z",
+      "updatedAt": "2026-12-30T17:10:27.018Z",
       "tags": [],
       "links": [],
       "related": []

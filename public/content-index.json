@@ -14396,7 +14396,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T16:12:42.191Z",
+      "updatedAt": "2026-12-30T16:21:25.860Z",
       "tags": [],
       "links": [],
       "related": []
@@ -23496,6 +23496,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=yVauRur5EJE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Local vs Cloud AI Video: What Does a Finished Second Cost?",
+      "summary": "We ordered five seconds of AI video for ZERO CENSUS. We kept 18 frames. Watch the metal rims between the two hands and you’ll see why. In this episode of Framewright Radar, we open the edit of The Squad, count the frames",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/2CtQaP1bL1E",
+      "publishedAt": "2026-12-30T16:17:37.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=2CtQaP1bL1E"
         }
       ],
       "related": []

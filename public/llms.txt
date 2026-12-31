@@ -1325,6 +1325,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/dQAm7kw49co
   Summary: One soft robot. Two air inputs. Three ways to swim. Meet a feather-star-inspired swimmer that can rise, glide and turn by changing how its flexible arms flap. This 90-second explainer combines real NC State research foot
 
+- We Tested NatuPy Breast Physics in Blender. Nobody Told the Shirt.
+  URL: https://abvx.xyz/writing/videos/Dr3mHE8CX_c
+  Summary: We gave Jun a running scene in Blender. We added breast physics in Python, rendered the shot again and watched the two takes side by side. Could we spot the difference? Barely. Nobody had told the shirt. In our first Nat
+
 - GTA 6 With DLSS 5 at 60 FPS Looks Almost Real. Here's the Catch.
   URL: https://abvx.xyz/writing/videos/DrViwWkwvVw
   Summary: GTA 6 already looks incredible. But someone just ran its video output through NVIDIA DLSS 5 and Frame Generation, turning Vice City into something that looks remarkably close to real life. And now I'm wondering why we ev

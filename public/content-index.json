@@ -14511,7 +14511,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T12:16:00.691Z",
+      "updatedAt": "2026-12-31T12:38:48.991Z",
       "tags": [],
       "links": [],
       "related": []
@@ -38285,6 +38285,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=_TVA9MXywFU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Windline Review: How Much Faster Can You Snowboard With One Key?",
+      "summary": "I rode the same 350 meters twice in Windline, a free snowboarding game you can play in your browser. On one run I held W to tuck. On the other I let go of the keyboard. By the time I reached the lake, one ride was more t",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/89UXL6UA33c",
+      "publishedAt": "2026-12-31T12:28:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=89UXL6UA33c"
         }
       ],
       "related": []

@@ -10305,6 +10305,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Bloodsynth Review: Can You Hear Half a Second? Plus Drip vs PPK Play",
+      "summary": "How heavy is a door made of two sliding pictures? We scored an airlock from ZERO CENSUS with Bloodsynth, then moved the sound half a second late. Watch the same shot twice at 01:04. Does the door feel heavier, or does it",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/XGJJCn7Qr5Y",
+      "publishedAt": "2026-12-31T13:48:19.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=XGJJCn7Qr5Y"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Blue Kenworth Chase in Tennessee | Why Did the Internet Say “Free Clyde”?",
       "summary": "A blue Kenworth rolls through East Tennessee on its rims. The cab clears the frame. Police cars keep coming. If you saw the Christmas Eve chase on your phone, you might have met “Clyde” before you ever heard the name Sha",
       "canonicalUrl": "https://abvx.xyz/writing/videos/pdMqAJFIgMY",
@@ -14534,7 +14557,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T13:22:39.209Z",
+      "updatedAt": "2026-12-31T14:11:59.030Z",
       "tags": [],
       "links": [],
       "related": []

@@ -3629,6 +3629,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/S4XSLPmSMBw
   Summary: Suno Studio is introducing support for MPE (MIDI Polyphonic Expression), bringing more expressive performance and detailed MIDI editing to AI music production. With MPE, individual notes can have their own expression cur
 
+- Did AI Really Crush Getty Images, Shutterstock and Fiverr? | 2026 in Review
+  URL: https://abvx.xyz/writing/videos/s6z2ZO6PcRg
+  Summary: What happens to the illustrator who used to get five small jobs a month when an editor can generate five rough ideas before lunch? The biggest loss might be the phone call that would have come a year later. For our last
+
 - Google Antigravity vs AI Studio vs Gemini App: Same AI Model, Different Results
   URL: https://abvx.xyz/writing/videos/S9ELL-BBQQA
   Summary: Same AI model. Same prompt. Three different environments. Surprisingly different results. Before diving into video reverse engineering, let's start with a simple experiment demonstrating why the environment in which an A

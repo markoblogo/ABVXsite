@@ -14511,7 +14511,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T00:45:17.638Z",
+      "updatedAt": "2026-12-31T01:39:28.578Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15179,6 +15179,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=fH_TRIImOAY"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Did AI Really Crush Getty Images, Shutterstock and Fiverr? | 2026 in Review",
+      "summary": "What happens to the illustrator who used to get five small jobs a month when an editor can generate five rough ideas before lunch? The biggest loss might be the phone call that would have come a year later. For our last ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/s6z2ZO6PcRg",
+      "publishedAt": "2026-12-31T01:21:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=s6z2ZO6PcRg"
         }
       ],
       "related": []

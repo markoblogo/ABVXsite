@@ -14603,7 +14603,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T18:50:21.068Z",
+      "updatedAt": "2026-12-31T21:36:39.076Z",
       "tags": [],
       "links": [],
       "related": []
@@ -26384,6 +26384,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=miuJodOpbVw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "NotchNook Pro vs Claude Island: Can You Run Codex From Your Mac’s Notch?",
+      "summary": "Two Codex sessions asked to create a file on the same MacBook Air. I clicked Allow once for one, then Deny for the other. When I opened the folders, exactly one file was there. The surprising part was how easy it would h",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/wMXqDhv7Bt0",
+      "publishedAt": "2026-12-31T21:23:44.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=wMXqDhv7Bt0"
         }
       ],
       "related": []

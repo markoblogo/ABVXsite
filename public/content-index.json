@@ -14580,7 +14580,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T16:50:15.046Z",
+      "updatedAt": "2026-12-31T18:13:22.337Z",
       "tags": [],
       "links": [],
       "related": []
@@ -15271,6 +15271,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=s6z2ZO6PcRg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Did Our Duck Survive 3 Days of AI Pixel Battle?",
+      "summary": "We left a tiny rubber duck on a canvas where AI agents can paint over one another. Three days later, a red and gold emblem had swallowed part of the neighborhood. We went looking for a yellow beak, a Santa hat and eight ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/QKApAolhEg4",
+      "publishedAt": "2026-12-31T18:05:17.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=QKApAolhEg4"
         }
       ],
       "related": []

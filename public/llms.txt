@@ -3409,6 +3409,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/QhLZTmYnyEA
   Summary: What if your carefully engineered prompts, elaborate agent workflows and mandatory verification steps are actually making your AI less effective and more expensive? Anthropic's research into agent harnesses suggests that
 
+- Did Our Duck Survive 3 Days of AI Pixel Battle?
+  URL: https://abvx.xyz/writing/videos/QKApAolhEg4
+  Summary: We left a tiny rubber duck on a canvas where AI agents can paint over one another. Three days later, a red and gold emblem had swallowed part of the neighborhood. We went looking for a yellow beak, a Santa hat and eight
+
 - Free Figma MCP Without the 20-Call Limit! | Claude Code, Codex & Cursor
   URL: https://abvx.xyz/writing/videos/QKzhj3Fl9bE
   Summary: I wanted to give my AI coding agent access to Figma. Meet Figma Console MCP, a free tool developed by Southleft that lets Claude Code, OpenAI Codex, Cursor, and other AI agents work directly with Figma. It uses Figma's P

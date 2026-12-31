@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "ABVXEcosystemGraph",
-  "updatedAt": "2026-12-31T01:25:13.568Z",
+  "updatedAt": "2026-12-31T22:24:40.448Z",
   "nodes": [
     {
       "id": "trade-solutions",
@@ -298,7 +298,7 @@
       "repository": "markoblogo/Pocket-OS-Cardputer-ABV",
       "visibility": "public",
       "lifecycle": "active",
-      "summary": "Offline-first firmware for M5Stack Cardputer ADV with optional Pocket AI that speaks English on-device. Read books aloud, play music and video, record voice notes, and sync books over Wi-Fi with Mac Companion.",
+      "summary": "Offline-first firmware for M5Stack Cardputer ADV (ESP32-S3). Sync music and books over Wi-Fi with Mac Companion, read English aloud, play video, record voice notes and try optional on-device Pocket AI with spoken replies.",
       "canonicalUrl": "https://github.com/markoblogo/Pocket-OS-Cardputer-ABV",
       "propagation": {
         "website": true,

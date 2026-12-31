@@ -14511,7 +14511,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T11:10:25.331Z",
+      "updatedAt": "2026-12-31T11:36:27.891Z",
       "tags": [],
       "links": [],
       "related": []
@@ -18573,6 +18573,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=axbnWjL2FTo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "GPT-6 Astra Can Now Program Other AI Models Without Retraining Them",
+      "summary": "Researchers at Carnegie Mellon University have demonstrated how one AI model can directly program another during generation, without additional training or modifying its weights. The technique is called Latent Space Prog",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/9oCC6etd0ik",
+      "publishedAt": "2026-12-31T11:31:54.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=9oCC6etd0ik"
         }
       ],
       "related": []
@@ -37226,6 +37249,29 @@
           "type": "case-study",
           "label": "See the visual case study on Behance",
           "url": "https://www.behance.net/gallery/222816209/Flour-Meets-Fashion-Global-Packaging-Strategy"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "When You’ve Been Nice to AI All Year 🎁 #AIHumor #NVIDIA #HappyNewYear #Shorts",
+      "summary": "To everyone who was good this year and never yelled at a chatbot or an AI agent, may you find this under your tree tonight. 🎄 Santa brought a crane. Nobody told him how wide the chimney was. Happy New Year! Here’s to 20",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Jj0ySLWckZA",
+      "publishedAt": "2026-12-31T11:24:35.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Jj0ySLWckZA"
         }
       ],
       "related": []

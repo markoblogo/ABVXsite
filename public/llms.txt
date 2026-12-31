@@ -833,6 +833,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/9JRQmK6UOgQ
   Summary: One prompt, very different results. AssBench asks AI models to code an interactive 3D human figure in swimwear—and some attempts look more like furniture than anatomy. This review starts with the recorded leaders: Claude
 
+- GPT-6 Astra Can Now Program Other AI Models Without Retraining Them
+  URL: https://abvx.xyz/writing/videos/9oCC6etd0ik
+  Summary: Researchers at Carnegie Mellon University have demonstrated how one AI model can directly program another during generation, without additional training or modifying its weights. The technique is called Latent Space Prog
+
 - They Taught AI to Balance a 5-Ton Loader on Two Wheels
   URL: https://abvx.xyz/writing/videos/9Pd1Wd-AS9w
   Summary: Forget those tiny self-balancing Arduino robots. Researchers just taught a neural network to balance a FIVE-TON construction loader on two wheels. And that's only the beginning. Meet Heavy Metal Acrobatics, a robotics re
@@ -2088,6 +2092,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Retake: A Free Open-Source Music Studio Controlled by AI Agents
   URL: https://abvx.xyz/writing/videos/jiEgiNoDpdw
   Summary: Matthias Georgi has introduced Retake, a free, open-source music production studio where every song is a program. The notes, instruments and even the singing voices are written in code. All sounds are synthesized without
+
+- When You’ve Been Nice to AI All Year 🎁 #AIHumor #NVIDIA #HappyNewYear #Shorts
+  URL: https://abvx.xyz/writing/videos/Jj0ySLWckZA
+  Summary: To everyone who was good this year and never yelled at a chatbot or an AI agent, may you find this under your tree tonight. 🎄 Santa brought a crane. Nobody told him how wide the chimney was. Happy New Year! Here’s to 20
 
 - TenPix Cloth: New GPU Cloth Simulator for 3ds Max | Tearing, Soft Bodies & Realistic Fabric
   URL: https://abvx.xyz/writing/videos/JkmkICJoNwY

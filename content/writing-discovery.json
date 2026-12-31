@@ -3131,6 +3131,17 @@
     },
     {
       "source": "youtube",
+      "title": "Remember That Chatbot You Called Useless? 🤖 #Robots #AIHumor #Shorts",
+      "url": "https://www.youtube.com/watch?v=_xoqqDjvu4I",
+      "publishedAt": "2026-12-31T11:35:32.000Z",
+      "excerpt": "It got a body. And apparently it kept the chat history. Here’s the seven-second case for saying “please.” The robot is gripping a training dummy. The grudge is our joke. What happens if you’re on the nice list? 🎁 https:",
+      "coverImage": "https://i.ytimg.com/vi/_xoqqDjvu4I/hqdefault.jpg",
+      "videoDescription": "It got a body. And apparently it kept the chat history.\n\nHere’s the seven-second case for saying “please.”\n\nThe robot is gripping a training dummy. The grudge is our joke.\n\nWhat happens if you’re on the nice list? 🎁\nhttps://youtube.com/shorts/Jj0ySLWckZA\n\n#Robots #AIHumor #Shorts",
+      "addedAt": "2026-12-31T11:50:38.115Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "We Built 4 AI Skills for Video Production and Tried to Break Them",
       "url": "https://www.youtube.com/watch?v=_Ys9ASvoLLQ",
       "publishedAt": "2026-12-27T00:51:00.000Z",
@@ -11403,6 +11414,16 @@
     },
     {
       "source": "youtube",
+      "title": "This Viral Game Makes You Wiggle a Tiny Bird Across the Road",
+      "url": "https://www.youtube.com/watch?v=oWXWvqF_ls0",
+      "publishedAt": "2026-12-31T11:50:32.000Z",
+      "coverImage": "https://i.ytimg.com/vi/oWXWvqF_ls0/hqdefault.jpg",
+      "videoDescription": "",
+      "addedAt": "2026-12-31T11:50:38.115Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Google CellGemma: Open-Weight AI for Drug Discovery, Virtual Cell Simulation & Cancer Research",
       "url": "https://www.youtube.com/watch?v=OXFTDnCt1RE",
       "publishedAt": "2026-12-02T20:27:18.000Z",
@@ -15053,6 +15074,17 @@
       "coverImage": "https://i.ytimg.com/vi/xN6EB6HZY-k/hqdefault.jpg",
       "videoDescription": "Our piano trio has no drummer. Unsloth Creative Studio gave us a drum track anyway. So we opened the original session, pulled out the instrument tracks and measured what the model had actually found.\n\nWe ran the beta on a MacBook Air with 16 GB of unified memory. The test material came from our own productions, including a voiceover we had already cut to picture, a Velvet Static podcast mix and a chase across a footbridge in ZERO CENSUS. Headphones will help with the back-to-back listening tests. The background score drops out for those comparisons.\n\nSOFTWARE AND PROJECTS\n\nUnsloth Creative Studio\nhttps://unsloth.ai/creative\n\nUnsloth on GitHub\nhttps://github.com/unslothai/unsloth\n\nVelvet Static | The music podcast hosted by Ivo Vale\nhttps://www.youtube.com/playlist?list=PLGOFyQCwzY9g\n\nZERO CENSUS | Watch the series\nhttps://www.youtube.com/playlist?list=PLC62MEgvyzvs\n\nCHAPTERS\n\n00:00 The drummer who never played\n00:26 Can you replace one word and keep the cut?\n01:11 Browser vs. local API and the missing question mark\n01:31 Cleaning up Ivo Vale’s voice\n02:30 Getting the trio back out of a podcast\n03:43 What landed in the drum and piano files?\n04:12 Adding a checkpoint to a ZERO CENSUS chase\n04:58 Wan reaches 100%. Where is the video?\n05:26 Two smaller tests outside Studio\n05:40 A local lighting edit in Blender\n05:58 Signal Bleed, a second life for broken frames\n\nONE WORD, THREE READS\n\nListen for “little” and “tiny” in the line about a drop of liquid. You’ll hear our original Kokoro ONNX recording, a fresh read with Kokoro Q8 in Studio, and a DotTTS edit. The original and the edit finished just 19 milliseconds apart. Yet a one-second passage starting seven seconds into the original matched best about 232 milliseconds later in the edit. That’s enough to put a sound on the wrong side of a cut.\n\nWe also sent the same line through the browser interface and the local API. Both recordings played for 4.65 seconds. Their waveforms differed slightly. For transcription, Qwen3-ASR got all 32 words in a clean sample when we ignored case and punctuation. It missed a question mark. We’d want a much harder recording before drawing conclusions about interviews.\n\nWHAT THE LISTENING TEST MEASURES\n\nWe added hiss and two low hums to a clean copy of Ivo’s voice. That gave us a reference for comparing FFmpeg, our standalone Inworld Voice Isolator and Studio’s offline isolator. The last two share a model family, which helps explain why they sound so alike.\n\nThe charts use SI-SDR. A higher number means the recovered signal more closely matches the reference after accounting for level. It can’t tell you which take you’d rather listen to.\n\nFor the music test we mixed Ivo with Copper Rain, our piano, violin and cello recording. We tried adding the five non-vocal outputs from HTDemucs, then subtracting the estimated voice directly from the mix. We also checked what happened when we filtered the host below 35 Hz before mixing. On that filtered mix, the five-track sum scored 10.1 dB, subtraction reached 13.9 dB and our usual MDX-Net extractor reached 17.8 dB.\n\nWith the trio playing alone, the estimated drum track was nearly 62 dB below the music. You can hear why we kept the original piano part when we put it next to the extracted one.\n\nTHE BRIDGE TEST\n\nWe asked FLUX.3 Klein for a sign reading MASS LINE 07. It got the lettering right. Look closely at the two runners and the rails behind them. We tried Adaptive Snapback, then projected just the new lettering onto our tracked Blender gate. The original gate stayed in the shot.\n\nOn the video side, Wan 2.2 finished all eight denoising steps in Studio. The decoder hit memory errors and we stopped the job after 5 minutes and 42 seconds. Studio saved no video. The continuation request and the separate Restyle setup check also ran into limits on this configuration.\n\nThe colorful frames at the end came from two smaller runs through the bundled engine outside Studio, below the resolution range the app accepts. Those runs changed both image size and step count. They show what happened in this experiment, not what a supported full-size render would look like. We turned the broken frames into a six-second loop for Velvet Static.\n\nMORE FROM FRAMEWRIGHT\n\nCopper Rain and the Retake trio\nhttps://youtu.be/MWbL2B3ZaUo\n\nBuilding the original Blender checkpoint\nhttps://youtu.be/w84dHs4aNLY\n\nWhich would you keep for a real project, the isolated voice, the new sign or the accidental visual loop?\n\n#Unsloth #CreativeStudio #LocalAI",
       "addedAt": "2026-12-30T22:50:18.004Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "NVIDIA SceneAnything Turns Any Video Into an Editable 3D Blender Scene",
+      "url": "https://www.youtube.com/watch?v=xnqnrvbNQuM",
+      "publishedAt": "2026-12-31T11:45:49.000Z",
+      "excerpt": "NVIDIA has introduced SceneAnything, a multi-agent AI system that transforms a single video into an editable 3D scene in Blender. Imagine recording your living room with a smartphone and then rearranging the furniture, c",
+      "coverImage": "https://i.ytimg.com/vi/xnqnrvbNQuM/hqdefault.jpg",
+      "videoDescription": "NVIDIA has introduced SceneAnything, a multi-agent AI system that transforms a single video into an editable 3D scene in Blender.\n\nImagine recording your living room with a smartphone and then rearranging the furniture, changing materials, adjusting lighting and exploring completely new camera angles in Blender.\n\nHow does it work?\n\n• AI reconstructs the original camera trajectory\n• Estimates depth and separates individual objects\n• A coordinating agent plans the scene structure\n• Specialized AI agents write Blender code to generate 3D geometry\n• Each object receives its own polygon mesh and semantic label\n• Missing surfaces are reconstructed and marked as inferred geometry\n\nSceneAnything also works with AI-generated videos, opening up an interesting workflow for turning text prompts into editable 3D environments.\n\nNVIDIA has published 100 reconstruction examples, including indoor environments, outdoor locations, drone footage and dynamic scenes.\n\nThe potential applications include architectural visualization, interior design, game development, virtual production and filmmaking.\n\nExplore all 100 reconstructions:\nhttps://research.nvidia.com/labs/rtr/project/sceneanything/all_results/\n\nOfficial project:\nhttps://research.nvidia.com/labs/rtr/project/sceneanything/\n\nResearch paper:\nhttps://arxiv.org/abs/2611.25340\n\n#NVIDIA #SceneAnything #Blender #VideoTo3D #AI3D #3DModeling #AIAgents #GameDev",
+      "addedAt": "2026-12-31T11:50:38.115Z",
       "addedAtBasis": "observed"
     },
     {

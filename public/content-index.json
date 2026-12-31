@@ -14511,7 +14511,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T11:36:27.891Z",
+      "updatedAt": "2026-12-31T11:50:38.115Z",
       "tags": [],
       "links": [],
       "related": []
@@ -26509,6 +26509,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "NVIDIA SceneAnything Turns Any Video Into an Editable 3D Blender Scene",
+      "summary": "NVIDIA has introduced SceneAnything, a multi-agent AI system that transforms a single video into an editable 3D scene in Blender. Imagine recording your living room with a smartphone and then rearranging the furniture, c",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/xnqnrvbNQuM",
+      "publishedAt": "2026-12-31T11:45:49.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=xnqnrvbNQuM"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "NVIDIA VFlash: 5× Faster AI Robot Planning with Better Accuracy | Physical AI",
       "summary": "What if robots could think and react five times faster without upgrading their hardware? And what if they became more accurate at the same time? Meet NVIDIA VFlash, a new visual planning framework designed to make AI-pow",
       "canonicalUrl": "https://abvx.xyz/writing/videos/1Y0feA5hb1k",
@@ -31205,6 +31228,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Remember That Chatbot You Called Useless? 🤖 #Robots #AIHumor #Shorts",
+      "summary": "It got a body. And apparently it kept the chat history. Here’s the seven-second case for saying “please.” The robot is gripping a training dummy. The grudge is our joke. What happens if you’re on the nice list? 🎁 https:",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/_xoqqDjvu4I",
+      "publishedAt": "2026-12-31T11:35:32.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=_xoqqDjvu4I"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Research Sources: Open-Source AI Skill for Searching X, Reddit and Beyond",
       "summary": "Your AI research agent might be missing some of the most valuable information on the internet. Traditional web search engines do not always provide comprehensive access to discussions, social media posts, niche communiti",
       "canonicalUrl": "https://abvx.xyz/writing/videos/1fJxInrYbsU",
@@ -34884,6 +34930,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=N6BoSZ4Fykk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "This Viral Game Makes You Wiggle a Tiny Bird Across the Road",
+      "summary": "This Viral Game Makes You Wiggle a Tiny Bird Across the Road",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/oWXWvqF_ls0",
+      "publishedAt": "2026-12-31T11:50:32.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=oWXWvqF_ls0"
         }
       ],
       "related": []

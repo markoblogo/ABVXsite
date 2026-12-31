@@ -14511,7 +14511,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T01:39:28.578Z",
+      "updatedAt": "2026-12-31T10:50:24.617Z",
       "tags": [],
       "links": [],
       "related": []
@@ -16123,6 +16123,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=-iXpDEP4-pg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "FIRST CONTACT | A Prehistoric Alien Abduction AI Short Film",
+      "summary": "What if humanity's first encounter with extraterrestrial life happened long before recorded history? FIRST CONTACT is a dialogue-free sci-fi short film by TUPACABRA, the creator of NUREMBERG, imagining an alien abduction",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/g7D6e98DSIA",
+      "publishedAt": "2026-12-31T10:47:54.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=g7D6e98DSIA"
         }
       ],
       "related": []
@@ -22930,6 +22953,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=OUbxnkNFBkA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Japan Just Open-Sourced Breast Physics for 3D Avatars",
+      "summary": "Japan continues to push the boundaries of truly essential scientific research. Meet NatuPy, an open-source Python library designed to simulate realistic breast movement for adult 3D avatars. The developer used the Finite",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ypxZZTrlNJE",
+      "publishedAt": "2026-12-31T10:37:02.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ypxZZTrlNJE"
         }
       ],
       "related": []

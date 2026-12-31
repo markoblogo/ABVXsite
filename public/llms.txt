@@ -1625,6 +1625,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/G6ZR20RmSRs
   Summary: Ever wanted to learn something new, only to discover that the recommended course is 40 hours long? You bookmark it. Watch the introduction. Promise yourself you'll finish it someday. And never open it again. Well, someon
 
+- FIRST CONTACT | A Prehistoric Alien Abduction AI Short Film
+  URL: https://abvx.xyz/writing/videos/g7D6e98DSIA
+  Summary: What if humanity's first encounter with extraterrestrial life happened long before recorded history? FIRST CONTACT is a dialogue-free sci-fi short film by TUPACABRA, the creator of NUREMBERG, imagining an alien abduction
+
 - Build a Private Medical AI Assistant with MedGemma 2, Ollama and Google Antigravity
   URL: https://abvx.xyz/writing/videos/g8YS4IsjCgY
   Summary: What if your entire family could have access to a private AI medical assistant running directly on your own computer, without sending sensitive health information to cloud-based services? A developer has created a local
@@ -4556,6 +4560,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - OpenAI Skydive Cloned Itself in 30 Minutes: Meet Freefall, an Open-Source Alternative
   URL: https://abvx.xyz/writing/videos/YMA3aZrFtok
   Summary: What happens when you ask OpenAI Skydive to reverse-engineer itself and build an open-source alternative? According to the developer, just 30 minutes later, with assistance from GPT-6.3 Astra and Claude Fable 5.2, the re
+
+- Japan Just Open-Sourced Breast Physics for 3D Avatars
+  URL: https://abvx.xyz/writing/videos/ypxZZTrlNJE
+  Summary: Japan continues to push the boundaries of truly essential scientific research. Meet NatuPy, an open-source Python library designed to simulate realistic breast movement for adult 3D avatars. The developer used the Finite
 
 - What Is Tulvo? A Tour of Its AI Workspace
   URL: https://abvx.xyz/writing/videos/YPYXpOpbCl4

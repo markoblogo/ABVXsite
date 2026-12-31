@@ -7366,6 +7366,17 @@
     },
     {
       "source": "youtube",
+      "title": "FIRST CONTACT | A Prehistoric Alien Abduction AI Short Film",
+      "url": "https://www.youtube.com/watch?v=g7D6e98DSIA",
+      "publishedAt": "2026-12-31T10:47:54.000Z",
+      "excerpt": "What if humanity's first encounter with extraterrestrial life happened long before recorded history? FIRST CONTACT is a dialogue-free sci-fi short film by TUPACABRA, the creator of NUREMBERG, imagining an alien abduction",
+      "coverImage": "https://i.ytimg.com/vi/g7D6e98DSIA/hqdefault.jpg",
+      "videoDescription": "What if humanity's first encounter with extraterrestrial life happened long before recorded history?\n\nFIRST CONTACT is a dialogue-free sci-fi short film by TUPACABRA, the creator of NUREMBERG, imagining an alien abduction during prehistoric times.\n\nCreated using Venice AI, the film explores the terrifying encounter between early humans and a technologically advanced extraterrestrial civilization.\n\nNo dialogue. Just visual storytelling, primal fear and the arrival of something beyond human understanding.\n\nThe film quickly attracted millions of views on X, offering another fascinating example of independent AI filmmaking.\n\nCreated by TUPACABRA.\n\nOriginal film:\nhttps://x.com/tupacabra/status/2138142251696161058\n\nCreated with Venice AI:\nhttps://venice.ai/\n\n#FirstContact #AIShortFilm #SciFi #Aliens #AIFilmmaking #VeniceAI #TUPACABRA #Prehistoric",
+      "addedAt": "2026-12-31T10:50:24.617Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
       "title": "Build a Private Medical AI Assistant with MedGemma 2, Ollama and Google Antigravity",
       "url": "https://www.youtube.com/watch?v=g8YS4IsjCgY",
       "publishedAt": "2026-12-07T12:55:18.000Z",
@@ -15449,6 +15460,17 @@
       "coverImage": "https://i.ytimg.com/vi/YMA3aZrFtok/hqdefault.jpg",
       "videoDescription": "What happens when you ask OpenAI Skydive to reverse-engineer itself and build an open-source alternative?\n\nAccording to the developer, just 30 minutes later, with assistance from GPT-6.3 Astra and Claude Fable 5.2, the result was Freefall.\n\nReleased under the MIT license, Freefall reproduces the core architectural principles of Skydive without locking users into OpenAI's ecosystem.\n\nKey features:\n• Continuous screen monitoring with incremental frame transmission.\n• Real-time voice control and streaming speech processing.\n• Immediate execution of commands as they are generated.\n• Separate models for complex planning and rapid decision-making.\n• Background application control without hijacking the user's cursor.\n• Optional integration with Dexter-1 0.8B for precise GUI interaction.\n• Built-in MCP server for Claude Code, Codex and Cursor.\n\nFreefall supports OpenAI, Claude, Gemini, OpenRouter and local models through Ollama, LM Studio and vLLM.\n\nUnder the hood, a native Swift macOS application communicates with a local Python backend through WebSockets. ScreenCaptureKit handles screen capture, while the agent streams individual commands directly to the execution layer.\n\nThree operating modes provide different levels of control: Dry-run, Background and Drive.\n\nThe software itself is free, although cloud model usage may incur API costs. Currently, only macOS is supported.\n\nThe most fascinating part isn't simply the appearance of another computer-use agent. It's how quickly AI agents can help developers reproduce the functionality of proprietary software.\n\nGitHub:\nhttps://github.com/walidboulanouar/freefall\n\nOriginal announcement:\nhttps://x.com/WalidBou07/status/2132636600739778992\n\n#Freefall #OpenAI #Skydive #OpenSourceAI #ComputerUse #AIAgents #VibeCoding #macOS",
       "addedAt": "2026-12-16T00:31:39.931Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "Japan Just Open-Sourced Breast Physics for 3D Avatars",
+      "url": "https://www.youtube.com/watch?v=ypxZZTrlNJE",
+      "publishedAt": "2026-12-31T10:37:02.000Z",
+      "excerpt": "Japan continues to push the boundaries of truly essential scientific research. Meet NatuPy, an open-source Python library designed to simulate realistic breast movement for adult 3D avatars. The developer used the Finite",
+      "coverImage": "https://i.ytimg.com/vi/ypxZZTrlNJE/hqdefault.jpg",
+      "videoDescription": "Japan continues to push the boundaries of truly essential scientific research.\n\nMeet NatuPy, an open-source Python library designed to simulate realistic breast movement for adult 3D avatars.\n\nThe developer used the Finite Element Method (FEM) to study soft tissue deformation during movement, then created a lightweight mathematical model capable of reproducing the results in approximately one millisecond per frame.\n\nTechnical highlights:\n\n• Real-time soft tissue simulation\n• Approximately 1 ms of computation per frame\n• Tracking displacement across 19 surface points\n• Motion driven by chest movement\n• FEM-based mathematical modeling\n• Open-source Python implementation\n• MIT license\n\nThe project even comes with a dedicated scientific paper documenting the methodology and validation results.\n\nPotential applications include video games, virtual avatars, character animation and real-time computer graphics.\n\nFinally, someone is tackling the problems that truly matter.\n\nSource code and research paper:\nhttps://github.com/mino-minomushi/NatuPy\n\n#NatuPy #Python #3DAnimation #PhysicsSimulation #GameDev #OpenSource #ComputerGraphics #SoftBodyPhysics",
+      "addedAt": "2026-12-31T10:50:24.617Z",
       "addedAtBasis": "observed"
     },
     {

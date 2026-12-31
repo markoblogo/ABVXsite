@@ -10282,6 +10282,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Bloodsynth Is a Free Open-Source Sound Design Studio Written in Blood",
+      "summary": "Lord Emo has introduced Bloodsynth, a free, open-source synthesizer and sound design studio built for Apple Silicon Macs. Written in the Blood programming language and powered by the audio engine behind Bloodshot, the ap",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/4VQtzatObPk",
+      "publishedAt": "2026-12-31T12:52:31.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=4VQtzatObPk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Blue Kenworth Chase in Tennessee | Why Did the Internet Say “Free Clyde”?",
       "summary": "A blue Kenworth rolls through East Tennessee on its rims. The cab clears the frame. Police cars keep coming. If you saw the Christmas Eve chase on your phone, you might have met “Clyde” before you ever heard the name Sha",
       "canonicalUrl": "https://abvx.xyz/writing/videos/pdMqAJFIgMY",
@@ -14511,7 +14534,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T12:38:48.991Z",
+      "updatedAt": "2026-12-31T13:11:23.789Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22470,6 +22493,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=JypjyxQlZhA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Tried 3 Claude Opus 5.6 Games, Then Made My Own",
+      "summary": "I went looking for a snowboarding game and ended up following a sixteen-day-old ant home. Somewhere in between, I rode a bike through Manhattan and got run over on a motorway. Then I built a holiday game of my own. You c",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/h3QIy1iZW8o",
+      "publishedAt": "2026-12-31T13:01:21.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=h3QIy1iZW8o"
         }
       ],
       "related": []

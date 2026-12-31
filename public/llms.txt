@@ -501,6 +501,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/4u78DC8S864
   Summary: Remember when drones needed human pilots, GPS, and a reliable connection to navigate? Well, apparently, those days are numbered. Researchers at Purdue University have demonstrated an autonomous drone that can follow a pe
 
+- Bloodsynth Is a Free Open-Source Sound Design Studio Written in Blood
+  URL: https://abvx.xyz/writing/videos/4VQtzatObPk
+  Summary: Lord Emo has introduced Bloodsynth, a free, open-source synthesizer and sound design studio built for Apple Silicon Macs. Written in the Blood programming language and powered by the audio engine behind Bloodshot, the ap
+
 - Robot Vacuum in a Pink Wig Steals the Concert  #robot  #dancingrobot  #vacuumcleaner  #dance
   URL: https://abvx.xyz/writing/videos/4Xd3RLy5tQs
   Summary: A robot vacuum in a pink wig parties harder than I have all year. The real headliner is on the floor. The full scene first, then a close-up replay of this tiny party machine. Soundtrack: Alpha x, from our music collectio
@@ -1788,6 +1792,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - AI Agent Memory: Stop Re-Explaining Your Project
   URL: https://abvx.xyz/writing/videos/H26QHE7NE9I
   Summary: AI agent memory is easier to manage when your project has a checkpoint. Save the goal, key decisions, actual files and the next action — then verify that state when you resume. A practical context-engineering habit for c
+
+- I Tried 3 Claude Opus 5.6 Games, Then Made My Own
+  URL: https://abvx.xyz/writing/videos/h3QIy1iZW8o
+  Summary: I went looking for a snowboarding game and ended up following a sixteen-day-old ant home. Somewhere in between, I rode a bike through Manhattan and got run over on a motorway. Then I built a holiday game of my own. You c
 
 - All Tests Passed. Why AI Code Can Still Be Wrong
   URL: https://abvx.xyz/writing/videos/h3xC5FRlW30

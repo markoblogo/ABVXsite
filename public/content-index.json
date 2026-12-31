@@ -14580,7 +14580,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T15:10:50.476Z",
+      "updatedAt": "2026-12-31T16:50:15.046Z",
       "tags": [],
       "links": [],
       "related": []
@@ -32230,6 +32230,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=n3btOQ-khCU"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Shannon Atlast vs T3 Code: Same Codex, Same Bug, Different Workflows",
+      "summary": "One click turns a lamp on. A second click should turn it off. Ours stayed on forever. We gave Codex the same broken button in Shannon Atlast and T3 Code on a Mac. Both runs produced exactly the same one-line fix. So why ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/uU-gbHrp_Y4",
+      "publishedAt": "2026-12-31T16:37:30.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=uU-gbHrp_Y4"
         }
       ],
       "related": []

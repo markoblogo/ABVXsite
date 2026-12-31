@@ -14511,7 +14511,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-30T23:50:12.392Z",
+      "updatedAt": "2026-12-31T00:28:28.536Z",
       "tags": [],
       "links": [],
       "related": []
@@ -34930,6 +34930,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=A7y9TwbhgZ4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "TORDAM in 3 Hours? We Tested Higgsfield’s 3v3 Browser Shooter",
+      "summary": "The yellow tower looked close enough to hook from the starting gate. TORDAM had a rather precise objection. I was aiming at something 117 meters away with a line that only reaches 60. Higgsfield says it built this playab",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/PEGbO9M2SY8",
+      "publishedAt": "2026-12-31T00:11:58.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=PEGbO9M2SY8"
         }
       ],
       "related": []

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "ABVXEcosystemGraph",
-  "updatedAt": "2026-12-28T05:28:23.925Z",
+  "updatedAt": "2026-12-31T01:25:13.568Z",
   "nodes": [
     {
       "id": "trade-solutions",
@@ -298,7 +298,7 @@
       "repository": "markoblogo/Pocket-OS-Cardputer-ABV",
       "visibility": "public",
       "lifecycle": "active",
-      "summary": "Offline-first Pocket OS for M5Stack Cardputer ADV: music, books, voice notes, journeys, and a Mac companion.",
+      "summary": "Offline-first firmware for M5Stack Cardputer ADV with optional Pocket AI that speaks English on-device. Read books aloud, play music and video, record voice notes, and sync books over Wi-Fi with Mac Companion.",
       "canonicalUrl": "https://github.com/markoblogo/Pocket-OS-Cardputer-ABV",
       "propagation": {
         "website": true,

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "kind": "ABVXEcosystemChangeSet",
-  "observedAt": "2026-12-28T05:28:23.925Z",
+  "observedAt": "2026-12-31T01:25:13.568Z",
   "changes": [
     {
-      "nodeId": "ytmamp",
+      "nodeId": "pocket-os",
       "changedFields": [
-        "release"
+        "summary"
       ]
     }
   ]

@@ -2677,6 +2677,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/mQ34idFGraE
   Summary: NVIDIA has showcased SceneAnything, an AI-powered system that reconstructs editable 3D environments in Blender from a single video. The input can be smartphone footage, drone recordings or even AI-generated video. A team
 
+- Nikita Bier Used AI to Potty-Train His Dog. Who Trained Whom?
+  URL: https://abvx.xyz/writing/videos/mQhhf9GOMFk
+  Summary: Pickle goes outside. A camera says “Good girl!” A human appears with a snack. Somewhere in this arrangement, a training program is working beautifully. Nikita Bier’s original post on X https://x.com/nikitabier/status/213
+
 - Claude AI Turns P&ID Engineering Drawings Into Interactive 3D Models in Blender
   URL: https://abvx.xyz/writing/videos/mqmKmLvP7EU
   Summary: What if a complex industrial engineering diagram could be transformed into an interactive 3D environment that explains how an entire facility operates? A new open-source, two-stage AI workflow combines Claude, knowledge

@@ -14580,7 +14580,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T14:21:23.830Z",
+      "updatedAt": "2026-12-31T15:10:50.476Z",
       "tags": [],
       "links": [],
       "related": []
@@ -26200,6 +26200,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Gxn_w0Bvdlk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Nikita Bier Used AI to Potty-Train His Dog. Who Trained Whom?",
+      "summary": "Pickle goes outside. A camera says “Good girl!” A human appears with a snack. Somewhere in this arrangement, a training program is working beautifully. Nikita Bier’s original post on X https://x.com/nikitabier/status/213",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/mQhhf9GOMFk",
+      "publishedAt": "2026-12-31T15:03:59.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=mQhhf9GOMFk"
         }
       ],
       "related": []

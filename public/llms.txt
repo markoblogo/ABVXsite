@@ -3177,6 +3177,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/pAtg6lk5fcM
   Summary: Seedream 5.5 vs GPT Image 2.5. Two powerful AI image generation models from ByteDance and OpenAI. But which one produces better images? Let's compare the results and see how these models handle visual quality, realism, d
 
+- Claude Opus 4.5 vs 5.6: One Year of AI Game Development Progress
+  URL: https://abvx.xyz/writing/videos/pazylINlook
+  Summary: Same developer. Same genre. Two generations of Claude. This side-by-side comparison shows just how dramatically AI-assisted game development has evolved throughout 2026. January 2026: Claude Opus 4.5 December 2026: Claud
+
 - Five AIs Woke Up After Humanity Disappeared. One Kept Looking.
   URL: https://abvx.xyz/writing/videos/PB2xtcth7Ow
   Summary: In a simulation, Alex asked five AI models for the weather and the news. One of them set a new alarm to look for survivors. Silent Earth is an Octopus OS experiment set on a simulated internet where no human has posted f

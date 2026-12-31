@@ -13680,6 +13680,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Claude Opus 4.5 vs 5.6: One Year of AI Game Development Progress",
+      "summary": "Same developer. Same genre. Two generations of Claude. This side-by-side comparison shows just how dramatically AI-assisted game development has evolved throughout 2026. January 2026: Claude Opus 4.5 December 2026: Claud",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/pazylINlook",
+      "publishedAt": "2026-12-31T18:46:54.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=pazylINlook"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Claude Opus 5.5 + Blender MCP: VFX Without a Single AI-Generated Frame",
       "summary": "Claude Opus 5.5 helped direct an entire VFX scene through Blender MCP and Nuke, with Houdini in the pipeline. Not a single frame was AI-generated. This isn't text-to-video. It's an experiment in using an AI agent as a VF",
       "canonicalUrl": "https://abvx.xyz/writing/videos/I1vIAh3K9yo",
@@ -14580,7 +14603,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T18:13:22.337Z",
+      "updatedAt": "2026-12-31T18:50:21.068Z",
       "tags": [],
       "links": [],
       "related": []

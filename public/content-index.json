@@ -14511,7 +14511,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T00:28:28.536Z",
+      "updatedAt": "2026-12-31T00:45:17.638Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22355,6 +22355,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=aV7EmKaxFB0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Took a Train to Hawaii in Mapswoop | Travel Map Animation",
+      "summary": "A train leaves Tokyo for Honolulu. In Hawaii, we get out and walk the rest of the way to San Francisco. Mapswoop animates the whole trip across the Pacific, right down to a tiny pedestrian who seems remarkably calm about",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/JypjyxQlZhA",
+      "publishedAt": "2026-12-31T00:44:10.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=JypjyxQlZhA"
         }
       ],
       "related": []

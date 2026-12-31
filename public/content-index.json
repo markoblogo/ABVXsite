@@ -14511,7 +14511,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T11:50:38.115Z",
+      "updatedAt": "2026-12-31T12:16:00.691Z",
       "tags": [],
       "links": [],
       "related": []
@@ -22380,6 +22380,29 @@
       "related": []
     },
     {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "I Stole a 142-Meter Sandworm in Arrakeen. It Lasted 7 Seconds.",
+      "summary": "I rode a 65-meter sandworm into a knife fight and rode away on a 142-meter one. I had about seven seconds to enjoy the upgrade. If you spot the other worm before I do, you’ll know which way I should have turned. Play Arr",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Vj7PyztiROk",
+      "publishedAt": "2026-12-31T12:02:03.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Vj7PyztiROk"
+        }
+      ],
+      "related": []
+    },
+    {
       "type": "writing",
       "section": "writing",
       "ecosystem": "Writing",
@@ -24934,6 +24957,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=vFl4YextVes"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "MiniCPM-o 5.5 Can See, Listen, Talk and Use Tools Simultaneously",
+      "summary": "OpenBMB has released MiniCPM-o 5.5, a multimodal AI model with native full-duplex capabilities that can run locally on your computer. It can watch your screen, listen to your voice, respond in real time and call external",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/mnuxSiTk6vM",
+      "publishedAt": "2026-12-31T12:11:56.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=mnuxSiTk6vM"
         }
       ],
       "related": []
@@ -34941,7 +34987,7 @@
       "group": "YouTube",
       "status": "live",
       "title": "This Viral Game Makes You Wiggle a Tiny Bird Across the Road",
-      "summary": "This Viral Game Makes You Wiggle a Tiny Bird Across the Road",
+      "summary": "Why did the woodcock cross the road? We're still waiting for it to get there. Woodcock Crossing is an adorable browser-based rhythm game that has gone viral on X. Your mission is simple. Help a tiny bird cross the road b",
       "canonicalUrl": "https://abvx.xyz/writing/videos/oWXWvqF_ls0",
       "publishedAt": "2026-12-31T11:50:32.000Z",
       "tags": [

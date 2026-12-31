@@ -2641,6 +2641,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/MLWesy_rC4s
   Summary: You might want to think twice before typing a password while someone nearby is recording a video. A Reddit user conducted a rather unsettling experiment with OpenAI's GPT-6.3 Astra in Codex. He recorded himself typing on
 
+- MiniCPM-o 5.5 Can See, Listen, Talk and Use Tools Simultaneously
+  URL: https://abvx.xyz/writing/videos/mnuxSiTk6vM
+  Summary: OpenBMB has released MiniCPM-o 5.5, a multimodal AI model with native full-duplex capabilities that can run locally on your computer. It can watch your screen, listen to your voice, respond in real time and call external
+
 - A Country on 7 ESP32 Boards: Elections, Revolts and a Daily Newspaper
   URL: https://abvx.xyz/writing/videos/mOjSYm2Qx7k
   Summary: A tiny republic with elections, revolts, its own newspaper — and a reset button. A tour of Microcontrôland using original hardware photos, real website recordings, an actual museum walkthrough and original explanatory 3D
@@ -3099,7 +3103,7 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 
 - This Viral Game Makes You Wiggle a Tiny Bird Across the Road
   URL: https://abvx.xyz/writing/videos/oWXWvqF_ls0
-  Summary: This Viral Game Makes You Wiggle a Tiny Bird Across the Road
+  Summary: Why did the woodcock cross the road? We're still waiting for it to get there. Woodcock Crossing is an adorable browser-based rhythm game that has gone viral on X. Your mission is simple. Help a tiny bird cross the road b
 
 - Google CellGemma: Open-Weight AI for Drug Discovery, Virtual Cell Simulation & Cancer Research
   URL: https://abvx.xyz/writing/videos/OXFTDnCt1RE
@@ -4128,6 +4132,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - 3D Animation Tricks: Why Does the Room Move? #DollyZoom #Parallax #3DAnimation
   URL: https://abvx.xyz/writing/videos/VirZyH1XHjU
   Summary: Three camera tricks make a 3D room shift around a blue sphere. Watch its outline during the dolly zoom. The sphere holds its size while the circle on the far wall grows behind it. Try watching twice. First, keep your eye
+
+- I Stole a 142-Meter Sandworm in Arrakeen. It Lasted 7 Seconds.
+  URL: https://abvx.xyz/writing/videos/Vj7PyztiROk
+  Summary: I rode a 65-meter sandworm into a knife fight and rode away on a 142-meter one. I had about seven seconds to enjoy the upgrade. If you spot the other worm before I do, you’ll know which way I should have turned. Play Arr
 
 - DeskDive: Lightweight Open-Source Alternative to OpenAI Skydive Built in Rust
   URL: https://abvx.xyz/writing/videos/vkDdFwz9Nms

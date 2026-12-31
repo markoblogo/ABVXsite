@@ -2637,6 +2637,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/MoY8w8m-_oY
   Summary: Most robots deliver dinner. This one could become dinner. Researchers have built an edible tensegrity robot from cookie rods and gelatin membranes, powered by carbon dioxide from citric acid and baking soda. We unpack th
 
+- NVIDIA SceneAnything Turns a Single Video Into an Editable Blender Scene
+  URL: https://abvx.xyz/writing/videos/mQ34idFGraE
+  Summary: NVIDIA has showcased SceneAnything, an AI-powered system that reconstructs editable 3D environments in Blender from a single video. The input can be smartphone footage, drone recordings or even AI-generated video. A team
+
 - Claude AI Turns P&ID Engineering Drawings Into Interactive 3D Models in Blender
   URL: https://abvx.xyz/writing/videos/mqmKmLvP7EU
   Summary: What if a complex industrial engineering diagram could be transformed into an interactive 3D environment that explains how an entire facility operates? A new open-source, two-stage AI workflow combines Claude, knowledge

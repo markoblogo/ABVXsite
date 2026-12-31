@@ -14511,7 +14511,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T10:50:24.617Z",
+      "updatedAt": "2026-12-31T11:10:25.331Z",
       "tags": [],
       "links": [],
       "related": []
@@ -26453,6 +26453,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=VujPvRoggXw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "NVIDIA SceneAnything Turns a Single Video Into an Editable Blender Scene",
+      "summary": "NVIDIA has showcased SceneAnything, an AI-powered system that reconstructs editable 3D environments in Blender from a single video. The input can be smartphone footage, drone recordings or even AI-generated video. A team",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/mQ34idFGraE",
+      "publishedAt": "2026-12-31T10:57:09.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=mQ34idFGraE"
         }
       ],
       "related": []

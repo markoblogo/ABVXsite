@@ -2395,7 +2395,7 @@
       "url": "https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows",
       "publishedAt": "2026-11-29T23:17:54.000Z",
       "excerpt": "Our first month building Framewright: AI filmmaking, interactive worlds, small games and the lessons we’re keeping from two ZERO CENSUS trailers. Welcome to Beyond the Render, a weekly studio journal with Anton, the crea",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!xsTd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69d8e6ff-86f9-474a-831b-0441e3fbb95f_1280x720.png",
       "addedAt": "2026-11-29T23:21:25.335Z",
       "addedAtBasis": "observed"
     },
@@ -2875,7 +2875,7 @@
       "url": "https://abvx.substack.com/p/real-footage-real-decisions-beyond",
       "publishedAt": "2026-12-07T23:19:09.000Z",
       "excerpt": "I brought handheld footage back from a gallery and expected a straightforward edit. The first stabilised version looked worse than the original: the camera movement was smoother, but the windows seemed to breathe. That b",
-      "coverImage": "https://substackcdn.com/image/fetch/$s_!aONd!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230375224%2Fbd8f83e8-cb58-47ed-82ba-8b6ad5781db3%2Ftranscoded-00001.png",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!xsTd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69d8e6ff-86f9-474a-831b-0441e3fbb95f_1280x720.png",
       "addedAt": "2026-12-07T23:20:59.785Z",
       "addedAtBasis": "observed"
     },
@@ -10145,6 +10145,17 @@
       "coverImage": "https://i.ytimg.com/vi/MoY8w8m-_oY/hqdefault.jpg",
       "videoDescription": "Most robots deliver dinner. This one could become dinner. Researchers have built an edible tensegrity robot from cookie rods and gelatin membranes, powered by carbon dioxide from citric acid and baking soda.\n\nWe unpack the real laboratory demonstrations, explain the pressure-driven rolling mechanism in original 3D, and separate a clever materials prototype from the much harder idea of delivering food through disaster rubble. With a few tea-related questions along the way.\n\nWHAT THE PAPER REPORTS\n• About 16 cm of travel across four steps in a laboratory demonstration; this is not a maximum-range specification.\n• Drop tests retained function up to 1.6 m. At 1.7 m, some internal rods fractured. The shown 1.7 m clip is identified as a stress test, not an intact success.\n• Approximately 1,075 food Calories, estimated from ingredient composition.\n• A seven-day mouse study with six animals per group; reported weight, tissue and blood findings are early evidence, not proof of safety for humans.\n• Current control is open-loop. The prototype cannot locate survivors or plan its own route through rubble. Rescue deployment and edible feedback sensors remain proposed future work.\n\nPRIMARY PAPER\nYu, J., Yu, S., Yu, M., Linghu, C., Shintake, J., Mao, Z., Zhang, J. & Xu, B.\n“Self-powered membrane-driven tensegrity robot built from edible materials.” Nature Communications,2 December 2026, Article in Press.\nhttps://doi.org/10.1038/s41467-026-79994-5\n\nORIGINAL DEMONSTRATION FOOTAGE / LICENCE\nThe publicly licensed preprint “A Power-Autonomous, Fully Edible Tensegrity Robot for Environmental Tasks and Emergency Sustenance” and its Supplementary Videos S1–S4, by the same authors:\nhttps://www.researchsquare.com/article/rs-9149426/v1\nhttps://doi.org/10.21203/rs.3.rs-9149426/v1\nCC BY 4.0: https://creativecommons.org/licenses/by/4.0/\nChanges: excerpts cut and scaled, reframed for still details, editorial callouts added, and original audio replaced. Original playback-speed labels remain visible. Demonstrations are from the preprint; the final accepted paper supplies the updated interpretation of results. No Nature NC-ND figure or video is represented as freely adaptable under that licence.\n\nNEWS CONTEXT\nhttps://www.digitaltrends.com/cool-tech/this-edible-robot-could-deliver-food-to-disaster-survivors-then-become-the-meal-itself/\n\nOriginal 3D, graphics, music and sound design: Framewright. The 3D robot, gas particles, rolling and rescue setting are simplified illustrations, not a calibrated chemistry or dynamics simulation and not a field trial. Voice: local Kokoro bm_george. No human feeding or rescue test was conducted by Framewright.\n\nMade in Framewright — https://markoblogo.github.io/framewright/\nBy ABVX — https://abvx.xyz/\n\n#Robotics #EdibleRobots #SoftRobotics #ScienceExplained",
       "addedAt": "2026-12-11T22:51:08.810Z",
+      "addedAtBasis": "observed"
+    },
+    {
+      "source": "youtube",
+      "title": "NVIDIA SceneAnything Turns a Single Video Into an Editable Blender Scene",
+      "url": "https://www.youtube.com/watch?v=mQ34idFGraE",
+      "publishedAt": "2026-12-31T10:57:09.000Z",
+      "excerpt": "NVIDIA has showcased SceneAnything, an AI-powered system that reconstructs editable 3D environments in Blender from a single video. The input can be smartphone footage, drone recordings or even AI-generated video. A team",
+      "coverImage": "https://i.ytimg.com/vi/mQ34idFGraE/hqdefault.jpg",
+      "videoDescription": "NVIDIA has showcased SceneAnything, an AI-powered system that reconstructs editable 3D environments in Blender from a single video.\n\nThe input can be smartphone footage, drone recordings or even AI-generated video.\n\nA team of AI agents analyzes the environment, plans the reconstruction and writes Blender scripts to recreate the scene.\n\nThe resulting 3D environment includes:\n\n• Individually editable 3D objects\n• Semantically labeled meshes\n• Customizable materials and lighting\n• Reconstructed environmental geometry\n• Freedom to explore and render new camera angles\n\nYou can move objects, remove elements, change the lighting and completely rework the environment.\n\nThe system can even reconstruct areas that were never visible in the original footage, marking those elements as inferred.\n\nThe researchers evaluated SceneAnything across 100 scenes. A separate cost analysis covering 40 scenes estimated agent expenses between $18 and $111 per scene, with a median of $47.\n\nThe potential applications range from game development and architectural visualization to filmmaking, virtual production and digital twins.\n\nImagine filming a location once and turning it into a reusable virtual production set.\n\nOfficial demonstration:\nhttps://x.com/NVIDIAAI/status/2138315060007030864\n\nResearch paper:\nhttps://arxiv.org/abs/2611.25340\n\n#NVIDIA #SceneAnything #Blender #AI3D #3DReconstruction #AIAgents #GameDev #VFX",
+      "addedAt": "2026-12-31T11:10:25.331Z",
       "addedAtBasis": "observed"
     },
     {

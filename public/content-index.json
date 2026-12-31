@@ -11177,6 +11177,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can Fungeyes Glasses Help You Find Morels? We Tested the Photos",
+      "summary": "There’s a morel hiding among the leaves. Give yourself three seconds to find it before the picture changes. Did you spot the honeycomb pattern, or did you only see it when the whole scene turned blue? Fungeyes sells blue",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/ggLEAv5H5gE",
+      "publishedAt": "2026-12-31T14:19:27.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=ggLEAv5H5gE"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can Google GNM Recreate Our AI Actress in 3D? Humanoit vs GNM",
       "summary": "Could you pick Jun out of a lineup of 3D faces? We tried to recreate our ZERO CENSUS actress with Google GNM Head, then put the result beside our earlier Humanoit character in Blender. Watch the turn before you decide. W",
       "canonicalUrl": "https://abvx.xyz/writing/videos/4mCTIuA2Uio",
@@ -14557,7 +14580,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T14:11:59.030Z",
+      "updatedAt": "2026-12-31T14:21:23.830Z",
       "tags": [],
       "links": [],
       "related": []

@@ -11269,6 +11269,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can Gravity Run a Computer? Inside OpenAI’s Cosmic Censorship Papers",
+      "summary": "Play the first nine seconds with your eyes closed. You’ll hear the same signal twice, right up to the moment the two endings split. If you had a perfect recording of everything that came before, could you predict which e",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/vMxGizJQJvo",
+      "publishedAt": "2027-01-01T19:25:45.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=vMxGizJQJvo"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can Hair Dye Become a Brain Sensor? The eHair Experiment",
       "summary": "Researchers turned ordinary hair into part of an EEG electrode. Could a future brain sensor use your hairstyle instead of fighting it? Here is what the eHair study demonstrated—and what a human version would still need t",
       "canonicalUrl": "https://abvx.xyz/writing/videos/BRO2wVHQnjI",
@@ -14603,7 +14626,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2026-12-31T21:36:39.076Z",
+      "updatedAt": "2027-01-01T19:38:11.239Z",
       "tags": [],
       "links": [],
       "related": []
@@ -17686,6 +17709,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "GliderX Started as a Vibe Coding Experiment and Became a Space Simulator",
+      "summary": "GliderX started as a simple browser game with one goal: flying over water. Things escalated rather quickly. After watching nine hours of game development tutorials, the developer started communicating with AI coding agen",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/MwLXBT_V5M8",
+      "publishedAt": "2027-01-01T19:31:41.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=MwLXBT_V5M8"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "GliderX: Skimming Alien Water, Built Around Sound",
       "summary": "GliderX · Water Rift is a browser flight playground from vakovalskii: a reflective ground-effect craft, an alien ocean, canyons and a sound system built around what the vehicle is doing. I played the public build with ke",
       "canonicalUrl": "https://abvx.xyz/writing/videos/AcRFUNyUAcI",
@@ -20285,6 +20331,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "He Turned the Bible Into Google Street View Overnight Using AI",
+      "summary": "What if you could explore the Bible the same way you explore the world on Google Street View? BibleView is an interactive experience reportedly built overnight using Claude Opus 5.6 and Magnific. The project features 79 ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/S2yOOoDaZ3U",
+      "publishedAt": "2027-01-01T19:11:57.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=S2yOOoDaZ3U"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "He Used Claude Code to Remove Smart TV Ads and Make His TV 3× Faster",
       "summary": "Smart TVs have become ridiculous. You buy a television, turn it on, and somehow end up staring at advertisements, sponsored recommendations, and apps you never asked for. One developer finally decided he'd had enough. So",
       "canonicalUrl": "https://abvx.xyz/writing/videos/Ao-_E_l6F98",
@@ -21327,6 +21396,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=C4B-WE6ildk"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "How to Build AI Agent Swarms That Work on Complex Long-Running Tasks",
+      "summary": "How do you coordinate dozens or even thousands of AI agents working toward a common goal? Letta has published a detailed study exploring swarm architectures, multi-agent orchestration and the design of agent harnesses fo",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/M-p4QAEGfbU",
+      "publishedAt": "2027-01-01T17:52:10.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=M-p4QAEGfbU"
         }
       ],
       "related": []
@@ -28162,6 +28254,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "PhaseIt: Free Open-Source AI for More Accurate DJ Beatgrids and BPM Detection",
+      "summary": "Jack Hogan has introduced PhaseIt, an open-source AI model designed to improve beat detection, BPM analysis and automatic beatgrid generation for DJs. PhaseIt analyzes an entire track, continuously tracking the rhythmic ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/IZtrg3LbExw",
+      "publishedAt": "2027-01-01T18:34:50.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=IZtrg3LbExw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Phosphene 5.2.9: Free Local AI Music and Video Generation on Apple Silicon Macs",
       "summary": "Your Mac is gradually becoming a complete local AI production studio. Phosphene has released version 5.2.9, called Bizarro Unchained, introducing local ACE Music song generation and significantly reducing memory requirem",
       "canonicalUrl": "https://abvx.xyz/writing/videos/vkq-ZnwuqCk",
@@ -31343,6 +31458,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "REA Bloodshot Turns Finished Videos Into Editable Animation Projects",
+      "summary": "What if you could take a finished animation, reverse-engineer it and start editing the underlying scene without access to the original project files? Bloop Labs has released REA Bloodshot, an open-source video reconstruc",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/J-QsXUHXT4Y",
+      "publishedAt": "2027-01-01T18:25:48.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=J-QsXUHXT4Y"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "REA-Marketing: AI Skill for Competitor Research, Ad Analysis & Marketing Strategy",
       "summary": "What if you could reverse-engineer the marketing strategy of any successful brand and use its insights to build your own advertising campaigns? REA-Marketing is a new AI marketing skill designed to analyze brand strategi",
       "canonicalUrl": "https://abvx.xyz/writing/videos/CTu1UebyfY4",
@@ -31379,6 +31517,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=k5bt9Smi4kc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Real-Time Global Illumination in Three.js With WebGPU and TSL Shaders",
+      "summary": "What makes lighting in a 3D scene feel natural and believable? One of the most important ingredients is Global Illumination (GI), the simulation of indirect light bouncing between surfaces, illuminating surrounding objec",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/30wG7bxyEyE",
+      "publishedAt": "2027-01-01T18:55:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=30wG7bxyEyE"
         }
       ],
       "related": []
@@ -33633,6 +33794,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=iaGp4wWf0W4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Tesla Optimus Gen 3 Plays Soccer and People Think They're Humans in Suits",
+      "summary": "Tesla has revealed its third-generation Optimus humanoid robots playing soccer against each other. Their movements look so natural that many viewers on X are convinced they're watching humans wearing robot suits. The dem",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/bCe26OxfAA0",
+      "publishedAt": "2027-01-01T18:01:42.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=bCe26OxfAA0"
         }
       ],
       "related": []
@@ -37171,6 +37355,29 @@
           "relation": "same-project"
         }
       ]
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "We Turned Music Into 3D Sculptures. Then We Played One.",
+      "summary": "The two sculptures in the opening shot come from the same recording. One has a spiral of little windows. The other looks like a building with its walls pulled apart. Which one sounds more like the song? For this Music La",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/aJg61QY21xc",
+      "publishedAt": "2027-01-01T18:58:11.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=aJg61QY21xc"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",

@@ -365,6 +365,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/2po93Gv-MuY
   Summary: My API key has exactly $0.00 in credits. But does that stop him from approaching the biggest AI models on the planet? Absolutely not. OpenAI. Anthropic Claude. Google Gemini. Three AI giants. One broke little API key. An
 
+- Real-Time Global Illumination in Three.js With WebGPU and TSL Shaders
+  URL: https://abvx.xyz/writing/videos/30wG7bxyEyE
+  Summary: What makes lighting in a 3D scene feel natural and believable? One of the most important ingredients is Global Illumination (GI), the simulation of indirect light bouncing between surfaces, illuminating surrounding objec
+
 - Claude Code Skill Turns Excel Data Into 54 Interactive Hand-Drawn Charts
   URL: https://abvx.xyz/writing/videos/32UkYwQbtKk
   Summary: This free Claude Code skill transforms Excel and CSV data into beautiful, interactive, hand-drawn charts, with 54 different visualization types. Meet MiniCharts by April Zhu. Instead of boring bar charts and generic dash
@@ -917,6 +921,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/AInINeF12I4
   Summary: What if online shopping solved problems you never had - by delivering brand-new ones? Welcome to BuyMore, a fictional marketplace where useless gadgets get the full premium treatment. In this 58-second comedy short, an o
 
+- We Turned Music Into 3D Sculptures. Then We Played One.
+  URL: https://abvx.xyz/writing/videos/aJg61QY21xc
+  Summary: The two sculptures in the opening shot come from the same recording. One has a spiral of little windows. The other looks like a building with its walls pulled apart. Which one sounds more like the song? For this Music La
+
 - Xiaomi's Auto Parking System Is Having a Very Bad Day
   URL: https://abvx.xyz/writing/videos/ANLG1Yv-0cI
   Summary: Xiaomi's automated parking system is trying to park a car in an underground garage. Trying is the important word here. What should be a simple parking maneuver turns into a rather strange sequence of movements, correctio
@@ -1004,6 +1012,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Can Nine Frames Hide a Camera Move? A 3D Test for AI Video
   URL: https://abvx.xyz/writing/videos/bB36EKE0L60
   Summary: Watch the black flask behind the cup. One of the two cameras doubles back. Can you tell which one before the replay? We made two camera moves in Blender and pulled nine stills from each. The two storyboards match down to
+
+- Tesla Optimus Gen 3 Plays Soccer and People Think They're Humans in Suits
+  URL: https://abvx.xyz/writing/videos/bCe26OxfAA0
+  Summary: Tesla has revealed its third-generation Optimus humanoid robots playing soccer against each other. Their movements look so natural that many viewers on X are convinced they're watching humans wearing robot suits. The dem
 
 - Claude Code May Have Discovered a New Planet. NASA Is Checking.
   URL: https://abvx.xyz/writing/videos/BD4-rrzeqKA
@@ -2061,6 +2073,14 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/IZKKa9ThG7g
   Summary: TONFELD is an open-source retro desktop music player for your local library, online radio and YouTube Music. Watch a 1960s radiogram give way to the compact player, then see the local station dial tune an online stream a
 
+- PhaseIt: Free Open-Source AI for More Accurate DJ Beatgrids and BPM Detection
+  URL: https://abvx.xyz/writing/videos/IZtrg3LbExw
+  Summary: Jack Hogan has introduced PhaseIt, an open-source AI model designed to improve beat detection, BPM analysis and automatic beatgrid generation for DJs. PhaseIt analyzes an entire track, continuously tracking the rhythmic
+
+- REA Bloodshot Turns Finished Videos Into Editable Animation Projects
+  URL: https://abvx.xyz/writing/videos/J-QsXUHXT4Y
+  Summary: What if you could take a finished animation, reverse-engineer it and start editing the underlying scene without access to the original project files? Bloop Labs has released REA Bloodshot, an open-source video reconstruc
+
 - The Street Cleaners’ Union Can Relax 🤖☔ #Robots #Robotics #FunnyRobots
   URL: https://abvx.xyz/writing/videos/J03OKjSH2yY
   Summary: The street cleaners’ union can sleep easy. Those jobs look safe for now. But look at that little raincoat. Absolutely adorable. A humorous edit of the supplied robot clip. English synthetic commentary and original comic
@@ -2545,6 +2565,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/lZP_0q7V810
   Summary: Runway just launched Sightline, a new AI-powered tool that generates complete 360-degree environments from text prompts and lets you frame cinematic shots using a virtual camera. Instead of generating a completely new ba
 
+- How to Build AI Agent Swarms That Work on Complex Long-Running Tasks
+  URL: https://abvx.xyz/writing/videos/M-p4QAEGfbU
+  Summary: How do you coordinate dozens or even thousands of AI agents working toward a common goal? Letta has published a detailed study exploring swarm architectures, multi-agent orchestration and the design of agent harnesses fo
+
 - Patch: Build, Mod & Publish Games With Claude Code, Codex and MCP
   URL: https://abvx.xyz/writing/videos/m0iXZ3eHSiQ
   Summary: Meet Patch, a new AI-powered game development platform that lets coding agents build, modify, remix, and publish playable games using a single CLI and MCP integration. And it comes with more than 50,000 open-source game
@@ -2728,6 +2752,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Can an AI Agent Edit Just the Cello? | Music Lab × Retake
   URL: https://abvx.xyz/writing/videos/MWbL2B3ZaUo
   Summary: Can an AI agent give the cello a better line without touching the piano or violin? We tried it on Copper Rain, our original browser duet. Listen to the two takes at 01:28, or jump to 01:59 for the complete piano, violin
+
+- GliderX Started as a Vibe Coding Experiment and Became a Space Simulator
+  URL: https://abvx.xyz/writing/videos/MwLXBT_V5M8
+  Summary: GliderX started as a simple browser game with one goal: flying over water. Things escalated rather quickly. After watching nine hours of game development tutorials, the developer started communicating with AI coding agen
 
 - HappyWan: Alibaba’s New AI Video Model Generates 45-Second Videos with 70 References
   URL: https://abvx.xyz/writing/videos/MxkvE2KsRZY
@@ -3681,6 +3709,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/s2hpHF2Wr4k
   Summary: Most AI-generated applications focus on visual design, functionality, and animations. But what about sound? Bencho introduces a library of 182 UI sound effects designed to make digital interfaces feel more responsive, in
 
+- He Turned the Bible Into Google Street View Overnight Using AI
+  URL: https://abvx.xyz/writing/videos/S2yOOoDaZ3U
+  Summary: What if you could explore the Bible the same way you explore the world on Google Street View? BibleView is an interactive experience reportedly built overnight using Claude Opus 5.6 and Magnific. The project features 79
+
 - Framewright: Choose the Right Tools for Your Next Promo Video
   URL: https://abvx.xyz/writing/videos/s3BBP698_r8
   Summary: A software launch. A book trailer. A cinematic interface demo. Different briefs need different video workflows. Framewright is an evolving collection of video-production methods, agent skills and lessons from real ABVX p
@@ -4192,6 +4224,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Meta e-means: Up to 45x Faster Than k-means for AI Clustering
   URL: https://abvx.xyz/writing/videos/vMS6kFXSUU4
   Summary: Meta FAIR just introduced e-means, a new clustering algorithm that matches or beats traditional k-means quality in a fraction of the time. In the researchers' benchmarks, e-means delivers up to 45.5x faster GPU clusterin
+
+- Can Gravity Run a Computer? Inside OpenAI’s Cosmic Censorship Papers
+  URL: https://abvx.xyz/writing/videos/vMxGizJQJvo
+  Summary: Play the first nine seconds with your eyes closed. You’ll hear the same signal twice, right up to the moment the two endings split. If you had a perfect recording of everything that came before, could you predict which e
 
 - FILTR: Free Browser-Based Photo and Video Effects Editor With Real-Time Shaders
   URL: https://abvx.xyz/writing/videos/VNEKc06OtNw

@@ -169,6 +169,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/-p5h8RkG0xg
   Summary: Watch the thumb. You have eight frames to spot the instant a prosthetic arm locks into place. Then watch the floor under the market gate. Would you have noticed the dust if we hadn't told you where to look? We took two s
 
+- Can PhaseIt Follow a Jump from 96 to 120 BPM? | Music Lab
+  URL: https://abvx.xyz/writing/videos/-pxawxQF6qQ
+  Summary: Which click stays with the drummer when the track speeds up, A or B? Put on headphones and make your pick in the first twenty seconds. Both clicks come from PhaseIt. We changed one setting between takes. In this Music La
+
 - Meet NORA, China's Hyperrealistic Humanoid Robot That Remembers You
   URL: https://abvx.xyz/writing/videos/-QoEYf4GPkU
   Summary: Shanghai-based robotics company AgiBot has unveiled NORA, a hyperrealistic humanoid robot described as the world's first embodied AI idol. Designed to bring virtual characters into the physical world, NORA combines artif
@@ -1457,6 +1461,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/Ep1KQUys5QA
   Summary: Want to experiment with Neural Radiance Fields (NeRF) but don't know where to start? Nerfstudio is an open-source framework that makes neural rendering, novel-view synthesis, and photorealistic 3D scene reconstruction mo
 
+- Can 797 Bytes Play Four Bars of Music? Testing audio2strudel
+  URL: https://abvx.xyz/writing/videos/EPRCKwXyAD0
+  Summary: Four bars of Last Train take 160,941 bytes as an MP3. We wrote a Strudel version in 797 bytes. Play them back to back and you can hear exactly where those missing bytes went. In this Music Lab experiment, we test Mathi G
+
 - AIVA vs Adobe Firefly: Which AI Score Works Better Under Dialogue?
   URL: https://abvx.xyz/writing/videos/eQeTtrnPpys
   Summary: Which score would you keep under Jun’s last line? Listen to AIVA and Adobe Firefly over the same scene from ZERO CENSUS, then try four Firefly takes with the dialogue back in. There’s a fifth choice, too. Leave the room
@@ -1548,6 +1556,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - BrickFlow: AI Rebuilds LEGO From One Photo. Is Reverse Engineering Next?
   URL: https://abvx.xyz/writing/videos/ffBjGBXVqbE
   Summary: AI can now look at a LEGO model, figure out where the bricks belong, and attempt to reconstruct the hidden structure from just one image. Meet BrickFlow, a new AI research project exploring something much bigger than ass
+
+- An Unreleased AI Model Built This 3D Game in Just 30 Minutes
+  URL: https://abvx.xyz/writing/videos/FfXCOOGxRZY
+  Summary: Teknium, co-founder of Nous Research and one of the lead developers behind Hermes Agent, has showcased TITANBREAK, a playable 3D game reportedly created in just 30 minutes. The development stack: • Hermes Agent • Meshy p
 
 - Modeler 27 for Houdini 22 Brings Powerful New 3D Modeling Tools
   URL: https://abvx.xyz/writing/videos/FGtmYztlmzY
@@ -1736,6 +1748,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Jekyll and Hyde in Toki Pona | A Classic in a New Voice
   URL: https://abvx.xyz/writing/videos/GPfkz36JWbI
   Summary: One man. Two selves. A familiar nightmare in a different language. Explore Robert Louis Stevenson's The Strange Case of Dr. Jekyll and Mr. Hyde in a layered edition with English, Toki Pona and sitelen pona. This short bo
+
+- Why Did the Shadow Turn Blue? Real-Time Global Illumination Explained
+  URL: https://abvx.xyz/writing/videos/GPyhYIwOj7o
+  Summary: A white ball sits under a fixed lamp. The colour in its shadow changes from red to blue. Can you tell what moved, or what we changed, before the camera pulls back? We built Station 07, a small lighting study for our sci-
 
 - Video Flicker or a Bad Cut? A Frame-by-Frame Check
   URL: https://abvx.xyz/writing/videos/Gsb9rFFK1kw
@@ -1993,6 +2009,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/ih43aF1zeaM
   Summary: Landing at Nice Côte d’Azur Airport and heading to Menton? This 90-second guide compares the direct Line 80 coach with the train via Nice Saint-Augustin—and shows how to reach central Menton. Follow a stylised pixel-art
 
+- Can Open Source Replace Photoshop and Media Encoder? We Tested Two Remade.wiki Finds
+  URL: https://abvx.xyz/writing/videos/iJmG5te-dX4
+  Summary: Can you send a layered PSD through a free Photoshop alternative and still move the cursor on your thumbnail? We searched Remade.wiki for replacements for Adobe Photoshop and Media Encoder, then gave PhotoCraft and encode
+
 - A Perfectly Normal Elasticity Test in MuJoCo #HandTracking #Physics #Simulation
   URL: https://abvx.xyz/writing/videos/IJZbnKBiQKI
   Summary: How does real-time hand tracking work in a soft-body simulation? Watch the fingertips in the lower window, then follow the virtual hands above. Agneya Tharun used NeDo with MuJoCo to interact with deformable objects. The
@@ -2189,6 +2209,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/jQpdmj5m0E4
   Summary: Handshake AI has introduced ATLAS-Mechanical Engineering, a new benchmark designed to evaluate AI agents across the entire mechanical engineering workflow. Practicing engineers contributed 50 real-world tasks covering 10
 
+- Can You Edit a Finished Video? REA Bloodshot Tested on 3 Real Clips
+  URL: https://abvx.xyz/writing/videos/JqtTqxBNnL0
+  Summary: I wanted to turn the moon pink in a recording of our game. The moon turned pink. So did the title, the score and the top of a chimney. That little accident tells you a lot about what REA Bloodshot can recover from a fini
+
 - Stageshow: Make Claude Code & Codex Create Beautiful UI Animations | Free AI Design Skill
   URL: https://abvx.xyz/writing/videos/Jrhm5lH7224
   Summary: AI coding agents can build entire applications. But why do their UI animations still look like they were designed by a programmer who discovered gradients yesterday? Well, someone decided to fix that. Meet Stageshow, a n
@@ -2316,6 +2340,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Skylight: Turn Your Ceiling Into a Live Night Sky with Raspberry Pi | Open Source DIY
   URL: https://abvx.xyz/writing/videos/kDvLWLN_ZUk
   Summary: Ever looked at your ceiling and thought, "You know what this room needs? The entire night sky." Well, someone actually built it. Meet Skylight, a beautiful open-source DIY project that transforms an ordinary ceiling into
+
+- Alibaba SkyCUA Beats OpenAI Skydive by 8.7x in an Arcade Game Test
+  URL: https://abvx.xyz/writing/videos/KEhQPRV2VhA
+  Summary: Alibaba's Accio research team has introduced SkyCUA, a computer-use AI agent capable of interacting with digital environments fast enough to play real-time arcade games. SkyCUA can observe the screen, make decisions and
 
 - Claude Opus 5.6 Made a Movie About Its Own Evolution
   URL: https://abvx.xyz/writing/videos/Kf0M-fmdlME
@@ -3353,6 +3381,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/PZkZhRppxno
   Summary: If robots and AI take your job, begging might sound like a backup plan. Then you see this robot. Even Plan B has been automated. And it takes contactless. A quick robotics comedy edit built around an actual clip: a human
 
+- SkyCUA vs OpenAI Skydive | What Does 8.7× Faster Really Mean?
+  URL: https://abvx.xyz/writing/videos/Q-V9EHEAXqc
+  Summary: SkyCUA clears five waves of Marsh Shot in 1.25 seconds. OpenAI’s Skydive takes 10.88 seconds in the comparison published by the SkyCUA team. That’s the source of the 8.7× claim. What happens when the game changes? We che
+
 - Google Lyria 4: AI Music Generation, Vocal Translation and Full Song Editing
   URL: https://abvx.xyz/writing/videos/q180nUHOCz4
   Summary: Google DeepMind introduces Lyria 4, a new generation of its AI music model capable of turning a hummed melody into a complete five-minute song. Lyria 4 goes beyond conventional text-to-music generation, offering more cre
@@ -4149,6 +4181,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
   URL: https://abvx.xyz/writing/videos/v1pT3ALkIJM
   Summary: The ladder came up short. Dad called in air support. Watch the string of Christmas lights under the quadcopter. Follow it down to the tree, then keep an eye on the ladder. A comedy edit with fictional narration. The spli
 
+- Bible View Review | What Does the Red Sea Crossing Look Like in 360°?
+  URL: https://abvx.xyz/writing/videos/v3twyvX-0ZU
+  Summary: Daniel gets the Street View privacy treatment. The lion gets a close-up. That tiny face blur button was the first thing we tried in Bible View, a map that lets you step inside 79 biblical scenes and look around in 360 de
+
 - AllWeb3 Explained: What Counts as Proof for Creator Rewards?
   URL: https://abvx.xyz/writing/videos/v4q1PecYvTE
   Summary: The campaign looked successful. The report was polished. But what did the creator actually deliver? AllWeb3 wants to connect Web3 projects and creators through performance-based campaigns and verified results. This docum
@@ -4160,6 +4196,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Physical Commodity Markets: A Practical Book Collection | AMI Books
   URL: https://abvx.xyz/writing/videos/vAPgNupIp2s
   Summary: A commodity deal connects a market, a product, and people. Explore a growing collection of practical books about the work behind that deal. Discover the library: https://books.1d3x.com/ The collection brings together gui
+
+- Titanbreak Review | Can an Unnamed AI Build a Mech Game in 30 Minutes?
+  URL: https://abvx.xyz/writing/videos/Vb3t3lgip0g
+  Summary: I pressed Tab to aim at a monster’s claw and got a second monster. Welcome to Titanbreak, a browser game where you fly a mech through a flooded city and try to stay out of reach of some extremely territorial seafood. Tek
 
 - Baked AI Brand Kit: Turn a Website into DESIGN.md, BRAND.md and SKILL.md
   URL: https://abvx.xyz/writing/videos/vBg5K1uFo9o
@@ -4568,6 +4608,10 @@ Primary layers: Focus = market infrastructure; Systems = operational systems arc
 - Claude Meets QuickBooks: AI Categorizes 64 Business Transactions in One Conversation
   URL: https://abvx.xyz/writing/videos/y_FxZsS30h8
   Summary: What happens when an AI assistant gets direct access to your company's accounting system? Anthropic and Intuit have introduced QuickBooks in Claude, a new integration that allows small business owners to manage their boo
+
+- Terraink Review | I Drew a 17.5 km Duck on a Map of Nantes
+  URL: https://abvx.xyz/writing/videos/y0Bd_B5oZpo
+  Summary: How far would you have to walk to draw a rubber duck across Nantes? I tried it on a map in Terraink, a free map poster maker that runs in your browser. The answer is about 17.5 km, provided you can walk on water. Before
 
 - Unitree G1 Learns to Juggle 5 Balls While Being Bombarded | Humanoid Robot Training
   URL: https://abvx.xyz/writing/videos/Y0Y2TckcdhA

@@ -9167,6 +9167,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Alibaba SkyCUA Beats OpenAI Skydive by 8.7x in an Arcade Game Test",
+      "summary": "Alibaba's Accio research team has introduced SkyCUA, a computer-use AI agent capable of interacting with digital environments fast enough to play real-time arcade games. SkyCUA can observe the screen, make decisions and ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/KEhQPRV2VhA",
+      "publishedAt": "2027-01-01T19:39:14.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=KEhQPRV2VhA"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Alibaba’s Qwen-Image 3.5 Can Edit the Same Image 100 Times Without Losing Detail",
       "summary": "Alibaba has released Qwen-Image-3.5, a new AI image generation and editing model designed to solve one of the biggest problems in AI image editing: gradual quality degradation after repeated modifications. According to t",
       "canonicalUrl": "https://abvx.xyz/writing/videos/CodumANokso",
@@ -9378,6 +9401,29 @@
           "Bottled egg whites were tested but the author preferred a whole egg"
         ]
       }
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "An Unreleased AI Model Built This 3D Game in Just 30 Minutes",
+      "summary": "Teknium, co-founder of Nous Research and one of the lead developers behind Hermes Agent, has showcased TITANBREAK, a playable 3D game reportedly created in just 30 minutes. The development stack: • Hermes Agent • Meshy p",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/FfXCOOGxRZY",
+      "publishedAt": "2027-01-01T20:08:07.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=FfXCOOGxRZY"
+        }
+      ],
+      "related": []
     },
     {
       "type": "video",
@@ -10019,6 +10065,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=pLoQfl1c2gw"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Bible View Review | What Does the Red Sea Crossing Look Like in 360°?",
+      "summary": "Daniel gets the Street View privacy treatment. The lion gets a close-up. That tiny face blur button was the first thing we tried in Bible View, a map that lets you step inside 79 biblical scenes and look around in 360 de",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/v3twyvX-0ZU",
+      "publishedAt": "2027-01-01T20:52:39.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=v3twyvX-0ZU"
         }
       ],
       "related": []
@@ -10709,6 +10778,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=f6LuV896crQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Can 797 Bytes Play Four Bars of Music? Testing audio2strudel",
+      "summary": "Four bars of Last Train take 160,941 bytes as an MP3. We wrote a Strudel version in 797 bytes. Play them back to back and you can hear exactly where those missing bytes went. In this Music Lab experiment, we test Mathi G",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/EPRCKwXyAD0",
+      "publishedAt": "2027-01-01T22:04:06.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=EPRCKwXyAD0"
         }
       ],
       "related": []
@@ -11430,6 +11522,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "Can Open Source Replace Photoshop and Media Encoder? We Tested Two Remade.wiki Finds",
+      "summary": "Can you send a layered PSD through a free Photoshop alternative and still move the cursor on your thumbnail? We searched Remade.wiki for replacements for Adobe Photoshop and Media Encoder, then gave PhotoCraft and encode",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/iJmG5te-dX4",
+      "publishedAt": "2027-01-01T21:40:08.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=iJmG5te-dX4"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Can OpenAI Astra Turn One 3D Part into Three Technical Views?",
       "summary": "Can Astra turn a 3D model into a technical drawing? OpenAI shows a bracket becoming a dimensioned drawing. We built a different part in Blender, removed one face and checked three views. The broken mesh and the intact on",
       "canonicalUrl": "https://abvx.xyz/writing/videos/i30i45K2buc",
@@ -11443,6 +11558,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=i30i45K2buc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Can PhaseIt Follow a Jump from 96 to 120 BPM? | Music Lab",
+      "summary": "Which click stays with the drummer when the track speeds up, A or B? Put on headphones and make your pick in the first twenty seconds. Both clicks come from PhaseIt. We changed one setting between takes. In this Music La",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/-pxawxQF6qQ",
+      "publishedAt": "2027-01-01T20:11:42.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-pxawxQF6qQ"
         }
       ],
       "related": []
@@ -11719,6 +11857,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=Woi6ZaNdiMs"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Can You Edit a Finished Video? REA Bloodshot Tested on 3 Real Clips",
+      "summary": "I wanted to turn the moon pink in a recording of our game. The moon turned pink. So did the title, the score and the top of a chimney. That little accident tells you a lot about what REA Bloodshot can recover from a fini",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/JqtTqxBNnL0",
+      "publishedAt": "2027-01-01T19:50:59.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=JqtTqxBNnL0"
         }
       ],
       "related": []
@@ -14626,7 +14787,7 @@
       "title": "Complete Writing Archive",
       "summary": "All published ABVX articles, Working Stories and video pages, including older material beyond the recent feed.",
       "canonicalUrl": "https://abvx.xyz/writing/archive",
-      "updatedAt": "2027-01-01T19:38:11.239Z",
+      "updatedAt": "2027-01-02T00:56:21.132Z",
       "tags": [],
       "links": [],
       "related": []
@@ -32723,6 +32884,29 @@
       "ecosystem": "Writing",
       "group": "YouTube",
       "status": "live",
+      "title": "SkyCUA vs OpenAI Skydive | What Does 8.7× Faster Really Mean?",
+      "summary": "SkyCUA clears five waves of Marsh Shot in 1.25 seconds. OpenAI’s Skydive takes 10.88 seconds in the comparison published by the SkyCUA team. That’s the source of the 8.7× claim. What happens when the game changes? We che",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Q-V9EHEAXqc",
+      "publishedAt": "2027-01-01T21:17:12.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Q-V9EHEAXqc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
       "title": "Skyfall: An Open-Source Mac Agent That Runs Gemma 4 Locally",
       "summary": "Skyfall is a free, open-source computer-use agent for macOS. It can read the screen, open apps, click controls, type and scroll without sending screenshots to a cloud model in its built-in local mode. No AI subscription ",
       "canonicalUrl": "https://abvx.xyz/writing/videos/OGk6iBSkFlY",
@@ -33771,6 +33955,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=QbM4RIa9TJc"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Terraink Review | I Drew a 17.5 km Duck on a Map of Nantes",
+      "summary": "How far would you have to walk to draw a rubber duck across Nantes? I tried it on a map in Terraink, a free map poster maker that runs in your browser. The answer is about 17.5 km, provided you can walk on water. Before ",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/y0Bd_B5oZpo",
+      "publishedAt": "2027-01-02T00:17:59.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=y0Bd_B5oZpo"
         }
       ],
       "related": []
@@ -35551,6 +35758,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=uyzSYiktQb0"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Titanbreak Review | Can an Unnamed AI Build a Mech Game in 30 Minutes?",
+      "summary": "I pressed Tab to aim at a monster’s claw and got a second monster. Welcome to Titanbreak, a browser game where you fly a mech through a flooded city and try to stay out of reach of some extremely territorial seafood. Tek",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/Vb3t3lgip0g",
+      "publishedAt": "2027-01-01T23:17:00.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=Vb3t3lgip0g"
         }
       ],
       "related": []
@@ -38147,6 +38377,29 @@
           "type": "youtube",
           "label": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=PoZxjfMHEsQ"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "video",
+      "section": "writing",
+      "ecosystem": "Writing",
+      "group": "YouTube",
+      "status": "live",
+      "title": "Why Did the Shadow Turn Blue? Real-Time Global Illumination Explained",
+      "summary": "A white ball sits under a fixed lamp. The colour in its shadow changes from red to blue. Can you tell what moved, or what we changed, before the camera pulls back? We built Station 07, a small lighting study for our sci-",
+      "canonicalUrl": "https://abvx.xyz/writing/videos/GPyhYIwOj7o",
+      "publishedAt": "2027-01-01T20:33:14.000Z",
+      "tags": [
+        "youtube",
+        "video"
+      ],
+      "links": [
+        {
+          "type": "youtube",
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=GPyhYIwOj7o"
         }
       ],
       "related": []
